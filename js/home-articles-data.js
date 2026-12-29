@@ -130,6 +130,56 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 08:19:29 +0000"
   },
+  "uo02tj": {
+    "id": "uo02tj",
+    "type": "news",
+    "headline": "Shah Rukh Khan and Abhishek Bachchan Combined Film Gross Approaches Rs 1,000 Crore Milestone",
+    "dek": "With the successful theatrical run of King, the combined worldwide box office collections of Shah Rukh Khan and Abhishek Bachchan are closing in on the Rs 1,000 crore mark across their major collaborations.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Sujoy Ghosh",
+        "Kishore Kumar",
+        "Karan Johar",
+        "Suhana Khan",
+        "Christa Lincy",
+        "Farah Khan",
+        "Siddharth Anand",
+        "Aditya Dhar",
+        "Prabhas"
+      ],
+      "titles": [
+        "King",
+        "Jana Nayagan",
+        "Dhoom 3",
+        "Happy New Year",
+        "Kabhi Alvida Naa Kehna",
+        "Bob Biswas",
+        "Chalte Chalte",
+        "Kabhi Khushi Kabhie Gham",
+        "Dunki",
+        "Salaar",
+        "Pathaan",
+        "Fighter"
+      ]
+    },
+    "keywords": [
+      "King box office",
+      "Shah Rukh Khan Abhishek Bachchan films",
+      "King worldwide collection",
+      "Happy New Year box office"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029384.jpg",
+        "caption": "Shah Rukh Khan and Abhishek Bachchan Combined Film Gross Approaches Rs 1,000 Crore Milestone",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 08:07:46 +0000"
+  },
   "13avfzo": {
     "id": "13avfzo",
     "type": "news",
@@ -195,6 +245,100 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-29T07:52:21Z"
+  },
+  "10qcl77": {
+    "id": "10qcl77",
+    "type": "news",
+    "headline": "Pokémon TCG Announces Wonderful Waters Mini Tins Releasing in January 2027",
+    "dek": "The Pokémon Company has officially unveiled the upcoming Wonderful Waters mini tin collection, featuring five aquatic designs and scheduled to launch at the start of 2027.",
+    "entities": {
+      "people": [
+        "Chris Carter"
+      ],
+      "titles": [
+        "Pokémon TCG",
+        "Ascended Heroes",
+        "Perfect Order",
+        "Chaos Rising",
+        "Pitch Black",
+        "Delta Reign",
+        "Wonderful Waters",
+        "Flowing Fists"
+      ]
+    },
+    "keywords": [
+      "Wonderful Waters mini tin",
+      "Pokemon TCG January 2027",
+      "Flowing Fists expansion",
+      "Ascended Heroes set"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/pokemon-wonderful-waters-new-starter-designs.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Pokémon TCG Announces Wonderful Waters Mini Tins Releasing in January 2027",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 07:30:21 GMT"
+  },
+  "1y5kuc9": {
+    "id": "1y5kuc9",
+    "type": "news",
+    "headline": "Sienna Miller Celebrates Her 45th Birthday With Rare Vacation Photos Shared By Partner Oli Green",
+    "dek": "The actress marked her milestone birthday as partner Oli Green posted candid bikini images from a vacation on social media.",
+    "entities": {
+      "people": [
+        "Sienna Miller",
+        "Oli Green",
+        "Tom Sturridge",
+        "Matt Bevan",
+        "Marlowe"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Sienna Miller",
+      "Oli Green",
+      "Sienna Miller 45th birthday",
+      "Sienna Miller bikini photos"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/b522d7f6c61b-sienna-miller.jpg",
+        "caption": "Sienna Miller Celebrates Her 45th Birthday With Rare Vacation Photos Shared By Partner Oli Green",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 07:22:48 GMT"
+  },
+  "130ysi3": {
+    "id": "130ysi3",
+    "type": "news",
+    "headline": "Coronation Street Star Beth Nixon Teases Fresh Terror for the Driscolls Following Megan's Shock Return",
+    "dek": "Actress Beth Nixon opens up about her surprise Christmas comeback on Coronation Street as convicted groomer Megan Walsh returns with a baby bump and a vengeance.",
+    "entities": {
+      "people": [
+        "Beth Nixon",
+        "Megan Walsh",
+        "Will Driscoll",
+        "Lucas Hodgson-Wale",
+        "Maggie",
+        "Pauline McLynn",
+        "Eva",
+        "Catherine Tyldesley"
+      ],
+      "titles": [
+        "Coronation Street"
+      ]
+    },
+    "keywords": [
+      "Coronation Street Megan Walsh",
+      "Beth Nixon Coronation Street",
+      "Megan returns Coronation Street",
+      "Will Driscoll Megan baby"
+    ],
+    "images": [],
+    "published": "Tue, 29 Dec 2026 07:10:00 +0000"
   },
   "1pnc8f": {
     "id": "1pnc8f",
@@ -4564,187 +4708,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 28 Dec 2026 04:49:12 GMT"
   },
-  "c0becu": {
-    "id": "c0becu",
-    "type": "news",
-    "headline": "Shah Rukh Khan Shares BTS Action Training Video of Suhana Khan for King",
-    "dek": "Shah Rukh Khan has released a behind-the-scenes video showcasing Suhana Khan's rigorous action training for their upcoming cinematic collaboration, King, directed by Siddharth Anand.",
-    "entities": {
-      "people": [
-        "Suhana Khan",
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Amita Sachdeva",
-        "Nitesh Rane",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Jaideep Ahlawat",
-        "Raghav Juyal",
-        "Arshad Warsi",
-        "Jackie Shroff",
-        "Abhay Verma"
-      ],
-      "titles": [
-        "King",
-        "The Archies"
-      ]
-    },
-    "keywords": [
-      "King film",
-      "Suhana Khan action training",
-      "Shah Rukh Khan King",
-      "King box office collection",
-      "King Durga Puja scene"
-    ],
-    "images": [
-      {
-        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/27192613/Untitled-Design-27.jpg",
-        "caption": "Shah Rukh Khan Shares BTS Action Training Video of Suhana Khan for King",
-        "source": "MissMalini"
-      }
-    ],
-    "published": "2026-12-28T04:48:46Z"
-  },
-  "s3csnu": {
-    "id": "s3csnu",
-    "type": "news",
-    "headline": "General Hospital Spoilers: What to Expect from December 28 to January 1",
-    "dek": "Discover the latest twists and turns coming to Port Charles this week, featuring character returns, emotional confessions, and holiday schedule updates.",
-    "entities": {
-      "people": [
-        "Valentin",
-        "Carly",
-        "Laura",
-        "Dante",
-        "Jason",
-        "Anna",
-        "Trina",
-        "Gio",
-        "Ric",
-        "Elizabeth",
-        "Kai",
-        "Emma",
-        "Isaiah",
-        "Heather",
-        "Portia",
-        "Britt",
-        "Jude",
-        "Michael",
-        "Willow",
-        "Nathan",
-        "Cullum",
-        "Shazmeen Navrange"
-      ],
-      "titles": [
-        "General Hospital"
-      ]
-    },
-    "keywords": [
-      "General Hospital spoilers",
-      "General Hospital December 28",
-      "General Hospital January 1",
-      "Valentin Carly General Hospital"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/generalhosp.webp?resize=1200,630",
-        "caption": "General Hospital Spoilers: What to Expect from December 28 to January 1",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 04:47:05 +0000"
-  },
-  "rfvjl7": {
-    "id": "rfvjl7",
-    "type": "news",
-    "headline": "Why Patricia Arquette's Forgotten Supernatural Series Deserves a Second Look",
-    "dek": "Running for 130 episodes, this classic network thriller blended ghost stories with domestic life and deserves to be revisited.",
-    "entities": {
-      "people": [
-        "Patricia Arquette",
-        "Cathal Gunning",
-        "Mike Flanagan",
-        "Guillermo del Toro",
-        "Allison DuBois",
-        "Glenn Gordon Caron",
-        "Patricia Cornwell",
-        "Dr. Marcella Farinelli Fierro",
-        "Jake Weber",
-        "Joe Dubois",
-        "Mulder",
-        "Scully"
-      ],
-      "titles": [
-        "Medium",
-        "Dark Tower",
-        "Stranger Things",
-        "The Terror",
-        "Guillermo del Toro's Cabinet Of Curiosities",
-        "The Last of Us",
-        "The Walking Dead",
-        "American Horror Story",
-        "The Twilight Zone",
-        "Night Gallery",
-        "Twin Peaks",
-        "The X-Files",
-        "Buffy the Vampire Slayer",
-        "Charmed",
-        "Ghost Whisperer",
-        "Scarpetta",
-        "Desperate Housewives",
-        "Everybody Loves Raymond",
-        "The War at Home"
-      ]
-    },
-    "keywords": [
-      "Patricia Arquette Medium show",
-      "Medium supernatural thriller series",
-      "Glenn Gordon Caron Medium TV",
-      "Allison DuBois TV show"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/patricia-arquette-s-allison-dubois-in-medium.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Why Patricia Arquette's Forgotten Supernatural Series Deserves a Second Look",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 04:46:18 GMT"
-  },
-  "c2his5": {
-    "id": "c2his5",
-    "type": "news",
-    "headline": "King Reaches ₹326.82 Crore Worldwide By Day 4",
-    "dek": "Shah Rukh Khan's film crossed a major global milestone through Sunday, December 27, driven by strong domestic and overseas earnings.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Faiza Farheen"
-      ],
-      "titles": [
-        "King",
-        "Doomsday",
-        "Werwulf",
-        "Jumanji"
-      ]
-    },
-    "keywords": [
-      "King box office",
-      "Shah Rukh Khan King",
-      "King Day 4 collection",
-      "King worldwide earnings"
-    ],
-    "images": [
-      {
-        "url": "https://showpulp.com/wp-content/uploads/2026/11/holding-movie-tickets.jpg",
-        "caption": "King Reaches ₹326.82 Crore Worldwide By Day 4",
-        "source": "ShowPulp"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 04:25:01 +0000"
-  },
   "1ljynaw": {
     "id": "1ljynaw",
     "type": "news",
@@ -4944,70 +4907,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-26T15:00:34Z"
-  },
-  "13fn7td": {
-    "id": "13fn7td",
-    "type": "news",
-    "headline": "A Look Ahead at the Most Anticipated Movies Releasing in 2027",
-    "dek": "Discover the biggest blockbusters, horror sequels, and auteur projects heading to theaters and streaming platforms throughout 2027.",
-    "entities": {
-      "people": [
-        "Felipe Rangel",
-        "Zendaya",
-        "John Krasinski",
-        "Emily Blunt",
-        "Cillian Murphy",
-        "Jack O'Connell",
-        "Noah Jupe",
-        "Millicent Simmonds",
-        "Jim Carrey",
-        "Leonardo DiCaprio",
-        "Jennifer Lawrence",
-        "Martin Scorsese",
-        "Michael B. Jordan",
-        "Adria Arjona",
-        "Mike Flanagan",
-        "Scarlett Johansson",
-        "Mason Thames",
-        "Cate Blanchett",
-        "Curry Barker",
-        "Sam Neill",
-        "Kaitlyn Dever",
-        "Dan Stevens"
-      ],
-      "titles": [
-        "Avengers: Secret Wars",
-        "Star Wars: Starfighter",
-        "Avengers: Doomsday",
-        "Puss in Boots: The Last Wish",
-        "Shrek 5",
-        "A Quiet Place Part III",
-        "Frozen 3",
-        "Sonic the Hedgehog 4",
-        "What Happens at Night",
-        "The Thomas Crown Affair",
-        "The Exorcist: Martyrs",
-        "How to Train Your Dragon 2",
-        "Obsession",
-        "Anything but Ghosts",
-        "Godzilla x Kong: Supernova"
-      ]
-    },
-    "keywords": [
-      "Shrek 5",
-      "Frozen 3",
-      "A Quiet Place Part III",
-      "Sonic the Hedgehog 4",
-      "Godzilla x Kong: Supernova"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/mcdavdo_wd028.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "A Look Ahead at the Most Anticipated Movies Releasing in 2027",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Fri, 25 Dec 2026 21:30:18 GMT"
   },
   "dtl985": {
     "id": "dtl985",
