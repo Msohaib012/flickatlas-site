@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-28T07:52:41Z",
-    "run_id": "52251233553",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "KING Box Office Day 4: Shah Rukh Khan’s Action Thriller Witnesses Growth On Sunday, Inches Towards Rs 200 Cr Mark",
-      "Shah Rukh Khan and Siddharth Anand Face Second Legal Notice Over Durga Pujo Scene in King",
-      "Emma Watson Launches Literary Institute After Oxford Master's and Harry Potter Distance",
-      "Beyond the Gates Weekly Spoilers: Tensions Rise for the Duprees and Romance Navigates Rough Patches"
-     ],
-     "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-28T08:53:50Z",
     "run_id": "52260216244",
     "status": "success",
@@ -1475,6 +1452,24 @@
      "detail": "+0 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-29T05:10:09Z",
+    "run_id": "52451582616",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "+0 articles, +0 box-office rows, 0 rows updated"
+    },
+    "reason": "no-new-data"
    }
   ],
   "ott": [
@@ -3090,29 +3085,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-28T07:53:32Z",
-    "run_id": "52251233553",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "KING Box Office Day 4: Shah Rukh Khan’s Action Thriller Witnesses Growth On Sunday, Inches Towards Rs 200 Cr Mark",
-      "Shah Rukh Khan and Siddharth Anand Face Second Legal Notice Over Durga Pujo Scene in King",
-      "Emma Watson Launches Literary Institute After Oxford Master's and Harry Potter Distance",
-      "Beyond the Gates Weekly Spoilers: Tensions Rise for the Duprees and Romance Navigates Rough Patches"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-28T09:10:58Z",
     "run_id": "52260216244",
     "status": "success",
@@ -3628,6 +3600,28 @@
      ],
      "updated": [],
      "count": 1,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-29T05:10:10Z",
+    "run_id": "52451582616",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Salman Khan Celebrates 61st Birthday With Balcony Appearance And Monster Glimpse",
+      "Sienna Miller Celebrates 45th Birthday With Rare Tribute From Fiancé Oli Green",
+      "Baawri Trailer Unveiled: Taapsee Pannu and Sakshi Tanwar Star as Unconventional Cop Duo"
+     ],
+     "updated": [],
+     "count": 3,
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
@@ -8395,5 +8389,5 @@
    }
   ]
  },
- "updated_at": "2026-12-29T05:08:11Z"
+ "updated_at": "2026-12-29T05:10:10Z"
 }
