@@ -39,6 +39,260 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 20:12:20 +0200"
   },
+  "10xt7we": {
+    "id": "10xt7we",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 21 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 21 aired on 2026-12-29 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": [
+        "Mirza Zain Baig",
+        "Hira Khan",
+        "Areej Mohyudin",
+        "Umer Aalam",
+        "Haroon Shahid"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/4wo4fu9E4_M/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 21",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-29T17:00:35Z"
+  },
+  "bc8liv": {
+    "id": "bc8liv",
+    "type": "news",
+    "headline": "King Box Office Collection Day 6: Shah Rukh Khan and Suhana Khan Starrer Nears ₹200 Crore",
+    "dek": "Siddharth Anand's directorial venture King experiences a steady dip in ticket sales on its sixth day, accumulating a total domestic collection close to ₹198 crore.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Gauri Khan",
+        "Mamta Anand",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Abhay Verma",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "King",
+        "Dunki",
+        "Pathaan",
+        "Jawan",
+        "Dhurandhar",
+        "Dhurandhar: The Revenge"
+      ]
+    },
+    "keywords": [
+      "King box office collection",
+      "Shah Rukh Khan King film",
+      "Suhana Khan King movie",
+      "Siddharth Anand King day 6"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/29/1600x900/logo/King_day_6_1798551119450_jTSJ_1798551136087_WVOV_9b9b48b9-ad9c-41f6-8b9b-2570a02facf4_mN2L.jpg",
+        "caption": "King Box Office Collection Day 6: Shah Rukh Khan and Suhana Khan Starrer Nears ₹200 Crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 22:21:37 +0530"
+  },
+  "18cmse5": {
+    "id": "18cmse5",
+    "type": "news",
+    "headline": "Avengers Doomsday box office collection day 13: Marvel film slows down in second week, reaches ₹487 crore",
+    "dek": "Anthony and Joe Russo's Avengers: Doomsday sees Robert Downey Jr return to the franchise as a new character, Victor von Doom, aka Dr Doom.",
+    "entities": {
+      "people": [
+        "Anthony Russo",
+        "Joe Russo",
+        "Robert Downey Jr",
+        "Denis Villeneuve",
+        "Nitesh Tiwari",
+        "Aamir Khan",
+        "Prashanth Neel",
+        "Prabhas",
+        "Prithviraj Sukumaran",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Florence Pugh",
+        "Jonathan Majors"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Avengers: Endgame",
+        "Dangal",
+        "Salaar: Cease Fire - Part 1",
+        "Avengers: Secret Wars"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday box office",
+      "Avengers Doomsday collection day 13",
+      "Robert Downey Jr Dr Doom",
+      "Avengers Doomsday India collection"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/29/1600x900/logo/Avengers_Doomsday_1798561288105_f0j8_1798561288274_DvnZ_3efde4e3-f3ad-43d8-98fa-b5885cad0f3d_sTMA.png",
+        "caption": "Avengers Doomsday box office collection day 13: Marvel film slows down in second week, reaches ₹487 crore",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 22:07:53 +0530"
+  },
+  "9prc41": {
+    "id": "9prc41",
+    "type": "news",
+    "headline": "Brad Bird, Andy Garcia, and Marlon Wayans Lead Honorees at the Upcoming Astra Film Awards",
+    "dek": "The Hollywood Creative Alliance has announced its slate of prestigious honorees for the 2027 Astra Film Awards, recognizing iconic creators and performers including Brad Bird, Andy Garcia, Marlon Wayans, and more.",
+    "entities": {
+      "people": [
+        "Brad Bird",
+        "Andy Garcia",
+        "Marlon Wayans",
+        "Francis Ford Coppola",
+        "Arturo Sandoval",
+        "Anthony Ippolito",
+        "Sylvester Stallone",
+        "Peter Farrelly",
+        "Michael Johnston",
+        "Mason Reeves",
+        "Gemma Chan",
+        "Channing Tatum",
+        "Boots Riley",
+        "Keke Palmer",
+        "AnnaSophia Robb",
+        "Sasha Czach",
+        "Matthew Weiss",
+        "Curry Barker"
+      ],
+      "titles": [
+        "The Incredibles",
+        "Ratatouille",
+        "The Iron Giant",
+        "Mission: Impossible – Ghost Protocol",
+        "Tomorrowland",
+        "Ray Gunn",
+        "The Godfather: Part III",
+        "For Love or Country: The Arturo Sandoval Story",
+        "Scary Movie",
+        "White Chicks",
+        "Little Man",
+        "The Wayans Bros.",
+        "In Living Color",
+        "Requiem for a Dream",
+        "HIM",
+        "Respect",
+        "Air",
+        "I Play Rocky",
+        "Rocky",
+        "Obsession",
+        "Josephine",
+        "Sorry to Bother You",
+        "I Love Boosters"
+      ]
+    },
+    "keywords": [
+      "Brad Bird Astra Film Awards",
+      "Andy Garcia Timeless Award",
+      "Marlon Wayans Legacy Award",
+      "Astra Film Awards honorees"
+    ],
+    "images": [
+      {
+        "url": "https://www.thewrap.com/wp-content/uploads/2026/12/brad-bird-andy-garcia-marlon-wayans.jpg",
+        "caption": "Brad Bird, Andy Garcia, and Marlon Wayans Lead Honorees at the Upcoming Astra Film Awards",
+        "source": "TheWrap"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 16:30:00 +0000"
+  },
+  "jnw6le": {
+    "id": "jnw6le",
+    "type": "news",
+    "headline": "Hurmat Episode 26 — Watch Online on HUM TV",
+    "dek": "Hurmat episode 26 aired on 2026-12-29 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Hurmat"
+      ],
+      "people": [
+        "Dananeer Mobeen",
+        "Shahveer Jaffery",
+        "Ali Tahir",
+        "Javed Sheikh",
+        "Anoushay Abbasi"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/G2B2uZT9ff4/hqdefault.jpg",
+        "caption": "Hurmat Episode 26",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-29T16:00:24Z"
+  },
+  "1pckvev": {
+    "id": "1pckvev",
+    "type": "news",
+    "headline": "Bridging the Gap: How Oscar Buzz Gives Music Contenders an Edge at the Grammys",
+    "dek": "Prominent artists like Taylor Swift and Charli xcx are navigating overlapping campaigns this awards season, leveraging momentum between the Oscars and the Grammys.",
+    "entities": {
+      "people": [
+        "Taylor Swift",
+        "Charli xcx",
+        "Phoebe Bridgers",
+        "Lance Oppenheim",
+        "Nathan Fielder",
+        "Ludwig Göransson",
+        "Daniel Pemberton",
+        "John Cale"
+      ],
+      "titles": [
+        "Toy Story 5",
+        "Wuthering Heights",
+        "Lost Weekend",
+        "Primetime",
+        "The Odyssey",
+        "Project Hail Mary",
+        "Sinners"
+      ]
+    },
+    "keywords": [
+      "Taylor Swift Toy Story 5",
+      "Charli xcx Wuthering Heights",
+      "Ludwig Goransson The Odyssey",
+      "Grammy Oscar overlap campaigns"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/split-image-1000_bd64bc.jpg?w=650",
+        "caption": "Bridging the Gap: How Oscar Buzz Gives Music Contenders an Edge at the Grammys",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 16:00:00 +0000"
+  },
   "1qv0buf": {
     "id": "1qv0buf",
     "type": "news",
@@ -4513,228 +4767,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Mon, 28 Dec 2026 14:39:29 +0000"
   },
-  "1sgm4cr": {
-    "id": "1sgm4cr",
-    "type": "news",
-    "headline": "Tanmay Singh Appears Before Police for Questioning",
-    "dek": "Popular YouTuber and reality TV contestant Tanmay Singh visited the Panvel Police Station alongside his legal representatives to participate in an ongoing investigation regarding a casteist remark case.",
-    "entities": {
-      "people": [
-        "Tanmay Singh",
-        "ScoutOP",
-        "Harsh Vijay Machare",
-        "Yung DSA",
-        "Sidhodhan Kamble"
-      ],
-      "titles": [
-        "Bigg Boss 20"
-      ]
-    },
-    "keywords": [
-      "ScoutOP SC/ST case",
-      "Tanmay Singh Panvel Police Station",
-      "Bigg Boss 20 ScoutOP controversy",
-      "Tanmay Singh Bombay High Court"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-28t194211-851-81681798467135.jpg",
-        "caption": "Tanmay Singh Appears Before Police for Questioning",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 19:43:33 +0530"
-  },
-  "1bbbzyp": {
-    "id": "1bbbzyp",
-    "type": "news",
-    "headline": "Camryn Manheim Shares Details on Her 110-Pound GLP-1 Weight Loss",
-    "dek": "The Emmy-winning actress opens up about her health journey, her medical prescription for semaglutide, and her past struggles with dangerous diets.",
-    "entities": {
-      "people": [
-        "Camryn Manheim"
-      ],
-      "titles": [
-        "The Practice",
-        "Law & Order",
-        "Scary Movie 3",
-        "The Road to Wellville",
-        "Wake Up, I'm Fat!"
-      ]
-    },
-    "keywords": [
-      "Camryn Manheim weight loss",
-      "Camryn Manheim GLP-1 semaglutide",
-      "Camryn Manheim Emmy winner",
-      "Camryn Manheim The Practice"
-    ],
-    "images": [
-      {
-        "url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153197400.jpg?quality=75&amp;strip=all&amp;w=1024",
-        "caption": "Camryn Manheim Shares Details on Her 110-Pound GLP-1 Weight Loss",
-        "source": "Page Six"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 09:03:11 -0500"
-  },
-  "125bnl6": {
-    "id": "125bnl6",
-    "type": "news",
-    "headline": "Avengers: Doomsday Drives Viewers Back to Disney+ to Revisit Loki",
-    "dek": "Marvel's recent blockbuster has fans rushing back to stream a key sci-fi series in an effort to make sense of a sprawling and chaotic plot.",
-    "entities": {
-      "people": [
-        "Ben Sherlock",
-        "Tom Hiddleston",
-        "Channing Tatum",
-        "Michael Waldron",
-        "Tara Strong",
-        "Jonathan Majors"
-      ],
-      "titles": [
-        "Avengers: Doomsday",
-        "Deadpool Wolverine",
-        "Doctor Strange in the Multiverse of Madness",
-        "Loki",
-        "X-Men '97"
-      ]
-    },
-    "keywords": [
-      "Avengers Doomsday",
-      "Loki Disney Plus",
-      "Tom Hiddleston Loki",
-      "Avengers Doomsday Loki"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday_mp2ofz.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Avengers: Doomsday Drives Viewers Back to Disney+ to Revisit Loki",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 13:45:18 GMT"
-  },
-  "f20ql7": {
-    "id": "f20ql7",
-    "type": "news",
-    "headline": "Hogwarts Legacy 2 To Feature Narrative Ties With The Upcoming HBO Harry Potter Series",
-    "dek": "Warner Bros. is coordinating the development of Hogwarts Legacy 2 alongside the upcoming HBO Harry Potter television reboot to align big-picture storytelling across media.",
-    "entities": {
-      "people": [
-        "Nicholas Becher"
-      ],
-      "titles": [
-        "Hogwarts Legacy",
-        "Hogwarts Legacy 2",
-        "Harry Potter"
-      ]
-    },
-    "keywords": [
-      "Hogwarts Legacy 2",
-      "Harry Potter HBO series",
-      "Warner Bros",
-      "Skydance"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/professor-mcgonagall-in-harry-potter.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Hogwarts Legacy 2 To Feature Narrative Ties With The Upcoming HBO Harry Potter Series",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 13:34:24 GMT"
-  },
-  "h7xv7r": {
-    "id": "h7xv7r",
-    "type": "news",
-    "headline": "Netflix Officially Sets Release Date and First-Look Images for World War II Survival Thriller Play Dead",
-    "dek": "Directed by Jaume Collet-Serra and produced by Sam Raimi, the high-stakes wartime drama starring Noah Jupe and Matthias Schweighöfer arrives on streaming in early 2027.",
-    "entities": {
-      "people": [
-        "Chris McPherson",
-        "Noah Jupe",
-        "Jaume Collet-Serra",
-        "Sam Raimi",
-        "Matthias Schweighöfer",
-        "Patrick Gibson",
-        "Peter Stanley-Ward",
-        "Natalie Conway",
-        "Robert Tapert",
-        "J.D. Lifshitz",
-        "Raphael Margules",
-        "Akiva Nemetsky",
-        "Dane Eckerle",
-        "Keaton Heinrichs",
-        "Andreas Pietschmann"
-      ],
-      "titles": [
-        "Play Dead",
-        "A Quiet Place",
-        "Carry-On",
-        "Evil Dead",
-        "Dexter: Original Sin"
-      ]
-    },
-    "keywords": [
-      "Play Dead Netflix movie",
-      "Noah Jupe Play Dead",
-      "Jaume Collet Serra Play Dead",
-      "Sam Raimi Play Dead release date"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Officially Sets Release Date and First-Look Images for World War II Survival Thriller Play Dead",
-        "source": "Collider"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 13:31:12 GMT"
-  },
-  "1cvxknc": {
-    "id": "1cvxknc",
-    "type": "news",
-    "headline": "Vijay Sethupathi defends Tamil cinema against blame for rising crime rates",
-    "dek": "Actor Vijay Sethupathi received an honorary doctorate at Vels University and defended the film industry against accusations of fueling crime, while steering clear of questions about the current state government.",
-    "entities": {
-      "people": [
-        "Vijay Sethupathi",
-        "Rajendra Vishwanath Arlekar",
-        "C Joseph Vijay",
-        "Ambedkar",
-        "Rajinikanth",
-        "Thiagarajan Kumararaja",
-        "Mani Ratnam",
-        "Puri Jagannadh",
-        "Vetrimaaran",
-        "Silambarasan TR"
-      ],
-      "titles": [
-        "Makkal Kaavalan",
-        "Gandhi Talks",
-        "Baththa",
-        "Train",
-        "Jailer 2",
-        "Pocket Novel",
-        "Inji Vellam",
-        "Slum Dog: 33 Temple Road",
-        "Arasan"
-      ]
-    },
-    "keywords": [
-      "Vijay Sethupathi",
-      "Vijay Sethupathi honorary doctorate",
-      "Vijay Sethupathi Vels University",
-      "Vijay Sethupathi crime Tamil Nadu"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/28/1600x900/logo/vijay_sethupathi_1798460499289_k04H_1798460499486_4E5Q_636bc9dd-bfef-4982-a95c-1e5a61a160d4_O18n.JPG",
-        "caption": "Vijay Sethupathi defends Tamil cinema against blame for rising crime rates",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 18:22:08 +0530"
-  },
   "ax15dl": {
     "id": "ax15dl",
     "type": "news",
@@ -5576,54 +5608,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-18T16:00:18Z"
-  },
-  "1itrhmr": {
-    "id": "1itrhmr",
-    "type": "news",
-    "headline": "Dar-E-Nijaat Episode 39 — Watch Online on ARY Digital",
-    "dek": "Dar-E-Nijaat episode 39 aired on 2026-12-18 — watch the full episode on ARY Digital.",
-    "entities": {
-      "titles": [
-        "Dar-E-Nijaat"
-      ],
-      "people": [
-        "Sheheryar Munawar Siddiqui",
-        "Dur-e-Fishan Saleem"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/-E0w-ZECUzY/hqdefault.jpg",
-        "caption": "Dar-E-Nijaat Episode 39",
-        "source": "ARY Digital"
-      }
-    ],
-    "published": "2026-12-18T16:00:14Z"
-  },
-  "11vhmek": {
-    "id": "11vhmek",
-    "type": "news",
-    "headline": "Mera Ghar Episode 32 — Watch Online on ARY Digital",
-    "dek": "Mera Ghar episode 32 aired on 2026-12-18 — watch the full episode on ARY Digital.",
-    "entities": {
-      "titles": [
-        "Mera Ghar"
-      ],
-      "people": [
-        "Zubab Rana",
-        "Shehroz Sabzwari",
-        "Behroze Sabzwari",
-        "Uzma Hassan",
-        "Diya Mughal"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/SWH__uycfyY/hqdefault.jpg",
-        "caption": "Mera Ghar Episode 32",
-        "source": "ARY Digital"
-      }
-    ],
-    "published": "2026-12-18T15:00:12Z"
   }
 };
