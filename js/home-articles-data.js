@@ -131,6 +131,48 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 18:50:34 +0530"
   },
+  "1r1g8o9": {
+    "id": "1r1g8o9",
+    "type": "news",
+    "headline": "Netflix Documentary 'Primetime Preacher$' Features Resurfaced Audio of Jessica Hahn Detailing 1980 Jim Bakker Encounter",
+    "dek": "A new Netflix documentary directed by Joe Berlinger includes a 2017 audio recording of Jessica Hahn recounting her December 1980 hotel room meeting with television evangelist Jim Bakker.",
+    "entities": {
+      "people": [
+        "Jessica Hahn",
+        "Jim Bakker",
+        "John Wigger",
+        "John Wesley Fletcher",
+        "Tammy Faye Bakker",
+        "John Stewart",
+        "Jimmy Swaggart",
+        "Jerry Falwell",
+        "Frank Lloyd",
+        "Lori Bakker",
+        "Joe Berlinger",
+        "Jason Bateman",
+        "Don Hardister"
+      ],
+      "titles": [
+        "Primetime Preacher$",
+        "PTL: The Rise and Fall of Jim and Tammy Faye Bakker's Evangelical Empire",
+        "The PTL Club"
+      ]
+    },
+    "keywords": [
+      "Jessica Hahn Primetime Preacher",
+      "Jim Bakker Netflix documentary",
+      "John Wigger PTL book",
+      "Joe Berlinger Primetime Preachers"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-28T234817.499.webp",
+        "caption": "Netflix Documentary 'Primetime Preacher$' Features Resurfaced Audio of Jessica Hahn Detailing 1980 Jim Bakker Encounter",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 12:46:56 +0000"
+  },
   "isp1gh": {
     "id": "isp1gh",
     "type": "news",
@@ -252,6 +294,38 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 12:00:19 GMT"
   },
+  "1nutvmq": {
+    "id": "1nutvmq",
+    "type": "news",
+    "headline": "Dungeon Crawler Carl Author Matt Dinniman Details Role in TV Adaptation",
+    "dek": "Author Matt Dinniman opens up about his co-executive producer duties for the upcoming television adaptation of Dungeon Crawler Carl, discussing the writers' room and his creative input.",
+    "entities": {
+      "people": [
+        "Matt Dinniman",
+        "Seth MacFarlane",
+        "Christopher Yost",
+        "Jeff Hays"
+      ],
+      "titles": [
+        "Dungeon Crawler Carl"
+      ]
+    },
+    "keywords": [
+      "Dungeon Crawler Carl TV show",
+      "Matt Dinniman Dungeon Crawler Carl",
+      "Jeff Hays Princess Donut",
+      "Seth MacFarlane Dungeon Crawler Carl",
+      "Christopher Yost showrunner"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Dungeon-Crawler-Carl.jpg?resize=1200,630",
+        "caption": "Dungeon Crawler Carl Author Matt Dinniman Details Role in TV Adaptation",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 12:00:00 +0000"
+  },
   "1xx1u0k": {
     "id": "1xx1u0k",
     "type": "news",
@@ -297,6 +371,96 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 29 Dec 2026 11:53:21 +0000"
+  },
+  "6smutp": {
+    "id": "6smutp",
+    "type": "news",
+    "headline": "Saif Ali Khan Flexes Biceps With Taimur and Jeh As Family Prepares for the Ski Slopes",
+    "dek": "Kareena Kapoor shared glimpses of Saif Ali Khan posing with their children Taimur and Jeh ahead of their winter holiday in the snow.",
+    "entities": {
+      "people": [
+        "Saif Ali Khan",
+        "Kareena Kapoor",
+        "Taimur",
+        "Jeh",
+        "Ibrahim Ali Khan",
+        "Akshay Kumar",
+        "Mohanlal",
+        "Meghna Gulzar",
+        "Prithviraj Sukumaran",
+        "Shah Rukh Khan",
+        "Ritesh Batra",
+        "Neeshita Nyayapati"
+      ],
+      "titles": [
+        "Kartavya",
+        "Haiwaan",
+        "Oppam",
+        "Daayra",
+        "King",
+        "Hum Hindustani"
+      ]
+    },
+    "keywords": [
+      "Saif Ali Khan ski trip",
+      "Kareena Kapoor Taimur Jeh",
+      "Saif Ali Khan family vacation",
+      "Kareena Kapoor 2027 post"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/29/1600x900/logo/Saif_kids_1798539599139_jq91_1798539620465_A8sF_81601a06-5b78-4980-b43f-19d4a5e5ce0b_FWbi.jpg",
+        "caption": "Saif Ali Khan Flexes Biceps With Taimur and Jeh As Family Prepares for the Ski Slopes",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 17:21:24 +0530"
+  },
+  "tc82vb": {
+    "id": "tc82vb",
+    "type": "news",
+    "headline": "Only One Male K-Pop Idol Cracks the Top 10 in TC Candler's 2026 Most Handsome Faces Ranking",
+    "dek": "TC Candler has unveiled its annual 100 Most Handsome Faces list for 2026, featuring eleven male K-pop idols while placing BTS member V as the sole Korean representative in the top ten.",
+    "entities": {
+      "people": [
+        "V",
+        "Kim Taehyung",
+        "Yu Menglong",
+        "Jungkook",
+        "T.O.P",
+        "Keonho",
+        "Hyunjin",
+        "Ni-Ki",
+        "EVAN",
+        "Heeseung",
+        "Shotaro",
+        "Cha Eunwoo",
+        "Taeyong",
+        "Wonwoo",
+        "Ayden Sng",
+        "Jude Bellingham",
+        "Zhang Zhehan",
+        "Jacob Elordi"
+      ],
+      "titles": [
+        "Squid Game",
+        "Another Dimension"
+      ]
+    },
+    "keywords": [
+      "TC Candler 2026",
+      "BTS V handsome faces",
+      "male K-pop idols TC Candler",
+      "Jungkook TC Candler 2026"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-28T205946.871.webp",
+        "caption": "Only One Male K-Pop Idol Cracks the Top 10 in TC Candler's 2026 Most Handsome Faces Ranking",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 11:50:38 +0000"
   },
   "s91ywr": {
     "id": "s91ywr",
@@ -4637,122 +4801,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 28 Dec 2026 10:51:28 GMT"
-  },
-  "5v6d7b": {
-    "id": "5v6d7b",
-    "type": "news",
-    "headline": "Kim Ji Hun Confronts Chaos In New Teaser For Romantic Comedy Series Hometown Amor",
-    "dek": "An upcoming romantic comedy television series has released a preview showcasing a debt collection lawyer whose life flips upside down upon inheriting a rural building.",
-    "entities": {
-      "people": [
-        "Kim Ji Hun",
-        "Park Ju Hyun",
-        "Jo Jae Yoon",
-        "Yewon",
-        "E Ezeji",
-        "Gi Ho Tae",
-        "Hong Mi Jin",
-        "Kim Il Bong",
-        "Bae Ju Mi"
-      ],
-      "titles": [
-        "Hometown Amor",
-        "The Affair Was Just the Beginning"
-      ]
-    },
-    "keywords": [
-      "Hometown Amor",
-      "Kim Ji Hun Hometown Amor",
-      "Park Ju Hyun",
-      "Hometown Amor teaser"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/28145945/kim-ji-hoon.jpg",
-        "caption": "Kim Ji Hun Confronts Chaos In New Teaser For Romantic Comedy Series Hometown Amor",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 09:28:33 +0000"
-  },
-  "129k8er": {
-    "id": "129k8er",
-    "type": "news",
-    "headline": "King Makers Release Wo Ladki Audio On YouTube A Day After Removing Controversial Durga Fight Sequence",
-    "dek": "Makers of Shah Rukh Khan's King released the audio of Wo Ladki - KING Version on YouTube, a day after confirming the removal of its accompanying fight sequence.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Abhijeet Bhattacharya",
-        "Rana Majumdar",
-        "Amita Sachdeva",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Raghav Juyal",
-        "Abhay Verma"
-      ],
-      "titles": [
-        "King",
-        "Wo Ladki - KING Version",
-        "Wo Ladki Jo",
-        "Baadshah"
-      ]
-    },
-    "keywords": [
-      "King film",
-      "Wo Ladki song",
-      "Shah Rukh Khan King",
-      "King movie controversy"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/28/1600x900/logo/King_1798447576644_DFN5_1798447576801_pxfh_118dfd4c-77e2-429f-9dd5-a9bf1a94be89_Qik3.png",
-        "caption": "King Makers Release Wo Ladki Audio On YouTube A Day After Removing Controversial Durga Fight Sequence",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 14:42:14 +0530"
-  },
-  "5bayik": {
-    "id": "5bayik",
-    "type": "news",
-    "headline": "John Abraham opens up about his mother's worsening dementia battle",
-    "dek": "Bollywood actor John Abraham shared that his mother no longer recognises him due to her worsening dementia, calling the situation heartbreaking while reflecting on his Iranian heritage and film projects.",
-    "entities": {
-      "people": [
-        "John Abraham",
-        "Arun Gopalan",
-        "Neeraj Bhatia",
-        "Abraham John",
-        "PC John"
-      ],
-      "titles": [
-        "Tehran",
-        "Fauda",
-        "Agraharathil Kazhuthai",
-        "Amma Ariyan"
-      ]
-    },
-    "keywords": [
-      "John Abraham mother dementia",
-      "John Abraham Tehran film",
-      "John Abraham Iranian heritage",
-      "John Abraham podcast interview"
-    ],
-    "images": [
-      {
-        "url": "https://images.indianexpress.com/2026/12/john-abraham-mom.jpg",
-        "caption": "John Abraham opens up about his mother's worsening dementia battle",
-        "source": "Indian Express — Entertainment"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 08:47:24 +0000"
   },
   "ax15dl": {
     "id": "ax15dl",

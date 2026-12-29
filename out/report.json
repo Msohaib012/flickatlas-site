@@ -2,22 +2,23 @@
  "today_pkt": "2026-12-29",
  "sources": 137,
  "status": {
-  "not_due": 137
+  "not_due": 134,
+  "error": 3
  },
- "queue_total": 344,
- "stories_total": 351,
+ "queue_total": 339,
+ "stories_total": 344,
  "duplicates_removed": 0,
  "categories": {
-  "Box Office": 11,
-  "Awards": 1,
+  "Box Office": 10,
+  "Awards": 0,
   "Trailers": 1,
   "Music / OST": 12,
   "Episodes": 8,
-  "Upcoming releases": 1,
-  "OTT / Streaming": 7,
+  "Upcoming releases": 0,
+  "OTT / Streaming": 6,
   "TV & Dramas": 8,
   "Celebrity news & events": 10,
-  "Movies": 282,
+  "Movies": 281,
   "Entertainment viral": 3
  },
  "dropped": {},
@@ -185,10 +186,10 @@
   },
   {
    "source": "Instant Bollywood",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "HTTP 502 (bot-block ho sakta hai)"
   },
   {
    "source": "IndiaGlitz",
@@ -514,10 +515,10 @@
   },
   {
    "source": "DramaFlight",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "URLError: <urlopen error [Errno -2] Name or service not known>"
   },
   {
    "source": "DramaPur",
@@ -885,10 +886,10 @@
   },
   {
    "source": "Oddity Central",
-   "status": "not_due",
+   "status": "error",
    "new": 0,
    "total": 0,
-   "note": "6h cadence: check not due"
+   "note": "ParseError: syntax error: line 1, column 0"
   },
   {
    "source": "Interesting Engineering",
