@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T18:55:00Z",
-    "run_id": "52362108485",
-    "status": "success",
-    "checked": {
-     "candidates": 379,
-     "detail": "RSS/Atom items across 137 sources; 21 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Saiyami Kher Drops Hint About New Film, Says ‘Ending 2026 With A New Beginning’",
-      "Purple Dahlia Episode 8 Release Timings: Will Li Hua Expose Her Ex-Husband's Affair? Qiu Yue In Trouble?",
-      "Secret Wars: Which Marvel Veterans Could Return As Per RDJ’s Christmas Cameo Tease!",
-      "Is James Gunn Taking The DC Helm Again? The New Boss’ Job Mandate Could Be A Huge Hint",
-      "OG Hermione Emma Watson Quits Hollywood? Harry Potter Star’s Career Plans After Master’s Will Surprise You!",
-      "14 South Films to Watch in Theaters in January 2027: Chiranjeevi’s Kaaka to Vijay Sethupathi, Sai Pallavi’s Inji Vellam",
-      "Prithviraj Sukumaran and Manju Warrier’s Odiyan The Age of Illusion to release during Bakrid 2027? Here’s what we know",
-      "Top 10 Highest-Grossing Bollywood Films of 2026 at Indian Box Office: Ramayana overtakes Dhurandhar 2, Hanuman Ansh emerges BIG surprise",
-      "6 South OTT Releases to Watch This Week: Nithiin starrer Alias Rukmini to Jayasurya’s Mayan Chapter 1",
-      "King 100: Nagarjuna Akkineni and Tabu starrer action drama pushes release to Sankranti 2027? Here’s what we know",
-      "Athimanoharam Opening Weekend Worldwide Box Office: Mohanlal starrer records good debut, grosses Rs 73 crore in 4 days",
-      "10 South Films Releasing in Theaters This Week: Fahadh Faasil’s Asareeri to Rashmika Mandanna’s Mysaa",
-      "King Box Office Collections: Shah Rukh Khan starrer scores USD 12.60 million overseas and Rs 316 crore worldwide",
-      "5 Hollywood Films and Series Releasing in Theaters and OTT This Week: Jumanji: Open World to Frankenstein, The Twin",
-      "Eetha Box Office Collection: Shraddha Kapoor starrer collects GOOD Rs 8 crore in 4th Weekend, nets Rs 130 crore in 24 days",
-      "Avengers Doomsday Box Office Collections: Marvel movie slows down on 2nd weekend, grosses Rs 557 crore in 11 days",
-      "King Box Office Collection: Shah Rukh Khan and Suhana Khan starrer wraps up opening weekend at Rs 165 crore in India",
-      "Irandu Vaanam Opening Weekend Box Office: Mamitha Baiju, Vishnu Vishal’s film emerges BLOCKBUSTER; Grosses Rs 22 crore in 3 days",
-      "Javed Ali explains how Reels changed way we listen to songs: 'People's patience has reduced'",
-      "Vijay Sethupathi DEFENDS cinema after being asked about rising crime concerns in Tamil Nadu"
-     ],
-     "updated": [],
-     "count": 361,
-     "detail": "371 stories, 1 duplicates removed, 8 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-28T19:51:21Z",
     "run_id": "52372575777",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "309 stories, 0 duplicates removed, 8 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T22:55:02Z",
-    "run_id": "52402670806",
+    "run_at": "2026-12-29T19:52:03Z",
+    "run_id": "52600505900",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 285,
+     "detail": "RSS/Atom items across 136 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "King Box Office Collection Reaches ₹181.25 Crore By Day 5",
-      "Shah Rukh Khan Starrer King Generates Viral Letterboxd Reviews Amid Strong Box Office Run",
-      "Wolf Creek 3 Trailer Finally Revives Brutal, NSFW Horror Franchise After 14-Year-Long Wait",
-      "Brad Pitt's F1 Sequel Revs Up With New Target Window"
+      "King Day 7 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
+      "'Avengers: Doomsday' Is Officially Getting Another New Version Added to Theaters in 2027",
+      "Behind the Scenes of 2026’s Biggest Movies & TV Shows | Collider",
+      "Bradley Cooper & Gigi Hadid Elevate Their Relationship With Surprising Collab Announcement",
+      "Marvel Releases Avengers: Doomsday’s Most Touching Scene Online With a Major Change Added",
+      "Wild Horse Nine Sets Digital, 4K UHD Release Dates Amid John Malkovich Oscar Buzz",
+      "‘Sort of Lynchian’: A24 Elden Ring Video Game Movie Gets Great Update From Cailee Spaeny",
+      "Looking Back: Courtney's Top 10 Favorite Original Film Scores of 2026",
+      "'Avengers: Doomsday' Officially Confirms New Theatrical Release 11 Days After Debut",
+      "Taylor Sheridan's 'Dutton Ranch' Gets Major Status Update Ahead of Season 2",
+      "All 4 Harry Potter Houses, Ranked by the Most Powerful Wizard They Produced",
+      "Dexter: Resurrection Season 2 Finale Episode's Early Leak Addressed By EP",
+      "Reacher’s New Female Lead Is One Of Lee Child’s Best",
+      "Jim Caviezel's New Nativity Thriller Debuts To Solid Rotten Tomatoes Audience Score",
+      "85 Years Later, Archie Meets New Rival And Returns To His Riverdale Roots (Exclusive)",
+      "The Boys Franchise's Next Chapter Is A Chance To Redeem Season 5's Ending",
+      "Paramount+’s New Revival Of 31-Year-Old Classic Gets Major Filming Update",
+      "SiriusXM’s Annual ‘Toast to the Hosts’ Brunch, in Partnership With Variety, to Celebrate Podcasting’s Biggest Names During Golden Globes Weekend",
+      "Mazzy Star Founding Member Suki Ewers Dies at 66",
+      "‘The Good Daughter’s Rose Byrne & Meghann Fahy  On Who’s Truly Worthy Of The Title; Plus, Author Karin Slaughter Addresses Sequel Hopes"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 251,
+     "detail": "259 stories, 0 duplicates removed, 26 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,27 +1447,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-29T19:52:41Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Taapsee Pannu Details Her Reaction to Sakshi Tanwar Joining the Cast of Baawri",
+      "Jay-Z Set to Headline Super Bowl LXI Halftime Show with Rumi Carter in Trailer and Potential Beyoncé Guest Appearance",
+      "Lawrence Bishnoi Gang Link Uncovered in Balaji Telefilms Office Firing Incident",
+      "Dexter: Resurrection Season 2 Finale Leak Addressed by Executive Producer"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-28T22:55:02Z",
-    "run_id": "52402670806",
-    "status": "success",
-    "checked": {
-     "candidates": 862,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 860, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,26 +1886,27 @@
      "detail": "now 861, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-28T20:52:26Z",
-    "run_id": "52382920097",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-29T19:52:42Z",
+    "run_id": "52600505900",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 863,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 861, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2386,27 +2369,31 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-29T20:07:21Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1k6n1ei",
+      "l2wz2t",
+      "18n7dfj",
+      "pbyr10"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T19:01:16Z",
-    "run_id": "52362108485",
-    "status": "success",
-    "checked": {
-     "candidates": 923,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 853 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2820,19 +2807,27 @@
      "detail": "+0 new rows, 12 updated rows, 856 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T20:06:32Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": {
+     "candidates": 926,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 856 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3069,32 +3064,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-29T20:07:17Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": {
+     "candidates": 1353,
+     "detail": "released movies without a review; examined 12, Tavily searches: 24"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-28T22:55:04Z",
-    "run_id": "52402670806",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan Starrer King Generates Viral Letterboxd Reviews Amid Strong Box Office Run",
-      "Wolf Creek 3 Trailer Finally Revives Brutal, NSFW Horror Franchise After 14-Year-Long Wait",
-      "Brad Pitt's F1 Sequel Revs Up With New Target Window",
-      "King Box Office Collection Reaches ₹181.25 Crore By Day 5"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3619,19 +3608,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-29T20:07:20Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Jay-Z Set to Headline Super Bowl LXI Halftime Show with Rumi Carter in Trailer and Potential Beyoncé Guest Appearance",
+      "Lawrence Bishnoi Gang Link Uncovered in Balaji Telefilms Office Firing Incident",
+      "Dexter: Resurrection Season 2 Finale Leak Addressed by Executive Producer",
+      "Taapsee Pannu Details Her Reaction to Sakshi Tanwar Joining the Cast of Baawri"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3899,57 +3901,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-29T19:52:06Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T18:55:45Z",
-    "run_id": "52362108485",
-    "status": "success",
-    "checked": {
-     "candidates": 514,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 40,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 37,
-      "pk_movies": 17
-     },
-     "picked": 13,
-     "skipped": 1,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "LAURA - Die Welt der Laura Dahlmeier (1891927)",
-      "Los Salvajes Bravos (1795344)",
-      "Spirit Circle (341099)",
-      "Tuff Guys (1795708)",
-      "Call the Midwife: Sisters in Arms (334919)",
-      "Srotas (1891884)",
-      "Neev : Pas Besoin d’Ajouter la Sauce (1888276)",
-      "Mis palotes (1886433)",
-      "Special Falooda (1891999)",
-      "Even the Student Council Has Its Holes! (283938)",
-      "Daijii (1730271)",
-      "Ramayana: Part Two (1383500)"
-     ],
-     "updated": [],
-     "count": 12
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4254,31 +4225,19 @@
      "count": 9
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-28T18:56:15Z",
-    "run_id": "52362108485",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 361 still unprocessed; today by category: movies 7/6, tv_dramas 14/4, episodes 2/2, box_office 7/6, celebrities_events 18/5, upcoming_releases 7/4, ott_streaming 8/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Purple Dahlia Episode 8 Release Details, Timings, and Streaming Platforms Revealed",
-      "Thanos Returns to Battle the Avengers in Upcoming Marvel One-Shot",
-      "Outback Horror Returns: 'Wolf Cre3k' Releases Teaser Trailer Ahead of March Premiere",
-      "Saiyami Kher Teases New Film Project to Close Out 2026"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4784,19 +4743,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-29T19:52:41Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 251 still unprocessed; today by category: movies 8/6, tv_dramas 17/4, episodes 0/2, box_office 13/6, celebrities_events 20/5, upcoming_releases 5/4, ott_streaming 8/4, trailers 1/3, awards 3/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Taapsee Pannu Details Her Reaction to Sakshi Tanwar Joining the Cast of Baawri",
+      "Jay-Z Set to Headline Super Bowl LXI Halftime Show with Rumi Carter in Trailer and Potential Beyoncé Guest Appearance",
+      "Lawrence Bishnoi Gang Link Uncovered in Balaji Telefilms Office Firing Incident",
+      "Dexter: Resurrection Season 2 Finale Leak Addressed by Executive Producer"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5110,24 +5081,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-29T19:54:02Z",
+    "run_id": "52600505900",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 88,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5472,24 +5445,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 53,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5794,24 +5767,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 81,
+     "count": 49,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6061,19 +6034,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6308,19 +6281,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6604,19 +6577,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6857,19 +6830,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7099,19 +7072,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7364,31 +7337,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-27T20:52:52Z",
-    "run_id": "52169599611",
-    "status": "success",
-    "checked": {
-     "candidates": 727,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 17; attempt cooldown deferred: 710"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7892,24 +7853,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-29T19:53:04Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": {
+     "candidates": 729,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 16; attempt cooldown deferred: 713"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 71,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8149,19 +8117,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-28T19:01:38Z",
-    "run_id": "52362108485",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8396,8 +8364,23 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-29T20:07:29Z",
+    "run_id": "52600505900",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 4667,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ]
  },
- "updated_at": "2026-12-29T18:53:44Z"
+ "updated_at": "2026-12-29T20:07:29Z"
 }
