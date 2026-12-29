@@ -153,8 +153,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-28T18:55:22Z",
-   "last_attempt": "2026-12-28T18:55:22Z",
+   "last_success": "2026-12-29T00:52:05Z",
+   "last_attempt": "2026-12-29T00:52:05Z",
    "status": "success"
   },
   "sacnilk_boxoffice": {
@@ -201,8 +201,8 @@
     1
    ],
    "interval_hours": 4,
-   "last_success": "2026-12-28T20:03:13Z",
-   "last_attempt": "2026-12-28T20:03:13Z",
+   "last_success": "2026-12-29T00:55:53Z",
+   "last_attempt": "2026-12-29T00:55:53Z",
    "status": "success"
   },
   "wp_boxoffice": {
@@ -370,7 +370,7 @@
    ],
    "interval_hours": 3,
    "last_success": "2026-12-28T20:15:12Z",
-   "last_attempt": "2026-12-28T22:00:51Z",
+   "last_attempt": "2026-12-29T00:56:28Z",
    "status": "failure"
   },
   "gemini_reviews": {
@@ -529,8 +529,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2026-12-28T19:01:38Z",
-   "last_attempt": "2026-12-28T19:01:38Z",
+   "last_success": "2026-12-29T00:56:28Z",
+   "last_attempt": "2026-12-29T00:56:28Z",
    "status": "success"
   },
   "stats_health": {
@@ -580,8 +580,8 @@
    ],
    "interval_hours": 12,
    "last_success": "2026-12-28T18:55:45Z",
-   "last_attempt": "2026-12-28T18:55:45Z",
-   "status": "success"
+   "last_attempt": "2026-12-29T00:52:45Z",
+   "status": "failed"
   },
   "keywords_refresh": {
    "hours_utc": [
