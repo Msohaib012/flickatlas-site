@@ -1852,35 +1852,36 @@
   },
   {
    "date": "2026-12-30",
-   "fetch_new": 232,
-   "gemini_drafts": 16,
+   "fetch_new": 277,
+   "gemini_drafts": 20,
    "published_today": null,
    "posts_total": 8533,
    "approved": null,
    "rejected": null,
    "per_category": {
-    "Box Office": 14,
+    "Box Office": 17,
     "Awards": 5,
-    "Trailers": 1,
-    "Music / OST": 20,
+    "Trailers": 2,
+    "Music / OST": 27,
     "Episodes": 8,
-    "Upcoming releases": 4,
-    "OTT / Streaming": 24,
-    "TV & Dramas": 24,
-    "Celebrity news & events": 40,
-    "Movies": 870,
+    "Upcoming releases": 5,
+    "OTT / Streaming": 27,
+    "TV & Dramas": 28,
+    "Celebrity news & events": 51,
+    "Movies": 1059,
     "Entertainment viral": 4
    },
    "hours_fetch": {
     "1": 55,
     "2": 106,
-    "4": 71
+    "4": 116
    },
    "hours_gemini": {
     "0": 4,
     "1": 4,
     "2": 4,
-    "3": 4
+    "3": 4,
+    "4": 4
    }
   }
  ],
@@ -1916,7 +1917,7 @@
    "1": 1063,
    "2": 498,
    "3": 1456,
-   "4": 168,
+   "4": 213,
    "5": 1104,
    "6": 193,
    "8": 798,
@@ -2069,8 +2070,8 @@
   }
  },
  "guards": {
-  "last_report_hash": "508c133dd4279ad19a3d1e864ec071f32cdb9cb0",
-  "last_gemini_generated": "2026-12-29T22:52:21Z"
+  "last_report_hash": "e07b1ea2bf8084912a25285677afec630f299845",
+  "last_gemini_generated": "2026-12-29T23:52:55Z"
  },
- "updated_at": "2026-12-29T23:07:13Z"
+ "updated_at": "2026-12-29T23:58:06Z"
 }
