@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T15:51:47Z",
-    "run_id": "52330104417",
-    "status": "success",
-    "checked": {
-     "candidates": 289,
-     "detail": "RSS/Atom items across 137 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "King Collection Day 5 Early Updates: BIG Monday Blow! Can SRK's Film Cross 200 Cr Today Amid Ongoing Row?",
-      "King Worldwide Box Office Day 4: SRK’s Film Enters 300Cr Club In 4 Day Weekend; Dit It Beat Pathaan & Jawan?",
-      "King Extends Shah Rukh Khan's $10 Million Overseas Streak to 15 Films With Nearly $14 Million Opening Weekend",
-      "Irandu Vaanam Hits 1 Million BMS Ticket Sales, Matches Amaran's First Monday Bookings by 6 PM",
-      "Nagarjuna's 'King 100' Reportedly Eyeing Sankranthi 2027 After Official Postponement",
-      "Isha Koppikar on why she no longer seeks unnecessary approval in entertainment industry",
-      "Ileana calls 2026 her hardest year: 'Broke me in more ways than I imagined'",
-      "Vijay Deverakonda says it's ‘arrogant’ to believe one can fully know anything about him after Koffee With Karan fiasco",
-      "Mohanlal, Mammootty, Prithviraj Sukumaran pay tribute to Malayalam film producer Siyad Koker after his death at 74",
-      "Imran Khan says 12-year-old daughter Imara finds him very uncool",
-      "OK, Is An *NSYNC Reunion Still Possible After Justin Timberlake’s Docuseries Drama?",
-      "A Marvel Fan Explained One Mistake They Think Doom Made (And I Agree)",
-      "13 Years Later, One of Horror’s Most Brutal Franchises Officially Debuts New Movie Trailer",
-      "‘Sunrise on the Reaping’ Goes Behind the Scenes of Haymitch’s Hunger Games in Digital Release",
-      "‘I’d Eat Her Alive’: Emma Stone Claims She Has One Advantage Over Jennifer Lawrence",
-      "James Pratt & Bernice Liu in Indie Drama 'Eyes of Salt' Official Trailer",
-      "Chuck Norris' Final Action Role Blocked by Legal Dispute",
-      "Sam Gamgee's 8 Best 'Lord of the Rings' Lines, Ranked",
-      "Exclusive Clip: Robert De Niro’s Signature Expression Nearly Broke the 'Focker In-Law' Cast",
-      "Olivia Colman’s New WWII Thriller Adaptation Confirms Release Window"
-     ],
-     "updated": [],
-     "count": 276,
-     "detail": "277 stories, 1 duplicates removed, 12 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-28T16:51:53Z",
     "run_id": "52340911911",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "379 stories, 1 duplicates removed, 22 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-28T19:52:55Z",
-    "run_id": "52372575777",
+    "run_at": "2026-12-29T16:51:14Z",
+    "run_id": "52567993194",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 374,
+     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Dune: Part Three Smashes IMAX Records With Rapid 100 Million Milestone",
-      "Marvel Drops Official 'Avengers: Doomsday' God Emperor Doom Scene Ten Days After Release",
-      "January 2027 South Indian Theatrical Lineup Features Major Stars and Diverse Stories",
-      "Travis Knight Opens Up About The Terrifying But Liberating Release of 'Wildwood'"
+      "Huma Qureshi leases out Mumbai apartment for Rs 72,000 per month",
+      "Year Ender 2026: Films That Dominated Box Office This Year; Dhurandhar 2, Ramayana To The Odyssey",
+      "Chunsa International Film Festival 2026 Winners List: Yim Si-Wan Bags Popularity Award; Lee Dong Wook Snug BIG",
+      "Box Office: Shah Rukh Khan Becomes 3rd Bollywood Male Star To Cross The 3000 Crore Mark Worldwide Post-COVID!",
+      "Nani praises Vishnu Vishal and Mamitha Baiju’s ‘Irandu Vaanam’",
+      "Is Shah Rukh Khan’s new ‘King’ promo caption a playful take on the fight scene row?",
+      "Katy Perry and Justin Trudeau reportedly plan to get engaged",
+      "Glass diamond bridge shown in SRK's 'King' is real, and there’s a cafe inside it in Georgia",
+      "Chiranjeevi did not think Ravi Teja had the looks to become a hero when they first met",
+      "Arshad Warsi says there cannot be another SRK, praises Suhana amid King row",
+      "Fahadh's Asareeri faces censor hurdle over political reference? Here's what we know",
+      "Daddy coolest: Saif Ali Khan wins fans over in Kareena's holiday pics with sons",
+      "I’m So Happy The Harry Potter Show Is Putting Respect On Two Underused Characters From The Movies",
+      "Alan Ritchson Is Straight Trolling MCU Fans After Showing Off What He’d Look Like As Thor Variant",
+      "Reboots Can Be Dicey, But These Rockford Files Reviews Have Me Hyped",
+      "Margot Robbie and Sydney Sweeney’s (Very) R-Rated Tarantino Hit Officially Has a New Streaming Home",
+      "Forget ‘Lioness,’ Paramount’s 20+ Year Old Crime Series Is a 950-Day Streaming Hit",
+      "Walton Goggins’ Prime Video Sci-Fi Hit Officially Lands Just Behind ‘House of the Dragon’ on 2026's Most-Pirated List",
+      "‘The Rookie’ Is Officially Bringing Back Chen’s Greatest Ally",
+      "One of 2026's Biggest Western Series Will Officially Return in 2027"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 357,
+     "detail": "374 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1470,45 +1447,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-29T16:52:02Z",
+    "run_id": "52567993194",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Arshad Warsi Praises Shah Rukh Khan and Suhana Khan in King Amid Durga Puja Controversy",
+      "First Look At Avengers: Secret Wars Production Location Hints At Wild New Battleworld Region",
+      "Actor Huma Qureshi Rents Out Andheri West Apartment For Rs 72,000 Per Month",
+      "Fact Check: The Truth Behind the Viral Video of Virat Kohli and Anushka Sharma and Their Recent Privacy Controversy"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-28T18:56:16Z",
-    "run_id": "52362108485",
-    "status": "success",
-    "checked": {
-     "candidates": 862,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 860, coming 2"
-    },
-    "reason": null
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-28T19:52:55Z",
-    "run_id": "52372575777",
-    "status": "success",
-    "checked": {
-     "candidates": 862,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 860, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1904,34 +1868,45 @@
      "detail": "now 860, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-29T16:52:06Z",
+    "run_id": "52567993194",
+    "status": "success",
+    "checked": {
+     "candidates": 862,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 860, coming 2"
+    },
+    "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-29T16:52:07Z",
+    "run_id": "52567993194",
+    "status": "success",
+    "checked": {
+     "candidates": 862,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 860, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-28T17:59:30Z",
-    "run_id": "52351565859",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1bbbzyp",
-      "f20ql7",
-      "15i5965",
-      "me2h2u",
-      "1u0fzyv",
-      "1h7rdo2",
-      "iqrwmd"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2406,27 +2381,26 @@
      "count": 1
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T16:03:18Z",
-    "run_id": "52330104417",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-29T16:52:10Z",
+    "run_id": "52567993194",
     "status": "success",
     "checked": {
-     "candidates": 923,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 853 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2840,19 +2814,27 @@
      "detail": "+0 new rows, 12 updated rows, 856 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T16:52:07Z",
+    "run_id": "52567993194",
+    "status": "success",
+    "checked": {
+     "candidates": 926,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 856 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3089,32 +3071,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-28T20:15:02Z",
-    "run_id": "52372575777",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Dune: Part Three Smashes IMAX Records With Rapid 100 Million Milestone",
-      "Marvel Drops Official 'Avengers: Doomsday' God Emperor Doom Scene Ten Days After Release",
-      "January 2027 South Indian Theatrical Lineup Features Major Stars and Diverse Stories",
-      "Travis Knight Opens Up About The Terrifying But Liberating Release of 'Wildwood'"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3637,30 +3606,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   }
-  ],
-  "episode_guides": [
+   },
    {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-28T15:52:09Z",
-    "run_id": "52330104417",
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-29T16:52:09Z",
+    "run_id": "52567993194",
     "status": "success",
     "checked": {
-     "candidates": 12,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 6 new detected"
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
     },
     "changed": {
      "added": [
-      "Mera Ghar Ep 42"
+      "First Look At Avengers: Secret Wars Production Location Hints At Wild New Battleworld Region",
+      "Actor Huma Qureshi Rents Out Andheri West Apartment For Rs 72,000 Per Month",
+      "Arshad Warsi Praises Shah Rukh Khan and Suhana Khan in King Amid Durga Puja Controversy",
+      "Fact Check: The Truth Behind the Viral Video of Virat Kohli and Anushka Sharma and Their Recent Privacy Controversy"
      ],
-     "updated": [
-      "Mera Ghar Ep 42"
-     ],
-     "count": 2
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
-   },
+   }
+  ],
+  "episode_guides": [
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3928,19 +3899,19 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4248,31 +4219,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-28T15:52:56Z",
-    "run_id": "52330104417",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 276 still unprocessed; today by category: movies 5/6, tv_dramas 11/4, episodes 1/2, box_office 7/6, celebrities_events 17/5, upcoming_releases 5/4, ott_streaming 7/4, trailers 2/3, awards 1/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Veteran Malayalam Producer and Distributor Siyad Koker Passes Away at 74",
-      "Uncovering the Hidden Financial Realities of Securing an Academy Award Nomination",
-      "King Worldwide Box Office Day 4: Shah Rukh Khan Starrer Enters Rs 300 Crore Club",
-      "Wolf Cre3k Debuts Official Teaser Trailer Ahead of March 2027 Release"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4778,26 +4737,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-29T16:52:01Z",
+    "run_id": "52567993194",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 357 still unprocessed; today by category: movies 7/6, tv_dramas 13/4, episodes 0/2, box_office 11/6, celebrities_events 17/5, upcoming_releases 5/4, ott_streaming 8/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Arshad Warsi Praises Shah Rukh Khan and Suhana Khan in King Amid Durga Puja Controversy",
+      "First Look At Avengers: Secret Wars Production Location Hints At Wild New Battleworld Region",
+      "Actor Huma Qureshi Rents Out Andheri West Apartment For Rs 72,000 Per Month",
+      "Fact Check: The Truth Behind the Viral Video of Virat Kohli and Anushka Sharma and Their Recent Privacy Controversy"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-28T15:54:45Z",
-    "run_id": "52330104417",
-    "status": "success",
-    "checked": {
-     "candidates": 86,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5111,24 +5075,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5473,24 +5432,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 16,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5800,19 +5759,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6062,19 +6021,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6309,19 +6268,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6605,19 +6564,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6858,19 +6817,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7100,19 +7059,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7361,6 +7320,16 @@
     "category": "Trending News",
     "run_at": "2026-12-29T16:17:41Z",
     "run_id": "52556739988",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7899,16 +7868,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-28T16:55:44Z",
     "run_id": "52340911911",
     "status": "skipped",
@@ -8145,19 +8104,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-28T16:03:36Z",
-    "run_id": "52330104417",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8392,8 +8351,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-29T16:52:20Z",
+    "run_id": "52567993194",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-29T16:17:41Z"
+ "updated_at": "2026-12-29T16:52:20Z"
 }
