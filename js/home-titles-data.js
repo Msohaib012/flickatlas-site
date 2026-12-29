@@ -73405,5 +73405,236 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-01",
     "popularity": 0.0582
+  },
+  "1891830": {
+    "id": 1891830,
+    "type": "movie",
+    "title": "Zombie Brother: Awakening of Hei Xiaofei",
+    "poster_path": "/8pkeD8tITOzuHFmKEjIwCL4XiYB.jpg",
+    "backdrop_path": "/hSUfDNiWMZZ738YalZORcUa8OES.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-29",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 3.1635
+  },
+  "1892707": {
+    "id": 1892707,
+    "type": "movie",
+    "title": "I Got The Power",
+    "poster_path": "/bk0qOLY2XSrFFWyiga8v8Z8DS0x.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "2025. Houston, a Democratic stronghold in Republican Texas, stands at the twilight of a new era. David, the heir to a dynasty of oil magnates, is determined to restore order to the city that allowed a human trafficking cartel to abduct his only daughter. Meanwhile, in the shadows of the oil refineries, resistance is taking shape as best it can. A young woman joins the ranks of outcasts and misfits, gathered around a rapper with mystical overtones.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-29",
+    "date_kind": "festival",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0
+  },
+  "1424330": {
+    "id": 1424330,
+    "type": "movie",
+    "title": "Lin Chong: Wind and Snow Mountain Shrine",
+    "poster_path": "/lCq7uJGdWauEReP4CTHJg3gscnH.jpg",
+    "backdrop_path": "/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "overview": "During the Northern Song Dynasty, Lin Chong, an instructor of the Imperial Army’s 800,000 troops, lived a quiet life in Bianliang. Yet fate played a cruel trick on him. One disaster after another drove Lin Chong to take refuge on Liangshan Mountain.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-29",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 2.4908
+  },
+  "1892692": {
+    "id": 1892692,
+    "type": "movie",
+    "title": "The Salem's Night 2027",
+    "poster_path": "/dY6MuG9ZuxvHnGY5iajzcXAQzuo.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ar",
+    "origin_country": [
+      "OM"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-29",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0
+  },
+  "1324893": {
+    "id": 1324893,
+    "type": "movie",
+    "title": "Five Júlias",
+    "poster_path": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
+    "backdrop_path": "/e82cS0IxX71Nm7BRJvNyCbZoPoh.jpg",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-29",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-24",
+    "popularity": 2.1258
+  },
+  "94997": {
+    "id": 94997,
+    "type": "tv",
+    "title": "House of the Dragon",
+    "poster_path": "/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+    "backdrop_path": "/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+    "vote_average": 8.366,
+    "vote_count": 7431,
+    "overview": "The Targaryen dynasty is at the absolute apex of its power, with more than 15 dragons under their yoke. Most empires crumble from such heights. In the case of the Targaryens, their slow fall begins when King Viserys breaks with a century of tradition by naming his daughter Rhaenyra heir to the Iron Throne. But when Viserys later fathers a son, the court is shocked when Rhaenyra retains her status as his heir, and seeds of division sow friction across the realm.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-29",
+    "status": "Returning Series",
+    "providers": [
+      {
+        "name": "JioHotstar",
+        "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "first_air_date": "2022-08-21",
+    "popularity": 78.4285
+  },
+  "1892717": {
+    "id": 1892717,
+    "type": "movie",
+    "title": "Bheem's Mother And The Land Of No Return",
+    "poster_path": "/6Y3lLHAcJMNGpluRS0GLuXrfbPj.jpg",
+    "backdrop_path": "/1R10odKE2tONyhVNBXWnzUAGDqR.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Bheem's mother, Janaki, is struck by a deadly venom from a mystical scorpion. To cure her, Bheem and his friends enter dangerous underworld realms—including Yamlok—to collect three sacred parts of the rare Kuldeep Phool.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-29",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-06",
+    "popularity": 0
+  },
+  "1892711": {
+    "id": 1892711,
+    "type": "movie",
+    "title": "Chhota Bheem Diwali Double Trouble",
+    "poster_path": "/8aqaeYa0unVEdQCSzdn0s33R5V8.jpg",
+    "backdrop_path": "/kI8GT283ucdfga2yoqn8vHq2FDH.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Diwali celebrations in Dholakpur turn into a double crisis when a feud erupts between Chutki and Indumati just as a vengeful entity named Rudratamas threatens the kingdom with dark magic and shadow monsters.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-29",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-07",
+    "popularity": 0
+  },
+  "1566144": {
+    "id": 1566144,
+    "type": "movie",
+    "title": "Waiting Room",
+    "poster_path": "/uMAyW3OcE01N5UfG0fneYFykXzs.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The story Follows Deepa's resilience, transformation, and pursuit of justice across a 25-year journey.",
+    "industry": "bollywood",
+    "original_language": "bn",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "bn"
+    ],
+    "published_at": "2026-12-29",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-15",
+    "popularity": 0.7754
   }
 };

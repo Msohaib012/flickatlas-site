@@ -10500,6 +10500,18 @@ window.FA_OTT = {
       "type": "tv"
     },
     {
+      "date": "2022-08-21",
+      "date_kind": "release",
+      "id": 94997,
+      "providers": [
+        {
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
+          "name": "JioHotstar"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "date": "2022-06-30",
       "date_kind": "release",
       "id": 120911,
