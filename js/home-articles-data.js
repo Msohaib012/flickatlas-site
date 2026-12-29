@@ -43,6 +43,128 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 11:57:33 +0200"
   },
+  "1v1t1t": {
+    "id": "1v1t1t",
+    "type": "news",
+    "headline": "Shah Rukh Khan Starrer King Crosses 350 Crore Worldwide Despite Day 5 Overseas Slump",
+    "dek": "Suhana Khan makes her theatrical debut alongside Shah Rukh Khan in King, which reaches a worldwide gross of 352.73 crore by its fifth day in cinemas.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Jaideep Ahlawat",
+        "Rani Mukerji",
+        "Deepika Padukone",
+        "Abhay Varma",
+        "Arshad Warsi",
+        "Jackie Shroff",
+        "Raghav Juyal",
+        "Anil Kapoor",
+        "Abhishek Bachchan"
+      ],
+      "titles": [
+        "King",
+        "My Name Is Khan",
+        "Dunki",
+        "Pathaan",
+        "Jawan"
+      ]
+    },
+    "keywords": [
+      "King box office collection",
+      "Shah Rukh Khan King worldwide",
+      "King day 5 collection",
+      "Suhana Khan King debut"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/kingwwday5feature-92851798534096.jpg",
+        "caption": "Shah Rukh Khan Starrer King Crosses 350 Crore Worldwide Despite Day 5 Overseas Slump",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 14:20:15 +0530"
+  },
+  "mjov5": {
+    "id": "mjov5",
+    "type": "news",
+    "headline": "2026 SBS Entertainment Awards Reveals Star-Studded Performer and Presenter Lineup",
+    "dek": "The year-end ceremony has announced its full roster of special musical acts and award presenters, featuring chart resurgence groups, project bands, and dynamic celebrity pairings.",
+    "entities": {
+      "people": [
+        "M Lim",
+        "Jung Seung Hwan",
+        "Kim So Yeon",
+        "Cha Tae Hyun",
+        "Song Ji Hyo",
+        "Kim Do Hyun",
+        "Woni",
+        "Seo In Young",
+        "Kim Won Hoon",
+        "Choi Mina Sue",
+        "Ayaka Miyoshi",
+        "Jun Hyun Moo",
+        "Joo Woo Jae"
+      ],
+      "titles": [
+        "Love Options",
+        "Pretty Girl",
+        "The Ballad of Us 2",
+        "100 Days of Deception",
+        "Running Man"
+      ]
+    },
+    "keywords": [
+      "2026 SBS Entertainment Awards",
+      "BESTie Love Options",
+      "The Ballad of Us 2",
+      "Cha Tae Hyun",
+      "Song Ji Hyo"
+    ],
+    "images": [
+      {
+        "url": "https://0.soompi.io/wp-content/uploads/2026/12/29171739/rescene-bestie-song-ji-hyo-kim-do-hyun.jpg",
+        "caption": "2026 SBS Entertainment Awards Reveals Star-Studded Performer and Presenter Lineup",
+        "source": "Soompi"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 08:19:29 +0000"
+  },
+  "13avfzo": {
+    "id": "13avfzo",
+    "type": "news",
+    "headline": "Why SS Rajamouli's Varanasi Release Date Remains Crucial for Indian Cinema in 2027",
+    "dek": "Speculation surrounds the theatrical schedule of SS Rajamouli's ambitious project Varanasi, with potential calendar shifts impacting nationwide releases and global premium screens.",
+    "entities": {
+      "people": [
+        "SS Rajamouli",
+        "Mahesh Babu",
+        "Priyanka Chopra Jonas",
+        "Prithviraj Sukumaran",
+        "Prabhas"
+      ],
+      "titles": [
+        "Varanasi",
+        "Baahubali 2: The Conclusion",
+        "RRR",
+        "Fauzi"
+      ]
+    },
+    "keywords": [
+      "Varanasi release date",
+      "SS Rajamouli Varanasi",
+      "Mahesh Babu Varanasi",
+      "Varanasi movie 2027"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029383.jpg",
+        "caption": "Why SS Rajamouli's Varanasi Release Date Remains Crucial for Indian Cinema in 2027",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 07:58:12 +0000"
+  },
   "1t0p7iq": {
     "id": "1t0p7iq",
     "type": "news",
@@ -73,6 +195,36 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-29T07:52:21Z"
+  },
+  "1pnc8f": {
+    "id": "1pnc8f",
+    "type": "news",
+    "headline": "Brooks Nader Reflects on Her First Marriage and Wishes Ex-Husband Had Cheated",
+    "dek": "In a candid podcast appearance, model Brooks Nader opened up about her divorce from advertising executive Billy Haire, expressing unusual regrets about how their relationship concluded.",
+    "entities": {
+      "people": [
+        "Brooks Nader",
+        "Billy Haire",
+        "Jay Shetty"
+      ],
+      "titles": [
+        "On Purpose With Jay Shetty"
+      ]
+    },
+    "keywords": [
+      "Brooks Nader",
+      "Billy Haire",
+      "Brooks Nader podcast",
+      "On Purpose With Jay Shetty"
+    ],
+    "images": [
+      {
+        "url": "https://www.justjared.com/wp-content/uploads/2026/12/brooks-nader-talks-ex-husband.jpg",
+        "caption": "Brooks Nader Reflects on Her First Marriage and Wishes Ex-Husband Had Cheated",
+        "source": "Just Jared"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 07:02:20 +0000"
   },
   "16y9afc": {
     "id": "16y9afc",
@@ -4592,167 +4744,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Mon, 28 Dec 2026 04:25:01 +0000"
-  },
-  "l5pqt0": {
-    "id": "l5pqt0",
-    "type": "news",
-    "headline": "Shah Rukh Khan Removes Disputed Durga Puja Sequence From King After Online Backlash",
-    "dek": "The makers of King have decided to delete a controversial action sequence from the upcoming film following public objections and a legal notice.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Mahi Pillai",
-        "J.K. Rowling",
-        "Paapa Essiedu",
-        "Salman Khan"
-      ],
-      "titles": [
-        "King",
-        "Harry Potter"
-      ]
-    },
-    "keywords": [
-      "Shah Rukh Khan King",
-      "King controversial Durga Puja sequence",
-      "Siddharth Anand King movie",
-      "King film controversy"
-    ],
-    "images": [
-      {
-        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/27160357/Untitled-Design-22-2.jpg",
-        "caption": "Shah Rukh Khan Removes Disputed Durga Puja Sequence From King After Online Backlash",
-        "source": "MissMalini"
-      }
-    ],
-    "published": "2026-12-28T03:12:50Z"
-  },
-  "n754tr": {
-    "id": "n754tr",
-    "type": "news",
-    "headline": "Salman Khan Reveals First Look And Title Of Action Film Monster On His 61st Birthday",
-    "dek": "Salman Khan has surprised fans on his 61st birthday by dropping the title and first teaser of his upcoming action film, Monster, directed by Vamshi Paidipally and slated for a May 2027 release.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Vamshi Paidipally",
-        "Ronit Roy",
-        "Nayanthara",
-        "Dil Raju",
-        "Shirish",
-        "Salma Khan",
-        "Rafi Kazi",
-        "Rajat Aroraa",
-        "Ragul D Herian"
-      ],
-      "titles": [
-        "Monster"
-      ]
-    },
-    "keywords": [
-      "Monster movie",
-      "Salman Khan Monster",
-      "Monster release date",
-      "Vamshi Paidipally Monster"
-    ],
-    "images": [
-      {
-        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/27172854/Untitled-Design-23-1.jpg",
-        "caption": "Salman Khan Reveals First Look And Title Of Action Film Monster On His 61st Birthday",
-        "source": "MissMalini"
-      }
-    ],
-    "published": "2026-12-28T03:12:50Z"
-  },
-  "aeaodv": {
-    "id": "aeaodv",
-    "type": "news",
-    "headline": "Guy Ritchie's Hit Crime Series Surpasses 100 Million Views on Netflix",
-    "dek": "The acclaimed crime drama television adaptation of The Gentlemen has officially crossed a major streaming milestone on Netflix, accumulating over 100 million views across its first two seasons.",
-    "entities": {
-      "people": [
-        "Guy Ritchie",
-        "Matthew McConaughey",
-        "Theo James",
-        "Kaya Scodelario",
-        "Stuart Carolan",
-        "Matthew Read",
-        "Billy Mason Wood",
-        "Haleema Mirza",
-        "David Caffrey",
-        "Eran Creevy",
-        "Nima Nourizadeh",
-        "Richard Madden",
-        "Gugu Mbatha-Raw",
-        "Brad Pitt"
-      ],
-      "titles": [
-        "The Gentlemen",
-        "The White Lotus",
-        "In The Grey",
-        "Young Sherlock",
-        "MobLand",
-        "Trinity",
-        "The Further Mis-Adventures of Cliff Booth"
-      ]
-    },
-    "keywords": [
-      "The Gentlemen Netflix",
-      "Guy Ritchie The Gentlemen",
-      "The Gentlemen season 2",
-      "The Gentlemen 100 million views",
-      "Theo James The Gentlemen"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-gentlemen-harry-goodwins.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Guy Ritchie's Hit Crime Series Surpasses 100 Million Views on Netflix",
-        "source": "Collider"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 03:00:22 GMT"
-  },
-  "18xapt3": {
-    "id": "18xapt3",
-    "type": "news",
-    "headline": "Salman Khan Marks 61st Birthday With Fans Under Heavy Security As First Glimpse Of Monster Drops",
-    "dek": "Bollywood superstar Salman Khan celebrated his 61st birthday by cutting a cake with supporters in Mumbai, coinciding with the official reveal of a lengthy teaser for his upcoming pan-India film Monster.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Vamshi Paidipally",
-        "Nayanthara",
-        "Ronit Roy",
-        "Arvind Swamy",
-        "Jackie Shroff",
-        "Seema Biswas",
-        "Dil Raju",
-        "Shirish",
-        "Salma Khan",
-        "Ravindhar Rao Paidipally",
-        "Rafi Kazi",
-        "Rajat Arora",
-        "Sachet-Parampara",
-        "Vishal Mishra"
-      ],
-      "titles": [
-        "Monster"
-      ]
-    },
-    "keywords": [
-      "Salman Khan birthday",
-      "Monster film",
-      "Salman Khan 61st birthday",
-      "Vamshi Paidipally Monster"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/27/11048-salman-khan.png",
-        "caption": "Salman Khan Marks 61st Birthday With Fans Under Heavy Security As First Glimpse Of Monster Drops",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-28T02:52:43Z"
   },
   "1ljynaw": {
     "id": "1ljynaw",
