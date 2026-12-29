@@ -43,6 +43,37 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 11:57:33 +0200"
   },
+  "1t0p7iq": {
+    "id": "1t0p7iq",
+    "type": "news",
+    "headline": "Ruth Jones reveals the moment she vowed never to speak to James Corden again after awards show joke",
+    "dek": "Gavin and Stacey co-creator Ruth Jones has opened up about a major falling out with James Corden after he made an on-stage joke about her absence from an awards ceremony.",
+    "entities": {
+      "people": [
+        "Ruth Jones",
+        "James Corden"
+      ],
+      "titles": [
+        "Gavin and Stacey",
+        "Fat Friends",
+        "Doctor Who"
+      ]
+    },
+    "keywords": [
+      "Ruth Jones James Corden",
+      "Gavin and Stacey creators",
+      "National Television Awards joke",
+      "James Corden co-star argument"
+    ],
+    "images": [
+      {
+        "url": "https://metro.co.uk/wp-content/uploads/2025/05/SEI_253530371-6471.jpg?quality=90&strip=all&w=1024&resize=200,200&zoom=1",
+        "caption": "Ruth Jones reveals the moment she vowed never to speak to James Corden again after awards show joke",
+        "source": "Metro — Entertainment"
+      }
+    ],
+    "published": "2026-12-29T07:52:21Z"
+  },
   "16y9afc": {
     "id": "16y9afc",
     "type": "news",
@@ -113,6 +144,91 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-29T06:54:46Z"
   },
+  "1s6lng0": {
+    "id": "1s6lng0",
+    "type": "news",
+    "headline": "Kaveri Slaps Bhairvi in Intense Showdown as Family Tensions Peak",
+    "dek": "The December 29 episode brings high drama to the screen as confrontations erupt between the Poddars and the Damanis, leaving characters grappling with emotional scars and family divisions.",
+    "entities": {
+      "people": [
+        "Myra",
+        "Abhira",
+        "Kaveri",
+        "Bhairvi",
+        "Raghav",
+        "Nandani",
+        "Tanya",
+        "Arman",
+        "Samar",
+        "Kabir",
+        "Vidya",
+        "Krish",
+        "Durga"
+      ],
+      "titles": [
+        "Yeh Rishta Kya Kehlata Hai"
+      ]
+    },
+    "keywords": [
+      "Yeh Rishta Kya Kehlata Hai",
+      "Kaveri slaps Bhairvi",
+      "Abhira and Arman",
+      "Myra and Kabir",
+      "December 29 episode"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/yehrishtakyakehlatahaiwrittenupdate-40541798526363.jpg",
+        "caption": "Kaveri Slaps Bhairvi in Intense Showdown as Family Tensions Peak",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 12:09:56 +0530"
+  },
+  "18m8pkz": {
+    "id": "18m8pkz",
+    "type": "news",
+    "headline": "Joe Russo Explains Avengers: Doomsday Post-Credits Scene and High Fantasy Direction",
+    "dek": "Filmmaker Joe Russo breaks down the dinosaur post-credits scene in Avengers: Doomsday and how it previews the high-fantasy world of Avengers: Secret Wars.",
+    "entities": {
+      "people": [
+        "Joe Russo",
+        "Anthony Russo",
+        "Victor von Doom",
+        "Stan Lee",
+        "Jack Kirby",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Channing Tatum",
+        "Robert Downey Jr.",
+        "Bruce Banner"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Avengers: Endgame: The Encore",
+        "X-Men #10"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday film",
+      "Joe Russo Avengers Doomsday",
+      "Avengers Secret Wars Battleworld",
+      "Red Hulk dinosaur scene"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/29/1600x900/logo/Doomsday_Russos_1798530025329_BZxS_1798530030964_Gm7q_5eac00b4-f30a-4560-82a7-a5d9d90b7e20_chL7.jpg",
+        "caption": "Joe Russo Explains Avengers: Doomsday Post-Credits Scene and High Fantasy Direction",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 12:09:20 +0530"
+  },
   "nowgno": {
     "id": "nowgno",
     "type": "news",
@@ -148,6 +264,45 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 29 Dec 2026 11:50:45 +0530"
+  },
+  "zxd0vd": {
+    "id": "zxd0vd",
+    "type": "news",
+    "headline": "Why Netflix's 7-Part Miniseries Masterpiece Fully Earns Its 96% Rotten Tomatoes Score",
+    "dek": "Examining how a seven-episode adaptation became one of the greatest original streaming releases in television history.",
+    "entities": {
+      "people": [
+        "Zach Moser",
+        "Walter Tevis",
+        "Anya Taylor-Joy",
+        "Bill Camp",
+        "Moses Ingram",
+        "Harry Melling",
+        "Marielle Heller",
+        "Thomas Brodie-Sangster",
+        "Scott Frank"
+      ],
+      "titles": [
+        "The Queen's Gambit",
+        "Peaky Blinders",
+        "The Witch",
+        "The Last Of Us"
+      ]
+    },
+    "keywords": [
+      "The Queens Gambit Netflix miniseries",
+      "Anya Taylor Joy Beth Harmon",
+      "Walter Tevis 1983 novel",
+      "The Queens Gambit Rotten Tomatoes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-queens-gambit_ubukua-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Netflix's 7-Part Miniseries Masterpiece Fully Earns Its 96% Rotten Tomatoes Score",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Tue, 29 Dec 2026 06:00:20 GMT"
   },
   "18su8lc": {
     "id": "18su8lc",
@@ -4598,159 +4753,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-28T02:52:43Z"
-  },
-  "mtnvzd": {
-    "id": "mtnvzd",
-    "type": "news",
-    "headline": "Salman Khan Reveals New Action Film Monster on His 61st Birthday",
-    "dek": "Celebrating his 61st birthday, Salman Khan has officially named his upcoming action venture Monster, accompanied by a blazing introductory video and a locked theatrical release date.",
-    "entities": {
-      "people": [
-        "Salman Khan",
-        "Vamshi Paidipally",
-        "Ronit Roy",
-        "Dil Raju",
-        "Shirish Khan",
-        "Salma Khan",
-        "Rafi Kazi"
-      ],
-      "titles": [
-        "Monster",
-        "Maatrubhumi",
-        "SVC63"
-      ]
-    },
-    "keywords": [
-      "Salman Khan Monster film",
-      "Monster Vamshi Paidipally",
-      "Salman Khan 61st birthday",
-      "Monster release date 2027"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/27/11031-monster-1.png",
-        "caption": "Salman Khan Reveals New Action Film Monster on His 61st Birthday",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-28T02:52:43Z"
-  },
-  "1e159vs": {
-    "id": "1e159vs",
-    "type": "news",
-    "headline": "Shah Rukh Khan Starrer King Crosses Rs 300 Crore Worldwide on Day Four",
-    "dek": "Shah Rukh Khan's action thriller King recorded a marginal rise on its fourth day, crossing Rs 300 crore worldwide and outperforming Dunki in its initial domestic run.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Arshad Warsi",
-        "Jaideep Ahlawat",
-        "Raghav Juyal",
-        "Abhay Verma",
-        "Jackie Shroff",
-        "Siddharth Anand"
-      ],
-      "titles": [
-        "King",
-        "Dunki",
-        "Pathaan",
-        "Jawan"
-      ]
-    },
-    "keywords": [
-      "King box office",
-      "Shah Rukh Khan King",
-      "King worldwide collection",
-      "King Day 4 collection"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/srk-king-185318701-original_1-sixteen-to-nine.jpg?VersionId=ctOK8QZl7ngKEa3iEDpNrCY9YrG9Xy5F",
-        "caption": "Shah Rukh Khan Starrer King Crosses Rs 300 Crore Worldwide on Day Four",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Mon, 28 Dec 2026 08:03:06 +0530"
-  },
-  "10tjdz": {
-    "id": "10tjdz",
-    "type": "news",
-    "headline": "Jenny Han and Anna Cathcart React to Netflix Cancelling XO, Kitty After Three Seasons",
-    "dek": "Creator Jenny Han and star Anna Cathcart share emotional farewells and nostalgic memories after Netflix quietly cancels the young adult spin-off series following its third season.",
-    "entities": {
-      "people": [
-        "Jenny Han",
-        "Anna Cathcart",
-        "Sonal Pandya",
-        "Sang Heon Lee"
-      ],
-      "titles": [
-        "XO, Kitty",
-        "To All The Boys I’ve Loved Before",
-        "The Summer I Turned Pretty",
-        "The Angry Birds 3"
-      ]
-    },
-    "keywords": [
-      "XO Kitty cancellation",
-      "Jenny Han",
-      "Anna Cathcart",
-      "Kitty Song Covey"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156731018,thumbsize-1153636,width-1280,height-720,resizemode-75/156731018.jpg",
-        "caption": "Jenny Han and Anna Cathcart React to Netflix Cancelling XO, Kitty After Three Seasons",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-28T01:51:56Z"
-  },
-  "12f1ka2": {
-    "id": "12f1ka2",
-    "type": "news",
-    "headline": "Shah Rukh Khan Praises Daughter Suhana Khan for Intense Training in King",
-    "dek": "Superstar Shah Rukh Khan shared a behind-the-scenes video highlighting his daughter Suhana Khan's rigorous action training and physical dedication for their theatrical release King amid ongoing controversies.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Gauri Khan",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Anil Kapoor",
-        "Rani Mukherjee",
-        "Jackie Shroff",
-        "Jaideep Ahlawat",
-        "Abhay Verma",
-        "Raghav Juyal",
-        "Arshad Warsi",
-        "Kareena Kapoor Khan"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "King movie",
-      "Suhana Khan action training",
-      "Shah Rukh Khan Suhana King",
-      "King film controversy"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b3143b4a6c9d-srk-praises-suhana-khan-in-king-275827323-16x9.jpg",
-        "caption": "Shah Rukh Khan Praises Daughter Suhana Khan for Intense Training in King",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-28T01:51:56Z"
   },
   "1ljynaw": {
     "id": "1ljynaw",
