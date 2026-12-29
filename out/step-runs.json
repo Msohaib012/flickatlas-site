@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-28T16:52:34Z",
-    "run_id": "52340911911",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "The Odyssey Dominates Georgia Film Critics Association Awards with Six Victories",
-      "Pyaar Ka Pressure Cooker Episode 8 Brings Relationship Drama and Family Involvement",
-      "Shekhar Suman and Wife Alka Suman Share Romantic Moments in the Snow",
-      "Netflix Picks Up Post-Apocalyptic C-Drama 'We Live in Nanjing'"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-28T17:52:51Z",
     "run_id": "52351565859",
     "status": "success",
@@ -1475,6 +1452,24 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-29T14:15:56Z",
+    "run_id": "52534791312",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
@@ -1912,28 +1907,6 @@
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-28T14:52:46Z",
-    "run_id": "52319247699",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1bbbzyp",
-      "sj803q",
-      "me2h2u",
-      "1h7rdo2"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2422,6 +2395,23 @@
      "count": 1
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-29T14:15:57Z",
+    "run_id": "52534791312",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3111,29 +3101,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-28T16:55:34Z",
-    "run_id": "52340911911",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "The Odyssey Dominates Georgia Film Critics Association Awards with Six Victories",
-      "Pyaar Ka Pressure Cooker Episode 8 Brings Relationship Drama and Family Involvement",
-      "Shekhar Suman and Wife Alka Suman Share Romantic Moments in the Snow",
-      "Netflix Picks Up Post-Apocalyptic C-Drama 'We Live in Nanjing'"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-28T17:59:29Z",
     "run_id": "52351565859",
     "status": "success",
@@ -3648,6 +3615,29 @@
       "CBS Medical Drama Watson Sets January 2027 Netflix US Release Date",
       "Bel Powley Shares Surprising Production Update for Season 2 of HBO's Harry Potter",
       "Memorable Moments and Big Winners at The Aspect Filmfare OTT Awards 2026"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-29T14:15:56Z",
+    "run_id": "52534791312",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Prime Video Crime Thriller The Outlaws Delivers a Masterclass in Balancing Comedy and Danger",
+      "New Harry Potter Series Trailer Sparks Fan Debate Over James and Lily's Age",
+      "Wo Ladki Song From Shah Rukh Khan's King Gets a Sweet New Twist Amid Durga Puja Fight Scene Controversy",
+      "Salman Khan's Next Action Venture Monster Set to Break Censor Trend With Adult Rating"
      ],
      "updated": [],
      "count": 4,
@@ -8414,5 +8404,5 @@
    }
   ]
  },
- "updated_at": "2026-12-29T14:02:59Z"
+ "updated_at": "2026-12-29T14:15:57Z"
 }
