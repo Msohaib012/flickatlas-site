@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2026-12-29T02:04:53Z",
+  "generated": "2026-12-29T04:47:20Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 2
   },
   "today": {
-    "users": 8,
-    "pageviews": 8,
-    "sessions": 8,
-    "avg_session_seconds": 1.5
+    "users": 9,
+    "pageviews": 9,
+    "sessions": 9,
+    "avg_session_seconds": 1.4
   },
   "last7": {
-    "users": 1329,
-    "pageviews": 1519,
-    "sessions": 1349,
-    "avg_session_seconds": 7.8
+    "users": 1330,
+    "pageviews": 1520,
+    "sessions": 1350,
+    "avg_session_seconds": 8.7
   },
   "top_pages": [
     {
@@ -33,7 +33,7 @@
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
       "views": 40,
-      "avg_time_seconds": 38.8
+      "avg_time_seconds": 83.5
     },
     {
       "path": "/box-office/",
@@ -51,7 +51,7 @@
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 14,
-      "avg_time_seconds": 15.9
+      "avg_time_seconds": 11.5
     },
     {
       "path": "/ott/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1312,
-      "users": 1292
+      "sessions": 1313,
+      "users": 1293
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 22,
-      "users": 22
+      "sessions": 21,
+      "users": 21
     },
     {
       "source": "m.facebook.com",
@@ -165,7 +165,7 @@
     },
     {
       "device": "mobile",
-      "users": 43
+      "users": 44
     }
   ],
   "per_post": {}
