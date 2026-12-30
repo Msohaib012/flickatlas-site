@@ -66024,7 +66024,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 2.5151
+    "popularity": 2.0688
   },
   "1886674": {
     "id": 1886674,
@@ -66051,7 +66051,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 1.0837
+    "popularity": 1.0467
   },
   "1692422": {
     "id": 1692422,
@@ -66101,7 +66101,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.5357
+    "popularity": 0.4656
   },
   "1619820": {
     "id": 1619820,
@@ -66154,7 +66154,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.306
+    "popularity": 0.2741
   },
   "1648818": {
     "id": 1648818,
@@ -66204,7 +66204,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.6071
+    "popularity": 0.6381
   },
   "1858176": {
     "id": 1858176,
@@ -66227,7 +66227,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.9613
+    "popularity": 0.8586
   },
   "1839427": {
     "id": 1839427,
@@ -66281,7 +66281,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 4.4179
+    "popularity": 4.2938
   },
   "1799376": {
     "id": 1799376,
@@ -66307,7 +66307,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.8882
+    "popularity": 0.7846
   },
   "1790452": {
     "id": 1790452,
@@ -66332,7 +66332,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-27",
-    "popularity": 0.3455
+    "popularity": 0.3184
   },
   "1757363": {
     "id": 1757363,
@@ -66658,7 +66658,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 1.58
+    "popularity": 2.0598
   },
   "1799092": {
     "id": 1799092,
@@ -66714,7 +66714,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.4259
+    "popularity": 0.3854
   },
   "1874417": {
     "id": 1874417,
@@ -66762,7 +66762,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.2538
+    "popularity": 0.205
   },
   "1783597": {
     "id": 1783597,
@@ -66812,14 +66812,14 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.8745
+    "popularity": 0.9604
   },
   "1833922": {
     "id": 1833922,
     "type": "movie",
     "title": "Thursday Nights at The Regency Tavern or: How I Learned To Stop Worrying And Love Their Songs",
-    "poster_path": "/jXsb03LeO7HSTHwwUxd24LQTOhu.jpg",
-    "backdrop_path": null,
+    "poster_path": "/sR5Wq3emvYiGDqbsVLzXQX1I7kQ.jpg",
+    "backdrop_path": "/oofreHEchCdWCG1BldwSkACGOnY.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "The Memory Pencils document an evening of karaoke at The Regency Tavern",
@@ -66839,7 +66839,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.2224
+    "popularity": 0.2578
   },
   "1833576": {
     "id": 1833576,
@@ -66864,7 +66864,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 1.1204
+    "popularity": 1.6312
   },
   "1804654": {
     "id": 1804654,
@@ -66889,7 +66889,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.5372
+    "popularity": 0.514
   },
   "1712392": {
     "id": 1712392,
@@ -66914,7 +66914,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.3724
+    "popularity": 0.2756
   },
   "1531947": {
     "id": 1531947,
@@ -66951,7 +66951,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.9857
+    "popularity": 1.1134
   },
   "1886120": {
     "id": 1886120,
@@ -67373,7 +67373,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-29",
-    "popularity": 0.194
+    "popularity": 0.2799
   },
   "1886502": {
     "id": 1886502,
@@ -67450,7 +67450,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.2589
+    "popularity": 0.3256
   },
   "1820088": {
     "id": 1820088,
@@ -67478,7 +67478,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-29",
-    "popularity": 3.1189
+    "popularity": 3.2962
   },
   "1705787": {
     "id": 1705787,
@@ -67507,7 +67507,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-29",
-    "popularity": 1.4224
+    "popularity": 2.2807
   },
   "1624314": {
     "id": 1624314,
@@ -67532,7 +67532,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-29",
-    "popularity": 0.2384
+    "popularity": 0.2592
   },
   "1882998": {
     "id": 1882998,
@@ -67559,7 +67559,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 0.9659
+    "popularity": 0.9857
   },
   "250307": {
     "id": 250307,
@@ -67989,10 +67989,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.0194
+    "popularity": 0.4161
   },
   "1800399": {
     "id": 1800399,
@@ -68044,10 +68044,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.0194
+    "popularity": 0.9561
   },
   "1885561": {
     "id": 1885561,
@@ -68094,10 +68094,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.0388
+    "popularity": 0.7516
   },
   "1888580": {
     "id": 1888580,
@@ -68121,10 +68121,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.0388
+    "popularity": 0.4046
   },
   "1870366": {
     "id": 1870366,
@@ -68144,10 +68144,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.5469
+    "popularity": 0.3023
   },
   "1856357": {
     "id": 1856357,
@@ -68169,10 +68169,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.1936
+    "popularity": 0.6586
   },
   "1849854": {
     "id": 1849854,
@@ -68196,10 +68196,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.8831
+    "popularity": 0.5656
   },
   "1849682": {
     "id": 1849682,
@@ -68223,10 +68223,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.4559
+    "popularity": 0.7983
   },
   "1845503": {
     "id": 1845503,
@@ -68250,8 +68250,8 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "In Production",
     "providers": [],
-    "release_date": "2026-12-30",
-    "popularity": 0.1573
+    "release_date": "2027-02-05",
+    "popularity": 0.2949
   },
   "1825954": {
     "id": 1825954,
@@ -68269,10 +68269,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-23",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.0631
+    "popularity": 0.2207
   },
   "1816371": {
     "id": 1816371,
@@ -68294,10 +68294,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.4147
+    "popularity": 0.7531
   },
   "1802863": {
     "id": 1802863,
@@ -68321,10 +68321,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 1.2493
+    "popularity": 1.2788
   },
   "1753167": {
     "id": 1753167,
@@ -68346,10 +68346,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.2295
+    "popularity": 0.7139
   },
   "1737842": {
     "id": 1737842,
@@ -68379,7 +68379,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 1.1002
+    "popularity": 1.623
   },
   "1716938": {
     "id": 1716938,
@@ -68403,10 +68403,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.7382
+    "popularity": 1.3033
   },
   "1691865": {
     "id": 1691865,
@@ -68430,10 +68430,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 2.0258
+    "popularity": 2.1671
   },
   "1588900": {
     "id": 1588900,
@@ -68457,17 +68457,17 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 1.3403
+    "popularity": 1.5395
   },
   "1552265": {
     "id": 1552265,
     "type": "movie",
     "title": "Avis de tempête",
     "poster_path": "/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/1LIAp09m6reHM8yNj9IGSd6WQNy.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
@@ -68489,7 +68489,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.9598
+    "popularity": 2.1259
   },
   "342075": {
     "id": 342075,
@@ -68549,7 +68549,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.2005
+    "popularity": 0.3633
   },
   "1451417": {
     "id": 1451417,
@@ -68576,7 +68576,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.4964
+    "popularity": 0.8763
   },
   "1369229": {
     "id": 1369229,
@@ -68603,7 +68603,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.2625
+    "popularity": 0.3832
   },
   "1366585": {
     "id": 1366585,
@@ -68627,10 +68627,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 0.103
+    "popularity": 0.227
   },
   "1294380": {
     "id": 1294380,
@@ -68657,7 +68657,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 2.0276
+    "popularity": 5.3368
   },
   "1286030": {
     "id": 1286030,
@@ -68681,10 +68681,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Rumored",
+    "status": "Released",
     "providers": [],
     "release_date": "2026-12-30",
-    "popularity": 2.5012
+    "popularity": 4.192
   },
   "1708655": {
     "id": 1708655,
@@ -73427,7 +73427,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2026-12-28",
-    "popularity": 3.1635
+    "popularity": 3.1337
   },
   "1892707": {
     "id": 1892707,
@@ -73636,5 +73636,529 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-15",
     "popularity": 0.7754
+  },
+  "1892547": {
+    "id": 1892547,
+    "type": "movie",
+    "title": "Decades of a Comedian",
+    "poster_path": "/2hEYzCOLQdbm1x73Kf5BRoBUaLR.jpg",
+    "backdrop_path": "/lIvfm1XjvqOrrOv3D0ujnxE0ap3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "documentary about the comedy master Chen Peisi and his decades on the stage.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.2911
+  },
+  "322407": {
+    "id": 322407,
+    "type": "tv",
+    "title": "Park Hanhoo's Manager",
+    "poster_path": "/aAPAunoCicoooNQHoy5m9iwxi5U.jpg",
+    "backdrop_path": "/qzCpCDPIdwq095YtLhIyzovhE8h.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Seven years ago, serial killer August committed a massacre at an orphanage, with Baek Chan-sol as the sole survivor. Determined to track down the killer, Chan-sol conceals his true intentions and poses as Park Han-hoo's manager, approaching the cold and unpredictable man. Han-hoo develops an unusual obsession with him, while Chan-sol begins to feel a strange sense of familiarity. As the investigation deepens, their lost memories and shared past from seven years ago gradually come to light. The involvement of Popular, a nationally renowned actor, further complicates their relationship. Can a dangerous relationship born of revenge turn into a love built on protecting each other?⠀",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-30",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-30",
+    "popularity": 2.8201
+  },
+  "1882441": {
+    "id": 1882441,
+    "type": "movie",
+    "title": "Vietato ai minorati",
+    "poster_path": "/6AUPTAtrUXATdcfSaHc0NRsQJoO.jpg",
+    "backdrop_path": "/pHbcrhNHcDVkH0KEfj4L0G0Rv1B.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.7791
+  },
+  "1870451": {
+    "id": 1870451,
+    "type": "movie",
+    "title": "The Body at the Mansion",
+    "poster_path": "/jYlMLl2LiBmschGGK2Smo2AqzrZ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The mystery surrounding the deaths of Rebecca Zahau and Max Shacknai unfolds in this true-crime series probing the 2011 Spreckels Mansion tragedy.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.6673
+  },
+  "1825096": {
+    "id": 1825096,
+    "type": "movie",
+    "title": "God Knows Your Vote",
+    "poster_path": "/zVSMgUAJeURCnExy1Vg1y5KEzK8.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A documentary following an evangelical church service in Brazil held to support a congressional candidate. Through sermons, prayers, and celebrations, the film observes how religious devotion and political campaigning intertwine.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.0741
+  },
+  "1823802": {
+    "id": 1823802,
+    "type": "movie",
+    "title": "Unification of Japan 78",
+    "poster_path": "/yrCD9IB5Yd06UuLDOGrLSb3pfkO.jpg",
+    "backdrop_path": "/5VdSwKYgP5D4Ovy207aHAYDZHW3.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "While Himuro and Tamura enjoy a quiet moment, growing public frustration over the increasing number of Chinese troublemakers reaches a boiling point. Kyowakai comes to the aid of a café owner who has been assaulted, earning public support on social media after punishing the perpetrators. However, the Marugami-kai also gets involved, escalating the chaos. A land acquisition scheme behind the incidents and a shooting push both sides to the brink of conflict.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 2.329
+  },
+  "1798693": {
+    "id": 1798693,
+    "type": "movie",
+    "title": "A Place To Land",
+    "poster_path": "/vak1JhRjMo5mP591xEMbzTFWx7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young immigrant builds a quiet life in the shadows of a new country, only to have it unravel just as he begins to find a sense of belonging.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-30",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.4738
+  },
+  "1744514": {
+    "id": 1744514,
+    "type": "movie",
+    "title": "Suis-moi, je te fuis",
+    "poster_path": "/qJbF8wSvhoTMIRYDpI0XOj0GxgR.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2026-12-30",
+    "date_kind": "festival",
+    "status": "Planned",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.0772
+  },
+  "1704914": {
+    "id": 1704914,
+    "type": "movie",
+    "title": "Carta blanca",
+    "poster_path": "/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "ES"
+    ],
+    "production_countries": [
+      "ES"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 1.5977
+  },
+  "1670396": {
+    "id": 1670396,
+    "type": "movie",
+    "title": "A Secret Heart",
+    "poster_path": "/w5PHE7LH3vrcCwrIZ0u4msucjXq.jpg",
+    "backdrop_path": "/2zghQ20lD3IZ1LjSRICJJmCWyVi.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Over 4 years, filmmaker Tom Fontenille's father Patrice becomes Lilou and leaves her secret life behind, transforming into a 64-year-old woman who enjoys DIY, gardening, cycling, and looking after her grandchildren.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.8275
+  },
+  "1648146": {
+    "id": 1648146,
+    "type": "movie",
+    "title": "A Political Consciousness",
+    "poster_path": "/ltomxIMHNKQVg53VyQc3xudyWS8.jpg",
+    "backdrop_path": "/qSjXe9H7bOilBqr2iNA4VXbGPqu.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The portrait of Geoffroy de Lagasnerie, through fragments of the present, archives, readings and close voices. A film where political thought is felt in gestures, friendship and struggles, and where cinema becomes a space for the lively circulation of thought.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 1.322
+  },
+  "1620665": {
+    "id": 1620665,
+    "type": "movie",
+    "title": "Faceless",
+    "poster_path": "/rIpoPqKAmZfJjRW1qKoE462UcAe.jpg",
+    "backdrop_path": "/lRoCtZBQNxnPSd65O3YdmnOqrWX.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Framed for a murder he didn't commit, an ex-cop and his estranged daughter go on the run, uncovering a dangerous conspiracy in their hunt for the truth.",
+    "industry": "world",
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 1.6093
+  },
+  "1568460": {
+    "id": 1568460,
+    "type": "movie",
+    "title": "Genfluencer",
+    "poster_path": "/qQ4xw2xCxWAXkMEwDCsEw9pkqj6.jpg",
+    "backdrop_path": "/nhjEMS3NHkLu6KJSz7vxkrcpgBm.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "For the sake of her only family, her grandmother, singer-songwriter Lee Jin sells everything she has to the \"Genfluencer\" system. AI idol Gina, created from Lee Jin’s data, becomes a superstar who captivates the world. But the real Lee Jin is reduced to a living body part, trapped in the wasteland behind her own perfect persona. Before the system disposes of her, Lee Jin must end this hell.",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.8126
+  },
+  "1556548": {
+    "id": 1556548,
+    "type": "movie",
+    "title": "Les jours d'après",
+    "poster_path": "/zUxZA7hTNaA52lTh4Kwqww2hV2l.jpg",
+    "backdrop_path": "/4KEnMfB6d7jAJssb3KOlg4t0M9u.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.6394
+  },
+  "1548593": {
+    "id": 1548593,
+    "type": "movie",
+    "title": "A Gambler",
+    "poster_path": "/s5KFSpzZXurM9a51Oh1s89Z3lLP.jpg",
+    "backdrop_path": "/ma74qCnAqLDXPhenkJVSIDgqtUj.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ivan Katz is a theater director and a pathological gambler. One fateful night, he gambles away the entire grant for his new play : Chekhov's Platonov. To recoup his losses and save his production, Ivan will enter underground poker games.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR",
+      "BE"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 1.0785
+  },
+  "1506509": {
+    "id": 1506509,
+    "type": "movie",
+    "title": "You Deserve Each Other",
+    "poster_path": "/oZfMDGUFO9jpx4Cj0XapByDxrYR.jpg",
+    "backdrop_path": "/pk5gPRkBn70BuzuXJ3EJFh5wTIh.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Naomi and Nick are a couple who are about to get married and live happily ever after except for one thing: They’ve fallen completely out of love. With the wedding rapidly approaching and its pressure mounting, they both resolve to secretly push the other into calling off the wedding using all means at their disposal — pranks, sabotage and all-out emotional warfare.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 3.565
+  },
+  "1429574": {
+    "id": 1429574,
+    "type": "movie",
+    "title": "Nothing to Lose",
+    "poster_path": "/mKGleSRpjnFhnzU2vSvZwxJEuPc.jpg",
+    "backdrop_path": "/rBeUElAB1KpA7x79oPs94mZWMGB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Arthur and Maxime are a couple who dream of becoming parents. Facing societal judgment and legal barriers, they contemplate breaking the law to build their family. Their loved ones quickly step in to help—each bringing their own distinct convictions and ideas, though not all of them turn out to be helpful.",
+    "industry": "world",
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      "FR"
+    ],
+    "spoken_languages": [
+      "fr"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 1.4838
+  },
+  "1340388": {
+    "id": 1340388,
+    "type": "movie",
+    "title": "President Kim Dae Jung",
+    "poster_path": "/oy1F22m6DMnBLN7nKrywCS70bzz.jpg",
+    "backdrop_path": "/cHuqKoxU2p9wkMC7e2CAAWoVkaE.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-06",
+    "popularity": 0.3401
+  },
+  "1859873": {
+    "id": 1859873,
+    "type": "movie",
+    "title": "Modern Missamma",
+    "poster_path": "/ydzcGS9KTMbifTeShHGOPdOd7k3.jpg",
+    "backdrop_path": "/1ADKeeDP3dJxEgSoNI9z55j45Nx.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Gowtham, a site engineer who is ready to settle down, meets Viha, a young woman who wants nothing to do with marriage. As he digs into the reason behind her stand, their clash of views turns into a playful romantic tug-of-war.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-11-26",
+    "popularity": 2.4253
+  },
+  "1783023": {
+    "id": 1783023,
+    "type": "movie",
+    "title": "Pocket Rockkets",
+    "poster_path": "/cLsXtDvXPhGmC8b3lIIkkPisNDq.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two friends chasing financial freedom dive into the unpredictable world of gambling.",
+    "industry": "bollywood",
+    "original_language": "te",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "te"
+    ],
+    "published_at": "2026-12-30",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 1.8372
   }
 };

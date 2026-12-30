@@ -1,6 +1,6 @@
 {
  "bucket": "96",
- "count": 92,
+ "count": 94,
  "titles": {
   "movie:1003596": {
    "d": "Avengers: Doomsday (2026): Science Fiction/Action film. Story: Beloved heroes from three distinct universes are set… See cast and box office collection $44.87M.",
@@ -1669,6 +1669,41 @@
    "t": "Prem Keetanu (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
+  "movie:1670396": {
+   "d": "A Secret Heart (2027): Documentary film. Story: Over 4 years, filmmaker Tom Fontenille's father… See cast and release date 6 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/2zghQ20lD3IZ1LjSRICJJmCWyVi.jpg",
+   "industry": "world",
+   "k": "A Secret Heart, A Secret Heart movie, A Secret Heart cast, A Secret Heart story, A Secret Heart box office collection, A Secret Heart budget, A Secret Heart review, A Secret Heart rating, A Secret Heart release date, A Secret Heart Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "description": "A Secret Heart (2027): Documentary film. Story: Over 4 years, filmmaker Tom Fontenille's father… See cast and release date 6 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Tom Fontenille"
+     }
+    ],
+    "duration": "PT88M",
+    "genre": [
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/2zghQ20lD3IZ1LjSRICJJmCWyVi.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1670396",
+    "name": "A Secret Heart",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-06"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1670396"
+   },
+   "modified": "",
+   "published": "2026-12-30",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>A Secret Heart (2027)</h1>\n<p class=\"ssr-lead\">Over 4 years, filmmaker Tom Fontenille&#x27;s father Patrice becomes Lilou and leaves her secret life behind, transforming into a 64-year-old woman who enjoys DIY, gardening, cycling, and looking after her grandchildren.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 January 2027</li><li>Runtime: 88 minutes</li><li>Director: Tom Fontenille</li><li>Genres: Documentary</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li></ul>\n</article>",
+   "t": "A Secret Heart (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
+  },
   "movie:1709696": {
    "d": "Crossroads (2026): Romance/Thriller film. Story: Lyubo is having a rough day. Lyubov believes some… See cast and release date 20 December 2026.",
    "img": "https://image.tmdb.org/t/p/w500/2JnN3ZiGoWt9ZNMBqlvphTW3kHv.jpg",
@@ -2108,6 +2143,54 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Ultramarine Blue, Pearl White, and a Hint of Honey Yellow (2026)</h1>\n<p class=\"ssr-lead\">“Art does not come from happiness:” this is the belief of Ennio, a talented young painter. After reaching the lowest point of his sadness, he is convinced that he will succeed in creating a great work of art… But no, he fails, he has lost his inspiration.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 29 November 2026</li><li>Runtime: 21 minutes</li><li>Director: Francesco Gheghi</li><li>Genres: Drama</li><li>Original language: IT</li><li>Spoken languages: IT</li></ul>\n<h2>Top cast</h2>\n<ul><li>Francesco Gheghi</li><li>Carlotta Gamba</li><li>Enrico Borello</li></ul>\n</article>",
    "t": "Ultramarine Blue, Pearl White, and a Hint of Honey Yellow (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1825096": {
+   "d": "God Knows Your Vote (2027): Documentary film. Story: A documentary following an evangelical church service… See cast and release date 6 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/zVSMgUAJeURCnExy1Vg1y5KEzK8.jpg",
+   "industry": "world",
+   "k": "God Knows Your Vote, God Knows Your Vote movie, God Knows Your Vote cast, God Knows Your Vote story, God Knows Your Vote box office collection, God Knows Your Vote budget, God Knows Your Vote review, God Knows Your Vote rating, God Knows Your Vote release date, God Knows Your Vote Documentary, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Humberto Pacheco"
+     },
+     {
+      "@type": "Person",
+      "name": "Cezinha de Madureira"
+     },
+     {
+      "@type": "Person",
+      "name": "Pastor Lucas Domício"
+     }
+    ],
+    "description": "God Knows Your Vote (2027): Documentary film. Story: A documentary following an evangelical church service… See cast and release date 6 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Humberto Pacheco"
+     }
+    ],
+    "duration": "PT11M",
+    "genre": [
+     "Documentary"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/zVSMgUAJeURCnExy1Vg1y5KEzK8.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1825096",
+    "name": "God Knows Your Vote",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-06"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1825096"
+   },
+   "modified": "",
+   "published": "2026-12-30",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>God Knows Your Vote (2027)</h1>\n<p class=\"ssr-lead\">A documentary following an evangelical church service in Brazil held to support a congressional candidate. Through sermons, prayers, and celebrations, the film observes how religious devotion and political campaigning intertwine.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 January 2027</li><li>Runtime: 11 minutes</li><li>Director: Humberto Pacheco</li><li>Genres: Documentary</li><li>Tagline: Where the sermon becomes a campaign.</li><li>Certification: L</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Humberto Pacheco as Himself</li><li>Cezinha de Madureira as Himself</li><li>Pastor Lucas Domício as Himself</li></ul>\n</article>",
+   "t": "God Knows Your Vote (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:1852796": {
    "d": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story (2026): Documentary/Crime film. Story: A love story, a ₹200-crore scam and a trail of broken… See cast.",

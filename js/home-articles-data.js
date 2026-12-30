@@ -307,6 +307,146 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-30T05:53:12Z"
   },
+  "8cj2yr": {
+    "id": "8cj2yr",
+    "type": "news",
+    "headline": "Nandamuri Balakrishna's Action Drama Dada Crosses Rs 25 Crore Net on Day 6",
+    "dek": "The Telugu action drama starring Nandamuri Balakrishna experienced a dip in earnings on Tuesday but successfully surpassed the Rs 25 crore domestic net milestone during its opening week.",
+    "entities": {
+      "people": [
+        "Nandamuri Balakrishna",
+        "Gopichand Malineni",
+        "Manchu Manoj",
+        "Kajal Aggarwal",
+        "Samuthirakani",
+        "Sarath Kumar",
+        "Abhimanyu Singh",
+        "Upendra Limaye",
+        "Manish Wadhwa",
+        "Swasika",
+        "Venkata Satish Kilaru",
+        "Arvind S Kashyap ISC",
+        "Navin Nooli",
+        "A S Prakash",
+        "Ram-Laxman",
+        "V Venkat",
+        "Ravi Varma",
+        "Real Satish"
+      ],
+      "titles": [
+        "Dada"
+      ]
+    },
+    "keywords": [
+      "Dada box office collection",
+      "Nandamuri Balakrishna Dada",
+      "Gopichand Malineni Dada film",
+      "Dada Day 6 collection"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/dada-97951798609308.jpg",
+        "caption": "Nandamuri Balakrishna's Action Drama Dada Crosses Rs 25 Crore Net on Day 6",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 11:12:54 +0530"
+  },
+  "1a8evvk": {
+    "id": "1a8evvk",
+    "type": "news",
+    "headline": "Law Roach Reveals He Hasn't Invoiced Longtime Collaborator Zendaya in Ten Years",
+    "dek": "The renowned image architect opened up about his enduring professional bond with the Emmy-winning actress, explaining how their relationship evolved from a modest fee to a deep business partnership.",
+    "entities": {
+      "people": [
+        "Law Roach",
+        "Zendaya",
+        "Jillian Superstar"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Euphoria",
+        "360 With Jillian"
+      ]
+    },
+    "keywords": [
+      "Law Roach Zendaya",
+      "Law Roach styling Zendaya",
+      "Zendaya stylist Law Roach",
+      "Law Roach 360 With Jillian"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Zendaya-Law-Roach-getty-H-2026.png?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Law Roach Reveals He Hasn't Invoiced Longtime Collaborator Zendaya in Ten Years",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 05:36:55 +0000"
+  },
+  "3oj7d6": {
+    "id": "3oj7d6",
+    "type": "news",
+    "headline": "Ahn Jae Hyun and Seo Ha Jung Preview Fantasy Romance in Touch Me Not Stills",
+    "dek": "Channel A has shared new preview images for the upcoming series Touch Me Not, highlighting the centuries-spanning relationship between the main characters.",
+    "entities": {
+      "people": [
+        "Ahn Jae Hyun",
+        "Seo Ha Jung",
+        "Jo Rok Hwan"
+      ],
+      "titles": [
+        "Touch Me Not",
+        "The Real Has Come!",
+        "Face Me",
+        "Strangers Again",
+        "Voice Season 2: Generation of Disgust"
+      ]
+    },
+    "keywords": [
+      "Touch Me Not",
+      "Ahn Jae Hyun",
+      "Seo Ha Jung",
+      "Touch Me Not Channel A"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/oneLRE_2d.jpg",
+        "caption": "Ahn Jae Hyun and Seo Ha Jung Preview Fantasy Romance in Touch Me Not Stills",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 04:57:45 +0000"
+  },
+  "1x86fxe": {
+    "id": "1x86fxe",
+    "type": "news",
+    "headline": "Gujarat Police Uncover Secret Underground Cellar Concealed Beneath Bathroom Floor",
+    "dek": "Law enforcement officers in Gujarat raided a residence to discover an elaborate hidden vault containing illicit alcohol worth over ₹ 10 lakh.",
+    "entities": {
+      "people": [
+        "Sanya Jain",
+        "Hardik Gusai",
+        "AB Jadeja",
+        "Vikram Chandra"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Gujarat liquor seizure",
+      "Hardik Gusai arrest",
+      "Bhuj Madhapar raid",
+      "underground cellar liquor"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/30/1600x900/logo/IMFL_Gujarat_raid_1798606328577_Q00Z_1798606335188_Rj9N_6a7271c2-86b6-441b-9dbc-2bfae04b6f44_rijv.png",
+        "caption": "Gujarat Police Uncover Secret Underground Cellar Concealed Beneath Bathroom Floor",
+        "source": "Hindustan Times — Trending"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 10:23:08 +0530"
+  },
   "xrkri3": {
     "id": "xrkri3",
     "type": "news",
@@ -4786,169 +4926,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-29T02:00:11.626Z"
-  },
-  "q60sws": {
-    "id": "q60sws",
-    "type": "news",
-    "headline": "Crafting Your 2027 Vision Board: Essential Supplies and Manifestation Strategies",
-    "dek": "Discover how celebrities and influencers use vision boards to achieve their yearly goals, along with top clip art books, bulletin boards, and manifestation tools.",
-    "entities": {
-      "people": [
-        "Oprah Winfrey",
-        "Selena Gomez",
-        "Tam Kaur"
-      ],
-      "titles": [
-        "The Manifestation Vision Board Clip Art Book for Women and Men",
-        "2027 Vision Board Clip Art Book",
-        "The Vision Board: The Secret to an Extraordinary Life"
-      ]
-    },
-    "keywords": [
-      "2027 vision board clip art book",
-      "how to make a vision board",
-      "manifestation vision board supplies",
-      "Tam Kaur vision board video"
-    ],
-    "images": [
-      {
-        "url": "https://www.billboard.com/wp-content/uploads/2024/01/vision-board-2024-billboard-1548.jpg?w=1024",
-        "caption": "Crafting Your 2027 Vision Board: Essential Supplies and Manifestation Strategies",
-        "source": "Billboard"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 01:59:33 +0000"
-  },
-  "id8tzk": {
-    "id": "id8tzk",
-    "type": "news",
-    "headline": "Simone Ashley Delights Fans With Impromptu Rendition of Bollywood Track Jeena Jeena in Rajasthan",
-    "dek": "The Devil Wears Prada 2 actress Simone Ashley surprised admirers by sharing a video of herself singing Atif Aslam's popular romantic song during her current visit to Jodhpur, India.",
-    "entities": {
-      "people": [
-        "Simone Ashley",
-        "Atif Aslam",
-        "Sriram Raghavan",
-        "Varun Dhawan",
-        "Yami Gautam",
-        "Bianca Nieddu",
-        "Priya Saraiya",
-        "Dinesh Vijan",
-        "Nelly Furtado",
-        "Manish Malhotra",
-        "Prince William",
-        "Kate Middleton",
-        "Alia Bhatt",
-        "Ishaan Khatter",
-        "Sonam Kapoor",
-        "Khushi Kapoor",
-        "Karan Johar",
-        "Jonathan Bailey",
-        "Meryl Streep",
-        "Steve Martin",
-        "Martin Short",
-        "Selena Gomez",
-        "Molly Gordon",
-        "Emma Mackey",
-        "Connor Storrie",
-        "Owen Thiele",
-        "Dua Lipa"
-      ],
-      "titles": [
-        "Jeena Jeena",
-        "Badlapur",
-        "Songs I Wrote in New York",
-        "Free",
-        "Sublime",
-        "Tragic Romantic",
-        "I'm Like a Bird",
-        "Bridgerton Season 4",
-        "The Devil Wears Prada 2",
-        "Only Murders in London",
-        "Peaked",
-        "Bridgerton Season 5"
-      ]
-    },
-    "keywords": [
-      "Simone Ashley Jeena Jeena",
-      "Simone Ashley Jodhpur",
-      "The Devil Wears Prada 2 Simone Ashley",
-      "Simone Ashley Badlapur song"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156735127,thumbsize-1231113,width-1280,height-720,resizemode-75/156735127.jpg",
-        "caption": "Simone Ashley Delights Fans With Impromptu Rendition of Bollywood Track Jeena Jeena in Rajasthan",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-29T01:51:49Z"
-  },
-  "7xs52f": {
-    "id": "7xs52f",
-    "type": "news",
-    "headline": "Prime Video's Off Campus Becomes a Massive Binge Hit",
-    "dek": "The adaptation of Elle Kennedy's book series has broken streaming records and secured an early renewal on Prime Video.",
-    "entities": {
-      "people": [
-        "Elle Kennedy",
-        "Ella Bright",
-        "Belmont Cameli",
-        "Louisa Levy",
-        "Gina Fattore"
-      ],
-      "titles": [
-        "Off Campus"
-      ]
-    },
-    "keywords": [
-      "Off Campus Prime Video",
-      "Elle Kennedy Off Campus series",
-      "Ella Bright Belmont Cameli",
-      "Off Campus season 2 release date"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mika-abdalla-as-allie-hayes-in-off-campus.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Prime Video's Off Campus Becomes a Massive Binge Hit",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 01:00:21 GMT"
-  },
-  "pruc9a": {
-    "id": "pruc9a",
-    "type": "news",
-    "headline": "SS Rajamouli's Varanasi Release Date Update: Team Denies 2028 Postponement Reports",
-    "dek": "Speculation surrounding the delayed release of SS Rajamouli's high-budget adventure film Varanasi has been addressed by the official production team, assuring fans that the project will debut as planned.",
-    "entities": {
-      "people": [
-        "SS Rajamouli",
-        "Mahesh Babu",
-        "Priyanka Chopra",
-        "Prithviraj Sukumaran",
-        "Rudra"
-      ],
-      "titles": [
-        "Varanasi",
-        "Bahubali",
-        "RRR"
-      ]
-    },
-    "keywords": [
-      "SS Rajamouli Varanasi",
-      "Varanasi movie release date",
-      "Mahesh Babu Varanasi film",
-      "Varanasi 2027 release"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b3261a15b13b-s-s-rajamouli-varanasi-movie-281824197-16x9.jpg",
-        "caption": "SS Rajamouli's Varanasi Release Date Update: Team Denies 2028 Postponement Reports",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-29T00:52:41Z"
   },
   "aknoha": {
     "id": "aknoha",

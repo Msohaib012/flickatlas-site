@@ -1,6 +1,6 @@
 {
  "bucket": "14",
- "count": 92,
+ "count": 94,
  "titles": {
   "movie:10514": {
    "d": "The Andromeda Strain (1971): Science Fiction/Thriller film. Story: When virtually all of the residents of Piedmont, New… See cast and budget $6.5M.",
@@ -1582,6 +1582,63 @@
    "t": "3 Ninjas (1992) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "1992"
   },
+  "movie:1704914": {
+   "d": "Carta blanca (2027): War/Thriller film. See cast and release date 6 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
+   "industry": "world",
+   "k": "Carta blanca, Carta blanca movie, Carta blanca cast, Carta blanca story, Carta blanca box office collection, Carta blanca budget, Carta blanca review, Carta blanca rating, Carta blanca release date, Carta blanca War, Carta blanca Thriller, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Iván Pellicer"
+     },
+     {
+      "@type": "Person",
+      "name": "Víctor Clavijo"
+     },
+     {
+      "@type": "Person",
+      "name": "Salva Reina"
+     },
+     {
+      "@type": "Person",
+      "name": "Joel Bosqued"
+     },
+     {
+      "@type": "Person",
+      "name": "Roberto Sebazco"
+     }
+    ],
+    "description": "Carta blanca (2027): War/Thriller film. See cast and release date 6 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Gerardo Herrero"
+     }
+    ],
+    "genre": [
+     "War",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1704914",
+    "name": "Carta blanca",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-06"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1704914"
+   },
+   "modified": "",
+   "published": "2026-12-30",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Carta blanca (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 January 2027</li><li>Director: Gerardo Herrero</li><li>Genres: War, Thriller</li><li>Original language: Spanish</li><li>Spoken languages: Spanish</li><li>Production countries: Spain</li></ul>\n<h2>Top cast</h2>\n<ul><li>Iván Pellicer as Juan Faura</li><li>Víctor Clavijo as Sargento Antonio Bermejo</li><li>Salva Reina</li><li>Joel Bosqued</li><li>Roberto Sebazco</li><li>Almagro San Miguel</li><li>Fran Berenguer</li><li>Andrés Picazo</li></ul>\n</article>",
+   "t": "Carta blanca (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
+  },
   "movie:1710414": {
    "d": "活久久 (2026): Drama/Romance film. See cast and release date 31 December 2026.",
    "img": "https://image.tmdb.org/t/p/w780/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
@@ -1638,6 +1695,41 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>活久久 (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 31 December 2026</li><li>Director: Tony Chan</li><li>Genres: Drama, Romance</li><li>Original language: Chinese</li><li>Spoken languages: Chinese</li><li>Production countries: China</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Chen Linong as 乔一泽</li><li>Zhang Yifan as 许倩</li><li>Lin Yongjian</li><li>Guo Keyu</li><li>Sun Yizhou</li><li>Tang Jiuzhou</li><li>William Feng</li><li>Dong Hao</li><li>Zheng Jiahui</li></ul>\n</article>",
    "t": "活久久 (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1744514": {
+   "d": "Suis-moi, je te fuis (2027): Romance/Drama film. See cast and release date 6 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/qJbF8wSvhoTMIRYDpI0XOj0GxgR.jpg",
+   "industry": "world",
+   "k": "Suis-moi, je te fuis, Suis-moi, je te fuis movie, Suis-moi, je te fuis cast, Suis-moi, je te fuis story, Suis-moi, je te fuis box office collection, Suis-moi, je te fuis budget, Suis-moi, je te fuis review, Suis-moi, je te fuis rating, Suis-moi, je te fuis release date, Suis-moi, je te fuis Romance, Suis-moi, je te fuis Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "description": "Suis-moi, je te fuis (2027): Romance/Drama film. See cast and release date 6 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Mewenn Tremion"
+     }
+    ],
+    "genre": [
+     "Romance",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/qJbF8wSvhoTMIRYDpI0XOj0GxgR.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1744514",
+    "name": "Suis-moi, je te fuis",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-06"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1744514"
+   },
+   "modified": "",
+   "published": "2026-12-30",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Suis-moi, je te fuis (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 January 2027</li><li>Director: Mewenn Tremion</li><li>Genres: Romance, Drama, Comedy</li><li>Certification: NR</li><li>Original language: French</li><li>Status: Planned</li></ul>\n</article>",
+   "t": "Suis-moi, je te fuis (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:1749714": {
    "d": "Casa Pequena (2026) is a film. Story: Five musicians travel to a secluded house in the… See cast and release date 5 November 2026.",
