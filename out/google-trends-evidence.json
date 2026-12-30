@@ -1,8 +1,884 @@
 {
  "source": "google-rss",
- "checked_at": "2026-12-30T18:00:59.936174Z",
+ "checked_at": "2026-12-30T20:09:49.075802Z",
  "status": "ok",
  "items": [
+  {
+   "q": "pl",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "\"Będzie tylko gorzej\". Morawiecki alarmuje ws. działań Domańskiego i Tuska",
+     "url": "https://niezalezna.pl/polityka/bedzie-tylko-gorzej-morawiecki-alarmuje-ws-dzialan-domanskiego-i-tuska/587419"
+    },
+    {
+     "title": "Już nie tylko dramatyczny stan finansów publicznych, ale i wyraźne spowolnienie wzrostu PKB",
+     "url": "https://wpolityce.pl/publicystyka/juz-nie-tylko-dramatyczny-stan-finansow-publicznych,451357"
+    },
+    {
+     "title": "Prof. Chojna-Duch w Newsmax Polska o finansach państwa: Schodzimy w dół",
+     "url": "https://newsmaxpolska.pl/gospodarka/aktualnosci/90690/prof-chojna-duch-w-newsmax-polska-o-finansach-panstwa-schodzimy-w-dol/news"
+    }
+   ]
+  },
+  {
+   "q": "sam leavitt",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Sam Leavitt and LSU have a decision to make. Should they stay together or split in 2027?",
+     "url": "https://www.nola.com/sports/lsu/lsu-football-sam-leavitt-stay-or-transfer/article_f6961a62-821b-42c8-b647-d103aba2fdd7.html"
+    },
+    {
+     "title": "LSU football rumors: Sam Leavitt transfer watch remains on before Liberty Bowl",
+     "url": "https://sports.yahoo.com/college-football/articles/lsu-football-rumors-sam-leavitt-175515720.html"
+    },
+    {
+     "title": "Insider reveals if there are hard feelings between Sam Leavitt and Tennessee after he chose Lane Kiffin and LSU over the Vols a year ago",
+     "url": "https://atozsports.com/nashville/volunteers/insider-reveals-hard-feelings-sam-leavitt-tennessee-lane-kiffin-vols-year-ago/"
+    }
+   ]
+  },
+  {
+   "q": "man u",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+     "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football"
+    },
+    {
+     "title": "Transfer notebook: Ex-Premier League club transfer chief keen on Man United sporting director job",
+     "url": "https://talksport.com/football/4792686/transfer-news-man-united-freedman-dorgu-gallagher-reed/"
+    },
+    {
+     "title": "Nottingham Forest push to beat Man Utd to Dougie Freedman as former Crystal Palace transfer chief leaves Saudi club Al Diriyah",
+     "url": "https://www.goal.com/en-us/news/nottingham-forest-push-beat-man-utd-dougie-freedman-leaves-al-diriyah/bltd4405304802809ea"
+    }
+   ]
+  },
+  {
+   "q": "guantánamo",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "What Is the Guantánamo Bay Base in Cuba?",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html"
+    },
+    {
+     "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
+     "url": "https://www.militarytimes.com/news/your-military/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/"
+    },
+    {
+     "title": "Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay",
+     "url": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a"
+    }
+   ]
+  },
+  {
+   "q": "transfer portal 2027",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Pair of South Carolina RBs plan to enter NCAA Transfer Portal",
+     "url": "https://247sports.com/college/south-carolina/article/south-carolina-gamecocks-football-isaiah-augustave-jawarn-howell-ncaa-transfer-portal-295003977/"
+    },
+    {
+     "title": "INTEL: Why Cutter Woods is transferring, what it means",
+     "url": "https://www.on3.com/teams/south-carolina-gamecocks/news/intel-why-cutter-woods-transferring-south-carolina-gamecocks/"
+    },
+    {
+     "title": "Cutter Woods, South Carolina’s top backup QB, will enter transfer portal, report says",
+     "url": "https://www.thestate.com/sports/college/university-of-south-carolina/usc-football/article318607377.html"
+    }
+   ]
+  },
+  {
+   "q": "jonah jackson",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Ben Johnson Updates 3 Bears Injuries Ahead of Detroit Lions Showdown",
+     "url": "https://sports.yahoo.com/nfl/articles/ben-johnson-updates-3-bears-184000788.html"
+    },
+    {
+     "title": "Ben Johnson shares injury updates on key Bears starters in Week 17",
+     "url": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/30/chicago-bears-injury-updates-kyle-monangai-jonah-jackson/93414662007/"
+    },
+    {
+     "title": "Bears offensive lineman Jonah Jackson leaves game with injury",
+     "url": "https://www.nbcchicago.com/news/local/bears-offensive-lineman-jonah-jackson-leaves-game-with-injury/4032989/"
+    }
+   ]
+  },
+  {
+   "q": "epl",
+   "traffic": "5000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:30:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
+     "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers"
+    },
+    {
+     "title": "Chelsea tell all staff to delete fantasy football accounts afterJoao Pedro leak",
+     "url": "https://www.the-independent.com/sport/football/chelsea-fantasy-football-fpl-morgan-rogers-joao-pedro-b3109573.html"
+    },
+    {
+     "title": "Chelsea BAN players and staff from playing Fantasy Premier League! Xabi Alonso's Blues order immediate shutdown of FPL accounts after Morgan Rogers accidentally leaked Joao Pedro's injury return",
+     "url": "https://www.goal.com/en-us/news/chelsea-ban-fpl-accounts-after-joao-pedro-leak/blt7238b5cecda2950d"
+    }
+   ]
+  },
+  {
+   "q": "premier league schedule",
+   "traffic": "2000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:30:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
+    },
+    {
+     "title": "Premier League live scores: Latest updates with Manchester United, Arsenal and Liverpool in action - The Athletic",
+     "url": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/n9tzCloE1ny0/"
+    },
+    {
+     "title": "Premier League Predictions: Man Utd Take a Step Back; Chelsea Build Momentum",
+     "url": "https://www.si.com/soccer/premier-league-predictions-gameweek-18-2026-27"
+    }
+   ]
+  },
+  {
+   "q": "marcus rashford",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:30:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
+     "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans"
+    },
+    {
+     "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
+     "url": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united/"
+    },
+    {
+     "title": "What Should Man Utd Do With Marcus Rashford in January?",
+     "url": "https://www.si.com/soccer/what-man-utd-do-marcus-rashford-january"
+    }
+   ]
+  },
+  {
+   "q": "aston villa vs liverpool",
+   "traffic": "10000+",
+   "geo": "US",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
+    },
+    {
+     "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
+    },
+    {
+     "title": "Aston Villa vs Liverpool LIVE: Premier League",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league"
+    }
+   ]
+  },
+  {
+   "q": "india women's national cricket team vs south africa women's national cricket team",
+   "traffic": "200000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Sekhukhune's stranglehold clinches T20I series for South Africa",
+     "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-t20i-1548870/match-report"
+    },
+    {
+     "title": "Tryon five-for, Kapp 71 end India's 12-match winning run",
+     "url": "https://www.cricbuzz.com/cricket-news/141471/tryon-five-for-kapp-71-end-indias-12-match-winning-run"
+    },
+    {
+     "title": "South Africa Women vs India Women 2026 - 2nd T20I",
+     "url": "https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i"
+    }
+   ]
+  },
+  {
+   "q": "premier league",
+   "traffic": "5000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
+    },
+    {
+     "title": "Premier League Wednesday Tipsheet: Dave Tindall previews all seven games and has a 12/1 ACCA",
+     "url": "https://betting.betfair.com/football/premier-league/wednesday-tipsheet-dave-tindall-previews-all-seven-games-and-has-a-12-1-acca-231226-719.html"
+    },
+    {
+     "title": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
+     "url": "https://www.espn.in/football/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal"
+    }
+   ]
+  },
+  {
+   "q": "calvin bassey",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Deal Off: Romano Provides Update on Man Utd's Move For Defender With 107 Premier League Apps",
+     "url": "https://www.givemesport.com/romano-man-utd-move-for-bassey-off/"
+    },
+    {
+     "title": "Man Utd Open Talks With Bassey’s Camp As Fulham Resist January Move",
+     "url": "https://leadership.ng/man-utd-open-talks-with-basseys-camp-as-fulham-resist-january-move/"
+    },
+    {
+     "title": "Inter Milan End Interest in January Move for Super Eagles Defender Calvin Bassey",
+     "url": "https://bsnsports.com.ng/post/Inter-Milan-End-Interest-in-January-Move-for-Super-Eagles-Defender-Calvin-Bassey"
+    }
+   ]
+  },
+  {
+   "q": "premier league standings",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Arsenal must use 'special talent' Dowman - Arteta",
+     "url": "https://www.bbc.com/sport/football/articles/cm3vvwn7z75wo"
+    },
+    {
+     "title": "Mikel on Fulham and Dowman’s importance",
+     "url": "https://www.arsenal.com/news/mikel-on-fulham-and-dowmans-importance-awtEL3m2GcBF"
+    },
+    {
+     "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+     "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing"
+    }
+   ]
+  },
+  {
+   "q": "pl",
+   "traffic": "2000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Już nie tylko dramatyczny stan finansów publicznych, ale i wyraźne spowolnienie wzrostu PKB",
+     "url": "https://wpolityce.pl/publicystyka/juz-nie-tylko-dramatyczny-stan-finansow-publicznych,451357"
+    },
+    {
+     "title": "Prof. Chojna-Duch w Newsmax Polska o finansach państwa: Schodzimy w dół",
+     "url": "https://newsmaxpolska.pl/gospodarka/aktualnosci/90690/prof-chojna-duch-w-newsmax-polska-o-finansach-panstwa-schodzimy-w-dol/news"
+    },
+    {
+     "title": "Pod kontrolą, mówi resort. W dziesięć miesięcy dług urósł o 364,5 mld zł",
+     "url": "https://dzienniknarodowy.pl/pod-kontrola-mowi-resort-w-dziesiec-miesiecy-dlug-urosl-o-3645-mld-zl/"
+    }
+   ]
+  },
+  {
+   "q": "werewulf",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "‘Evil Film’: Werwulf Viewers Debate if Movie Should’ve Gotten NC-17 Rating for NSFW Content",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/evil-film-werwulf-viewers-debate-003050821.html"
+    },
+    {
+     "title": "How Robert Eggers Mixes Horror With History in ‘Werwulf’",
+     "url": "https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html"
+    },
+    {
+     "title": "The 25 best werewolf movies of all time, ranked",
+     "url": "https://ew.com/best-werewolf-movies-of-all-time-ranked-12424463"
+    }
+   ]
+  },
+  {
+   "q": "marcus rashford",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:30:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Olley: Don't rule out Rashford leaving Man United in January",
+     "url": "https://www.espn.in/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january"
+    },
+    {
+     "title": "'It would be far too big a risk!' - Gary Neville warns Mauricio Pochettino against allowing Marcus Rashford to leave Manchester United amid Bayern Munich interest",
+     "url": "https://www.goal.com/en-in/news/-risk-gary-neville-mauricio-pochettino-marcus-rashford-manchester-united-bayern-munich-/blta52408d4e4ece4af"
+    },
+    {
+     "title": "Premier League: Should Manchester United sell Marcus Rashford in January?",
+     "url": "https://www.bbc.com/sport/football/videos/cmwyydlpp5z4o"
+    }
+   ]
+  },
+  {
+   "q": "aston villa vs liverpool",
+   "traffic": "2000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
+    },
+    {
+     "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
+    },
+    {
+     "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
+     "url": "https://www.espn.in/football/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries"
+    }
+   ]
+  },
+  {
+   "q": "ipswich town vs chelsea",
+   "traffic": "10000+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt"
+    },
+    {
+     "title": "Confirmed Chelsea line up vs Ipswich Town | News | Official Site",
+     "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-ipswich-town-301226"
+    },
+    {
+     "title": "Ipswich vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610581/ipswich-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+    }
+   ]
+  },
+  {
+   "q": "new year eve",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Cities step up security ahead of New Year’s Eve celebrations",
+     "url": "https://www.yahoo.com/news/us/articles/cities-step-security-ahead-eve-111352783.html"
+    },
+    {
+     "title": "RAW: NY: MAMDANI: NO KNOWN NYE SAFTEY THREATS",
+     "url": "https://www.ktbs.com/news/national/raw-ny-mamdani-no-known-nye-saftey-threats/video_4fe8a4d4-38ea-5513-ba4d-ba232e709596.html"
+    },
+    {
+     "title": "NYPD prepares for New Year's Eve amid 'threat environment' tied to Iran war",
+     "url": "https://www.modernghana.com/videonews/cnn/1/780002"
+    }
+   ]
+  },
+  {
+   "q": "harvey barnes",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Newcastle United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cm4gg284p3qjt"
+    },
+    {
+     "title": "Newcastle vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610575/newcastle-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+    },
+    {
+     "title": "TEAM NEWS | GLASNER MAKES THREE CHANGES AT ST. JAMES' PARK",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/30/team-news---glasner-makes-three-changes-at-st--james--park/"
+    }
+   ]
+  },
+  {
+   "q": "john candy",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "John Candy’s Most Underrated Movie Is Perfect for The Naked Gun Fans",
+     "url": "https://comicbook.com/movies/feature/john-candys-most-underrated-movie-is-perfect-for-the-naked-gun-fans/"
+    },
+    {
+     "title": "‘Armed and Dangerous’: The troubled comedy that failed to do justice to John Candy",
+     "url": "https://faroutmagazine.co.uk/the-troubled-comedy-that-failed-to-do-justice-to-john-candy/"
+    }
+   ]
+  },
+  {
+   "q": "scottish premiership",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Scottish Premiership LIVE - radio commentary, text updates, team news, analysis, reaction & stats",
+     "url": "https://www.bbc.co.uk/sport/football/live/cxr556p2303qt"
+    },
+    {
+     "title": "Scottish Premiership predictions: All six week 21 games",
+     "url": "https://www.livescore.com/en/news/football/scottish-premiership/predictions/scottish-premiership-predictions-all-six-week-21-games/"
+    },
+    {
+     "title": "Scottish Football Tips - December 30 | Expert Picks & Best Odds",
+     "url": "https://www.freebets.com/tips/football/scottish/scottish-football-tips-kai-watsons-best-bets-december-30/"
+    }
+   ]
+  },
+  {
+   "q": "premier league fixtures",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Premier League predictions: Chris Sutton v superstar DJ Paul Oakenfold - & AI",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o"
+    },
+    {
+     "title": "EPL: Chris Sutton predicts results of midweek matches",
+     "url": "https://dailypost.ng/2026/12/29/epl-chris-sutton-predicts-results-of-midweek-matches/"
+    },
+    {
+     "title": "Aston Villa Chase Fourth Place Against Liverpool as Sutton Makes Picks",
+     "url": "https://beritajejaring.co.id/en/aston-villa-liverpool-sutton-predictions"
+    }
+   ]
+  },
+  {
+   "q": "piero hincapié",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Hincapie hungry to hunt titles after signing new deal",
+     "url": "https://www.arsenal.com/news/hincapie-hungry-to-hunt-titles-after-signing-new-deal-aj8jK5q94nEC"
+    },
+    {
+     "title": "Piero Hincapié extends his Arsenal contract to 2032 after first goal at the Emirates",
+     "url": "https://readarsenal.com/2026/12/23/piero-hincapie-signs-new-arsenal-deal-to-2032-a-one-year-extension/"
+    },
+    {
+     "title": "Parade shock! Hincapie vows to bring more glory to Arsenal after signing new deal",
+     "url": "https://www.goal.com/en-gb/news/arsenal-piero-hincapie-new-contract-title-parade-mikel-arteta/blt85655edbea27b949"
+    }
+   ]
+  },
+  {
+   "q": "carrick vs glentoran",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Carrick Rangers vs Glentoran: Irish Premiership stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cmewwx0j2gdyt"
+    },
+    {
+     "title": "Carrick Rangers v Glentoran | Taylors Avenue plays host to final Irish League match of 2026",
+     "url": "https://www.belfasttelegraph.co.uk/sport/football/irish-league/carrick-rangers-v-glentoran-taylors-avenue-plays-host-to-final-irish-league-match-of-2026/a/166906459.html"
+    },
+    {
+     "title": "Carrick Rangers - Glentoran FC prediction & tips 30.12.2026",
+     "url": "https://www.transfermarkt.co.uk/betting/tips-today/carrick-rangers-vs-glentoran-fc-prediction-30-12-2026/"
+    }
+   ]
+  },
+  {
+   "q": "bryan mbeumo",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Mbeumo's Forest display leaves Pochettino wanting more",
+     "url": "https://www.unitedinfocus.com/opinion/man-utd-need-more-from-bryan-mbeumo-after-useful-forest-display/"
+    },
+    {
+     "title": "Man United 'worried' about Bryan Mbeumo after what they have seen - Expert",
+     "url": "https://www.footballinsider247.com/manchester-united/man-united-worried-about-bryan-mbeumo-after-what-they-have-seen-expert"
+    },
+    {
+     "title": "“He looks nervous”: Former scout delivers worrying verdict on Man United star",
+     "url": "https://www.caughtoffside.com/2026/12/29/former-scout-delivers-worrying-verdict-on-man-united-star/"
+    }
+   ]
+  },
+  {
+   "q": "mbeumo",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:50:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Manchester United : un entraîneur français pourrait gâcher le réveillon des Red Devils",
+     "url": "https://www.football365.fr/manchester-united-un-entraineur-francais-pourrait-gacher-le-reveillon-des-red-devils-10335794.html"
+    },
+    {
+     "title": "DIRECT. Manchester United-Sunderland: un début de match rêvé pour les Red Devils avec un but après moins de deux minutes",
+     "url": "https://rmcsport.bfmtv.com/football/premier-league/direct-manchester-united-sunderland-suivez-le-match-de-la-18e-journee-de-premier-league-en-live_LS-202612300461.html"
+    },
+    {
+     "title": "Super⚡Cote : Le pari \"Manchester United gagne et Les 2 équipes marquent\" passe à 3,38 chez PMU PLAY Sport",
+     "url": "https://www.ruedesjoueurs.com/paris-sportifs/sport-news/news-pmu-sport/75570-super-cote-le-pari-manchester-united-gagne-et-les-2-equipes-marquent-passe-a-3-38-chez-pmu-play-sport.html"
+    }
+   ]
+  },
+  {
+   "q": "premier league games",
+   "traffic": "2000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Why there is only one Premier League game on New Year’s Day?",
+     "url": "https://talksport.com/football/4793899/why-one-premier-league-game-new-years-day/"
+    },
+    {
+     "title": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cm6227gd9776t"
+    },
+    {
+     "title": "Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610550/man-utd-vs-sunderland-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+    }
+   ]
+  },
+  {
+   "q": "pl",
+   "traffic": "1000+",
+   "geo": "GB",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Ponad 22 mln osób. Polska diaspora większa niż ludność 2 krajów UE razem. Z mieszkańcami Polski to blisko 60 mln",
+     "url": "https://forsal.pl/gospodarka/demografia/artykuly/11424215,ponad-22-mln-osob-polska-diaspora-wieksza-niz-ludnosc-2-krajow-ue-razem-z-mieszkancami-polski-to-blisko-60-mln.html"
+    },
+    {
+     "title": "Około 20 mln osób. Polska poza Polską. Miliony ludzi i gmina, w której polski jest urzędowy",
+     "url": "https://forsal.pl/gospodarka/demografia/artykuly/11344697,okolo-20-mln-osob-polska-poza-polska-miliony-ludzi-i-gmina-polski-jest-urzedowy-demografia.html"
+    },
+    {
+     "title": "Prof. Chojna-Duch w Newsmax Polska o finansach państwa: Schodzimy w dół",
+     "url": "https://newsmaxpolska.pl/gospodarka/aktualnosci/90690/prof-chojna-duch-w-newsmax-polska-o-finansach-panstwa-schodzimy-w-dol/news"
+    }
+   ]
+  },
+  {
+   "q": "ipswich town vs chelsea",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Ipswich vs Chelsea - Prediction, where to watch, kick-off time and line-ups 30-12-2026",
+     "url": "https://onefootball.com/en/betting/predictions/ipswich-vs-chelsea-30-12-2026"
+    },
+    {
+     "title": "Ipswich Town v Chelsea: Key stats and talking points",
+     "url": "https://www.bbc.com/sport/football/articles/cvgll0zdegypo?xtor=AL-72-%5Bpartner%5D-%5Baol.com%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D"
+    },
+    {
+     "title": "Licensable picture: Premier League - Ipswich Town v Chelsea",
+     "url": "https://www.reutersconnect.com/item/premier-league-ipswich-town-v-chelsea/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1UxR1dGQUQ"
+    }
+   ]
+  },
+  {
+   "q": "palace vs bournemouth",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Watch Crystal Palace vs AFC Bournemouth live today: Who is broadcasting the match on TV and via live stream?",
+     "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-crystal-palace-v-afc-bournemouth/bltad5ce7dee2c26a7c"
+    },
+    {
+     "title": "Crystal Palace vs AFC Bournemouth - Prediction, where to watch, kick-off time and line-ups 30-12-2026",
+     "url": "https://onefootball.com/en/betting/predictions/crystal-palace-vs-afc-bournemouth-30-12-2026"
+    },
+    {
+     "title": "Crystal Palace vs Bournemouth Prediction, Stats & Lineups",
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/"
+    }
+   ]
+  },
+  {
+   "q": "beach",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Clovelly swimmer dies on sweltering Sydney day before temperatures plummet",
+     "url": "https://www.smh.com.au/environment/weather/southerly-buster-set-to-snuff-out-sydney-s-heatwave-20261230-p61p66.html"
+    },
+    {
+     "title": "Man drowns at popular Sydney beach",
+     "url": "https://www.news.com.au/national/nsw-act/news/man-49-dies-at-clovelly-beach-in-sydney-after-being-pulled-unconscious-from-the-water/news-story/84a91eba4b5d0044977e9cd848d024cc"
+    },
+    {
+     "title": "A man has died after resuscitation attempts at popular Sydney beach",
+     "url": "https://www.news24.com.au/news/australia/a-man-has-died-after-being-pulled-unconscious-from-the-water-at-clovelly-beach-in-sydneys-eastern-suburbs/news-story/9dcd4b677258f211c38127b6c5868af3"
+    }
+   ]
+  },
+  {
+   "q": "earth's magnetic field",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:40:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Northern Lights Alert: 12 States May See Aurora On Christmas Eve",
+     "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/24/northern-lights-alert-12-states-may-see-aurora-on-christmas-eve/"
+    },
+    {
+     "title": "Solar plasma cloud races toward Earth at 4 million km/h and may graze planet on January 1",
+     "url": "https://ukrmedia.news/en/science-tech/solar-plasma-cloud-earth-january-1-nasa/"
+    },
+    {
+     "title": "Fast CME could graze Earth on New Year’s Day, G1 storm warning issued for December 30",
+     "url": "https://watchers.news/2026/12/30/cme-glancing-blow-g1-geomagnetic-storm/"
+    }
+   ]
+  },
+  {
+   "q": "aston villa vs liverpool",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Aston Villa vs. Liverpool LIVE: Premier League score, updates and commentary",
+     "url": "https://www.espn.com.au/football/story/_/id/50920614/aston-villa-liverpool-live-premier-league-updates"
+    },
+    {
+     "title": "Iraola hopes illness-hit Liverpool squad recovers in time for Aston Villa trip",
+     "url": "https://www.news.com.au/sport/iraola-hopes-illnesshit-liverpool-squad-recovers-in-time-for-aston-villa-trip/video/d789892557177d24fc66c59e2cd4a1e3"
+    },
+    {
+     "title": "'A favourite to win the trophy!' - Unai Emery delivers bold Liverpool verdict ahead of huge Villa Park clash",
+     "url": "https://www.goal.com/en-au/news/aston-villa-unai-emery-liverpool-title-favourites-premier-league/bltbe1e7bcf75e10c3d"
+    }
+   ]
+  },
+  {
+   "q": "premier league",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
+    },
+    {
+     "title": "Premier League live scores: Latest updates with Manchester United, Arsenal and Liverpool in action - The Athletic",
+     "url": "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/n9tzCloE1ny0/"
+    },
+    {
+     "title": "KEY questions for Matchweek 18's fixtures",
+     "url": "https://www.premierleague.com/en/news/4809284"
+    }
+   ]
+  },
+  {
+   "q": "diogenes vinicius",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Star and baby son killed in boating crash",
+     "url": "https://www.news.com.au/sport/football/soccer-star-25-dead-after-boating-accident-that-also-killed-his-infant-mum-and-a-nanny/news-story/35c680a627be2066acf8909607292834"
+    },
+    {
+     "title": "Santos goalkeeper Diógenes missing after boat accident near Rio de Janeiro",
+     "url": "https://www.espn.com.au/football/story/_/id/50916199/santos-goalkeeper-diogenes-missing-boat-accident"
+    },
+    {
+     "title": "Soccer star, mum and baby son killed in speedboat accident",
+     "url": "https://www.perthnow.com.au/sport/diogenes-vinicius-da-silva-santos-goalkeeper-missing-after-speedboat-capsizes-in-brazil-killing-mum-and-baby-c-23353634"
+    }
+   ]
+  },
+  {
+   "q": "elizabeth holmes",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Prosecutor casts doubt on Elizabeth Holmes's fraud appeal",
+     "url": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100"
+    },
+    {
+     "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction"
+    },
+    {
+     "title": "Elizabeth Holmes’s new legal team has past ties to Trump",
+     "url": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/"
+    }
+   ]
+  },
+  {
+   "q": "天气",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:20:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "巴厘岛天气与最佳旅游时间：旱季、雨季，几月去最好",
+     "url": "https://bali.com/zh/bali-weather-best-time/"
+    },
+    {
+     "title": "跨年夜天气预警！澳洲多地热浪、雷暴、山火轮番来袭",
+     "url": "https://www.yeeyi.com/news/details/3327858/"
+    },
+    {
+     "title": "澳洲跨年天气预报出炉！悉尼、布里斯班或迎降雨雷暴，珀斯元旦热到39℃",
+     "url": "https://www.1688.com.au/australia/national/2026/12/30/1833225"
+    }
+   ]
+  },
+  {
+   "q": "mark labbett",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2026-12-30T19:10:00Z",
+   "observed_at": "2026-12-30T20:09:49.075802Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "The Chase star Mark Labbett ‘seriously unwell’ weeks after hospital dash",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/the-chase-mark-labbett-health-fall-hospital-diabetes-b3109973.html"
+    },
+    {
+     "title": "Who Mark Labbett’s girlfriend Hayley Palmer is & how long they've been together",
+     "url": "https://www.thesun.co.uk/tvandshowbiz/41562551/mark-labbett-girlfriend-hayley-palmer/"
+    },
+    {
+     "title": "Mark Labbett health update after St Helens panto withdrawal",
+     "url": "https://www.sthelensstar.co.uk/news/26855409.mark-labbett-health-update-st-helens-panto-withdrawal/"
+    }
+   ]
+  },
   {
    "q": "donald trump shield of the americas",
    "traffic": "2000+",
@@ -1316,886 +2192,6 @@
     {
      "title": "Rajnath Singh: రక్షణ మంత్రిగా రాజ్‌నాథ్ సింగ్ అరుదైన రికార్డు..",
      "url": "https://telugu.newsbytesapp.com/news/india/rajnath-singh-becomes-india-s-longest-serving-defense-minister-in-record-tenure/story"
-    }
-   ]
-  },
-  {
-   "q": "tess daly supports vernon kay",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:50:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Tess Daly shows support for ex-Vernon Kay over Christmas",
-     "url": "https://www.independent.co.uk/bulletin/culture/tess-daly-vernon-kay-pantomime-b3110130.html"
-    },
-    {
-     "title": "Tess Daly supports ex Vernon Kay despite joke about their marriage on stage",
-     "url": "https://metro.co.uk/2026/12/29/tess-daly-supports-ex-vernon-kay-despite-joke-marriage-stage-29865967/"
-    },
-    {
-     "title": "Tess Daly and Vernon Kay reunite at Christmas as Tess makes gushing admission",
-     "url": "https://www.express.co.uk/celebrity-news/2277523/tess-daly-supports-vernon-kay"
-    }
-   ]
-  },
-  {
-   "q": "dwp new year payment changes",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:40:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "When will DWP payments arrive over New Year’s? Here’s what you need to know",
-     "url": "https://www.independent.co.uk/bulletin/news/dwp-benefit-payment-dates-change-b3109718.html"
-    },
-    {
-     "title": "Thousands of people urged to check benefit payment dates as DWP announces change",
-     "url": "https://www.eveningnews24.co.uk/news/26850954.people-urged-check-benefit-payment-dates-amid-dwp-change/"
-    },
-    {
-     "title": "DWP advises Bradford residents to check Universal Credit, PIP and pensions payments",
-     "url": "https://www.thetelegraphandargus.co.uk/news/26850766.dwp-confirms-january-2027-payment-dates-universal-credit/"
-    }
-   ]
-  },
-  {
-   "q": "mark labbett intensive care update",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:40:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "The Chase star Mark Labbett ‘seriously unwell’ weeks after hospital dash",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/the-chase-mark-labbett-health-fall-hospital-diabetes-b3109973.html"
-    },
-    {
-     "title": "Mark Labbett’s girlfriend Hayley gives new update on star in ICU",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41560207/mark-labbett-girlfriend-hayley-strong-health-update-icu/"
-    },
-    {
-     "title": "The Chase star remains 'seriously unwell' after collapsing weeks ago",
-     "url": "https://www.nzherald.co.nz/entertainment/the-chase-star-mark-labbett-remains-seriously-unwell-recovery-expected-into-2027/NS5BY7TLBBGUPPRTLHHHYPVH7I/"
-    }
-   ]
-  },
-  {
-   "q": "india women's national cricket team vs south africa women's national cricket team match scorecard",
-   "traffic": "1000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:40:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
-     "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report"
-    },
-    {
-     "title": "SA-W vs IND-W T20 2026: India stumble in chase as South Africa force decider",
-     "url": "https://www.olympics.com/en/news/south-africa-vs-india-women-t20-cricket-2026-match-2-report"
-    },
-    {
-     "title": "We could have chased this down – Smriti Mandhana on India’s loss against South Africa",
-     "url": "https://www.royalchallengers.com/rcb-cricket-news/news/we-could-have-chased-this-down-smriti-mandhana-on-indias-loss-against-south"
-    }
-   ]
-  },
-  {
-   "q": "organized crime",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:40:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "The Online Gig Economy Is Supercharging Organized Crime",
-     "url": "https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0"
-    },
-    {
-     "title": "Gig Economy's New Frontier: Organized Crime",
-     "url": "https://www.newser.com/story/402402/gig-economys-new-frontier-organized-crime.html"
-    },
-    {
-     "title": "Geneva police chief warns online-recruited crime is surging",
-     "url": "https://www.worldradio.ch/news/bitesize-news/geneva-police-chief-warns-online-recruited-crime-is-surging/"
-    }
-   ]
-  },
-  {
-   "q": "scott grubb rugby tribute",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:40:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Tributes to rugby coach who helped inspire a generation of young players",
-     "url": "https://herald.wales/national-news/sport/tributes-to-rugby-coach-who-helped-inspire-a-generation-of-young-players/"
-    },
-    {
-     "title": "Heartfelt tributes paid to much-loved rugby man remembered for his 'heart of gold'",
-     "url": "https://www.southwalesargus.co.uk/news/26854200.heartfelt-tributes-paid-valleys-rugby-figure-scott-grubb/"
-    },
-    {
-     "title": "Popular Welsh rugby player and coach dies as clubs left devastated",
-     "url": "https://www.walesonline.co.uk/sport/rugby/rugby-news/popular-welsh-rugby-player-coach-35112105"
-    }
-   ]
-  },
-  {
-   "q": "beau greaves world championship exit",
-   "traffic": "100000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:30:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo"
-    },
-    {
-     "title": "Beau Greaves posts emotional tribute to her two sisters and partner Shan before World Darts Championship exit",
-     "url": "https://www.thesun.co.uk/sport/41561647/beau-greaves-posts-emotional-tribute/"
-    },
-    {
-     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
-     "url": "https://www.pdc.tv/news/2026/december/29/Littler-Cross-set-blockbuster-quarter-final-clash"
-    }
-   ]
-  },
-  {
-   "q": "oates seth rogen appearance comments",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:20:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
-     "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"
-    },
-    {
-     "title": "Joyce Carol Oates Body Shames Seth Rogen, and Then Claps Back at His Mom",
-     "url": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/"
-    },
-    {
-     "title": "Seth Rogen’s mum defends son from author who branded star ‘thoroughly unattractive’",
-     "url": "https://metro.co.uk/2026/12/30/seth-rogens-mum-defends-son-author-branded-star-thoroughly-unattractive-29866479/"
-    }
-   ]
-  },
-  {
-   "q": "oxford mail",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:10:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Road closed in both directions by town station after crash",
-     "url": "https://www.oxfordmail.co.uk/news/26854547.road-closed-bicester-station-crash/"
-    },
-    {
-     "title": "Renewable energy schemes boom in part of Norfolk as proposals reach decade high",
-     "url": "https://www.edp24.co.uk/news/26841736.hundreds-bids-received-solar-schemes-norfolk/"
-    },
-    {
-     "title": "Oxford United coach declares expected Appleton return 'positive' for club",
-     "url": "https://www.oxfordmail.co.uk/sport/26853289.oxford-united-coach-sets-positive-appleton-return/"
-    }
-   ]
-  },
-  {
-   "q": "robson green",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T15:10:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Grantchester's Robson Green on his attempt to redeem \"the worst detective in television history\"",
-     "url": "https://www.digitalspy.com/tv/a74803867/grantchester-robson-green-redeem-worst-detective-television-history/"
-    },
-    {
-     "title": "Grantchester star opens up on cast’s emotional reaction to final day of filming after 12-year run",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/grantchester-cast-tessa-peake-jones-final-ending-b3110054.html"
-    },
-    {
-     "title": "Cast of long-running ITV show 'burst into tears' on final day of filming",
-     "url": "https://www.thetelegraphandargus.co.uk/news/26853730.grantchester-cast-burst-tears-final-day-filming/"
-    }
-   ]
-  },
-  {
-   "q": "sydney thunder vs perth scorchers standings",
-   "traffic": "10000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-30T11:40:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Bosisto joins squad for Perth clash at Optus Stadium",
-     "url": "https://www.sydneythunder.com.au/news/4628916/bosisto-joins-squad-for-perth-clash-at-optus-stadium"
-    },
-    {
-     "title": "Gilkes' 99 problems leave Scorchers Thunder struck",
-     "url": "https://www.cricket.com.au/news/4629246/match-report-perth-scorchers-v-sydney-thunder-bbl16-stats-highlights-latest-news-warner-marsh-sams-green-morris-connolly"
-    },
-    {
-     "title": "Ball by Ball Commentary & Live Score - PS vs ST, 17th Match",
-     "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/perth-scorchers-vs-sydney-thunder-17th-match-1545514/ball-by-ball-commentary"
-    }
-   ]
-  },
-  {
-   "q": "bbl table",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-30T11:20:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "All-round Spoors hits the roof in matchwinning display",
-     "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/hobart-hurricanes-vs-melbourne-stars-16th-match-1545513/match-report"
-    },
-    {
-     "title": "Hobart Hurricanes v Melbourne Stars | BBL|16",
-     "url": "https://www.cricket.com.au/videos/4629046/hobart-hurricanes-v-melbourne-stars-bbl16"
-    },
-    {
-     "title": "HUR vs STA BBL Live Score: Prestwidge Fights On at 121/5",
-     "url": "https://www.tapmad.com/blog/hur-vs-sta-bbl-live-score-prestwidge-fights-on-at-1215/9599-5-0"
-    }
-   ]
-  },
-  {
-   "q": "kyrgyzstan",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-30T11:00:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Kyrgyzstan ratifies treaty on allied relations with Azerbaijan",
-     "url": "https://akipress.com/news:939335:Kyrgyzstan_ratifies_treaty_on_allied_relations_with_Azerbaijan/"
-    },
-    {
-     "title": "Kyrgyzstan ratifies alliance treaty with Azerbaijan",
-     "url": "https://qazinform.com/news/kyrgyzstan-ratifies-alliance-treaty-with-azerbaijan-c4a0aa"
-    },
-    {
-     "title": "Kyrgyzstan and Azerbaijan Discuss Prospects for Cooperation in Competition Policy and Standardization",
-     "url": "https://egov.kg/en/ministry/economy/news/54036"
-    }
-   ]
-  },
-  {
-   "q": "corey rocchiccioli",
-   "traffic": "1000+",
-   "geo": "AU",
-   "trending_started_at": "2026-12-30T10:50:00Z",
-   "observed_at": "2026-12-30T16:13:27.912315Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Corey Rocchiccioli reveals lengths he is going to in order to overcome fractured finger in time to tour India",
-     "url": "https://thewest.com.au/sport/cricket/corey-rocchiccioli-reveals-lengths-he-is-going-to-in-order-to-overcome-fractured-finger-in-time-to-tour-india-c-23348952"
-    },
-    {
-     "title": "Bad news for Australia with Corey Rocchiccioli to miss at least first two Border-Gavaskar Tests",
-     "url": "https://7news.com.au/sport/cricket/bad-news-for-australia-with-corey-rocchiccioli-to-miss-at-least-first-two-border-gavaskar-tests-c-23348354"
-    },
-    {
-     "title": "Injured Australia spinner taking calcium tablets ahead of India series | 'I went straight in for surgery' | Inshorts",
-     "url": "https://inshorts.com/en/news/injured-australia-spinner-taking-calcium-tablets-ahead-of-india-series-1798549998962"
-    }
-   ]
-  },
-  {
-   "q": "secretary of state",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:40:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Arizona Secretary of State Adrian Fontes taking second job at law firm",
-     "url": "https://www.azfamily.com/2026/12/30/arizona-secretary-state-adrian-fontes-taking-second-job-law-firm/"
-    },
-    {
-     "title": "Arizona elections chief Adrian Fontes takes side job at law firm",
-     "url": "https://www.abc15.com/news/state/arizona-elections-chief-adrian-fontes-takes-side-job-at-law-firm"
-    },
-    {
-     "title": "Adrian Fontes plans to work part-time at same law firm that his state office paid nearly $1 million for outside legal counsel",
-     "url": "https://www.12news.com/article/news/politics/adrian-fontes-plans-to-work-at-same-law-firm-that-his-state-office-paid-nearly-1-million-for-legal-counsel/75-cf8bbbb4-6cd2-4b94-9687-a67c2598bbe8"
-    }
-   ]
-  },
-  {
-   "q": "today show",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:40:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Beloved NBC News star welcomes first child on Christmas Day",
-     "url": "https://www.cleveland.com/entertainment/2026/12/beloved-nbc-news-star-welcomes-first-child-on-christmas-day.html"
-    },
-    {
-     "title": "‘Today’ Correspondent Emilie Ikeda Reveals She Welcomed Baby Girl with Husband Patrick McGuire on Christmas Day",
-     "url": "https://people.com/today-correspondent-emilie-ikeda-welcomes-first-baby-with-husband-patrick-mcguire-12426812"
-    },
-    {
-     "title": "'Today' host Emilie Ikeda welcomes first baby after surprise pregnancy reveal",
-     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/29/emilie-ikeda-welcomes-baby-today-show-husband-patrick-mcguire/93409009007/"
-    }
-   ]
-  },
-  {
-   "q": "kelce swift first married christmas",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Travis Kelce Shares Touching Gifts He and Taylor Swift Received for Their First Christmas Married",
-     "url": "https://people.com/travis-kelce-shares-touching-gifts-he-and-taylor-swift-received-for-their-first-christmas-married-12430200"
-    },
-    {
-     "title": "Taylor Swift and Travis Kelce's First Christmas as a Married Couple Comes With a Sweet Surprise",
-     "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-travis-kelce-first-christmas-married-couple-sweet-surprise"
-    },
-    {
-     "title": "Taylor Swift’s dad won Christmas, giving Travis Kelce the ‘best’ gift",
-     "url": "https://sports.yahoo.com/nfl/articles/taylor-swift-dad-won-christmas-120543405.html"
-    }
-   ]
-  },
-  {
-   "q": "rob gronkowski",
-   "traffic": "5000+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
-     "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists"
-    },
-    {
-     "title": "13 players advance to final stage for Pro Football Hall of Fame Class of 2027",
-     "url": "https://www.profootballhof.com/news/13-players-advance-to-final-stage-for-pro-football-hall-of-fame-class-of-2027"
-    },
-    {
-     "title": "Eli Manning and Frank Gore miss out on final list for Pro Football Hall of Fame Class of 2027",
-     "url": "https://sports.yahoo.com/nfl/article/eli-manning-and-frank-gore-miss-out-on-final-list-for-pro-football-hall-of-fame-class-of-2027-234310416.html"
-    }
-   ]
-  },
-  {
-   "q": "rose bowl weather forecast",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Rose Bowl says it plans to play game as scheduled 'at this time' as rain pummels Los Angeles",
-     "url": "https://sports.yahoo.com/college-football/breaking-news/article/rose-bowl-says-it-plans-to-play-game-as-scheduled-at-this-time-as-rain-pummels-los-angeles-050643916.html"
-    },
-    {
-     "title": "Rose Bowl weather update: Powerful storm threatens Texas-Wake Forest CFP game",
-     "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/28/rose-bowl-weather-forecast-texas-wake-forest/93401509007/"
-    },
-    {
-     "title": "Rose Bowl monitoring atmospheric river headed toward Pasadena on Friday - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7894816/2026/12/28/rose-bowl-rain-weather-storm/"
-    }
-   ]
-  },
-  {
-   "q": "mayweather vs floyd bangkok",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Nevada bankruptcy judge denies motion by CSI Entertainment to lift stay on court cases",
-     "url": "https://www.espn.com/boxing/story/_/id/50870310/nevada-judge-denies-motion-csi-entertainment-lift-stay-court-cases"
-    },
-    {
-     "title": "Another Floyd Mayweather Jnr event in legal peril, company claims",
-     "url": "https://www.boxingscene.com/articles/another-floyd-mayweather-jnr-event-in-legal-peril-company-claims"
-    },
-    {
-     "title": "Train wreck! Streaming distributor drops Mayweather fight on Jan. 2, panicked promoters quadruple PPV price",
-     "url": "https://www.mmamania.com/boxing/494513/streaming-distributor-drops-mayweather-fight-panicked-promoters-quadruple-ppv-price"
-    }
-   ]
-  },
-  {
-   "q": "charles leclerc ferrari performance 2026",
-   "traffic": "100+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Which F1 drivers had the highest repair costs in 2026?",
-     "url": "https://www.news.gp/en/which-f1-drivers-had-the-highest-repair-costs-in-2026"
-    },
-    {
-     "title": "Leclerc's estimated $2.53m crash bill tops the F1 grid, three times Hamilton's figure",
-     "url": "https://www.gpblog.com/en/analysis/leclercs-2026-crash-repair-bill-reached-an-eye-watering-sum-podcast-claims"
-    },
-    {
-     "title": "Formula 1’s five most expensive crashes of 2026 including £752,000 incident Liam Lawson caused",
-     "url": "https://www.f1oversteer.com/news/formula-1s-five-most-expensive-crashes-of-2026-including-752000-incident-liam-lawson-caused/"
-    }
-   ]
-  },
-  {
-   "q": "pro bowl 2027",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:20:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "NFL Pro Bowl 2027: When is the game and how will voting work after NFL changed the event?",
-     "url": "https://sports.yahoo.com/nfl/article/nfl-pro-bowl-2027-when-is-the-game-and-how-will-voting-work-after-nfl-changed-the-event-203819354.html"
-    },
-    {
-     "title": "88 players, one roster: ‘NFL Pro Bowl Selection Show Powered by Verizon’ reveals the league's best Dec. 30 on ABC",
-     "url": "https://espnpressroom.com/press-release/88-players-one-roster-nfl-pro-bowl-selection-show-powered-by-verizon-reveals-the-leagues-best-dec-30-on-abc/"
-    },
-    {
-     "title": "2027 NFL Trade Rumors Pro Bowl Ballot",
-     "url": "https://nfltraderumors.co/2027-nfl-trade-rumors-pro-bowl-ballot/"
-    }
-   ]
-  },
-  {
-   "q": "gma",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:20:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Kids exchange 'boga' for gifts in cop holiday campaign",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1014163/kids-exchange-boga-for-gifts-in-cop-holiday-campaign/story/"
-    },
-    {
-     "title": "Pagbilao police warn against ‘boga’ use ahead New Year",
-     "url": "https://tribune.net.ph/2026/12/27/pagbilao-police-warn-against-boga-use-ahead-new-year"
-    },
-    {
-     "title": "SM Mall of Asia and GMA Network Ring in 2027 with Star-Studded Kapuso Countdown",
-     "url": "https://bworldonline.com/spotlight/2026/12/28/803481/sm-mall-of-asia-and-gma-network-ring-in-2027-with-star-studded-kapuso-countdown/"
-    }
-   ]
-  },
-  {
-   "q": "trump promenade construction plan review",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2026-12-30T13:20:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Trump officials race to advance his plan for Lincoln Memorial promenade",
-     "url": "https://www.washingtonpost.com/politics/2026/12/30/trumps-newest-construction-plan-promenade-races-into-reviews/"
-    },
-    {
-     "title": "Trump’s Newest Construction Plan Races Into Reviews",
-     "url": "https://politicalwire.com/2026/12/30/trumps-newest-construction-plan-races-into-reviews/"
-    },
-    {
-     "title": "Lincoln Memorial 'monstrosity' would lure tourists to another Trump vanity project: report",
-     "url": "https://www.rawstory.com/lincoln-memorial-promenade/"
-    }
-   ]
-  },
-  {
-   "q": "madras high court",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:40:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Tamil Nadu moves Supreme Court against Madras High Court order scrapping BC quota for Christian communities, converts",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece"
-    },
-    {
-     "title": "News Analysis 28 December 2026 | Latest News & Current Affairs",
-     "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/28-12-2026"
-    },
-    {
-     "title": "Traditional fishing communities Christian converts’ quota row: Tamil Nadu government moves SC",
-     "url": "https://www.telegraphindia.com/india/traditional-fishing-communities-christian-converts-quota-row-tamil-nadu-government-moves-supreme-court/cid/2196844"
-    }
-   ]
-  },
-  {
-   "q": "premalu",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:40:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Irandu Vaanam Box Office Collection Day 6",
-     "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_2026_Box_Office_Collection_Day_6"
-    },
-    {
-     "title": "‘Irandu Vaanam’ movie review: Mamitha Baiju delivers a terrific performance in Ram Kumar’s melodious love story",
-     "url": "https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece"
-    },
-    {
-     "title": "Maharaja Director Nithilan Saminathan Praises Ram Kumar's Irandu Vaanam | Filmfare.com",
-     "url": "https://www.filmfare.com/news/south/maharaja-director-nithilan-saminathan-praises-ram-kumars-irandu-vaanam-87970.html"
-    }
-   ]
-  },
-  {
-   "q": "ആന",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "തൃശൂരിൽ അയ്യപ്പൻ വിളക്കിന് എത്തിച്ച ആന ഇടഞ്ഞു; വിരണ്ടോടിയ ആന സ്‌കൂൾ ഗ്രൗണ്ടിൽ; സ്‌കൂൾ ഇതുവരെ വിട്ടില്ല | Elephant Runs Amok in Thrissur, Enters School Ground",
-     "url": "https://www.mathrubhumi.com/news/kerala/elephant-amok-school-ground-pazhayannur-thrissur-s1umxdan"
-    },
-    {
-     "title": "തൃശൂര്‍ പഴയന്നൂരില്‍ ആന ഇടഞ്ഞു",
-     "url": "https://www.sirajlive.com/elephant-runs-amok-at-pazhayannur-temple-festival-in-thrissur-school-children-kept-safe.html"
-    },
-    {
-     "title": "തൃശൂരിൽ ആന ഇടഞ്ഞു; പഴയന്നൂർ ഗവ. ഹയർ സെക്കണ്ടറി സ്കൂൾ ഗ്രൗണ്ടിൽ നിലയുറപ്പിച്ച് ആന",
-     "url": "https://www.kairalinewsonline.com/ml/news/pazhayannur-elephant-runs-amok-thrissur-school-ground-sdr1/"
-    }
-   ]
-  },
-  {
-   "q": "இவானா",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:20:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "காதலரை மணந்தார் இவானா!",
-     "url": "https://www.dinamani.com/cinema/cinema-news/2026/Dec/30/actor-ivana-get-married"
-    },
-    {
-     "title": "‘சாச்சிட்டாளே ஆள சாச்சிட்டாளே...’ - நடிகை இவானாவுக்கு திருமண நிச்சயதார்த்தம்!",
-     "url": "https://www.nakkheeran.in/cinema/ivana-got-engagement-to-her-boyfriend-12964756"
-    },
-    {
-     "title": "'லவ் டுடே' நடிகை இவானாவுக்கு திருமண நிச்சயதார்த்தம்... வைரலாகும் புகைப்படங்கள்",
-     "url": "https://www.dailythanthi.com/cinema/cinemanews/love-today-actress-ivana-gets-engaged-photos-go-viral"
-    }
-   ]
-  },
-  {
-   "q": "লগ্নজিতা চক্রবর্তী",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:20:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "‘আর গাইতে ডাকব না, ঝামেলা করাই আপনার ইচ্ছে ছিল’! বিষ্ণুপুরকাণ্ডে লগ্নজিতাকেই তোপ সাংসদ সৌমিত্রের",
-     "url": "https://www.anandabazar.com/west-bengal/bjp-mp-soumitra-khan-targets-lagnajita-chakraborty-on-the-bishnupur-fair-incident-dgtld/cid/1736509"
-    },
-    {
-     "title": "‘গাইব না? চলে যাব?’ মাইক ছুড়ে মঞ্চ ছাড়লেন শর্বরী, বিষ্ণুপুর মেলায় অপমানিত শিল্পীরা",
-     "url": "https://www.thewall.in/entertainment/artists-face-harassment-at-bishnupur-fair-lagnajita-chakraborty-stops-mid-song-sharvari-mukherjee-walks-off-stage/tid/212972"
-    },
-    {
-     "title": "‘এত অহঙ্কার ভালো নয়, বিনা পয়সায় আসেননি...’, বিষ্ণুপুর কাণ্ডে লগ্নজিতাকে বিঁধলেন সৌমিত্র খাঁ",
-     "url": "https://eisamay.com/entertainment/soumitra-khan-lagnajita-chakraborty-bishnupur-mela-controversy/200585929.cms"
-    }
-   ]
-  },
-  {
-   "q": "রান",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:10:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "এক ওভারেই ৬৬ রান, অনূর্ধ্ব-১৪ ক্রিকেটে বিশ্বরেকর্ডের নজির গড়ল হিমাচলের বিস্ময় বালক",
-     "url": "https://www.aajkaal.in/sports/himachal-pradeshs-u14-cricketer-namhey-mittal-stole-66-runs-in-an-over-which-was-marred-by-eight-no-balls-525853"
-    },
-    {
-     "title": "U-14 Cricket: ১ ওভারে ৬৬ রান! সাড়া ফেলে দিল হিমাচল প্রদেশের অনূর্ধ্ব-১৪ দলের ব্যাটার",
-     "url": "https://bangla.asianetnews.com/sports/cricket/under-14-inter-district-cricket-tournament-himachal-pradesh-batter-namhey-mittal-scored-66-runs-in-one-over-anbsg/articleshow-akbawuw"
-    },
-    {
-     "title": "এক ওভারেই ৬৬ রান উঠল, তাণ্ডব চালিয়ে ৫৯ বলে ১১০ রান ভারতীয় ব্যাটারের, হিমাচলের অনূর্ধ্ব-১৪ ক্রিকেটে নমহে মিত্তলের ইতিহাস | Hindustan Times Bangla",
-     "url": "https://www.hindustantimes.com/bangla/news/66-runs-smashed-in-1-over-solans-nameh-mittal-scores-110-runs-in-59-balls-in-himachal-pradesh-u14-league-271798633132148.html"
-    }
-   ]
-  },
-  {
-   "q": "दर-ए-निजात",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:10:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "दर-ए-निजात से धुरंधर तक: भारत-पाकिस्तान तनाव के बीच मनोरंजन की दुनिया में प्यार",
-     "url": "https://www.bbc.com/hindi/articles/c3grr2xl2rv9o"
-    },
-    {
-     "title": "इश्क भरपूर, लिप Kiss गायब! पाकिस्तानी एक्टर क्यों इंटीमेसी से कतरा रहे? ये कैसी हदबंदी",
-     "url": "https://www.aajtak.in/entertainment/news/story/dar-e-nijat-pakistani-drama-kissing-scene-abu-bakar-shahryar-munawwar-durefishan-rttm-dskc-2734635-2026-12-30"
-    },
-    {
-     "title": "‘दर-ए-निजात’ के दुनियाभर में 5 बिलियन व्यूज पार, भारत में पॉपुलर रहे ये 5 पाकिस्तानी ड्रामा",
-     "url": "https://www.jansatta.com/entertainment/dar-e-nijat-pakistani-drama-5-billion-views-india-most-watched-pakistani-shows-mere-zindagi-hai-tu-kabhi-main-kabhi-tum-tere-bin-zindagi-gulzar-hai/4834871/"
-    }
-   ]
-  },
-  {
-   "q": "टाटा सफारी",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:00:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Tata Safari EV: लॉन्च से पहले नजर आई 7-सीटर टाटा, महिंद्रा का बिगड़ेगा खेल",
-     "url": "https://www.aajtak.in/auto/news/photo/tata-safari-ev-spotted-testing-2027-launch-expected-details-auam-2734618-2026-12-30"
-    },
-    {
-     "title": "महिंद्रा बीकन: हमारी उम्मीदें",
-     "url": "https://www.carwale.com/hi/news/mahindra-beacon-our-expectations/"
-    },
-    {
-     "title": "महिंद्रा बीकन इलेक्ट्रिक एसयूवी का नया टीजर हुआ जारी, लग्जरी कार की तरह सॉफ्ट-क्लोज डोर और फ्रेमलेस विंडो के साथ आई नजर",
-     "url": "https://www.cardekho.com/hi/news/general/mahindra-beacon-teased-with-softclose-doors-and-frameless-windows-like-a-luxury-car-37213.htm"
-    }
-   ]
-  },
-  {
-   "q": "harry potter hbo series",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T13:00:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
-     "url": "https://www.bbc.com/news/articles/cqvggpd4z5dvo"
-    },
-    {
-     "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
-     "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html"
-    },
-    {
-     "title": "'Harry Potter' TV series brings record audience to HBO",
-     "url": "https://www.reuters.com/business/media-telecom/harry-potter-tv-series-brings-record-audience-hbo-2026-12-28/"
-    }
-   ]
-  },
-  {
-   "q": "क्रिकेट",
-   "traffic": "2000+",
-   "geo": "IN",
-   "trending_started_at": "2026-12-30T12:50:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "मोहम्मद शमी के ख़िलाफ़ चुनाव लड़ने के सवाल पर क्या बोलीं हसीन जहां?",
-     "url": "https://www.bbc.com/hindi/live/ck4gg0921nv5t"
-    },
-    {
-     "title": "'3 साल से बाहर हूं तो कोच का हाथ तो होगा ही!' टीम में वापसी न होने पर छलका मोहम्मद शमी का दर्द, गंभीर पर साधा निशाना",
-     "url": "https://www.aajtak.in/sports/cricket/story/mohammed-shami-explains-gautam-gambhir-role-in-his-team-india-snub-aksp-dskc-2734689-2026-12-30"
-    },
-    {
-     "title": "मोहम्मद शमी को हसीन जहां की खुली चुनौती, बोलीं- जहां से वो चुनाव लड़ेंगे, वहीं से मैं भी ठोकूंगी ताल",
-     "url": "https://www.indiatv.in/uttar-pradesh/haseen-jahan-in-moradabad-open-challenge-to-mohammed-shami-i-will-contest-from-same-seat-as-mohammed-shami-2026-12-30-1262326"
-    }
-   ]
-  },
-  {
-   "q": "scuderia ferrari",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T13:40:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
-     "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/"
-    },
-    {
-     "title": "Generous F1 legend Lewis Hamilton, 41, sends sweet Christmas present to ALL of Ferrari’s 1,600 staff",
-     "url": "https://www.thesun.co.uk/sport/41537703/lewis-hamilton-ferrari-staff-christmas-gift/"
-    },
-    {
-     "title": "Hamilton surprises Ferrari employees with special Christmas gift",
-     "url": "https://www.gpblog.com/en/news/hamilton-surprises-ferrari-employees-with-special-christmas-surprise"
-    }
-   ]
-  },
-  {
-   "q": "west bromwich albion f.c.",
-   "traffic": "20000+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "James Morrison | We didn't learn from our mistakes & got heavily punished",
-     "url": "https://www.wba.co.uk/news/james-morrison-we-didnt-learn-our-mistakes-got-heavily-punished"
-    },
-    {
-     "title": "West Brom 0-6 Preston: 'Almost complete performance,' says PNE boss",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwg770x37ez5o"
-    },
-    {
-     "title": "West Brom 0-6 Preston: Baggies stunned as North End romp to victory",
-     "url": "https://www.skysports.com/football/news/13628444/west-brom-0-6-preston-baggies-stunned-as-north-end-romp-to-victory"
-    }
-   ]
-  },
-  {
-   "q": "edinburgh",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Vikings lead thousands in torchlight procession through Edinburgh",
-     "url": "https://www.bbc.co.uk/news/articles/c60rrzk1dlkno"
-    },
-    {
-     "title": "'River of fire' event launches Edinburgh's four-day Hogmanay festival",
-     "url": "https://www.heraldscotland.com/news/26853273.river-fire-event-launches-edinburghs-four-day-hogmanay-festival/"
-    },
-    {
-     "title": "More than 170,000 passengers set to travel through Edinburgh Airport over New Year",
-     "url": "https://news.stv.tv/east-central/more-than-170000-passengers-expected-to-travel-through-edinburgh-airport-over-new-year"
-    }
-   ]
-  },
-  {
-   "q": "bishop auckland burglary gifts returned",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T13:30:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Bishop Auckland family's Christmas presents recovered after theft",
-     "url": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo"
-    },
-    {
-     "title": "Presents returned just before Christmas after burglary as two teenagers arrested",
-     "url": "https://www.thenorthernecho.co.uk/news/26841346.stolen-christmas-presents-returned-two-teenagers-arrested/"
-    },
-    {
-     "title": "Little boy's presents stolen from under Christmas tree in appalling burglary",
-     "url": "https://www.mirror.co.uk/news/uk-news/redcar-burglary-christmas-presents-cleveland-38008653"
-    }
-   ]
-  },
-  {
-   "q": "m5 traffic",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T13:20:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "'Very slow' M5 traffic with 50 minute delays - live updates",
-     "url": "https://www.somersetlive.co.uk/news/somerset-news/very-slow-m5-traffic-50-11294578"
-    },
-    {
-     "title": "M5 traffic 'severe' in Somerset amid holiday getaway - LIVE",
-     "url": "https://www.thewestonmercury.co.uk/news/26854500.m5-traffic-severe-delays-somerset-motorway-today/"
-    },
-    {
-     "title": "LIVE: M5 lane closure near Worcester causes traffic disruption",
-     "url": "https://www.worcesternews.co.uk/news/26849186.m5-lane-closure-near-worcester-causes-disruption/"
-    }
-   ]
-  },
-  {
-   "q": "rabby nzingoula",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2026-12-30T13:10:00Z",
-   "observed_at": "2026-12-30T14:02:17.517037Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Football Association Statement | Rabby Nzingoula",
-     "url": "https://www.wba.co.uk/news/football-association-statement-rabby-nzingoula"
-    },
-    {
-     "title": "Rabby Nzingoula: West Bromwich Albion midfielder charged by FA after sending-off at Lincoln City",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwg77074rznno"
-    },
-    {
-     "title": "West Brom Midfielder Charged After Lincoln City Red Card Reaction",
-     "url": "https://staceywest.net/2026/12/30/west-brom-midfielder-charged-after-lincoln-city-red-card-reaction/"
     }
    ]
   }
