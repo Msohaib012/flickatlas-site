@@ -1,105 +1,609 @@
 [
  {
+  "source": "Filmfare",
+  "title": "",
+  "url": "https://www.filmfare.com/",
+  "published": "2026-12-30T21:15:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "news",
+  "url": "https://www.filmfare.com/news",
+  "published": "2026-12-30T18:09:39+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "photos",
+  "url": "https://www.filmfare.com/photos",
+  "published": "2026-12-30T14:29:05+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "magazine",
+  "url": "https://www.filmfare.com/magazine",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "videos",
+  "url": "https://www.filmfare.com/videos",
+  "published": "2025-09-24T18:42:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "interviews",
+  "url": "https://www.filmfare.com/interviews",
+  "published": "2026-12-29T16:49:53+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "what to watch",
+  "url": "https://www.filmfare.com/what-to-watch",
+  "published": "2026-12-28T15:01:19+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "celeb lifestyle and fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion",
+  "published": "2026-12-25T11:01:43+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "nostalgia",
+  "url": "https://www.filmfare.com/nostalgia",
+  "published": "2026-12-11T10:43:43+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "reviews",
+  "url": "https://www.filmfare.com/reviews",
+  "published": "2026-12-24T22:40:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "features",
+  "url": "https://www.filmfare.com/features",
+  "published": "2026-12-30T18:36:33+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "south",
+  "url": "https://www.filmfare.com/news/south",
+  "published": "2026-12-30T14:08:08+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "korean",
+  "url": "https://www.filmfare.com/news/korean",
+  "published": "2026-12-25T11:01:43+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "april 2020",
+  "url": "https://www.filmfare.com/magazine/april-2020",
+  "published": "2021-04-27T21:45:25+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "may 2020",
+  "url": "https://www.filmfare.com/magazine/may-2020",
+  "published": "2020-12-29T18:48:12+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "june 2020",
+  "url": "https://www.filmfare.com/magazine/june-2020",
+  "published": "2020-06-23T20:32:54+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "july 2020",
+  "url": "https://www.filmfare.com/magazine/july-2020",
+  "published": "2020-07-10T22:06:52+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "august 2020",
+  "url": "https://www.filmfare.com/magazine/august-2020",
+  "published": "2020-08-25T20:31:42+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "september 2020",
+  "url": "https://www.filmfare.com/magazine/september-2020",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "beauty",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/beauty",
+  "published": "2026-12-10T14:53:45+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fashion",
+  "published": "2026-11-27T21:39:05+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "finance and technology",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/finance-and-technology",
+  "published": "2021-02-17T23:24:35+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fitness",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fitness",
+  "published": "2021-03-17T12:54:13+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "food",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/food",
+  "published": "2021-02-20T15:06:36+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "famously filmfare",
+  "url": "https://www.filmfare.com/famously-filmfare",
+  "published": "2026-12-30T21:15:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "",
+  "url": "https://www.mid-day.com/",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "news",
+  "url": "https://www.mid-day.com/news",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "fashion",
+  "url": "https://www.mid-day.com/lifestyle/fashion",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "food",
+  "url": "https://www.mid-day.com/lifestyle/food",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/sports/cricket/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/sports/cricket/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Times Now — Entertainment",
+  "title": "shah rukh khan king backed by india cricketer mohammad shami amid controversy article 156741126",
+  "url": "https://www.timesnownews.com/entertainment-news/bollywood/shah-rukh-khan-king-backed-by-india-cricketer-mohammad-shami-amid-controversy-article-156741126",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "off-topic:sports"
+ },
+ {
+  "source": "Times Now — Entertainment",
+  "title": "himachal snowfall havoc 326 roads shut avalanche red alert in lahaul spiti schools closed article 156739197",
+  "url": "https://www.timesnownews.com/india/himachal-snowfall-havoc-326-roads-shut-avalanche-red-alert-in-lahaul-spiti-schools-closed-article-156739197",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "off-topic:weather"
+ },
+ {
+  "source": "Vulture",
+  "title": "daily crossword puzzle december 29 2026.html",
+  "url": "https://www.vulture.com/article/daily-crossword-puzzle-december-29-2026.html",
+  "published": "2026-12-29T10:00:00.000Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "daily movie grid trivia game cinematrix 1008.html",
+  "url": "https://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix-1008.html",
+  "published": "2026-12-29T10:00:00.000Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "JustWatch",
+  "title": "dirty harry",
+  "url": "https://www.justwatch.com/us/movie/dirty-harry",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Dramas.pk",
+  "title": "",
+  "url": "https://dramas.pk/",
+  "published": "2026-09-26T05:48:19+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
   "source": "Radio Times",
-  "title": "What channel is Crystal Palace v Bournemouth Premier League match on? TV coverage, live stream and kick-off time",
-  "url": "https://www.radiotimes.com/tv/sport/football/crystal-palace-bournemouth-premier-league-2026-27-preview/",
-  "published": "Wed, 30 Dec 2026 14:30:05 GMT",
+  "title": "What channel is Aston Villa v Liverpool Premier League match on? TV coverage, live stream and kick-off time",
+  "url": "https://www.radiotimes.com/tv/sport/football/aston-villa-liverpool-premier-league-2026-27-preview/",
+  "published": "Wed, 30 Dec 2026 15:30:21 GMT",
   "via": "rss",
   "reason": "sports-section"
  },
  {
   "source": "Radio Times",
-  "title": "What channel is Coventry v Brentford Premier League match on? TV coverage, live stream and kick-off time",
-  "url": "https://www.radiotimes.com/tv/sport/football/coventry-brentford-premier-league-2026-27-preview/",
-  "published": "Wed, 30 Dec 2026 14:00:03 GMT",
+  "title": "What channel is Newcastle v Nottingham Forest Premier League match on? TV coverage, live stream and kick-off time",
+  "url": "https://www.radiotimes.com/tv/sport/football/newcastle-nottingham-forest-premier-league-2026-27-preview/",
+  "published": "Wed, 30 Dec 2026 15:15:41 GMT",
   "via": "rss",
   "reason": "sports-section"
  },
  {
+  "source": "Radio Times",
+  "title": "What channel is Rangers v Dundee Scottish Premiership match on? TV coverage, live stream and kick-off time",
+  "url": "https://www.radiotimes.com/tv/sport/football/rangers-dundee-scottish-premiership-2026-27-preview/",
+  "published": "Wed, 30 Dec 2026 15:15:34 GMT",
+  "via": "rss",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Radio Times",
+  "title": "What channel is Fulham v Arsenal Premier League match on? TV coverage, live stream and kick-off time",
+  "url": "https://www.radiotimes.com/tv/sport/football/fulham-arsenal-premier-league-2026-27-preview/",
+  "published": "Wed, 30 Dec 2026 15:00:43 GMT",
+  "via": "rss",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Radio Times",
+  "title": "What channel is Dundee United v Celtic Scottish Premiership on? TV coverage, live stream and kick-off time",
+  "url": "https://www.radiotimes.com/tv/sport/football/dundee-united-celtic-scottish-premiership-2026-27-preview/",
+  "published": "Wed, 30 Dec 2026 15:00:20 GMT",
+  "via": "rss",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Radio Times",
+  "title": "What channel is Man Utd v Sunderland Premier League match on? TV coverage, live stream and kick-off time",
+  "url": "https://www.radiotimes.com/tv/sport/football/man-utd-sunderland-premier-league-2026-27-preview/",
+  "published": "Wed, 30 Dec 2026 14:45:22 GMT",
+  "via": "rss",
+  "reason": "sports-section"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "aaron johnson.html",
+  "url": "https://www.famousbirthdays.com/people/aaron-johnson.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "brady noon.html",
+  "url": "https://www.famousbirthdays.com/people/brady-noon.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "dean withers.html",
+  "url": "https://www.famousbirthdays.com/people/dean-withers.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "denny love.html",
+  "url": "https://www.famousbirthdays.com/people/denny-love.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "dominic fike.html",
+  "url": "https://www.famousbirthdays.com/people/dominic-fike.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "ellie goulding.html",
+  "url": "https://www.famousbirthdays.com/people/ellie-goulding.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "grwmia o.html",
+  "url": "https://www.famousbirthdays.com/people/grwmia-o.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "haskell rz.html",
+  "url": "https://www.famousbirthdays.com/people/haskell-rz.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "lani aliza.html",
+  "url": "https://www.famousbirthdays.com/people/lani-aliza.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "noah marwah.html",
+  "url": "https://www.famousbirthdays.com/people/noah-marwah.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "sophia laforteza.html",
+  "url": "https://www.famousbirthdays.com/people/sophia-laforteza.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
+  "source": "Famous Birthdays",
+  "title": "trevor wallace.html",
+  "url": "https://www.famousbirthdays.com/people/trevor-wallace.html",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-junk"
+ },
+ {
   "source": "Interesting Engineering",
-  "title": "Scientists build world’s first chip-based encryption network that runs 93 miles",
-  "url": "https://interestingengineering.com/innovation/93-mile-long-chip-based-qkd-network",
-  "published": "Wed, 30 Dec 2026 14:37:31 +0000",
+  "title": "US Army gets first M1E3 Abrams prototype designed to tackle drones and modern threats",
+  "url": "https://interestingengineering.com/military/us-army-receives-m1e3-abrams-tank",
+  "published": "Wed, 30 Dec 2026 15:39:56 +0000",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  },
  {
   "source": "Interesting Engineering",
-  "title": "Top 7 discoveries of 2026, from mineral finds to fossils – Interesting Engineering",
-  "url": "https://interestingengineering.com/science/top-7-discoveries-of-2026",
-  "published": "Wed, 30 Dec 2026 14:26:07 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
- },
- {
-  "source": "Interesting Engineering",
-  "title": "AGIBOT unveils NORA, a humanoid robot built to dance and entertain crowds",
-  "url": "https://interestingengineering.com/ai-robotics/nora-agibot-unveils-humanoid-robot",
-  "published": "Wed, 30 Dec 2026 14:09:51 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
- },
- {
-  "source": "Interesting Engineering",
-  "title": "Chinese startup switches on compact nuclear fusion prototype built in 18 months",
-  "url": "https://interestingengineering.com/energy/nova-1-achieves-first-plasma",
-  "published": "Wed, 30 Dec 2026 14:05:54 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
- },
- {
-  "source": "Interesting Engineering",
-  "title": "US-developed silicon anode hits 550 mAh/g, 50% above graphite’s theoretical limit",
-  "url": "https://interestingengineering.com/energy/silicon-anode-battery-prototype-cells",
-  "published": "Wed, 30 Dec 2026 14:00:30 +0000",
+  "title": "Top 7 must-read robotics stories of 2026 – Interesting Engineering",
+  "url": "https://interestingengineering.com/ai-robotics/top-seven-robotics-stories-2026",
+  "published": "Wed, 30 Dec 2026 15:29:04 +0000",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  },
  {
   "source": "Futurism",
-  "title": "Trump’s “Evidence” for Attacking Cuba Includes a Cheapo Drone You Can Buy on Amazon for $60",
-  "url": "https://futurism.com/robots-and-machines/trump-evidence-cuba-drone-amazon",
-  "published": "Wed, 30 Dec 2026 09:25:17 -0500",
+  "title": "Meta’s Head of AI Issues Ridiculous Apology for Calling Humans “R*****s” and Saying It’s Time for AI to Replace Them, Planning to Hollow Out the “Entirety of Human Society and Economy, Kind of Like Slurping a Bone Marrow”",
+  "url": "https://futurism.com/future-society/meta-ai-head-apology-humans-replace",
+  "published": "Wed, 30 Dec 2026 10:13:40 -0500",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  },
  {
-  "source": "ScienceAlert",
-  "title": "Brain Scans Suggest Children With ADHD Actually Fall Into 2 Opposite Neurological Profiles",
-  "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-  "published": "Wed, 30 Dec 2026 14:00:00 +0000",
+  "source": "Bored Panda",
+  "title": "Artist Chow Hon Lam Shared His 30 Best ‘Buddy Gator’ Comics About Friendship And Kindness",
+  "url": "https://www.boredpanda.com/best-of-comics-buddy-gator/",
+  "published": "Wed, 30 Dec 2026 14:58:22 +0000",
+  "via": "rss",
+  "reason": "fallback-blocked-non-entertainment"
+ },
+ {
+  "source": "Bored Panda",
+  "title": "“At Least They Know It’s Wrong”: Influencer’s Parenting Slammed After She’s Caught In Awkward Photo-Editing Scandal",
+  "url": "https://www.boredpanda.com/influencer-fahriye-evcen-slammed-editing-tablet-child-photo/",
+  "published": "Wed, 30 Dec 2026 13:01:02 +0000",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  },
  {
   "source": "Hindustan Times — Trending",
-  "title": "Massive snow cutters deployed in Kashmir to keep Vande Bharat trains running amid heavy snowfall. Watch",
-  "url": "https://www.hindustantimes.com/trending/massive-snow-cutters-deployed-in-kashmir-to-keep-vande-bharat-trains-running-amid-heavy-snowfall-watch-101798637562810.html",
-  "published": "Wed, 30 Dec 2026 19:14:49 +0530",
-  "via": "rss",
-  "reason": "off-topic:weather"
- },
- {
-  "source": "LADbible",
-  "title": "Man thought he was in pain from 'leg day' but first discovered it was rare cancer through AI",
-  "url": "https://www.ladbible.com/lifestyle/adrian-dittmann-cancer-lymphoma-health-lifestyle-449692-20261230",
-  "published": "2026-12-30T14:23:09.440Z",
+  "title": "Unacademy's Gaurav Munjal explains why he booked 5-star hotel suite during Covid: 'I’m not a work-from-home guy'",
+  "url": "https://www.hindustantimes.com/trending/unacademys-gaurav-munjal-explains-why-he-booked-5-star-hotel-suite-during-covid-i-m-not-a-work-from-home-guy-101798642673869.html",
+  "published": "Wed, 30 Dec 2026 20:49:39 +0530",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  },
  {
-  "source": "LADbible",
-  "title": "Man, 24, approved for euthanasia after being told he’s ineligible for care at home",
-  "url": "https://www.ladbible.com/news/world-news/euthanasia-man-disability-canada-approved-242578-20261230",
-  "published": "2026-12-30T14:20:57.998Z",
+  "source": "UNILAD",
+  "title": "Santa Cruz County introduces cigarette filter ban, and European cities have called for the same",
+  "url": "https://www.unilad.com/news/us-news/santa-cruz-county-cigarette-filter-ban-794613-20261230",
+  "published": "2026-12-30T15:23:39.659Z",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  },
  {
-  "source": "LADbible",
-  "title": "Thrill-seeker sent flying off 135ft waterslide at 60mph in terrifying footage after failing to cross legs",
-  "url": "https://www.ladbible.com/news/world-news/brazil-beach-park-water-slide-insano-man-ordeal-safety-row-210799-20261230",
-  "published": "2026-12-30T14:07:52.084Z",
+  "source": "TechCrunch",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "published": "Wed, 30 Dec 2026 15:27:00 +0000",
+  "via": "rss",
+  "reason": "fallback-blocked-non-entertainment"
+ },
+ {
+  "source": "TechCrunch",
+  "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+  "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+  "published": "Wed, 30 Dec 2026 15:00:00 +0000",
   "via": "rss",
   "reason": "fallback-blocked-non-entertainment"
  }
