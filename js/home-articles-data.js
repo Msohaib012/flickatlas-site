@@ -156,6 +156,55 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 30 Dec 2026 15:00:21 GMT"
   },
+  "1jsa1k0": {
+    "id": "1jsa1k0",
+    "type": "news",
+    "headline": "Dune 3 Confirms Major China Release Following Early Screening Controversies",
+    "dek": "After facing sudden cancellations and removal from early screenings due to costume inspiration controversies, Dune: Part Three has officially been cleared for a theatrical rollout in China.",
+    "entities": {
+      "people": [
+        "Marcos Melendez",
+        "Jacqueline West",
+        "Paul Atreides",
+        "Timothée Chalamet",
+        "Denis Villeneuve",
+        "Florence Pugh",
+        "Princess Irulan",
+        "Anya Taylor-Joy",
+        "Alia Atreides",
+        "Zendaya",
+        "Chani",
+        "Jon Spaihts",
+        "Frank Herbert",
+        "Cale Boyter",
+        "Mary Parent",
+        "Tanya Lapointe",
+        "Robert Pattinson"
+      ],
+      "titles": [
+        "Dune 3",
+        "Dune: Part Three",
+        "Variety",
+        "Dune",
+        "Dune: Part Two",
+        "James Bond"
+      ]
+    },
+    "keywords": [
+      "Dune: Part Three China release",
+      "Timothee Chalamet Dune 3",
+      "Denis Villeneuve Dune Part Three",
+      "Jacqueline West Dalai Lama"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/zendaya-dune-3.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Dune 3 Confirms Major China Release Following Early Screening Controversies",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 15:00:19 GMT"
+  },
   "1a116o2": {
     "id": "1a116o2",
     "type": "news",
@@ -288,6 +337,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-30T14:56:06Z"
+  },
+  "1uune8l": {
+    "id": "1uune8l",
+    "type": "news",
+    "headline": "Santos FC Goalkeeper Diógenes Vinicius da Silva Passes Away at 25 in Tragic Speedboat Accident",
+    "dek": "The football community mourns the loss of Santos FC goalkeeper Diógenes Vinicius da Silva, who died alongside his 11-month-old son, mother, and the child's nanny following a devastating speedboat accident off the coast of Rio de Janeiro state.",
+    "entities": {
+      "people": [
+        "Diógenes Vinicius da Silva",
+        "Miguel Vinicius",
+        "Vilma Maria Silva",
+        "Kátia Regina Nunes",
+        "Maria Clara Coutinho"
+      ],
+      "titles": [
+        "Copa São Paulo Junior Soccer"
+      ]
+    },
+    "keywords": [
+      "Diogenes Vinicius da Silva",
+      "Santos FC goalkeeper",
+      "Miguel Vinicius",
+      "Rio de Janeiro boat accident"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/b0a384a87c34-3ge1hm1.jpg",
+        "caption": "Santos FC Goalkeeper Diógenes Vinicius da Silva Passes Away at 25 in Tragic Speedboat Accident",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 14:53:28 GMT"
   },
   "1svpsrb": {
     "id": "1svpsrb",
@@ -885,6 +966,78 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 30 Dec 2026 09:54:06 +0000"
+  },
+  "1vrjl0y": {
+    "id": "1vrjl0y",
+    "type": "news",
+    "headline": "Jack Black Shares Insights on Juggling Multiple Roles in Jumanji: Open World",
+    "dek": "The acclaimed actor discusses the unique challenges of portraying distinct personalities and bringing fresh dynamics to the concluding installment of the blockbuster franchise.",
+    "entities": {
+      "people": [
+        "Jack Black",
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Karen Gillan",
+        "Dan Hildebrand",
+        "Samay Raina",
+        "Sheldon Shelly Oberon",
+        "Donatas",
+        "Mouse Finbar"
+      ],
+      "titles": [
+        "Jumanji: Open World",
+        "Jumanji"
+      ]
+    },
+    "keywords": [
+      "Jack Black Jumanji Open World",
+      "Jumanji Open World release date",
+      "Jumanji Open World Sony Pictures India",
+      "Samay Raina Jumanji Hindi"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/exclusive-jack-black-discusses-playing-multiple-personalities-in-jumanji-open1798624200.jpg",
+        "caption": "Jack Black Shares Insights on Juggling Multiple Roles in Jumanji: Open World",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-30T15:22:09+05:30"
+  },
+  "fktkhs": {
+    "id": "fktkhs",
+    "type": "news",
+    "headline": "Shah Rukh Khan Drops Warm New King Promo Following Pandal Controversy",
+    "dek": "Superstar Shah Rukh Khan shares a fresh promotional clip for King, shifting focus to family warmth and unseen moments after recent controversy and cuts.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Vijay",
+        "Deepika Padukone",
+        "Kareena Kapoor",
+        "Amita Sachdeva",
+        "Arshad Warsi"
+      ],
+      "titles": [
+        "King",
+        "Baadshah"
+      ]
+    },
+    "keywords": [
+      "Shah Rukh Khan King promo",
+      "Suhana Khan King film",
+      "King movie controversy",
+      "Baadshah song reference King"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/shah-rukh-khan-s-new-king-promo-catches-the-attention-of-netizens1798624094.jpg",
+        "caption": "Shah Rukh Khan Drops Warm New King Promo Following Pandal Controversy",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2026-12-30T15:20:03+05:30"
   },
   "bg956h": {
     "id": "bg956h",
@@ -4759,213 +4912,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 10:26:57 +0000"
   },
-  "smxomn": {
-    "id": "smxomn",
-    "type": "news",
-    "headline": "Yash Raj Films Prepares For Mardaani 4 With Rani Mukerji And Director Abhiraj Minawala",
-    "dek": "Following the success of Mardaani 3, Yash Raj Films is reportedly moving forward with the fourth installment of the cop thriller franchise, featuring Rani Mukerji and directed by Abhiraj Minawala.",
-    "entities": {
-      "people": [
-        "Rani Mukerji",
-        "Abhiraj Minawala",
-        "Shivani Shivaji Roy"
-      ],
-      "titles": [
-        "Mardaani",
-        "Mardaani 2",
-        "Mardaani 3",
-        "Mardaani 4"
-      ]
-    },
-    "keywords": [
-      "Mardaani 4",
-      "Rani Mukerji",
-      "Abhiraj Minawala",
-      "Yash Raj Films",
-      "Mardaani 3 box office"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029389.jpg",
-        "caption": "Yash Raj Films Prepares For Mardaani 4 With Rani Mukerji And Director Abhiraj Minawala",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 10:26:15 +0000"
-  },
-  "1waugmq": {
-    "id": "1waugmq",
-    "type": "news",
-    "headline": "Memorable Moments and Big Winners at The Aspect Filmfare OTT Awards 2026",
-    "dek": "The seventh edition of the Filmfare OTT Awards brought together streaming stars, emotional acceptance speeches, and historic regional expansions.",
-    "entities": {
-      "people": [
-        "Aksha Kamboj",
-        "Jitesh Pillaai",
-        "Honey Trehan",
-        "Aryan Khan",
-        "Vir Hirani",
-        "Vedika Pinto",
-        "Ravi Kishan",
-        "Sheeba Chaddha",
-        "Raghav Juyal",
-        "Sunita Rajwar",
-        "Jim Sarbh",
-        "Mona Singh",
-        "Rahul Bhat",
-        "Geetika Vidya Ohlyan",
-        "Tisca Chopra",
-        "Anurag Kashyap",
-        "Vaibhav Vishant",
-        "Ramandeep Yadav",
-        "Mahima Makwana",
-        "Pooja Tolani",
-        "Garima Sadhwani",
-        "Gauri Khan",
-        "Babil Khan",
-        "Geetanjali Kulkarni",
-        "Madhuri Dixit",
-        "Triptii Dimri",
-        "Dharna Durga",
-        "Sara Ali Khan",
-        "Ibrahim",
-        "Divya Dutta",
-        "Nikkhil Advani",
-        "Mahatma Gandhi",
-        "Rasika Dugal",
-        "Prosit Roy",
-        "Imtiaz Ali",
-        "Om Raut",
-        "Nitesh Tiwari",
-        "Akash Makhija",
-        "Konkona Sen Sharma",
-        "Amol Parashar",
-        "Tiger Shroff",
-        "Jaideep Ahlawat",
-        "Abhay Verma",
-        "Monika Panwar",
-        "Barun Sobti",
-        "Vikrant Massey",
-        "Suvinder Vicky",
-        "Meenakshi Seshadri",
-        "Manisha Koirala",
-        "Anup Soni"
-      ],
-      "titles": [
-        "Kohrra: Season 2",
-        "The Ba***ds Of Bollywood",
-        "Satluj",
-        "Raakh",
-        "Maamla Legal Hai Season 2",
-        "Bakaiti Season 1",
-        "The Great Shamsuddin Family",
-        "Saali Mohabbat",
-        "The Chronicles of the 4.5 Gang",
-        "Kuttram Purindhavan: The Guilty One",
-        "Mayasabha",
-        "Jerax",
-        "Abracadabra",
-        "Razaa",
-        "Khelne Chalogi",
-        "Bhintila Paath",
-        "Pulp Fiction",
-        "Maa Behen",
-        "Chiraiya",
-        "Freedom At Midnight",
-        "Delhi Crime: Season 3"
-      ]
-    },
-    "keywords": [
-      "Aspect Filmfare OTT Awards 2026",
-      "Filmfare OTT South winners",
-      "Aryan Khan Filmfare award",
-      "Kohrra Season 2 awards"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/filmfare-ott-cover-filmfare-ott-cover-filmfare-ott-cover1798532545.jpg",
-        "caption": "Memorable Moments and Big Winners at The Aspect Filmfare OTT Awards 2026",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-29T15:53:13+05:30"
-  },
-  "kz1l61": {
-    "id": "kz1l61",
-    "type": "news",
-    "headline": "Jim Caviezel's Zero A.D.: The Birth of Christ Loses Over 1,500 Theaters Ahead of Christmas",
-    "dek": "Despite opening at the top of the domestic box office earlier in December, Alejandro Monteverde's historical drama suffered a steep theater drop on Christmas Day.",
-    "entities": {
-      "people": [
-        "Jim Caviezel",
-        "Alejandro Monteverde",
-        "Mel Gibson",
-        "Deva Cassel",
-        "Monica Bellucci"
-      ],
-      "titles": [
-        "Zero A.D.: The Birth of Christ",
-        "The Passion of the Christ"
-      ]
-    },
-    "keywords": [
-      "Zero A.D. The Birth of Christ",
-      "Jim Caviezel",
-      "Alejandro Monteverde",
-      "Deva Cassel"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/zero-ad-the-birth-of-christ-sam-worthington.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Jim Caviezel's Zero A.D.: The Birth of Christ Loses Over 1,500 Theaters Ahead of Christmas",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 10:00:18 GMT"
-  },
-  "u7zu86": {
-    "id": "u7zu86",
-    "type": "news",
-    "headline": "The Hidden Koffee With Karan 9 Episode: Why Alia Bhatt Asked Karan Johar To Shelve Her Family Special",
-    "dek": "Discover the exclusive story behind the Koffee With Karan Season 9 episode featuring Alia Bhatt, Mahesh Bhatt, and Shaheen Bhatt that was shelved before airing.",
-    "entities": {
-      "people": [
-        "Alia Bhatt",
-        "Karan Johar",
-        "Mahesh Bhatt",
-        "Shaheen Bhatt",
-        "Salman Khan",
-        "Akshay Kumar",
-        "Varun Dhawan",
-        "Kareena Kapoor Khan",
-        "Saif Ali Khan",
-        "Neha Dhupia",
-        "Rannvijay Singha",
-        "Rhea Chakraborty",
-        "Malaika Arora",
-        "Maheep Kapoor",
-        "Kusha Kapila"
-      ],
-      "titles": [
-        "Koffee With Karan",
-        "Love War"
-      ]
-    },
-    "keywords": [
-      "Alia Bhatt Koffee With Karan 9",
-      "Karan Johar Koffee With Karan Season 9",
-      "Alia Bhatt Mahesh Bhatt Shaheen Bhatt KWK",
-      "Koffee With Karan 9 shelved episode"
-    ],
-    "images": [
-      {
-        "url": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Koffee-With-Karan-9.jpg",
-        "caption": "The Hidden Koffee With Karan 9 Episode: Why Alia Bhatt Asked Karan Johar To Shelve Her Family Special",
-        "source": "Bollywood Hungama"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 11:57:33 +0200"
-  },
   "1t0p7iq": {
     "id": "1t0p7iq",
     "type": "news",
@@ -5227,52 +5173,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-27T15:00:27Z"
-  },
-  "1jv1az4": {
-    "id": "1jv1az4",
-    "type": "news",
-    "headline": "Jumanji: Open World Smashes Box Office Records with Historic Christmas Day Debut",
-    "dek": "Sony Pictures' latest installment establishes a new benchmark for holiday openings, overtaking past festive champions.",
-    "entities": {
-      "people": [
-        "AJ Pitts",
-        "Jake Kasdan",
-        "Robin Williams",
-        "Karen Gillan",
-        "Dwayne Johnson",
-        "Jack Black",
-        "Kevin Hart",
-        "Lily Collins",
-        "Daniel Radcliffe",
-        "Dominic McLaughlin",
-        "Callum Turner",
-        "Dua Lipa",
-        "Clint Eastwood",
-        "Scott Eastwood"
-      ],
-      "titles": [
-        "Jumanji: Open World",
-        "Werwulf",
-        "Mr. Irrelevant",
-        "Sherlock Holmes",
-        "Jumanji",
-        "Avengers: Doomsday"
-      ]
-    },
-    "keywords": [
-      "Jumanji Open World box office records",
-      "Jumanji Open World Christmas Day debut",
-      "Jumanji Open World Sony Pictures",
-      "Jumanji Open World holiday opening"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/jumanji-history.jpg",
-        "caption": "Jumanji: Open World Smashes Box Office Records with Historic Christmas Day Debut",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Sun, 27 Dec 2026 00:55:27 +0000"
   },
   "17p6qp5": {
     "id": "17p6qp5",

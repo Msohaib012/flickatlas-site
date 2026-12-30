@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-29T16:51:14Z",
-    "run_id": "52567993194",
-    "status": "success",
-    "checked": {
-     "candidates": 374,
-     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Huma Qureshi leases out Mumbai apartment for Rs 72,000 per month",
-      "Year Ender 2026: Films That Dominated Box Office This Year; Dhurandhar 2, Ramayana To The Odyssey",
-      "Chunsa International Film Festival 2026 Winners List: Yim Si-Wan Bags Popularity Award; Lee Dong Wook Snug BIG",
-      "Box Office: Shah Rukh Khan Becomes 3rd Bollywood Male Star To Cross The 3000 Crore Mark Worldwide Post-COVID!",
-      "Nani praises Vishnu Vishal and Mamitha Baiju’s ‘Irandu Vaanam’",
-      "Is Shah Rukh Khan’s new ‘King’ promo caption a playful take on the fight scene row?",
-      "Katy Perry and Justin Trudeau reportedly plan to get engaged",
-      "Glass diamond bridge shown in SRK's 'King' is real, and there’s a cafe inside it in Georgia",
-      "Chiranjeevi did not think Ravi Teja had the looks to become a hero when they first met",
-      "Arshad Warsi says there cannot be another SRK, praises Suhana amid King row",
-      "Fahadh's Asareeri faces censor hurdle over political reference? Here's what we know",
-      "Daddy coolest: Saif Ali Khan wins fans over in Kareena's holiday pics with sons",
-      "I’m So Happy The Harry Potter Show Is Putting Respect On Two Underused Characters From The Movies",
-      "Alan Ritchson Is Straight Trolling MCU Fans After Showing Off What He’d Look Like As Thor Variant",
-      "Reboots Can Be Dicey, But These Rockford Files Reviews Have Me Hyped",
-      "Margot Robbie and Sydney Sweeney’s (Very) R-Rated Tarantino Hit Officially Has a New Streaming Home",
-      "Forget ‘Lioness,’ Paramount’s 20+ Year Old Crime Series Is a 950-Day Streaming Hit",
-      "Walton Goggins’ Prime Video Sci-Fi Hit Officially Lands Just Behind ‘House of the Dragon’ on 2026's Most-Pirated List",
-      "‘The Rookie’ Is Officially Bringing Back Chen’s Greatest Ally",
-      "One of 2026's Biggest Western Series Will Officially Return in 2027"
-     ],
-     "updated": [],
-     "count": 357,
-     "detail": "374 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-29T17:52:06Z",
     "run_id": "52579034078",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "337 stories, 14 duplicates removed, 76 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-29T16:52:02Z",
-    "run_id": "52567993194",
+    "run_at": "2026-12-30T16:51:16Z",
+    "run_id": "52795771401",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 321,
+     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Arshad Warsi Praises Shah Rukh Khan and Suhana Khan in King Amid Durga Puja Controversy",
-      "First Look At Avengers: Secret Wars Production Location Hints At Wild New Battleworld Region",
-      "Actor Huma Qureshi Rents Out Andheri West Apartment For Rs 72,000 Per Month",
-      "Fact Check: The Truth Behind the Viral Video of Virat Kohli and Anushka Sharma and Their Recent Privacy Controversy"
+      "'Didn't Get The Ending...': YHM Fame Krishna Mukherjee Announces Divorce From Husband After 3 Yrs Of Marriage",
+      "makers who donned the directors hat for the first time in 2026_ 87972.html",
+      "ultimate new year party playlist for bollywood lovers 87980.html",
+      "robert eggers werwulf denied certification in india over alleged satanism and cannibalism 87979.html",
+      "rani mukerjis mardaani 4 script reportedly locked to go on floors in may 2027_ 87977.html",
+      "jumanji open world dwayne johnson kevin hart look back at a decade of friendship 87976.html",
+      "exclusive jack black discusses playing multiple personalities in jumanji open world 87975.html",
+      "shah rukh khans new king promo catches the attention of netizens 87974.html",
+      "tairaki trailer explores the world of competitive swimming through a story of resilience 87973.html",
+      "photo bts band member v celebrates his birthday with an archival dump of his childhood pictures 87971.html",
+      "maharaja director nithilan saminathan praises ram kumars irandu vaanam 87970.html",
+      "ajith kumars gladiators trailer offers a glimpse into his life beyond cinema 87969.html",
+      "mamitha baiju emerges as one of 2026s biggest commercial success stories 87968.html",
+      "bollywoods most heartwarming family moments of 2026_ 87967.html",
+      "arijit singh gets stuck in traffic enroute to his concert borrows scooter from fan 87965.html",
+      "‘Purushan’: Vishal and Tamannaah unveil new poster, confirm Pongal release",
+      "Sonakshi-Zaheer face backlash for attending Pak singer Rahat Fateh Ali Khan's Dubai qawwali night",
+      "Kiran Abbavaram questions lack of screens for ‘Reality’ in Hyderabad",
+      "Internet reacts after Rishab Shetty skips tagging Rakshit's ex-fiancé Rashmika Mandanna in post on Kirik Party completing 10 years of release",
+      "Koffee With Karan’s Koffee Awards: Shah Rukh Khan wins despite being a no-show"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 299,
+     "detail": "321 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-30T16:52:15Z",
+    "run_id": "52795771401",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan Drops Warm New King Promo Following Pandal Controversy",
+      "Santos FC Goalkeeper Diógenes Vinicius da Silva Passes Away at 25 in Tragic Speedboat Accident",
+      "Dune 3 Confirms Major China Release Following Early Screening Controversies",
+      "Jack Black Shares Insights on Juggling Multiple Roles in Jumanji: Open World"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-29T16:52:07Z",
-    "run_id": "52567993194",
-    "status": "success",
-    "checked": {
-     "candidates": 862,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 860, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1906,27 @@
      "detail": "now 861, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-29T16:52:10Z",
-    "run_id": "52567993194",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-30T16:52:15Z",
+    "run_id": "52795771401",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 863,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 861, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2396,27 +2379,33 @@
      "count": 6
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-30T16:52:18Z",
+    "run_id": "52795771401",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "iouo61",
+      "4ih739",
+      "1vrjl0y",
+      "1t0p7iq",
+      "1cmnpe1",
+      "12y4mu1"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-29T16:52:07Z",
-    "run_id": "52567993194",
-    "status": "success",
-    "checked": {
-     "candidates": 926,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 856 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2830,19 +2819,27 @@
      "detail": "+0 new rows, 12 updated rows, 859 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-30T16:52:16Z",
+    "run_id": "52795771401",
+    "status": "success",
+    "checked": {
+     "candidates": 929,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 859 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3079,32 +3076,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-29T16:52:09Z",
-    "run_id": "52567993194",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "First Look At Avengers: Secret Wars Production Location Hints At Wild New Battleworld Region",
-      "Actor Huma Qureshi Rents Out Andheri West Apartment For Rs 72,000 Per Month",
-      "Arshad Warsi Praises Shah Rukh Khan and Suhana Khan in King Amid Durga Puja Controversy",
-      "Fact Check: The Truth Behind the Viral Video of Virat Kohli and Anushka Sharma and Their Recent Privacy Controversy"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3640,19 +3624,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-30T16:52:17Z",
+    "run_id": "52795771401",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Santos FC Goalkeeper Diógenes Vinicius da Silva Passes Away at 25 in Tragic Speedboat Accident",
+      "Dune 3 Confirms Major China Release Following Early Screening Controversies",
+      "Jack Black Shares Insights on Juggling Multiple Roles in Jumanji: Open World",
+      "Shah Rukh Khan Drops Warm New King Promo Following Pandal Controversy"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3920,19 +3917,19 @@
      "count": 2
     },
     "reason": null
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4243,31 +4240,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-29T16:52:01Z",
-    "run_id": "52567993194",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 357 still unprocessed; today by category: movies 7/6, tv_dramas 13/4, episodes 0/2, box_office 11/6, celebrities_events 17/5, upcoming_releases 5/4, ott_streaming 8/4, trailers 1/3, awards 1/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Arshad Warsi Praises Shah Rukh Khan and Suhana Khan in King Amid Durga Puja Controversy",
-      "First Look At Avengers: Secret Wars Production Location Hints At Wild New Battleworld Region",
-      "Actor Huma Qureshi Rents Out Andheri West Apartment For Rs 72,000 Per Month",
-      "Fact Check: The Truth Behind the Viral Video of Virat Kohli and Anushka Sharma and Their Recent Privacy Controversy"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4773,19 +4758,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-30T16:52:14Z",
+    "run_id": "52795771401",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 299 still unprocessed; today by category: movies 12/6, tv_dramas 14/4, episodes 0/2, box_office 9/6, celebrities_events 13/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan Drops Warm New King Promo Following Pandal Controversy",
+      "Santos FC Goalkeeper Diógenes Vinicius da Silva Passes Away at 25 in Tragic Speedboat Accident",
+      "Dune 3 Confirms Major China Release Following Early Screening Controversies",
+      "Jack Black Shares Insights on Juggling Multiple Roles in Jumanji: Open World"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5099,24 +5096,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5461,19 +5453,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5798,19 +5795,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 11,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6060,19 +6062,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6307,19 +6309,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6608,19 +6610,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6861,19 +6863,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7103,19 +7105,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7364,6 +7366,16 @@
     "category": "Trending News",
     "run_at": "2026-12-30T16:13:38Z",
     "run_id": "52784896231",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7905,16 +7917,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-29T18:04:50Z",
     "run_id": "52579034078",
     "status": "skipped",
@@ -8151,19 +8153,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-29T16:52:20Z",
-    "run_id": "52567993194",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8398,8 +8400,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-30T16:52:27Z",
+    "run_id": "52795771401",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-30T16:13:38Z"
+ "updated_at": "2026-12-30T16:52:27Z"
 }
