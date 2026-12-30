@@ -37,6 +37,38 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 30 Dec 2026 20:35:55 +0200"
   },
+  "e7x07i": {
+    "id": "e7x07i",
+    "type": "news",
+    "headline": "Ex-PlayStation Boss Reveals Public Console Wars Were Strictly Theatrical Pageantry",
+    "dek": "Former Sony Interactive Entertainment Worldwide Studios chairman Shawn Layden shares insights on the true relationship between Sony, Xbox, and Nintendo.",
+    "entities": {
+      "people": [
+        "Shawn Layden",
+        "Doug Bowser",
+        "Peter Moore",
+        "Phil Spencer",
+        "Reggie Fils-Amié"
+      ],
+      "titles": [
+        "The Game Awards"
+      ]
+    },
+    "keywords": [
+      "Shawn Layden console wars",
+      "ex PlayStation boss Sony Xbox Nintendo",
+      "Shawn Layden Kit and Krysta podcast",
+      "Sony and Xbox rivalry theater"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/eXESjQp3rquJ72YoCCPJN3-1920-80.jpg",
+        "caption": "Ex-PlayStation Boss Reveals Public Console Wars Were Strictly Theatrical Pageantry",
+        "source": "Total Film (GamesRadar)"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 17:32:07 +0000"
+  },
   "fr2kv3": {
     "id": "fr2kv3",
     "type": "news",
@@ -4815,38 +4847,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 29 Dec 2026 12:00:19 GMT"
-  },
-  "1nutvmq": {
-    "id": "1nutvmq",
-    "type": "news",
-    "headline": "Dungeon Crawler Carl Author Matt Dinniman Details Role in TV Adaptation",
-    "dek": "Author Matt Dinniman opens up about his co-executive producer duties for the upcoming television adaptation of Dungeon Crawler Carl, discussing the writers' room and his creative input.",
-    "entities": {
-      "people": [
-        "Matt Dinniman",
-        "Seth MacFarlane",
-        "Christopher Yost",
-        "Jeff Hays"
-      ],
-      "titles": [
-        "Dungeon Crawler Carl"
-      ]
-    },
-    "keywords": [
-      "Dungeon Crawler Carl TV show",
-      "Matt Dinniman Dungeon Crawler Carl",
-      "Jeff Hays Princess Donut",
-      "Seth MacFarlane Dungeon Crawler Carl",
-      "Christopher Yost showrunner"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Dungeon-Crawler-Carl.jpg?resize=1200,630",
-        "caption": "Dungeon Crawler Carl Author Matt Dinniman Details Role in TV Adaptation",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 12:00:00 +0000"
   },
   "wiuw2x": {
     "id": "wiuw2x",

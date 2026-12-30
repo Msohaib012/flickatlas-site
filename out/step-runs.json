@@ -942,29 +942,6 @@
    {
     "step": "apply_auto",
     "category": "Trending News",
-    "run_at": "2026-12-29T18:53:24Z",
-    "run_id": "52589891559",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [
-      "Purple Dahlia Episode 9 Release Timings Today: Where and When to Watch the Chinese Drama Online",
-      "Star Wars Executive Dave Filoni Defends Franchise Direction Amid Fan Criticism",
-      "Satvika Veeravalli's Journey from Corporate Life to Aakasamlo Oka Tara Stardom",
-      "‘The Rookie’ and ‘The Rookie: North’ Crossover Plans and Premiere Details Revealed"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
     "run_at": "2026-12-29T19:52:41Z",
     "run_id": "52600505900",
     "status": "success",
@@ -1490,6 +1467,24 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-30T18:15:14Z",
+    "run_id": "52807188967",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
@@ -1927,23 +1922,6 @@
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-29T18:53:34Z",
-    "run_id": "52589891559",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2409,6 +2387,23 @@
      "count": 7
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-30T18:15:16Z",
+    "run_id": "52807188967",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "multisource_boxoffice": [
@@ -3098,29 +3093,6 @@
    {
     "step": "convert_news",
     "category": "Trending News",
-    "run_at": "2026-12-29T18:53:33Z",
-    "run_id": "52589891559",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Purple Dahlia Episode 9 Release Timings Today: Where and When to Watch the Chinese Drama Online",
-      "Star Wars Executive Dave Filoni Defends Franchise Direction Amid Fan Criticism",
-      "Satvika Veeravalli's Journey from Corporate Life to Aakasamlo Oka Tara Stardom",
-      "‘The Rookie’ and ‘The Rookie: North’ Crossover Plans and Premiere Details Revealed"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
-   {
-    "step": "convert_news",
-    "category": "Trending News",
     "run_at": "2026-12-29T20:07:20Z",
     "run_id": "52600505900",
     "status": "success",
@@ -3651,6 +3623,26 @@
      ],
      "updated": [],
      "count": 7,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-30T18:15:15Z",
+    "run_id": "52807188967",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Ex-PlayStation boss says console wars were \"theater\" and Sony, Xbox, and Nintendo are \"cordial\""
+     ],
+     "updated": [],
+     "count": 1,
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
@@ -8422,5 +8414,5 @@
    }
   ]
  },
- "updated_at": "2026-12-30T18:01:10Z"
+ "updated_at": "2026-12-30T18:15:16Z"
 }

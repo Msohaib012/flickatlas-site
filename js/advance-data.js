@@ -4,42 +4,56 @@ window.FA_ADVANCE = {
     {
       "date": "2027-01-01",
       "day": "",
-      "collection": 79472
+      "collection": 104575
     }
   ],
   "1504630": [
     {
       "date": "2027-01-01",
       "day": "",
-      "collection": 18637
+      "collection": 191231
     }
   ],
   "1403738": [
     {
       "date": "2027-01-01",
       "day": "",
-      "collection": 5050
+      "collection": 13090
     }
   ],
   "1827631": [
     {
       "date": "2027-01-01",
       "day": "",
-      "collection": 1859
+      "collection": 4532
     }
   ],
   "1771335": [
     {
       "date": "2027-01-01",
       "day": "",
-      "collection": 1141
+      "collection": 2736
     }
   ],
   "1607621": [
     {
       "date": "2027-01-01",
       "day": "",
-      "collection": 1088
+      "collection": 2588
+    }
+  ],
+  "1873541": [
+    {
+      "date": "2027-01-01",
+      "day": "",
+      "collection": 7290
+    }
+  ],
+  "1887457": [
+    {
+      "date": "2027-01-01",
+      "day": "",
+      "collection": 1173
     }
   ]
 };

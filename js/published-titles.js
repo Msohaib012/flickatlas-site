@@ -121667,5 +121667,403 @@ window.FA_PUBLISHED = {
     "runtime": 140,
     "providers": [],
     "providers_wtw": []
+  },
+  "1892035": {
+    "id": 1892035,
+    "type": "movie",
+    "title": "沙海密藏",
+    "poster_path": "/3Zx9EEpcscYAHeNs6Jr71u12DuB.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 3.7395,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2026-12-29",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "286160": {
+    "id": 286160,
+    "type": "tv",
+    "title": "Whispers of Time",
+    "poster_path": "/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
+    "backdrop_path": "/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
+    "vote_average": 8.0,
+    "vote_count": 1,
+    "overview": "In 1978 China, a boy struck by a rusted sickle, leaving him mentally impaired, grows up to share a decades-long journey with a compassionate woman, defying hardships and inspiring others to rediscover life’s meaning.",
+    "industry": "world",
+    "popularity": 52.8484,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-28",
+    "networks": [
+      "Hunan Television",
+      "Mango TV"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 34,
+    "channel": "Hunan Television",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 34,
+        "air_date": "2026-12-28",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "317311": {
+    "id": 317311,
+    "type": "tv",
+    "title": "Everlasting Light",
+    "poster_path": "/87m2sGUmAvggguMpbqdVHuGeCMp.jpg",
+    "backdrop_path": "/5W50rA9nzknbibbb5kfE1J9fL1d.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Trapped in a romance built on lies, a secret-keeping Beta assistant and a volatile Alpha celebrity fight family schemes to save their love.",
+    "industry": "world",
+    "popularity": 13.2517,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN",
+      "MO"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "first_air_date": "2026-12-30",
+    "networks": [
+      "GagaOOLala"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 11,
+    "channel": "GagaOOLala",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 11,
+        "air_date": "2026-12-30",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "949057": {
+    "id": 949057,
+    "type": "movie",
+    "title": "RCB – Route Clear Bro",
+    "poster_path": "/pSCvJBZrwUab7pKaoCBHatU42xl.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 1.0402,
+    "original_language": "ta",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "ta"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "300527": {
+    "id": 300527,
+    "type": "tv",
+    "title": "Did Someone Happen to Mention Me?",
+    "poster_path": "/bwgllrBoOeLH6EJjoLc3XGXpj1e.jpg",
+    "backdrop_path": "/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
+    "vote_average": 8.1,
+    "vote_count": 17,
+    "overview": "Once Japan's most renowned actor, Gen is suddenly forgotten. Fueled by a need for recognition, he claws his way back from zero in this comedy.",
+    "industry": "world",
+    "popularity": 28.6902,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": {
+      "key": "MxQQ1S0N_wE",
+      "name": "Did Someone Happen to Mention Me? | Official Trailer | Netflix",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2026-12-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Ended",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "U/A 13+",
+    "first_air_date": "2026-10-22",
+    "networks": [
+      "Netflix"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "Netflix",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 0,
+        "episode_count": 1,
+        "air_date": "2026-11-06",
+        "name": "Specials"
+      },
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-10-22",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "IN",
+        "kind": "flatrate"
+      }
+    ]
+  },
+  "1889895": {
+    "id": 1889895,
+    "type": "movie",
+    "title": "Shreeman Sandwich",
+    "poster_path": "/3FAOPY1aO35ojo8wBNaUOHAc6r7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 0.6021,
+    "original_language": "gu",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "gu"
+    ],
+    "certification": "",
+    "release_date": "2027-01-14",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1701755": {
+    "id": 1701755,
+    "type": "movie",
+    "title": "Rango Bibaaho",
+    "poster_path": "/jk37KsPGam1OaFe8svqioKqGyzA.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A social comedy directed by Amitabha Chaterji.",
+    "industry": "bollywood",
+    "popularity": 0.4957,
+    "original_language": "bn",
+    "origin_country": [],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-15",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1235057": {
+    "id": 1235057,
+    "type": "movie",
+    "title": "Love & War",
+    "poster_path": "/eNNsYveQyZduWb37KG8WMOlaVgJ.jpg",
+    "backdrop_path": "/7h1Loq7Fdvtp8a1yljnoyqCNzu8.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Two strong-willed Army officers find their lives intertwined with a woman, forming a complicated love triangle.",
+    "industry": "bollywood",
+    "popularity": 1.8861,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-30",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Drama",
+      "War"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "NR",
+    "release_date": "2027-01-21",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };
