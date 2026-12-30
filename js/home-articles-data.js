@@ -36,6 +36,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 30 Dec 2026 11:47:13 GMT"
   },
+  "1epwy46": {
+    "id": "1epwy46",
+    "type": "news",
+    "headline": "Netflix's Bingeable 8-Part Thriller Miniseries That Everyone Is Talking About",
+    "dek": "Discover how the British adaptation of a popular 2016 novel captured global audiences and dominated streaming charts.",
+    "entities": {
+      "people": [
+        "Ben Gibbons",
+        "Harlan Coben",
+        "Agatha Christie",
+        "Michelle Keegan",
+        "Richard Armitage",
+        "Adeel Akhtar",
+        "Joanna Lumley",
+        "Danny Brocklehurst",
+        "David Moore",
+        "Nimer Rashed"
+      ],
+      "titles": [
+        "Fool Me Once",
+        "Bridgerton",
+        "Baby Reindeer"
+      ]
+    },
+    "keywords": [
+      "Fool Me Once Netflix",
+      "Michelle Keegan Fool Me Once",
+      "Harlan Coben adaptation",
+      "Fool Me Once miniseries"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/danya-griver-and-daniel-burt-in-fool-me-once.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix's Bingeable 8-Part Thriller Miniseries That Everyone Is Talking About",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 11:45:21 GMT"
+  },
   "4ih739": {
     "id": "4ih739",
     "type": "news",
@@ -138,6 +177,82 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 30 Dec 2026 11:29:34 +0000"
+  },
+  "tcbmt3": {
+    "id": "tcbmt3",
+    "type": "news",
+    "headline": "King Box Office Day 7: Shah Rukh Khan Starrer Crosses 200 Crore Nett Mark",
+    "dek": "Shah Rukh Khan's action thriller King completes its first week in theaters, maintaining a steady run at the ticket windows and crossing the 200 crore nett milestone in India.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Deepika Padukone",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Arshad Warsi",
+        "Anil Kapoor",
+        "Abhishek Bachchan",
+        "Suhana Khan",
+        "Aryan Khan"
+      ],
+      "titles": [
+        "King",
+        "Pathaan"
+      ]
+    },
+    "keywords": [
+      "King box office collection",
+      "Shah Rukh Khan King movie",
+      "King 200cr nett India",
+      "King day 7 collection",
+      "King advance booking week 1"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/kingday7mrngfeature-78181798629330.jpg",
+        "caption": "King Box Office Day 7: Shah Rukh Khan Starrer Crosses 200 Crore Nett Mark",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 16:47:01 +0530"
+  },
+  "r5ddft": {
+    "id": "r5ddft",
+    "type": "news",
+    "headline": "Emmerdale Early Release Reveals Samson Dingle Prison Sentence Extension",
+    "dek": "An early ITVX and YouTube release of Emmerdale has disclosed a major update regarding Samson Dingle's legal fate and prison term.",
+    "entities": {
+      "people": [
+        "Samson Dingle",
+        "Cain Dingle",
+        "Tom King",
+        "Sam Dingle",
+        "Belle Dingle",
+        "Kammy Hadiq",
+        "Moira",
+        "Matty",
+        "Josh"
+      ],
+      "titles": [
+        "Emmerdale"
+      ]
+    },
+    "keywords": [
+      "Emmerdale",
+      "Samson Dingle",
+      "Cain Dingle",
+      "Tom King",
+      "Belle Dingle"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/samson-dingle-emmerdale-64c22db173b98.jpg?crop=1.00xw:0.638xh;0,0&amp;resize=1200:*",
+        "caption": "Emmerdale Early Release Reveals Samson Dingle Prison Sentence Extension",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 11:05:00 +0000"
   },
   "1e20ogg": {
     "id": "1e20ogg",
@@ -337,6 +452,51 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "2026-12-30T09:46:03Z"
+  },
+  "pkhhil": {
+    "id": "pkhhil",
+    "type": "news",
+    "headline": "Chiranjeevi Recalls Receiving Rs 1,116 For His Early Work While Discussing Paychecks On Megaverse",
+    "dek": "During a promo for an upcoming episode of his Netflix talk show Megaverse, Telugu megastar Chiranjeevi compared early career paychecks with guests Ravi Teja and Nani, while director Bobby Kolli made a playful remark about the star's political past.",
+    "entities": {
+      "people": [
+        "Chiranjeevi",
+        "Nani",
+        "Ravi Teja",
+        "Amitabh Bachchan",
+        "Bapu",
+        "Kamal Haasan",
+        "Bobby Kolli",
+        "Nagarjuna",
+        "Naga Chaitanya",
+        "Akhil Akkineni",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Megaverse",
+        "Pranam Khareedu",
+        "Mana Voori Pandavulu",
+        "Aapadbandhavudu",
+        "Waltair Veerayya",
+        "Kaaka",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Chiranjeevi",
+      "Megaverse",
+      "Nani",
+      "Ravi Teja",
+      "Chiranjeevi first fee"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/Megaverse.jpg",
+        "caption": "Chiranjeevi Recalls Receiving Rs 1,116 For His Early Work While Discussing Paychecks On Megaverse",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 09:05:54 +0000"
   },
   "1tagl46": {
     "id": "1tagl46",
@@ -4831,143 +4991,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "images": [],
     "published": "Tue, 29 Dec 2026 07:10:00 +0000"
-  },
-  "1pnc8f": {
-    "id": "1pnc8f",
-    "type": "news",
-    "headline": "Brooks Nader Reflects on Her First Marriage and Wishes Ex-Husband Had Cheated",
-    "dek": "In a candid podcast appearance, model Brooks Nader opened up about her divorce from advertising executive Billy Haire, expressing unusual regrets about how their relationship concluded.",
-    "entities": {
-      "people": [
-        "Brooks Nader",
-        "Billy Haire",
-        "Jay Shetty"
-      ],
-      "titles": [
-        "On Purpose With Jay Shetty"
-      ]
-    },
-    "keywords": [
-      "Brooks Nader",
-      "Billy Haire",
-      "Brooks Nader podcast",
-      "On Purpose With Jay Shetty"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/brooks-nader-talks-ex-husband.jpg",
-        "caption": "Brooks Nader Reflects on Her First Marriage and Wishes Ex-Husband Had Cheated",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 07:02:20 +0000"
-  },
-  "16y9afc": {
-    "id": "16y9afc",
-    "type": "news",
-    "headline": "Made In Chelsea Star Maeva D'Ascanio Expresses Gratitude Over Support Following Thyroid Cancer Diagnosis",
-    "dek": "Reality star Maeva D'Ascanio reveals a papillary thyroid cancer diagnosis shared on Boxing Day, drawing an outpouring of encouragement from fans, family, and co-stars.",
-    "entities": {
-      "people": [
-        "Maeva D'Ascanio",
-        "James Taylor",
-        "Sam Prince",
-        "Tristan Phipps",
-        "Ruby Adler",
-        "Demi Jones",
-        "Emma Saunders",
-        "Miles Nazaire",
-        "Beau",
-        "Josephine Scarlett"
-      ],
-      "titles": [
-        "Made In Chelsea",
-        "Love Island"
-      ]
-    },
-    "keywords": [
-      "Maeva D'Ascanio thyroid cancer",
-      "Made In Chelsea Maeva",
-      "James Taylor Maeva D'Ascanio",
-      "papillary thyroid cancer diagnosis"
-    ],
-    "images": [],
-    "published": "2026-12-29T06:54:46Z"
-  },
-  "1lpvzgw": {
-    "id": "1lpvzgw",
-    "type": "news",
-    "headline": "Leigh-Anne Pinnock Claims Her Parting Words Were Edited Out of The Celebrity Traitors Finale",
-    "dek": "The Little Mix star opened up about her time on the BBC reality competition, revealing frustration over being overlooked and discussing unconscious bias.",
-    "entities": {
-      "people": [
-        "Leigh-Anne Pinnock",
-        "Maya Jama",
-        "James Blunt",
-        "King Kenny",
-        "Romesh Ranganathan",
-        "Sebastian Croft",
-        "Myha'la",
-        "AJ Odudu",
-        "Alana Anderson"
-      ],
-      "titles": [
-        "The Celebrity Traitors",
-        "Little Mix",
-        "I’m a Celebrity"
-      ]
-    },
-    "keywords": [
-      "Leigh-Anne Pinnock Celebrity Traitors",
-      "The Celebrity Traitors BBC",
-      "Leigh-Anne Pinnock final words cut",
-      "Celebrity Traitors final"
-    ],
-    "images": [
-      {
-        "url": "https://metro.co.uk/wp-content/uploads/2025/12/SEI_278788411-4d6f-e1766420087646.jpg?quality=90&strip=all&w=872&resize=200,200&zoom=1",
-        "caption": "Leigh-Anne Pinnock Claims Her Parting Words Were Edited Out of The Celebrity Traitors Finale",
-        "source": "Metro — Entertainment"
-      }
-    ],
-    "published": "2026-12-29T06:54:46Z"
-  },
-  "1rygvzd": {
-    "id": "1rygvzd",
-    "type": "news",
-    "headline": "Taapsee Pannu Details Her Reaction to Sakshi Tanwar Joining the Cast of Baawri",
-    "dek": "The actor opens up about her initial thoughts on sharing the screen with her co-star and shares a personal anecdote about her mother.",
-    "entities": {
-      "people": [
-        "Taapsee Pannu",
-        "Sakshi Tanwar",
-        "Saurabh Shukla",
-        "Anupam Sinha",
-        "Maqbool Khan",
-        "Anubhav Sinha",
-        "Manoj Tripathi",
-        "Dhrub Kumar Dubey",
-        "Sagar Ravindra Shirgaonkar"
-      ],
-      "titles": [
-        "Baawri",
-        "Kahaani Ghar Ghar Kii"
-      ]
-    },
-    "keywords": [
-      "Taapsee Pannu Baawri",
-      "Sakshi Tanwar Baawri",
-      "Baawri Prime Video release",
-      "Anubhav Sinha Baawri film"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/exclusive-i-thought-it-was-a-casting-coup-taapsee-pannu-on-sakshi-tanwar-s1798526625.jpg",
-        "caption": "Taapsee Pannu Details Her Reaction to Sakshi Tanwar Joining the Cast of Baawri",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-29T12:14:09+05:30"
   },
   "16ccoy9": {
     "id": "16ccoy9",
