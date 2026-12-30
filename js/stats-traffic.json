@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2026-12-30T18:01:09Z",
+  "generated": "2026-12-30T18:59:48Z",
   "realtime": {
     "active_users": 0
   },
   "today": {
-    "users": 23,
-    "pageviews": 42,
-    "sessions": 23,
-    "avg_session_seconds": 32.7
+    "users": 26,
+    "pageviews": 58,
+    "sessions": 27,
+    "avg_session_seconds": 41.7
   },
   "last7": {
-    "users": 1222,
-    "pageviews": 1428,
-    "sessions": 1244,
-    "avg_session_seconds": 9.9
+    "users": 1225,
+    "pageviews": 1444,
+    "sessions": 1248,
+    "avg_session_seconds": 10.1
   },
   "top_pages": [
     {
@@ -32,58 +32,58 @@
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 43,
-      "avg_time_seconds": 88.6
+      "views": 44,
+      "avg_time_seconds": 87.2
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 19,
-      "avg_time_seconds": 18.9
+      "views": 20,
+      "avg_time_seconds": 21.7
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 17,
-      "avg_time_seconds": 26.1
+      "views": 18,
+      "avg_time_seconds": 24.9
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 14,
-      "avg_time_seconds": 11.0
+      "views": 15,
+      "avg_time_seconds": 11.4
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 14,
-      "avg_time_seconds": 10.1
+      "views": 15,
+      "avg_time_seconds": 10.5
     },
     {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 14,
-      "avg_time_seconds": 7.6
+      "views": 15,
+      "avg_time_seconds": 7.7
     },
     {
       "path": "/episode-guides/",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
-      "views": 13,
-      "avg_time_seconds": 19.8
+      "views": 14,
+      "avg_time_seconds": 18.9
     },
     {
       "path": "/most-awaited",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 11,
-      "avg_time_seconds": 23.6
+      "views": 12,
+      "avg_time_seconds": 21.9
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1211,
-      "users": 1190
+      "sessions": 1214,
+      "users": 1192
     },
     {
       "source": "(not set)",
@@ -100,8 +100,8 @@
     {
       "source": "instagram.com",
       "medium": "referral",
-      "sessions": 4,
-      "users": 4
+      "sessions": 5,
+      "users": 5
     },
     {
       "source": "m.facebook.com",
@@ -119,11 +119,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 467
+      "users": 468
     },
     {
       "country": "Brazil",
-      "users": 160
+      "users": 161
     },
     {
       "country": "Indonesia",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 1176
+      "users": 1177
     },
     {
       "device": "mobile",
-      "users": 47
+      "users": 49
     }
   ],
   "per_post": {}
