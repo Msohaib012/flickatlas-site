@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-29T02:52:00Z",
-    "run_id": "52436195789",
-    "status": "success",
-    "checked": {
-     "candidates": 221,
-     "detail": "RSS/Atom items across 137 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "‘Avengers: Doomsday’ crosses Rs 575 crore mark in India",
-      "Actor Marlin Southerland passes away at 80",
-      "Bridgerton star Simone Ashley sings Bollywood song Jeena Jeena in Jodhpur, explores the city in auto-rickshaw",
-      "Shashwat Sachdev finds Hans Zimmer and AR Rahman's Ramayana collaboration ‘very beautiful’,  says ‘our tradition is so open’ | Interview",
-      "King box office Day 5: Rs 352 crore worldwide, domestic collections dip",
-      "Simone Ashley sings Badlapur's Jeena Jeena during Jodhpur getaway. Watch",
-      "Vijay Deverakonda on being misunderstood amid Koffee With Karan controversy",
-      "Gal Gadot’s DC Return Condition Hits A Lot Harder Now James Gunn Is Out",
-      "Emma Stone Recalled A Tender Moment With Bill Murray On Zombieland’s Set (And Pass Me A Tissue)",
-      "Prime Video Officially Says Goodbye to Tommy Lee Jones’ Western Masterclass 'The Homesman'",
-      "3 Elite Prime Video Series to Binge This Week (Dec 28-Jan 1)",
-      "Apple TV’s Biggest Sci-Fi Series Just Got a Major Upgrade Ahead of Season 2",
-      "The 10 Best-Loved Fantasy Movies of All Time, Ranked",
-      "‘Tracker’ Is Officially Bringing Back Justin Hartley’s Favorite Guest Star in 2027",
-      "‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event",
-      "Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage",
-      "Aaron Taylor-Johnson Officially Responds to Robert Pattinson Becoming James Bond: \"No Animosity\"",
-      "Clint Eastwood's Last Film Was a Near-Perfect 114-Minute Thriller That Has Become a New Streaming Hit",
-      "Netflix's 4-Season Fantasy Series Is A Masterclass In Creature Design & Worldbuilding",
-      "Daredevil: Born Again Season 3's Timeline With Avengers: Doomsday Clarified By EP"
-     ],
-     "updated": [],
-     "count": 210,
-     "detail": "214 stories, 0 duplicates removed, 7 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-29T04:25:52Z",
     "run_id": "52444062838",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "212 stories, 5 duplicates removed, 67 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2026-12-30T03:51:53Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": {
+     "candidates": 252,
+     "detail": "RSS/Atom items across 136 sources; 10 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Kusha Kapila And Swati Sachdeva Face Backlash Over Jokes About Male Staff At Yuvaa Panel, Video Goes Viral",
+      "Irandu Vaanam Box Office Collection Day 5: Vishnu Vishal And Mamitha Baiju's Film Nears ₹55 Crore Worldwide",
+      "Francesca Eastwood shares final photo of father Clint Eastwood",
+      "Chevy Chase cancels another event and says he’s still recovering from his heart issues",
+      "In 1962, Maria Conchita Alonso moved from Cuba; years later, she broke into the Hollywood industry",
+      "Inside Genelia D'Souza and Riteish Deshmukh's Rs 70 cr Worli residence",
+      "Raja Kumari opens up about women in Indian rap",
+      "'How I can have problems while driving in a Rs 1 crore car': Vamsi",
+      "Nithilan Saminathan, Rathna Kumar, and Sreeleela praise 'Irandu Vaanam'",
+      "'Avengers: Doomsday' India gross total hits Rs 582 crore",
+      "Sean ‘Diddy’ Combs’ release date from prison preponed for the 13th time",
+      "Did you know Chiranjeevi earned just THIS much for his first film?",
+      "Golden Globe-nominated Jack Lowden misses his 'Slow Horses' character between shoots",
+      "Arijit Singh wins hearts as he ditches car, hops on scooty to reach Goa concert amid massive traffic jam, internet praises his humility",
+      "Kit Harington feels contenders for James Bond role were ‘shockingly white’, but backs Robert Pattinson",
+      "Amreen Bhui, actor who plays suicide bomber in King, feels she did full justice to controversial scene, opens up on working in Shah Rukh Khan film",
+      "King box office Day 6: SRK's film beats Mirzapur The Movie, eyes Rs 400 crore",
+      "Indian Embassy hosts free King screening in Romania amid raging controversies",
+      "I put mother on Bumble: Kaveri on Shekhar Kapur-Suchitra's 'disaster' marriage",
+      "Alexandra Daddario Said Percy Jackson Spoiled Her On Movie Sets Forever (And Lady Gaga Is Involved)"
+     ],
+     "updated": [],
+     "count": 238,
+     "detail": "240 stories, 0 duplicates removed, 12 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-29T05:10:09Z",
-    "run_id": "52451582616",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "+0 articles, +0 box-office rows, 0 rows updated"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-30T03:52:39Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan's King Crosses Rs 380 Crore Worldwide on Day 6",
+      "SBS Unveils Star-Studded 2027 Drama Lineup Featuring Lee Jun Hyuk, Lee Min Ho, and Park Shin Hye",
+      "Robert Pattinson and Denzel Washington Team Up for Netflix Heist Thriller The Take",
+      "Indian Embassy in Romania Announces Free Screening of Shah Rukh Khan Starrer King"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-29T06:54:47Z",
-    "run_id": "52467668590",
-    "status": "success",
-    "checked": {
-     "candidates": 862,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 860, coming 2"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1901,27 @@
      "detail": "now 861, coming 2"
     },
     "reason": null
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-29T05:08:11Z",
-    "run_id": "52451359426",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-30T03:52:40Z",
+    "run_id": "52674172771",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 863,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 861, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2395,27 +2383,28 @@
      "count": 1
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-30T04:07:01Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "jq3tyo"
+     ],
+     "updated": [],
+     "count": 1
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-29T03:06:26Z",
-    "run_id": "52436195789",
-    "status": "success",
-    "checked": {
-     "candidates": 923,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 853 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2829,19 +2818,27 @@
      "detail": "+0 new rows, 12 updated rows, 858 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:06:43Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": {
+     "candidates": 928,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 858 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3078,31 +3075,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-29T05:10:10Z",
-    "run_id": "52451582616",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Salman Khan Celebrates 61st Birthday With Balcony Appearance And Monster Glimpse",
-      "Sienna Miller Celebrates 45th Birthday With Rare Tribute From Fiancé Oli Green",
-      "Baawri Trailer Unveiled: Taapsee Pannu and Sakshi Tanwar Star as Unconventional Cop Duo"
-     ],
-     "updated": [],
-     "count": 3,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3634,19 +3619,33 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-30T04:07:00Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan's King Crosses Rs 380 Crore Worldwide on Day 6",
+      "SBS Unveils Star-Studded 2027 Drama Lineup Featuring Lee Jun Hyuk, Lee Min Ho, and Park Shin Hye",
+      "Robert Pattinson and Denzel Washington Team Up for Netflix Heist Thriller The Take",
+      "Indian Embassy in Romania Announces Free Screening of Shah Rukh Khan Starrer King",
+      "Shah Rukh Khan Starrer King Runtime Breakdown Revealed: First Half Length and Comparison Details"
+     ],
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3914,19 +3913,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4231,31 +4230,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-29T02:52:26Z",
-    "run_id": "52436195789",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 210 still unprocessed; today by category: movies 2/6, tv_dramas 1/4, episodes 0/2, box_office 1/6, celebrities_events 4/5, upcoming_releases 0/4, ott_streaming 2/4, trailers 0/3, awards 0/2, music_ost 1/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "King Box Office Day 5: Shah Rukh Khan Starrer Crosses Rs 352 Crore Worldwide Despite Domestic Dip",
-      "Prime Video's Off Campus Becomes a Massive Binge Hit",
-      "Javed Akhtar Backs Dhurandhar Amid Naseeruddin Shah Row, Calls It Good Cinema",
-      "Crafting Your 2027 Vision Board: Essential Supplies and Manifestation Strategies"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4761,19 +4748,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-30T03:52:39Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 238 still unprocessed; today by category: movies 5/6, tv_dramas 0/4, episodes 0/2, box_office 3/6, celebrities_events 1/5, upcoming_releases 3/4, ott_streaming 0/4, trailers 0/3, awards 2/2, music_ost 2/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Shah Rukh Khan's King Crosses Rs 380 Crore Worldwide on Day 6",
+      "SBS Unveils Star-Studded 2027 Drama Lineup Featuring Lee Jun Hyuk, Lee Min Ho, and Park Shin Hye",
+      "Robert Pattinson and Denzel Washington Team Up for Netflix Heist Thriller The Take",
+      "Indian Embassy in Romania Announces Free Screening of Shah Rukh Khan Starrer King"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5087,24 +5086,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-30T03:54:08Z",
+    "run_id": "52674172771",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 88,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5449,19 +5450,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 8,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5751,19 +5757,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6013,19 +6024,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6260,19 +6271,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6556,30 +6567,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-29T03:05:32Z",
-    "run_id": "52436195789",
-    "status": "success",
-    "checked": {
-     "candidates": 1979,
-     "processed": 1979,
-     "succeeded": 1979,
-     "failed": 0,
-     "already_have_providers": 550,
-     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 1979
-    },
-    "reason": null
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6820,19 +6820,19 @@
      "count": 2001
     },
     "reason": null
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7062,19 +7062,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7327,31 +7327,42 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-30T04:06:59Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "Salman Khan's 61st Birthday Appearance Wins Over Fans As Bodyguard Shera Shares ",
+      "Lewis Cope and Lethabo Monametsi Win the Strictly Come Dancing Christmas Special",
+      "HBO's Harry Potter Series Drops New Trailer for Episodes 3 to 8 Highlighting Mag",
+      "King Box Office Collection Day 3: Shah Rukh Khan and Suhana Khan Starrer Crosses",
+      "Death Certificate Reveals Cause of Passing for 'Shazam!' Star Michael Gray",
+      "Netflix Announces Squid Game: The VIP Challenge Premiere Date for January",
+      "Bridgerton Season 5 First Look Released With Francesca and Michaela Stirling Tak",
+      "Sorting Hat Ceremony Fails to Reignite Momentum in Second Episode of HBO's Harry",
+      "Rajasthan Boy Receives National Bravery Honour",
+      "Demi Moore Celebrates Christmas with Her Three Daughters and Granddaughter Louet",
+      "Jumanji: Open World Smashes Box Office Records with Historic Christmas Day Debut",
+      "BBC Accidentally Leaks Major EastEnders Christmas Day Spoiler Featuring Danny Dy",
+      "Salman Khan Films Unveils Gritty Teaser Poster for #SVC63 with Vamshi Paidipally",
+      "Shah Rukh Khan Addresses King Durga Puja Scene Controversy and Confirms Removal",
+      "Netflix Unveils 20 Major Television Shows Returning in 2027 With Three Official "
+     ],
+     "count": 15
+    },
+    "reason": null
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-28T04:49:20Z",
-    "run_id": "52226660867",
-    "status": "success",
-    "checked": {
-     "candidates": 727,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 25; attempt cooldown deferred: 702"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7856,19 +7867,31 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-30T03:53:09Z",
+    "run_id": "52674172771",
+    "status": "success",
+    "checked": {
+     "candidates": 730,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 20; attempt cooldown deferred: 710"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8108,19 +8131,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-29T03:06:56Z",
-    "run_id": "52436195789",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8355,8 +8378,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:07:08Z",
+    "run_id": "52674172771",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-30T02:20:26Z"
+ "updated_at": "2026-12-30T04:07:08Z"
 }
