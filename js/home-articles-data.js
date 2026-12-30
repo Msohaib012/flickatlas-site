@@ -37,6 +37,238 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 30 Dec 2026 20:35:55 +0200"
   },
+  "fr2kv3": {
+    "id": "fr2kv3",
+    "type": "news",
+    "headline": "Why Prime Video's Reacher Masterfully Combines Action and Mystery",
+    "dek": "Exploring how Prime Video's flagship hit Reacher balances high-octane violence with classic crime procedurals.",
+    "entities": {
+      "people": [
+        "Ben Sherlock",
+        "Lee Child",
+        "Alan Ritchson",
+        "Maria Sten",
+        "Nick Santora"
+      ],
+      "titles": [
+        "Reacher",
+        "S.W.A.T.",
+        "MobLand",
+        "Gangs of London",
+        "Sherlock",
+        "CSI",
+        "Columbo",
+        "The Punisher",
+        "Slow Horses",
+        "Abbott Elementary"
+      ]
+    },
+    "keywords": [
+      "Reacher Prime Video",
+      "Alan Ritchson Reacher",
+      "Jack Reacher series",
+      "Prime Video action thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/reacher_adphrv-1ddd9e2f1c8d0b08ed80cea37087639e.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Prime Video's Reacher Masterfully Combines Action and Mystery",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 17:30:21 GMT"
+  },
+  "1njsgg1": {
+    "id": "1njsgg1",
+    "type": "news",
+    "headline": "King Box Office Collection Day 7: Shah Rukh Khan Film Crosses ₹200 Crore But Fails To Show Any Growth Midweek",
+    "dek": "Shah Rukh Khan's latest release King has crossed the ₹200 crore milestone in India despite a steady decline in weekday collections and prior controversies.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Siddharth Anand",
+        "Gauri Khan",
+        "Mamta Anand",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Raghav Juyal",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Abhay Verma",
+        "Amita Sachdeva",
+        "Santanu Das"
+      ],
+      "titles": [
+        "King",
+        "Pathaan",
+        "Jawan",
+        "Dhurandhar: The Revenge",
+        "Irandu Vaanam"
+      ]
+    },
+    "keywords": [
+      "King box office collection",
+      "Shah Rukh Khan King film",
+      "Suhana Khan theatrical debut",
+      "Siddharth Anand King movie"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/30/1600x900/logo/king_1798650042232_29Nd_1798650042398_B1LD_a40d1045-736e-4fc3-91e5-06f1370a723d_3wTx.jpg",
+        "caption": "King Box Office Collection Day 7: Shah Rukh Khan Film Crosses ₹200 Crore But Fails To Show Any Growth Midweek",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 22:40:00 +0530"
+  },
+  "1xgeuv": {
+    "id": "1xgeuv",
+    "type": "news",
+    "headline": "Barbara Corcoran Reveals Strict Invitation-Only Bedroom Rule With Husband Bill Higgins",
+    "dek": "The former Shark Tank star has opened up about her unique sleep arrangement with her husband of decades, explaining how separate rooms and strict boundaries keep their romance alive.",
+    "entities": {
+      "people": [
+        "Barbara Corcoran",
+        "Bill Higgins",
+        "Tom",
+        "Kate",
+        "Jamie Kern Lima"
+      ],
+      "titles": [
+        "Shark Tank",
+        "The Jamie Kern Lima Show"
+      ]
+    },
+    "keywords": [
+      "Barbara Corcoran husband Bill Higgins",
+      "Barbara Corcoran bedroom rule Shark Tank",
+      "Barbara Corcoran marriage 1988",
+      "Shark Tank star separate bedrooms"
+    ],
+    "images": [
+      {
+        "url": "https://images.hellomagazine.com/horizon/landscape/1200/a07228ba8c4a-gettyimages-2238433748.jpg",
+        "caption": "Barbara Corcoran Reveals Strict Invitation-Only Bedroom Rule With Husband Bill Higgins",
+        "source": "HELLO! Magazine"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 17:01:00 GMT"
+  },
+  "khwygt": {
+    "id": "khwygt",
+    "type": "news",
+    "headline": "Tere Mere Darmiyan Episode 22 — Watch Online on HUM TV",
+    "dek": "Tere Mere Darmiyan episode 22 aired on 2026-12-30 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Tere Mere Darmiyan"
+      ],
+      "people": [
+        "Mirza Zain Baig",
+        "Hira Khan",
+        "Areej Mohyudin",
+        "Umer Aalam",
+        "Haroon Shahid"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/fYBKfJFJAxc/hqdefault.jpg",
+        "caption": "Tere Mere Darmiyan Episode 22",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-30T17:00:21Z"
+  },
+  "9fjrav": {
+    "id": "9fjrav",
+    "type": "news",
+    "headline": "Jung Yun Ha Cast in SBS Drama Dash Alongside Shin Hye Sun",
+    "dek": "Actress Jung Yun Ha joins the upcoming SBS Wednesday-Thursday drama Dash as Ok Ja Young, starring alongside Shin Hye Sun and Kim Joon Han.",
+    "entities": {
+      "people": [
+        "Jung Yun Ha",
+        "Shin Hye Sun",
+        "Kim Joon Han",
+        "Dam Seo",
+        "Kim Ji Yeon",
+        "Lee So Eun",
+        "Park Bo Kyung"
+      ],
+      "titles": [
+        "Dash",
+        "Lady Dua",
+        "Exhuma",
+        "Big Bet",
+        "The Trunk",
+        "A Shop for Killers Season 2"
+      ]
+    },
+    "keywords": [
+      "Jung Yun Ha Dash",
+      "Shin Hye Sun Dash drama",
+      "Dash SBS drama 2027",
+      "Jung Yun Ha Ok Ja Young"
+    ],
+    "images": [
+      {
+        "url": "https://i.mydramalist.com/JjEOLy_2d.jpg",
+        "caption": "Jung Yun Ha Cast in SBS Drama Dash Alongside Shin Hye Sun",
+        "source": "MyDramaList"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 16:56:03 +0000"
+  },
+  "ed8ad7": {
+    "id": "ed8ad7",
+    "type": "news",
+    "headline": "Hey Fam Episode 31 — Watch Online on ARY Digital",
+    "dek": "Hey Fam episode 31 aired on 2026-12-30 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Hey Fam"
+      ],
+      "people": []
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/j_CaUUMsNrg/hqdefault.jpg",
+        "caption": "Hey Fam Episode 31",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2026-12-30T16:00:33Z"
+  },
+  "i279m1": {
+    "id": "i279m1",
+    "type": "news",
+    "headline": "Munawwara Ka Khadim Episode 5 — Watch Online on HUM TV",
+    "dek": "Munawwara Ka Khadim episode 5 aired on 2026-12-30 — watch the full episode on HUM TV.",
+    "entities": {
+      "titles": [
+        "Munawwara Ka Khadim"
+      ],
+      "people": [
+        "Sehar Khan",
+        "Hamza Sohail",
+        "Nauman Masood",
+        "Madiha Rizvi",
+        "Kashif Hussain"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/RuoPz44FOnc/hqdefault.jpg",
+        "caption": "Munawwara Ka Khadim Episode 5",
+        "source": "HUM TV"
+      }
+    ],
+    "published": "2026-12-30T16:00:07Z"
+  },
   "wpb2sa": {
     "id": "wpb2sa",
     "type": "news",
@@ -4616,264 +4848,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Tue, 29 Dec 2026 12:00:00 +0000"
   },
-  "1xx1u0k": {
-    "id": "1xx1u0k",
-    "type": "news",
-    "headline": "CBS Medical Drama Watson Sets January 2027 Netflix US Release Date",
-    "dek": "The canceled CBS medical drama Watson is officially heading to Netflix in the United States on Tuesday, January 26th, 2027, bringing both of its seasons to the platform.",
-    "entities": {
-      "people": [
-        "Craig Sweeny",
-        "Morris Chestnut",
-        "Eve Harlow",
-        "Peter Mark Kendall",
-        "Inga Schlingmann",
-        "Ritchie Coster",
-        "Rochelle Aytes",
-        "Randall Park",
-        "Robert Carlyle",
-        "Sherlock Holmes",
-        "Moriarty",
-        "Dr. John Watson"
-      ],
-      "titles": [
-        "Watson",
-        "SEAL Team",
-        "Mayor of Kingstown",
-        "House",
-        "Elementary",
-        "The Neighborhood",
-        "Beyond the Gates",
-        "Elsbeth"
-      ]
-    },
-    "keywords": [
-      "Watson CBS Netflix release date",
-      "Watson series Netflix January 2027",
-      "Morris Chestnut Watson show",
-      "Watson Craig Sweeny CBS"
-    ],
-    "images": [
-      {
-        "url": "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/watson-sets-netflix-release-date.jpg",
-        "caption": "CBS Medical Drama Watson Sets January 2027 Netflix US Release Date",
-        "source": "What's on Netflix"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 11:53:21 +0000"
-  },
-  "6smutp": {
-    "id": "6smutp",
-    "type": "news",
-    "headline": "Saif Ali Khan Flexes Biceps With Taimur and Jeh As Family Prepares for the Ski Slopes",
-    "dek": "Kareena Kapoor shared glimpses of Saif Ali Khan posing with their children Taimur and Jeh ahead of their winter holiday in the snow.",
-    "entities": {
-      "people": [
-        "Saif Ali Khan",
-        "Kareena Kapoor",
-        "Taimur",
-        "Jeh",
-        "Ibrahim Ali Khan",
-        "Akshay Kumar",
-        "Mohanlal",
-        "Meghna Gulzar",
-        "Prithviraj Sukumaran",
-        "Shah Rukh Khan",
-        "Ritesh Batra",
-        "Neeshita Nyayapati"
-      ],
-      "titles": [
-        "Kartavya",
-        "Haiwaan",
-        "Oppam",
-        "Daayra",
-        "King",
-        "Hum Hindustani"
-      ]
-    },
-    "keywords": [
-      "Saif Ali Khan ski trip",
-      "Kareena Kapoor Taimur Jeh",
-      "Saif Ali Khan family vacation",
-      "Kareena Kapoor 2027 post"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/29/1600x900/logo/Saif_kids_1798539599139_jq91_1798539620465_A8sF_81601a06-5b78-4980-b43f-19d4a5e5ce0b_FWbi.jpg",
-        "caption": "Saif Ali Khan Flexes Biceps With Taimur and Jeh As Family Prepares for the Ski Slopes",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 17:21:24 +0530"
-  },
-  "tc82vb": {
-    "id": "tc82vb",
-    "type": "news",
-    "headline": "Only One Male K-Pop Idol Cracks the Top 10 in TC Candler's 2026 Most Handsome Faces Ranking",
-    "dek": "TC Candler has unveiled its annual 100 Most Handsome Faces list for 2026, featuring eleven male K-pop idols while placing BTS member V as the sole Korean representative in the top ten.",
-    "entities": {
-      "people": [
-        "V",
-        "Kim Taehyung",
-        "Yu Menglong",
-        "Jungkook",
-        "T.O.P",
-        "Keonho",
-        "Hyunjin",
-        "Ni-Ki",
-        "EVAN",
-        "Heeseung",
-        "Shotaro",
-        "Cha Eunwoo",
-        "Taeyong",
-        "Wonwoo",
-        "Ayden Sng",
-        "Jude Bellingham",
-        "Zhang Zhehan",
-        "Jacob Elordi"
-      ],
-      "titles": [
-        "Squid Game",
-        "Another Dimension"
-      ]
-    },
-    "keywords": [
-      "TC Candler 2026",
-      "BTS V handsome faces",
-      "male K-pop idols TC Candler",
-      "Jungkook TC Candler 2026"
-    ],
-    "images": [
-      {
-        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-28T205946.871.webp",
-        "caption": "Only One Male K-Pop Idol Cracks the Top 10 in TC Candler's 2026 Most Handsome Faces Ranking",
-        "source": "VVIP Times"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 11:50:38 +0000"
-  },
-  "s91ywr": {
-    "id": "s91ywr",
-    "type": "news",
-    "headline": "Shah Rukh Khan's King Shows Steady Early Trends on Day 6 at the Box Office",
-    "dek": "Action thriller King records encouraging morning numbers on its first Tuesday, aiming to cross the major 200-crore milestone in India.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Kahna",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "Jaideep Ahlawat",
-        "Jackie Shroff",
-        "Anil Kapoor",
-        "Sumit Kadel"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "King box office collection",
-      "Shah Rukh Khan King movie",
-      "King day 6 collection",
-      "Siddharth Anand King"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/kingday2mrngfeature-79891798543744.jpg",
-        "caption": "Shah Rukh Khan's King Shows Steady Early Trends on Day 6 at the Box Office",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 17:01:02 +0530"
-  },
-  "56f7q9": {
-    "id": "56f7q9",
-    "type": "news",
-    "headline": "Netflix Confirms Third Season of The Hunting Wives for 2027 Release",
-    "dek": "The hit drama series starring Malin Åkerman and Brittany Snow is officially slated to make its triumphant return to streaming in 2027.",
-    "entities": {
-      "people": [
-        "Chris McPherson",
-        "Malin Åkerman",
-        "Brittany Snow",
-        "Sophie O'Neil",
-        "Margo Banks",
-        "Felicity Huffman",
-        "Dove Cameron",
-        "Christian Clemenson",
-        "Branton Box",
-        "Alex Fitzalan",
-        "Rebecca Cutter"
-      ],
-      "titles": [
-        "The Hunting Wives",
-        "Wednesday",
-        "Bridgerton",
-        "Ginny Georgia",
-        "Desperate Housewives",
-        "56 Days",
-        "Widow's Bay"
-      ]
-    },
-    "keywords": [
-      "The Hunting Wives Season 3",
-      "Netflix The Hunting Wives",
-      "Brittany Snow Malin Akerman",
-      "Felicity Huffman The Hunting Wives"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Confirms Third Season of The Hunting Wives for 2027 Release",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 11:30:19 GMT"
-  },
-  "1o50oz5": {
-    "id": "1o50oz5",
-    "type": "news",
-    "headline": "Top 10 Highest-Grossing Bollywood Films of 2026 at Worldwide Box Office: Ramayana Leads the Charge",
-    "dek": "An overview of how major Bollywood releases performed globally in 2026, with Ramayana leading the charts and surprising hits like Hanuman Ansh dominating the box office.",
-    "entities": {
-      "people": [
-        "Nitesh Tiwari",
-        "Ranveer Singh",
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "Ramayana",
-        "Dhurandhar: The Revenge",
-        "Dhurandhar 2",
-        "Drishyam 3",
-        "King",
-        "Hanuman Ansh",
-        "Border 2",
-        "Mirzapur",
-        "Bhooth Bangla",
-        "Dhamaal 4",
-        "Awarapan 2",
-        "Dangal"
-      ]
-    },
-    "keywords": [
-      "Ramayana film box office",
-      "King Shah Rukh Khan box office",
-      "Dhurandhar 2 collections",
-      "Hanuman Ansh box office",
-      "Highest grossing Bollywood films 2026"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/2115240356_top-10.webp",
-        "caption": "Top 10 Highest-Grossing Bollywood Films of 2026 at Worldwide Box Office: Ramayana Leads the Charge",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 16:58:26 +0530"
-  },
   "wiuw2x": {
     "id": "wiuw2x",
     "type": "news",
@@ -5313,36 +5287,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-25T15:00:19Z"
-  },
-  "12y4mu1": {
-    "id": "12y4mu1",
-    "type": "news",
-    "headline": "Nick Cannon's Baby Mamas Bre Tiesi and LaNisha Cole Explode Into Online Feud Following Netflix Show",
-    "dek": "The release of the Netflix fly-on-the-wall series Raising The Cannons has sparked an intense social media war between Nick Cannon's partners Bre Tiesi and LaNisha Cole.",
-    "entities": {
-      "people": [
-        "Nick Cannon",
-        "Bre Tiesi",
-        "LaNisha Cole",
-        "Brian Paul Kuba",
-        "Mariah Carey",
-        "Brittany Bell",
-        "Abby De La Rosa",
-        "Alyssa Scott"
-      ],
-      "titles": [
-        "Raising The Cannons",
-        "Selling Sunset"
-      ]
-    },
-    "keywords": [
-      "Raising The Cannons",
-      "Nick Cannon baby mamas",
-      "Bre Tiesi LaNisha Cole feud",
-      "Netflix Raising The Cannons show"
-    ],
-    "images": [],
-    "published": "2026-12-25T02:52:57Z"
   },
   "1vf5ufg": {
     "id": "1vf5ufg",
@@ -5797,77 +5741,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-19T16:00:34Z"
-  },
-  "1mxd76v": {
-    "id": "1mxd76v",
-    "type": "news",
-    "headline": "Aangan Episode 24 — Watch Online on HUM TV",
-    "dek": "Aangan episode 24 aired on 2026-12-19 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Aangan"
-      ],
-      "people": [
-        "Ahad Raza Mir",
-        "Sonya Husyn",
-        "Sajal Ali",
-        "Mawra Hocane",
-        "Ahsan Khan"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/TmpbTyo_XR0/hqdefault.jpg",
-        "caption": "Aangan Episode 24",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-19T16:00:03Z"
-  },
-  "2ydd37": {
-    "id": "2ydd37",
-    "type": "news",
-    "headline": "Mera Ghar Episode 33 — Watch Online on ARY Digital",
-    "dek": "Mera Ghar episode 33 aired on 2026-12-19 — watch the full episode on ARY Digital.",
-    "entities": {
-      "titles": [
-        "Mera Ghar"
-      ],
-      "people": [
-        "Zubab Rana",
-        "Shehroz Sabzwari",
-        "Behroze Sabzwari",
-        "Uzma Hassan",
-        "Diya Mughal"
-      ]
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/7EU16AkAp4U/hqdefault.jpg",
-        "caption": "Mera Ghar Episode 33",
-        "source": "ARY Digital"
-      }
-    ],
-    "published": "2026-12-19T15:00:30Z"
-  },
-  "3rred": {
-    "id": "3rred",
-    "type": "news",
-    "headline": "Tere Mere Darmiyan Episode 14 — Watch Online on HUM TV",
-    "dek": "Tere Mere Darmiyan episode 14 aired on 2026-12-18 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Tere Mere Darmiyan"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/zNyVeWbLNPw/hqdefault.jpg",
-        "caption": "Tere Mere Darmiyan Episode 14",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-18T17:00:08Z"
   }
 };
