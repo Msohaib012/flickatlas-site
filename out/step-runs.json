@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-29T04:25:52Z",
-    "run_id": "52444062838",
-    "status": "success",
-    "checked": {
-     "candidates": 281,
-     "detail": "RSS/Atom items across 137 sources; 7 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Disha Patani rents Mumbai apartment for Rs 3.07 lakh monthly; pays Rs 12 lakh security deposit",
-      "Kerala State Film Awards 2026: Mammootty, Mohanlal, Basil Joseph Or Pranav - Who Is In The Best Actor Race?",
-      "Irandu Vaanam Box Office Collection Day 4: Vishnu Vishal And Mamitha Baiju's Film Nears ₹40 Crore Worldwide",
-      "Athimanoharam Box Office Collection Day 5: Mohanlal’s Film Crosses ₹78 Crore Worldwide, Sees 52% Drop",
-      "'Navoria' actor Vimal dismisses rumours of joining Vijay's TVK",
-      "Keith Urban shares sweet note for daughter Faith Margaret on her 16th birthday",
-      "Tamil Nadu CM Vijay to REUNITE with Ajith Kumar in 'Gladiators'",
-      "'Irandu Vaanam' star Vishnu Vishal questions actors doing 8 films a year",
-      "Eve Brenner, best known for ‘Star Trek,’ passes away at 101",
-      "Shah Rukh Khan’s King trailer quietly pulled from Red Chillies Entertainment amid growing Durga Puja scene controversy",
-      "John Abraham gets emotional as he reveals about his mother’s dementia, says it is heartbreaking that she no longer recognises him",
-      "Sanjay Mishra undergoes purification ritual before playing Sai Baba in Tera Sai, Palash Muchhal shares the video",
-      "Row over King scene showing burqa-clad woman planting bomb, complaint against SRK",
-      "Why Kamal Haasan and Rajinikanth stopped sharing the screen for 47 years",
-      "article tata trusts row maharashtra charity commissioner sets january 15 deadline for amicable resolution 3166132",
-      "article ahaan pandays cousin ronit kanuga passes away aryan khan bobby deol alizeh agnihotri attend last rites in mumbai 3166119",
-      "article alliance season 2 expected contestants list govinda yogesh rawat to akanksha choudhary 3166032",
-      "article chinmayi sripaada shriram nene react after virat kohli calls out unruly crowd for scaring his kids in kabini 3166017",
-      "article latest ott releases this week december 28 to january 3 2027 what to watch on netflix zee5 more 3166015",
-      "article ram gopal varma asks if filmmakers have learnt from aditya dhars dhurandhar criticises star driven storytelling 3166088"
-     ],
-     "updated": [],
-     "count": 229,
-     "detail": "257 stories, 0 duplicates removed, 24 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-29T05:52:13Z",
     "run_id": "52459555939",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "240 stories, 0 duplicates removed, 12 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-29T05:52:58Z",
-    "run_id": "52459555939",
+    "run_at": "2026-12-30T04:51:56Z",
+    "run_id": "52682028418",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 205,
+     "detail": "RSS/Atom items across 136 sources; 8 source(s) errored"
     },
     "changed": {
      "added": [
-      "King Box Office Collection Day 5: Shah Rukh Khan Starrer Earns Rs 15.35 Crore On Monday",
-      "Anna Cathcart Responds to the Cancellation of Netflix's 'XO, Kitty'",
-      "Coronation Street Delivers Haunting POV Episode on Debbie Webster's Dementia Battle",
-      "King trailer vanishes from YouTube and social media amid multiple controversies"
+      "BREAKING: Golmaal 5 to be Ajay Devgn’s SIXTH IMAX release; gets the opportunity that even Avengers: Doomsday missed",
+      "Kriti Sanon to headline Maddock Films’ dark psychological horror, to go on floors in 2027: Report",
+      "Irandu Vaanam Box Office Hits Rs 50 Cr India Gross in 5 Days, Ranks 7th Fastest Among 2026 Tamil Films",
+      "Shah Rukh Khan's 'King' set for special Romania diplomatic showcase",
+      "Kylie-Timothee twin in pink on romantic Aspen getaway",
+      "RJ Balaji opens up about directing Suriya's 50th film after 'Karuppu'",
+      "Vetri reacts calmly after fan abuses his role in 'Irandu Vaanam'",
+      "Padmini Kolhapure says niece Shraddha Kapoor has taken her pride to another level with her Eetha performace",
+      "King worldwide box office collection day 6: Shah Rukh Khan film beats Dilwale lifetime haul; but yet to cross  ₹400 crore amid slowdown",
+      "Demon Slayer makers pull down fanmade AI Sunrise Countdown film after it goes viral",
+      "Pak actor Humayun Saeed joins Neetu, Kapoor family at Dubai party, video sparks buzz",
+      "Matt Damon’s 142-Minute Sci-Fi Masterpiece 'The Martian' Is Officially Leaving Free Streaming",
+      "'Isaac Asimov Meets Predator' Sci-Fi Series Can Only Get Better In Season 2",
+      "Stephen King Meets The Walking Dead In J.J. Abrams' 42-Episode Sci-Fi Set In 2027",
+      "Diego Luna's 30-Episode Thriller Made For Binge-Watching Is One Of Netflix's Best Shows",
+      "5 Anime More Influential Than Dragon Ball Z",
+      "Final Fantasy 6 Gets Unofficial HD-2D Remake",
+      "Christian Bale’s Heat 2 Filming Start Date Confirmed By Bestselling Crime Thriller Author",
+      "Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”",
+      "Lagan Lagi NEW Episode - 50 | Promo | Haris Waheed | Hina Chaudhary | Saad Qureshi | #shorts"
      ],
      "updated": [],
-     "count": 5,
-     "detail": "+4 articles, +0 box-office rows, 1 rows updated"
+     "count": 194,
+     "detail": "201 stories, 0 duplicates removed, 4 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-30T04:52:38Z",
+    "run_id": "52682028418",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Golmaal 5 Secures IMAX Release Slot Ahead of January Arrival",
+      "1X Begins First Home Deliveries of NEO Humanoid Robot",
+      "Irandu Vaanam Crosses Rs 50 Crore India Gross in Five Days",
+      "Heat 2 Filming Start Date Confirmed for January"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-29T07:52:22Z",
-    "run_id": "52476188008",
-    "status": "success",
-    "checked": {
-     "candidates": 862,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 860, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,30 +1901,27 @@
      "detail": "now 861, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-30T04:52:38Z",
+    "run_id": "52682028418",
+    "status": "success",
+    "checked": {
+     "candidates": 863,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 861, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-29T06:04:47Z",
-    "run_id": "52459555939",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1e2yazt",
-      "1ljynaw",
-      "13fn7td"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2402,27 +2381,26 @@
      "count": 1
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-29T04:46:52Z",
-    "run_id": "52444062838",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-30T04:56:33Z",
+    "run_id": "52682028418",
     "status": "success",
     "checked": {
-     "candidates": 924,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
-     "detail": "+0 new rows, 13 updated rows, 853 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2836,19 +2814,27 @@
      "detail": "+0 new rows, 12 updated rows, 858 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:56:30Z",
+    "run_id": "52682028418",
+    "status": "success",
+    "checked": {
+     "candidates": 928,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 858 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3085,32 +3071,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-29T06:04:46Z",
-    "run_id": "52459555939",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "King trailer vanishes from YouTube and social media amid multiple controversies",
-      "King Box Office Collection Day 5: Shah Rukh Khan Starrer Earns Rs 15.35 Crore On Monday",
-      "Anna Cathcart Responds to the Cancellation of Netflix's 'XO, Kitty'",
-      "Coronation Street Delivers Haunting POV Episode on Debbie Webster's Dementia Battle"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3643,19 +3616,34 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-30T04:56:32Z",
+    "run_id": "52682028418",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Golmaal 5 Secures IMAX Release Slot Ahead of January Arrival",
+      "1X Begins First Home Deliveries of NEO Humanoid Robot",
+      "Irandu Vaanam Crosses Rs 50 Crore India Gross in Five Days",
+      "Heat 2 Filming Start Date Confirmed for January",
+      "Major Visual Change Discovered in Shah Rukh Khan's King Theatrical Cut",
+      "Shah Rukh Khan Starrer King Expands Opening Day Allocations Past 20,000 Shows Nationwide"
+     ],
+     "updated": [],
+     "count": 6,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3923,19 +3911,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4240,31 +4228,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-29T04:26:29Z",
-    "run_id": "52444062838",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 229 still unprocessed; today by category: movies 3/6, tv_dramas 1/4, episodes 0/2, box_office 2/6, celebrities_events 4/5, upcoming_releases 0/4, ott_streaming 3/4, trailers 0/3, awards 0/2, music_ost 2/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Shah Rukh Khan’s King Trailer Quietly Pulled From Red Chillies Entertainment Amid Growing Durga Puja Scene Controversy",
-      "Disney+ Sets January 1 Streaming Release Date for Animated Short Lilo Scratch",
-      "Shah Rukh Khan Starrer King Shatters Christmas Box Office Records",
-      "Bae Jin Young Releases First Single '26' to Capture the Essence of Youth"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4770,26 +4746,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-30T04:52:37Z",
+    "run_id": "52682028418",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 194 still unprocessed; today by category: movies 7/6, tv_dramas 0/4, episodes 0/2, box_office 4/6, celebrities_events 1/5, upcoming_releases 3/4, ott_streaming 0/4, trailers 0/3, awards 2/2, music_ost 2/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Golmaal 5 Secures IMAX Release Slot Ahead of January Arrival",
+      "1X Begins First Home Deliveries of NEO Humanoid Robot",
+      "Irandu Vaanam Crosses Rs 50 Crore India Gross in Five Days",
+      "Heat 2 Filming Start Date Confirmed for January"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-29T04:28:30Z",
-    "run_id": "52444062838",
-    "status": "success",
-    "checked": {
-     "candidates": 87,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5103,24 +5084,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5465,24 +5441,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5772,19 +5748,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6034,19 +6015,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6281,19 +6262,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6577,19 +6558,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6830,19 +6811,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7072,19 +7053,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7360,6 +7341,16 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
@@ -7895,16 +7886,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-29T06:04:55Z",
     "run_id": "52459555939",
     "status": "skipped",
@@ -8141,19 +8122,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-29T04:47:21Z",
-    "run_id": "52444062838",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8388,8 +8369,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-30T04:56:42Z",
+    "run_id": "52682028418",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-30T04:07:08Z"
+ "updated_at": "2026-12-30T04:56:42Z"
 }
