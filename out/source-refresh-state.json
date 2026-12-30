@@ -65,13 +65,13 @@
    "detail": "no valid nonempty source staging; last-good retained"
   },
   "bollywoodhungama_boxoffice": {
-   "last_attempt_at": "2026-12-29T22:59:29Z",
-   "last_run": "2026-12-29T22:59:29Z",
+   "last_attempt_at": "2026-12-30T05:59:45Z",
+   "last_run": "2026-12-30T05:59:45Z",
    "last_status": "failed",
    "last_success": "2026-11-08T03:33:49Z",
-   "consecutive_failures": 183,
+   "consecutive_failures": 184,
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-30T04:56:30Z"
+ "updated_at": "2026-12-30T05:59:45Z"
 }

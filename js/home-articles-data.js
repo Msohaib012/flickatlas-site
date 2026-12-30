@@ -45,6 +45,268 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Wed, 30 Dec 2026 09:47:31 +0200"
   },
+  "1nfm237": {
+    "id": "1nfm237",
+    "type": "news",
+    "headline": "Sukesh Chandrashekhar Challenges Netflix Documentary Order Before Division Bench",
+    "dek": "Sukesh Chandrashekhar has moved a Division Bench of the Delhi High Court to appeal a single judge's refusal of interim relief regarding a Netflix documentary based on his life.",
+    "entities": {
+      "people": [
+        "Sukesh Chandrashekhar",
+        "Sheikh Hasina",
+        "Irfan Pathan"
+      ],
+      "titles": [
+        "Netflix documentary"
+      ]
+    },
+    "keywords": [
+      "Sukesh Chandrashekhar Netflix documentary",
+      "Delhi High Court Division Bench",
+      "Juvenile Justice Act Section 74",
+      "Netflix Entertainment Services India LLP"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/29/11235-sukesh-chandrasekhar.jpg",
+        "caption": "Sukesh Chandrashekhar Challenges Netflix Documentary Order Before Division Bench",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-30T05:53:12Z"
+  },
+  "1unxavp": {
+    "id": "1unxavp",
+    "type": "news",
+    "headline": "Netflix Cancels 'XO, Kitty' After Three Seasons as Star Anna Cathcart and Creator Jenny Han Bid Farewell",
+    "dek": "The 'To All the Boys I Loved Before' television spin-off has reached its end at Netflix after three seasons, prompting emotional goodbyes from lead actor Anna Cathcart and creator Jenny Han.",
+    "entities": {
+      "people": [
+        "Larisha Paul",
+        "Anna Cathcart",
+        "Jenny Han",
+        "Macaulay Culkin",
+        "Catherine O'Hara",
+        "John Kennedy",
+        "Foghorn Leghorn",
+        "David Bowie",
+        "Zac Brown",
+        "Kendra Scott",
+        "Lana Candor",
+        "Pattie Boyd",
+        "Aimee Lou Wood",
+        "George Harrison",
+        "Clint Eastwood",
+        "Francesca Eastwood",
+        "Fred Armisen",
+        "Andy Greene",
+        "Willem Dafoe",
+        "David Fear",
+        "Neal Schon",
+        "Jonathan Cain",
+        "Elizabeth Holmes",
+        "PJ Harvey",
+        "Kim Gordon"
+      ],
+      "titles": [
+        "XO, Kitty",
+        "To All the Boys I Loved Before",
+        "The Wire"
+      ]
+    },
+    "keywords": [
+      "XO Kitty canceled Netflix",
+      "Anna Cathcart XO Kitty",
+      "Jenny Han XO Kitty",
+      "To All the Boys I Loved Before"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/xo-kitty-canceled-anna.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Netflix Cancels 'XO, Kitty' After Three Seasons as Star Anna Cathcart and Creator Jenny Han Bid Farewell",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-30T05:53:12Z"
+  },
+  "ijbaqa": {
+    "id": "ijbaqa",
+    "type": "news",
+    "headline": "Most-Anticipated Indian Web Series Coming to OTT Platforms in 2027",
+    "dek": "As the entertainment industry prepares for the new year, fifteen major digital series are slated to premiere across various streaming platforms throughout 2027.",
+    "entities": {
+      "people": [
+        "Jaideep Ahlawat",
+        "Abhishek Banerjee",
+        "Barun Sobti",
+        "Hansal Mehta",
+        "Siddharth Bodke",
+        "Babil Khan",
+        "Cwaayal Singh",
+        "Abhijit Deshpande",
+        "Vinod Kambli",
+        "Huma Qureshi",
+        "Vipin Sharma",
+        "Shardul Bharadwaj",
+        "Puneet Prakash",
+        "Saurabh Bhave",
+        "Naren Kumar",
+        "Dimple Kharbanda",
+        "Divyang Thakkar",
+        "Akarsh Khurana",
+        "Nipun Dharmadhikari",
+        "Gazal Dhaliwal",
+        "Ronnie Screwvala",
+        "Prajakta Koli",
+        "Rohit Saraf",
+        "Rannvijay Singha",
+        "Vidya Malavade",
+        "Anil Kapoor",
+        "Vijay Varma",
+        "Rhea Chakraborty",
+        "Neha Dhupia",
+        "Akash Khurana",
+        "Anant Nag",
+        "Dhruv Sehgal",
+        "Tina Desai",
+        "Arshad Warsi",
+        "Dhananjay Rajput",
+        "Nikhil Nair",
+        "Ridhi Dogra",
+        "Anupriya Goenka",
+        "Vishesh Bansal",
+        "Ahsaas Channa",
+        "Shweta Basu Prasad",
+        "Sapna Pabbi",
+        "Sandeepa Dhar",
+        "Manoj Bajpayee",
+        "Srikant Tiwari",
+        "Priyamani",
+        "Sharib Hashmi",
+        "Ashlesha Thakur",
+        "Vedant Sinha",
+        "Shreya Dhanwanthary",
+        "Raj Nidimoru",
+        "Krishna DK",
+        "Shahid Kapoor",
+        "Sunny",
+        "Vijay Sethupathi",
+        "Michael Vedanayagam",
+        "Bhuvan Arora",
+        "Firoz",
+        "Kay Kay Menon",
+        "Mansoor Dalal",
+        "Raashii Khanna",
+        "Megha Vyas",
+        "Kubbra Sait",
+        "Saira",
+        "Suman Kumar",
+        "Tusshar Seyth",
+        "Rangita Pritish Nandy",
+        "Ishita Pritish Nandy",
+        "Ambiecka Pandit",
+        "Manan Rawat",
+        "Tabu",
+        "Nawazuddin Siddiqui",
+        "Rohan Sippy",
+        "Dr Hassan",
+        "Dia Mirza",
+        "Dr Palak Jain",
+        "Faisal Rashid",
+        "Dr Vivek Bhargav",
+        "Rehmat Rattan",
+        "Jason Tham",
+        "Divya Prakash Dubey",
+        "Anand Tiwari",
+        "Vishal Jethwa",
+        "Palak Tiwari",
+        "Sanjay Mishra",
+        "Sharman Joshi",
+        "Saurabh Shukla",
+        "Shilpa Shukla",
+        "Vishwanath Chatterjee",
+        "Pragati Deshmukh",
+        "Balwinder Singh Janjua"
+      ],
+      "titles": [
+        "Asur Season 3",
+        "Mismatched Season 4",
+        "Pushpak Vimaan",
+        "Scam 2010: The Subrata Roy Saga",
+        "Fauj",
+        "Kambli",
+        "Maharani Season 5",
+        "Scam: Leaked",
+        "Family Business",
+        "The Family Man Season 4",
+        "Farzi Season 2",
+        "The Royals Season 2",
+        "The Tunnel Men",
+        "Dr. Hassan",
+        "Janta Inter College"
+      ]
+    },
+    "keywords": [
+      "Asur Season 3",
+      "Mismatched Season 4",
+      "Scam 2010 The Subrata Roy Saga",
+      "Farzi Season 2",
+      "The Family Man Season 4"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/29/11223-ott.jpg",
+        "caption": "Most-Anticipated Indian Web Series Coming to OTT Platforms in 2027",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-30T05:53:12Z"
+  },
+  "ofyd3u": {
+    "id": "ofyd3u",
+    "type": "news",
+    "headline": "Cheryl Bosa Reacts to Travis Kelce Giving Nick Bosa the Middle Finger",
+    "dek": "San Francisco 49ers star Nick Bosa's mother, Cheryl Bosa, shared social media clips criticizing NFL officiating after Travis Kelce flashed a middle finger at her son during a game.",
+    "entities": {
+      "people": [
+        "Nick Bosa",
+        "Travis Kelce",
+        "Cheryl Bosa",
+        "Fred Warner",
+        "Xavier Worthy",
+        "Sydney Warner",
+        "Dan Campbell",
+        "Isaac TeSlaa",
+        "Brian Branch",
+        "Jeremy Fowler",
+        "J.J.",
+        "Julia Roberts",
+        "Reese Witherspoon",
+        "Jennifer Aniston",
+        "Kendall Jenner",
+        "Gwyneth Paltrow",
+        "Kyle Richards",
+        "Dakota Johnson",
+        "Jennifer Lawrence"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Nick Bosa",
+      "Travis Kelce",
+      "Cheryl Bosa",
+      "Fred Warner",
+      "Sydney Warner"
+    ],
+    "images": [
+      {
+        "url": "https://www.usmagazine.com/wp-content/uploads/2026/12/4-Nick-Bosas-Mom-Throws-Shade-at-Travis-Kelce-NFL-Officials-After-Her-Son-Was-Given-the-Middle-Finger.jpg?crop=0px%2C0px%2C2000px%2C1051px&#038;resize=1200%2C630&#038;quality=70&#038;strip=all",
+        "caption": "Cheryl Bosa Reacts to Travis Kelce Giving Nick Bosa the Middle Finger",
+        "source": "US Weekly"
+      }
+    ],
+    "published": "2026-12-30T05:53:12Z"
+  },
   "xrkri3": {
     "id": "xrkri3",
     "type": "news",
@@ -4688,164 +4950,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-29T00:52:41Z"
   },
-  "16ryr19": {
-    "id": "16ryr19",
-    "type": "news",
-    "headline": "David Ellison Commends Record-Breaking HBO Max Debut of New Harry Potter Series",
-    "dek": "Skydance Corporation CEO David Ellison celebrates the massive global viewership achieved by the premiere of the new television adaptation.",
-    "entities": {
-      "people": [
-        "David Ellison",
-        "J.K. Rowling",
-        "Casey Bloys",
-        "Dominic McLaughlin",
-        "Alastair Stout",
-        "Arabella Stanton"
-      ],
-      "titles": [
-        "Harry Potter and the Philosopher’s Stone",
-        "House of the Dragon"
-      ]
-    },
-    "keywords": [
-      "Harry Potter HBO Max",
-      "David Ellison Harry Potter",
-      "Harry Potter and the Philosopher’s Stone series",
-      "Dominic McLaughlin Harry Potter"
-    ],
-    "images": [
-      {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-22T134439.718.jpg?w=1440&#038;h=810&#038;crop=1",
-        "caption": "David Ellison Commends Record-Breaking HBO Max Debut of New Harry Potter Series",
-        "source": "The Hollywood Reporter"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 00:45:52 +0000"
-  },
-  "fcf934": {
-    "id": "fcf934",
-    "type": "news",
-    "headline": "Kamal Haasan Reflects on Why He and Rajinikanth Ended Their Collaborative Partnership Decades Ago",
-    "dek": "During an appearance on Chiranjeevi's talk show Megaverse, veteran actor Kamal Haasan discussed his historic decision to stop co-starring with Rajinikanth in the 1970s, paving the way for their individual cinematic empires.",
-    "entities": {
-      "people": [
-        "Kamal Haasan",
-        "Rajinikanth",
-        "Chiranjeevi",
-        "Ashwath Marimuthu",
-        "Nelson Dilipkumar",
-        "Neeshita Nyayapati"
-      ],
-      "titles": [
-        "Allauddinum Albhutha Vilakkum",
-        "Thillu Mullu",
-        "Megaverse",
-        "Dharman"
-      ]
-    },
-    "keywords": [
-      "Kamal Haasan Rajinikanth",
-      "Megaverse Chiranjeevi show",
-      "Dharman film Rajinikanth",
-      "Nelson Dilipkumar Rajinikanth Kamal Haasan"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/28/1600x900/logo/Rajinikanth_Kamal_Haasan_1798461974299_RVqW_1798461985896_tZre_4b636394-b652-4155-91d1-50aee597d424_HJpA.jpeg",
-        "caption": "Kamal Haasan Reflects on Why He and Rajinikanth Ended Their Collaborative Partnership Decades Ago",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 06:11:31 +0530"
-  },
-  "14ujg7v": {
-    "id": "14ujg7v",
-    "type": "news",
-    "headline": "Scott Adkins' Action Thriller One Last Shot Storms Netflix Top 10",
-    "dek": "The third installment in the real-time action franchise starring Scott Adkins and directed by James Nunn has made an explosive debut on streaming.",
-    "entities": {
-      "people": [
-        "Scott Adkins",
-        "James Nunn",
-        "Steven Cree",
-        "Hannah Ware",
-        "Dolph Lundgren",
-        "Keanu Reeves"
-      ],
-      "titles": [
-        "One Last Shot",
-        "One More Shot",
-        "One Shot",
-        "John Wick: Chapter 4",
-        "Hitman: Agent 47",
-        "Rocky IV"
-      ]
-    },
-    "keywords": [
-      "One Last Shot Netflix",
-      "Scott Adkins One Last Shot",
-      "James Nunn One More Shot",
-      "One Last Shot Rotten Tomatoes"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/netflix-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Scott Adkins' Action Thriller One Last Shot Storms Netflix Top 10",
-        "source": "Collider"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 00:40:19 GMT"
-  },
-  "spss74": {
-    "id": "spss74",
-    "type": "news",
-    "headline": "Ahaan Panday's Cousin Ronit Kanuga Passes Away; Aryan Khan and Bobby Deol Pay Respects at Mumbai Funeral",
-    "dek": "Several Bollywood personalities gathered in Mumbai to attend the final rites of Ronit Kanuga, cousin of actor Ahaan Panday.",
-    "entities": {
-      "people": [
-        "Ahaan Panday",
-        "Ronit Kanuga",
-        "Aryan Khan",
-        "Bobby Deol",
-        "Alizeh Agnihotri",
-        "Larissa Bonesi",
-        "Nirvaan Khan",
-        "Arslan Goni",
-        "Elnaaz Norouzi",
-        "Alison Kanuga",
-        "Ajay Kanuga",
-        "Deanne Panday",
-        "Suzanne Dadhich",
-        "Malaika Arora",
-        "Neha Dhupia",
-        "Mandana Karimi",
-        "Mohit Suri",
-        "Aneet Padda",
-        "Sharvari",
-        "Ali Abbas Zafar",
-        "Shah Rukh Khan",
-        "Gauri Khan"
-      ],
-      "titles": [
-        "Saiyaara",
-        "Beparwah"
-      ]
-    },
-    "keywords": [
-      "Ahaan Panday cousin Ronit Kanuga",
-      "Aryan Khan Bobby Deol Mumbai",
-      "Ronit Kanuga funeral",
-      "Ahaan Panday Saiyaara"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ahaan-panday-292532443-16x9_0.jpg?VersionId=UnA9M6bvofBQR72lv4K2ePS.F3ydGwjC",
-        "caption": "Ahaan Panday's Cousin Ronit Kanuga Passes Away; Aryan Khan and Bobby Deol Pay Respects at Mumbai Funeral",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 05:56:03 +0530"
-  },
   "aknoha": {
     "id": "aknoha",
     "type": "news",
@@ -5267,6 +5371,84 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-24T15:00:25Z"
+  },
+  "1g6l4gb": {
+    "id": "1g6l4gb",
+    "type": "news",
+    "headline": "Taylor Sheridan's New Series Frisco King Breaks Paramount+ Records With Millions of Viewers",
+    "dek": "The latest crime thriller from Taylor Sheridan starring Samuel L. Jackson has achieved massive global viewership numbers upon its streaming debut.",
+    "entities": {
+      "people": [
+        "Taylor Sheridan",
+        "Samuel L. Jackson",
+        "Asa Germann",
+        "Kai Caster",
+        "Lilah Pate",
+        "Savanna Gann",
+        "Sylvester Stallone"
+      ],
+      "titles": [
+        "Yellowstone",
+        "Tulsa King",
+        "Frisco King",
+        "Dutton Ranch",
+        "The Madison",
+        "Lioness",
+        "Marshals"
+      ]
+    },
+    "keywords": [
+      "Frisco King",
+      "Taylor Sheridan",
+      "Samuel L. Jackson",
+      "Tulsa King"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/frisco-king_da4lrg.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Taylor Sheridan's New Series Frisco King Breaks Paramount+ Records With Millions of Viewers",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 12:31:13 GMT"
+  },
+  "ll2uyl": {
+    "id": "ll2uyl",
+    "type": "news",
+    "headline": "Taylor Sheridan Recalls Refusing Payment for Teen Jennifer Lawrence's Acting Lesson",
+    "dek": "Before creating Yellowstone, Taylor Sheridan returned a check for an acting session to a 17-year-old Jennifer Lawrence because he believed she needed no instruction.",
+    "entities": {
+      "people": [
+        "Taylor Sheridan",
+        "Jennifer Lawrence",
+        "Shawn Ryan",
+        "Katniss Everdeen"
+      ],
+      "titles": [
+        "Yellowstone",
+        "Shawn Ryan Show",
+        "Silver Linings Playbook",
+        "Winter's Bone",
+        "American Hustle",
+        "Joy",
+        "Hunger Games",
+        "Sunrise on the Reaping"
+      ]
+    },
+    "keywords": [
+      "Taylor Sheridan acting lesson Jennifer Lawrence",
+      "Taylor Sheridan Yellowstone Yellowstone acting coach",
+      "Jennifer Lawrence acting lesson Taylor Sheridan",
+      "Taylor Sheridan refusing payment Jennifer Lawrence"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/jlaw-taylor-sheridan.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Taylor Sheridan Recalls Refusing Payment for Teen Jennifer Lawrence's Acting Lesson",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 03:51:12 +0000"
   },
   "13qkz8v": {
     "id": "13qkz8v",

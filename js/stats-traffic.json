@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2026-12-30T04:56:41Z",
+  "generated": "2026-12-30T06:10:09Z",
   "realtime": {
     "active_users": 1
   },
   "today": {
-    "users": 2,
-    "pageviews": 2,
-    "sessions": 2,
-    "avg_session_seconds": 2.7
+    "users": 4,
+    "pageviews": 4,
+    "sessions": 4,
+    "avg_session_seconds": 40.6
   },
   "last7": {
-    "users": 1203,
-    "pageviews": 1388,
-    "sessions": 1223,
-    "avg_session_seconds": 9.4
+    "users": 1205,
+    "pageviews": 1390,
+    "sessions": 1225,
+    "avg_session_seconds": 9.5
   },
   "top_pages": [
     {
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1190,
-      "users": 1172
+      "sessions": 1192,
+      "users": 1174
     },
     {
       "source": "(not set)",
@@ -165,7 +165,7 @@
     },
     {
       "device": "mobile",
-      "users": 41
+      "users": 43
     }
   ],
   "per_post": {}
