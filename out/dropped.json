@@ -1,34 +1,538 @@
 [
  {
-  "source": "TMZ",
-  "title": "CEO of Comapny Behind Gucci, Saint Laurent & Balenciaga Likens Customers to 'Cows'",
-  "url": "https://www.tmz.com/2026/12/29/kering-ceo-calls-customers-cows/",
-  "published": "2026-12-29T17:00:32-08:00",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "",
+  "url": "https://www.filmfare.com/",
+  "published": "2026-12-30T07:15:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "news",
+  "url": "https://www.filmfare.com/news",
+  "published": "2026-12-29T21:30:10+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "photos",
+  "url": "https://www.filmfare.com/photos",
+  "published": "2026-12-29T21:18:56+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "magazine",
+  "url": "https://www.filmfare.com/magazine",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "videos",
+  "url": "https://www.filmfare.com/videos",
+  "published": "2025-09-24T18:42:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "interviews",
+  "url": "https://www.filmfare.com/interviews",
+  "published": "2026-12-29T16:49:53+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "what to watch",
+  "url": "https://www.filmfare.com/what-to-watch",
+  "published": "2026-12-28T15:01:19+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "celeb lifestyle and fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion",
+  "published": "2026-12-25T11:01:43+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "nostalgia",
+  "url": "https://www.filmfare.com/nostalgia",
+  "published": "2026-12-11T10:43:43+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "reviews",
+  "url": "https://www.filmfare.com/reviews",
+  "published": "2026-12-24T22:40:47+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "features",
+  "url": "https://www.filmfare.com/features",
+  "published": "2026-12-29T20:42:52+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "south",
+  "url": "https://www.filmfare.com/news/south",
+  "published": "2026-12-29T21:30:10+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "korean",
+  "url": "https://www.filmfare.com/news/korean",
+  "published": "2026-12-25T11:01:43+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "april 2020",
+  "url": "https://www.filmfare.com/magazine/april-2020",
+  "published": "2021-04-27T21:45:25+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "may 2020",
+  "url": "https://www.filmfare.com/magazine/may-2020",
+  "published": "2020-12-29T18:48:12+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "june 2020",
+  "url": "https://www.filmfare.com/magazine/june-2020",
+  "published": "2020-06-23T20:32:54+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "july 2020",
+  "url": "https://www.filmfare.com/magazine/july-2020",
+  "published": "2020-07-10T22:06:52+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "august 2020",
+  "url": "https://www.filmfare.com/magazine/august-2020",
+  "published": "2020-08-25T20:31:42+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "september 2020",
+  "url": "https://www.filmfare.com/magazine/september-2020",
+  "published": "2026-11-08T12:41:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "beauty",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/beauty",
+  "published": "2026-12-10T14:53:45+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fashion",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fashion",
+  "published": "2026-11-27T21:39:05+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "finance and technology",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/finance-and-technology",
+  "published": "2021-02-17T23:24:35+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "fitness",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/fitness",
+  "published": "2021-03-17T12:54:13+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "food",
+  "url": "https://www.filmfare.com/celeb-lifestyle-and-fashion/food",
+  "published": "2021-02-20T15:06:36+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "famously filmfare",
+  "url": "https://www.filmfare.com/famously-filmfare",
+  "published": "2026-12-30T07:15:02+05:30",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Filmfare",
+  "title": "dragon jr ntr and prashanth neel bid adieu to 2026 with a new update 87963.html",
+  "url": "https://www.filmfare.com/news/south/dragon-jr-ntr-and-prashanth-neel-bid-adieu-to-2026-with-a-new-update-87963.html",
+  "published": "2026-12-29T21:30:10+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "TMZ",
-  "title": "Keke Palmer vs. Ivana Knoll -- Snow Babes Edition",
-  "url": "https://www.tmz.com/2026/12/29/keke-palmer-vs-ivana-knoll-snow-babes/",
-  "published": "2026-12-29T17:00:25-08:00",
-  "via": "rss",
+  "source": "Filmfare",
+  "title": "2026 telugu films samantha rashmika satvika and mrunal shine with acclaimed performances 87962.html",
+  "url": "https://www.filmfare.com/news/south/2026-telugu-films-samantha-rashmika-satvika-and-mrunal-shine-with-acclaimed-performances-87962.html",
+  "published": "2026-12-29T21:18:56+05:30",
+  "via": "sitemap",
   "reason": "not-today"
  },
  {
-  "source": "Interesting Engineering",
-  "title": "Israel creates new military branch to bring autonomous robots into future warfare",
-  "url": "https://interestingengineering.com/military/israel-fourth-military-branch-autonomous-robots",
-  "published": "Wed, 30 Dec 2026 01:42:32 +0000",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Filmfare",
+  "title": "arshad warsi calls king a must watch showers praise on shah rukh and suhana khan 87961.html",
+  "url": "https://www.filmfare.com/features/arshad-warsi-calls-king-a-must-watch-showers-praise-on-shah-rukh-and-suhana-khan-87961.html",
+  "published": "2026-12-29T20:42:52+05:30",
+  "via": "sitemap",
+  "reason": "not-today"
  },
  {
-  "source": "LADbible",
-  "title": "Influencer Emilie Kiser says she was ‘blinded by rage’ at husband after three-year-old son's tragic drowning",
-  "url": "https://www.ladbible.com/news/us-news/emilie-kiser-blinded-by-rage-at-husband-three-year-old-son-drowning-960908-20261230",
-  "published": "2026-12-30T01:41:15.074Z",
-  "via": "rss",
-  "reason": "fallback-blocked-non-entertainment"
+  "source": "Filmfare",
+  "title": "exclusive uorfi javed confirmed as a contestant on lock upp 2 control ya kalesh 87960.html",
+  "url": "https://www.filmfare.com/news/bollywood/exclusive-uorfi-javed-confirmed-as-a-contestant-on-lock-upp-2-control-ya-kalesh-87960.html",
+  "published": "2026-12-29T20:34:17+05:30",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Filmfare",
+  "title": "editors take rajesh khanna the midas of the movies and the price of stardom 87959.html",
+  "url": "https://www.filmfare.com/opinion/editorials/editors-take-rajesh-khanna-the-midas-of-the-movies-and-the-price-of-stardom-87959.html",
+  "published": "2026-12-29T20:29:46+05:30",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Filmfare",
+  "title": "kareena kapoor khan saif ali khan taimur and jeh gear up to bring in 2027_ 87957.html",
+  "url": "https://www.filmfare.com/photos/kareena-kapoor-khan-saif-ali-khan-taimur-and-jeh-gear-up-to-bring-in-2027_-87957.html",
+  "published": "2026-12-29T18:16:53+05:30",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Filmfare",
+  "title": "perpetrators involved in janhvi kapoor and jr ntr ai deepfake case arrested 87956.html",
+  "url": "https://www.filmfare.com/news/bollywood/perpetrators-involved-in-janhvi-kapoor-and-jr-ntr-ai-deepfake-case-arrested-87956.html",
+  "published": "2026-12-29T18:10:13+05:30",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "",
+  "url": "https://www.mid-day.com/",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "news",
+  "url": "https://www.mid-day.com/news",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "fashion",
+  "url": "https://www.mid-day.com/lifestyle/fashion",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "food",
+  "url": "https://www.mid-day.com/lifestyle/food",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/sports/cricket/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/sports/cricket/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/bollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/lifestyle/health-and-fitness/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/mumbai/politics-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "photos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/photos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Mid-Day — Entertainment",
+  "title": "videos",
+  "url": "https://www.mid-day.com/entertainment/hollywood-news/videos",
+  "published": "2026-06-01T11:18:45+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
+ },
+ {
+  "source": "Aaj Tak — Entertainment",
+  "title": "rahul gandhi offers chocolate to manoj tiwari daughters winter session of parliament tmovj 2734251 2026 12 29",
+  "url": "https://www.aajtak.in/entertainment/bhojpuri/photo/rahul-gandhi-offers-chocolate-to-manoj-tiwari-daughters-winter-session-of-parliament-tmovj-2734251-2026-12-29",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "off-topic:politics"
+ },
+ {
+  "source": "Times Now — Entertainment",
+  "title": "congress minister threatens legal action against singing full version of vande mataram video 156738475",
+  "url": "https://www.timesnownews.com/videos/times-now/india-upfront/congress-minister-threatens-legal-action-against-singing-full-version-of-vande-mataram-video-156738475",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "off-topic:politics"
+ },
+ {
+  "source": "Times Now — Entertainment",
+  "title": "yogi adityanaths kabristan comments spark controversy in uttar pradesh elections video 156738560",
+  "url": "https://www.timesnownews.com/videos/times-now/newshour/yogi-adityanaths-kabristan-comments-spark-controversy-in-uttar-pradesh-elections-video-156738560",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "off-topic:politics"
+ },
+ {
+  "source": "Box Office Mojo",
+  "title": "rl2490269697",
+  "url": "https://www.boxofficemojo.com/release/rl2490269697/?ref_=bo_hm_rd_5",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "Box Office Mojo",
+  "title": "rl864976897",
+  "url": "https://www.boxofficemojo.com/release/rl864976897/?ref_=bo_hm_rs",
+  "published": "",
+  "via": "hash-diff",
+  "reason": "slug-title"
+ },
+ {
+  "source": "Vulture",
+  "title": "seth rogen mom joyce carol oates twitter beef.html",
+  "url": "https://www.vulture.com/article/seth-rogen-mom-joyce-carol-oates-twitter-beef.html",
+  "published": "2026-12-29T23:16:46.821Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "diddy prison release date moved up again.html",
+  "url": "https://www.vulture.com/article/diddy-prison-release-date-moved-up-again.html",
+  "published": "2026-12-29T22:06:12.690Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "mazzy star keyboardist suki ewers death.html",
+  "url": "https://www.vulture.com/article/mazzy-star-keyboardist-suki-ewers-death.html",
+  "published": "2026-12-29T21:32:50.344Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "shouldnt hogwarts look better than this.html",
+  "url": "https://www.vulture.com/article/shouldnt-hogwarts-look-better-than-this.html",
+  "published": "2026-12-29T19:00:20.030Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "spider man brand new day swings onto netflix.html",
+  "url": "https://www.vulture.com/article/spider-man-brand-new-day-swings-onto-netflix.html",
+  "published": "2026-12-29T18:45:51.840Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "only murders in the building recap season 6 episode 6 hulu.html",
+  "url": "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-6-hulu.html",
+  "published": "2026-12-29T17:00:20.449Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "the wire cast responds to photo shoot confrontation.html",
+  "url": "https://www.vulture.com/article/the-wire-cast-responds-to-photo-shoot-confrontation.html",
+  "published": "2026-12-29T16:38:08.345Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "how stinky would the people in werwulf really be.html",
+  "url": "https://www.vulture.com/article/how-stinky-would-the-people-in-werwulf-really-be.html",
+  "published": "2026-12-29T16:00:17.540Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "ludwig season 2 christmas special david mitchell performance.html",
+  "url": "https://www.vulture.com/article/ludwig-season-2-christmas-special-david-mitchell-performance.html",
+  "published": "2026-12-29T15:39:29.279Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "dale dickey widows bay interview.html",
+  "url": "https://www.vulture.com/article/dale-dickey-widows-bay-interview.html",
+  "published": "2026-12-29T13:00:08.689Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Vulture",
+  "title": "daily crossword puzzle december 28 2026.html",
+  "url": "https://www.vulture.com/article/daily-crossword-puzzle-december-28-2026.html",
+  "published": "2026-12-28T10:00:00.000Z",
+  "via": "sitemap",
+  "reason": "not-today"
+ },
+ {
+  "source": "Dramas.pk",
+  "title": "",
+  "url": "https://dramas.pk/",
+  "published": "2026-09-26T05:48:19+00:00",
+  "via": "sitemap",
+  "reason": "section-page"
  }
 ]

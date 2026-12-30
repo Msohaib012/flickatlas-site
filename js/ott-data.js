@@ -1839,7 +1839,7 @@ window.FA_OTT = {
       "id": 270596,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -1883,7 +1883,7 @@ window.FA_OTT = {
       "id": 1625106,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -1931,7 +1931,7 @@ window.FA_OTT = {
       "id": 338215,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -4817,7 +4817,7 @@ window.FA_OTT = {
       "id": 1716604,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -4921,7 +4921,7 @@ window.FA_OTT = {
       "id": 1641520,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -4945,23 +4945,23 @@ window.FA_OTT = {
       "id": 1773350,
       "providers": [
         {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "name": "fuboTV"
         },
         {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
           "name": "Philo"
         },
         {
-          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "logo_path": "/8iBCQ2pvKfy0LE9VkPIeRvX5jxb.png",
           "name": "Hallmark+ Amazon Channel"
         },
         {
-          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "logo_path": "/6Dgdrrx9mOqF8J05EN5e5sX8BHu.png",
           "name": "Hallmark+ Apple TV channel"
         },
         {
-          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "logo_path": "/mofQ6z1ifFRedZEHU4Dhp89vdfd.png",
           "name": "Hallmark TV Amazon Channel"
         }
       ],
@@ -5057,7 +5057,7 @@ window.FA_OTT = {
       "id": 1655020,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -6123,7 +6123,7 @@ window.FA_OTT = {
       "id": 1654940,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -6147,7 +6147,7 @@ window.FA_OTT = {
       "id": 1810711,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -6668,15 +6668,15 @@ window.FA_OTT = {
       "id": 1800255,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/1T9VcLknesOZZen9ZgLfcDdm5Ys.png",
+          "logo_path": "/aOdc0phvarGQPIWe9qTZgKMbuJ1.png",
           "name": "Sun Nxt"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -6752,7 +6752,7 @@ window.FA_OTT = {
       "id": 1496785,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -6852,7 +6852,7 @@ window.FA_OTT = {
       "id": 334700,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -6980,7 +6980,7 @@ window.FA_OTT = {
       "id": 321221,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -6992,11 +6992,11 @@ window.FA_OTT = {
       "id": 316702,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -7068,11 +7068,11 @@ window.FA_OTT = {
       "id": 338918,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -7252,11 +7252,11 @@ window.FA_OTT = {
       "id": 869152,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -7305,7 +7305,7 @@ window.FA_OTT = {
       "id": 338390,
       "providers": [
         {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "name": "Hulu"
         }
       ],
@@ -7489,11 +7489,11 @@ window.FA_OTT = {
       "id": 1654581,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -7725,7 +7725,7 @@ window.FA_OTT = {
       "id": 337806,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -7821,7 +7821,7 @@ window.FA_OTT = {
       "id": 969681,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -8322,11 +8322,11 @@ window.FA_OTT = {
       "id": 316970,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -8426,11 +8426,11 @@ window.FA_OTT = {
       "id": 332299,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -8526,11 +8526,11 @@ window.FA_OTT = {
       "id": 328402,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
