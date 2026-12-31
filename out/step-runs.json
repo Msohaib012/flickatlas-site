@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T14:54:31Z",
-    "run_id": "52774036090",
-    "status": "success",
-    "checked": {
-     "candidates": 264,
-     "detail": "RSS/Atom items across 136 sources; 11 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Koffee With Karan 9 Koffee Awards Winners: Ravi Kishan-Ibrahim Bag Best Debut; WHO Won The Best Rapid Fire?",
-      "King Worldwide Box Office Day 7 Prediction: SRK's Film Crosses 400cr; Eyes A Good Spike Around New Year",
-      "Top 10 Most-Viewed Netflix Original Indian Films Of 2026: Konkona Sen Sharma & Tapsee Pannu Rule Over Male Actors Sunny Deol & Saif Ali Khan!",
-      "Top 10 Most-Viewed Bollywood Films Of 2026 On Netflix (Theater To OTT Release): Dhurandhar Sits On Top, Ajay Devgn Claims 2 Spots!",
-      "Russo Brothers Record Avengers: Doomsday Commentary For Theatres Via TheaterEars App",
-      "Vishnu Vishal Says Rajinikanth Praised His Script Selection, Called Him 'First Choice'",
-      "Big B says Virat Kohli is a spiritual personality, recalls meeting him in Rishikesh",
-      "Chiranjeevi faces backlash over dance with 29-year-old Faria Abdullah",
-      "Chiranjeevi reveals he earned just Rs 1,116 for his first film",
-      "Allu Arjun parties with Tamannaah, Rakul and Jackky Bhagnani in Goa ahead of New Year",
-      "Krishna Mukherjee announces separation after 3 years of marriage: ‘To new beginnings’",
-      "‘Virat Kohli has a spiritual side to him’: Amitabh Bachchan recalls their meeting in Rishikesh",
-      "Rs 72k shoes, Rs 41k T-shirt: Amid King’s mediocre run, Aryan Khan’s brand sells out in 24 hours",
-      "Ajith Kumar’s Gladiator trailer shows car catching fire, wife Shalini on race-day nerves",
-      "When Amitabh Bachchan pushed Tinnu Anand in pool, then gifted him a watch",
-      "‘Filled with insecurities’: Aakasamlo Oka Tara’s Ruhani Sharma was called ‘aunty, not pretty’",
-      "Irandu Vaanam shows 254% growth, earns Rs 54 cr; Mamitha Baiju eyes Rs 1,000-cr year",
-      "Pawan Kalyan offers prayers at Dharmasthala, Mangaladevi temples in Karnataka",
-      "A Future Star Trek Series Could Be Coming To HBO (And I Have Mixed Feelings)",
-      "Rebecca Ferguson’s Apple TV Sci-Fi Hit Is Officially the Only Show to Make the Most-Pirated List 2 Years Running"
-     ],
-     "updated": [],
-     "count": 245,
-     "detail": "251 stories, 1 duplicates removed, 13 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-30T15:52:59Z",
     "run_id": "52784896231",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "296 stories, 2 duplicates removed, 16 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T17:54:17Z",
-    "run_id": "52806509608",
+    "run_at": "2026-12-31T14:51:18Z",
+    "run_id": "52985061515",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 354,
+     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "King Box Office Collection Day 7: Shah Rukh Khan Film Crosses ₹200 Crore But Fails To Show Any Growth Midweek",
-      "Barbara Corcoran Reveals Strict Invitation-Only Bedroom Rule With Husband Bill Higgins",
-      "Jung Yun Ha Cast in SBS Drama Dash Alongside Shin Hye Sun",
-      "Why Prime Video's Reacher Masterfully Combines Action and Mystery"
+      "Bombay High Court grants interim relief to Excel Entertainment in Half distribution dispute with Fragrant Nature Film Creations",
+      "Trouble In Paradise Again? Yuvika & Prince Unfollow Each Other On Social Media; Spark Divorce Rumours",
+      "Prince-Yuvika's Instagram Follow-Unfollow Drama Leaves Fans Frustrated; Netizens Call It 'A Pattern Now'",
+      "King Week 1 Worldwide Box Office: SRK's Film Beats Happy New Year Lifetime Collection But Fails To Touch 425Cr",
+      "Box Office: Amid Margot Robbie’s Pirates Of The Caribbean Lead Role Buzz, Here’s How Barbie Fared Against The Biggest POTC Hit Ft. Johnny Depp!",
+      "Werwulf Worldwide Box Office: Surpasses Robert Pattinson & Robert Eggers’ The Lighthouse In Just 5 Days!",
+      "Brad Pitt Box Office Report Card 2026: 0% Success Ratio After His Only Wide Release Falls Short Of Break-Even",
+      "Harry Potter: Janet McTeer’s McGonagall Could Finally Showcase These 5 Magical Abilities That The Movies Skipped!",
+      "With Ramayana, Ranbir Kapoor Repeats An Exciting Box Office Feat From 2018 In 2026!",
+      "2026 Box Office: Which Billion-Dollar Movie Delivered The Highest Returns Against Its Budget?",
+      "Box Office: Shah Rukh Khan Enters Koimoi Star Ranking’s Top 3, Overtaking Ranbir Kapoor!",
+      "Golmaal 5 Gets U/A Certificate With No Cuts, Runs 2 Hours 40 Minutes",
+      "Archana's 40 acre childhood holiday home in Mussoorie is now a heritage museum",
+      "Big B's Jalsa named in FRESH BOMB THREAT email ahead of New Year, Mumbai Police launch probe",
+      "Sanjay Dutt, Vivek Oberoi, Madhur Bhandarkar and others also attended Dubai qawwali night",
+      "Throwback: When Mammootty’s car hit a schoolboy during Ooty shoot",
+      "'Really unkind': Chinmayi Sripaada slams Kusha Kapila, Swati Sachdeva over jokes on serving staff",
+      "Is Tu Aa Bhi Ja the title of Ahaan and Aneet's next?",
+      "Jwala Gutta recalls predicting Irandu Vaanam becoming Vishnu Vishal's first  ₹100 crore hit while pregnant",
+      "Mahira Khan says she rejected multiple Bollywood offers after Raees debut; is unsure of returning if ban is lifted"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+     "count": 287,
+     "detail": "293 stories, 0 duplicates removed, 61 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1475,27 +1452,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-31T14:51:47Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
+      "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
+      "Henry Cavill's R-Rated Thriller Night Hunter Becomes a Massive Streaming Hit",
+      "Mahira Khan Opens Up About Rejecting Bollywood Offers After Raees and Uncertainty Over Future Projects"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-30T15:54:20Z",
-    "run_id": "52784896231",
-    "status": "success",
-    "checked": {
-     "candidates": 863,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 861, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1909,34 +1891,27 @@
      "detail": "now 883, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-31T14:51:47Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": {
+     "candidates": 885,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 883, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-30T18:01:01Z",
-    "run_id": "52806509608",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1njsgg1",
-      "iouo61",
-      "4ih739",
-      "1vrjl0y",
-      "wiuw2x",
-      "1t0p7iq",
-      "1cmnpe1"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2370,27 +2345,32 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-31T15:02:07Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "v5i6ub",
+      "13t02gx",
+      "8li98g",
+      "q2ptdc",
+      "cjef7"
+     ],
+     "updated": [],
+     "count": 5
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T14:56:07Z",
-    "run_id": "52774036090",
-    "status": "success",
-    "checked": {
-     "candidates": 929,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 859 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2804,19 +2784,27 @@
      "detail": "+0 new rows, 12 updated rows, 862 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T15:01:58Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": {
+     "candidates": 932,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3053,35 +3041,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-30T18:01:00Z",
-    "run_id": "52806509608",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "King Box Office Collection Day 7: Shah Rukh Khan Film Crosses ₹200 Crore But Fails To Show Any Growth Midweek",
-      "Barbara Corcoran Reveals Strict Invitation-Only Bedroom Rule With Husband Bill Higgins",
-      "Jung Yun Ha Cast in SBS Drama Dash Alongside Shin Hye Sun",
-      "Why Prime Video's Reacher Masterfully Combines Action and Mystery",
-      "Tere Mere Darmiyan Episode 22 — Watch Online on HUM TV",
-      "Hey Fam Episode 31 — Watch Online on ARY Digital",
-      "Munawwara Ka Khadim Episode 5 — Watch Online on HUM TV"
-     ],
-     "updated": [],
-     "count": 7,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3604,19 +3576,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-31T15:02:06Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
+      "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
+      "Henry Cavill's R-Rated Thriller Night Hunter Becomes a Massive Streaming Hit",
+      "Mahira Khan Opens Up About Rejecting Bollywood Offers After Raees and Uncertainty Over Future Projects"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3886,19 +3871,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4202,31 +4187,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-30T14:56:06Z",
-    "run_id": "52774036090",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 245 still unprocessed; today by category: movies 9/6, tv_dramas 12/4, episodes 0/2, box_office 9/6, celebrities_events 11/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "Bridgerton Star Simone Ashley Charms Fans With Impromptu Hindi Song Cover in Jodhpur",
-      "Sandy Rogen Defends Son Seth Rogen Against Joyce Carol Oates' Social Media Remarks",
-      "Akshay Kumar Celebrates Twinkle Khanna's 53rd Birthday With A Romantic Holiday Post",
-      "Elizabeth Holmes Secures New Court Date as Legal Team Fights to Vacate Fraud Conviction"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4732,19 +4705,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-31T14:51:46Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 287 still unprocessed; today by category: movies 10/6, tv_dramas 10/4, episodes 0/2, box_office 6/6, celebrities_events 13/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 1/3, awards 2/2, music_ost 2/2, viral 4/2"
+    },
+    "changed": {
+     "added": [
+      "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
+      "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
+      "Henry Cavill's R-Rated Thriller Night Hunter Becomes a Massive Streaming Hit",
+      "Mahira Khan Opens Up About Rejecting Bollywood Offers After Raees and Uncertainty Over Future Projects"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5051,24 +5036,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-31T14:53:02Z",
+    "run_id": "52985061515",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 88,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5413,24 +5400,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 17,
+     "count": 2,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5715,19 +5702,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5977,19 +5964,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6224,19 +6211,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6521,19 +6508,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6774,19 +6761,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7016,19 +7003,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7281,31 +7268,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-29T13:53:14Z",
-    "run_id": "52534618178",
-    "status": "success",
-    "checked": {
-     "candidates": 729,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 42; attempt cooldown deferred: 687"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7813,19 +7788,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-31T14:52:08Z",
+    "run_id": "52985061515",
+    "status": "success",
+    "checked": {
+     "candidates": 732,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 16; attempt cooldown deferred: 716"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8065,19 +8052,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-30T14:56:18Z",
-    "run_id": "52774036090",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8312,8 +8299,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-31T15:02:16Z",
+    "run_id": "52985061515",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-31T13:54:38Z"
+ "updated_at": "2026-12-31T15:02:16Z"
 }

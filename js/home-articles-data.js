@@ -32,6 +32,85 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 31 Dec 2026 19:04:13 +0530"
   },
+  "libbva": {
+    "id": "libbva",
+    "type": "news",
+    "headline": "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
+    "dek": "Rohit Shetty's upcoming comedy entertainer Golmaal 5 has cleared the Central Board of Film Certification with a U/A rating and zero cuts, boasting a total runtime of 160 minutes ahead of its theatrical release.",
+    "entities": {
+      "people": [
+        "Rohit Shetty",
+        "Ajay Devgn",
+        "Arshad Warsi",
+        "Shreyas Talpade",
+        "Akshay Kumar",
+        "Sharman Joshi"
+      ],
+      "titles": [
+        "Golmaal 5",
+        "Golmaal: Fun Unlimited",
+        "Golmaal 3",
+        "Dhamaal 4",
+        "Raid 2",
+        "Son of Sardaar 2"
+      ]
+    },
+    "keywords": [
+      "Golmaal 5",
+      "Rohit Shetty",
+      "Ajay Devgn",
+      "Akshay Kumar"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029423.jpg",
+        "caption": "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 13:03:58 +0000"
+  },
+  "1umi050": {
+    "id": "1umi050",
+    "type": "news",
+    "headline": "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
+    "dek": "Amazon MGM Studios has officially slated the streaming premiere date for the crime comedy How to Rob a Bank, starring Nicholas Hoult and Zoë Kravitz.",
+    "entities": {
+      "people": [
+        "Nicholas Hoult",
+        "Zoë Kravitz",
+        "David Leitch",
+        "Mark Bianculli",
+        "Anna Sawai",
+        "Rhenzy Feliz",
+        "Pete Davidson",
+        "John C. Reilly",
+        "Christian Slater",
+        "Tati Gabrielle",
+        "Paul Sparks",
+        "Young Mazino"
+      ],
+      "titles": [
+        "How to Rob a Bank",
+        "The Batman"
+      ]
+    },
+    "keywords": [
+      "How to Rob a Bank film",
+      "Nicholas Hoult How to Rob a Bank",
+      "Zoë Kravitz How to Rob a Bank",
+      "How to Rob a Bank streaming date",
+      "MGM plus How to Rob a Bank"
+    ],
+    "images": [
+      {
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/warnerb.webp?resize=1200,630",
+        "caption": "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
+        "source": "ComingSoon.net"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 13:00:00 +0000"
+  },
   "e4xtyo": {
     "id": "e4xtyo",
     "type": "news",
@@ -91,6 +170,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-31T12:52:23Z"
+  },
+  "1jo92n1": {
+    "id": "1jo92n1",
+    "type": "news",
+    "headline": "Mahira Khan Opens Up About Rejecting Bollywood Offers After Raees and Uncertainty Over Future Projects",
+    "dek": "Pakistani actor Mahira Khan revealed she turned down numerous offers from the Indian film industry following her debut in Raees, citing uncertainty and caution regarding future prospects if the ban on cross-border artistes is lifted.",
+    "entities": {
+      "people": [
+        "Mahira Khan",
+        "Shah Rukh Khan",
+        "Narendra Modi",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Raees",
+        "Jo Bachay Hain Sang Samait Lo"
+      ]
+    },
+    "keywords": [
+      "Mahira Khan",
+      "Raees",
+      "Jo Bachay Hain Sang Samait Lo",
+      "Shah Rukh Khan"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/31/1600x900/logo/Mahira_Khan_1727449691042_1798718546879_0pco_c98a6984-9a34-492e-8465-0f418384017d_UNYe.jpg",
+        "caption": "Mahira Khan Opens Up About Rejecting Bollywood Offers After Raees and Uncertainty Over Future Projects",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 18:16:07 +0530"
   },
   "qo2cwo": {
     "id": "qo2cwo",
@@ -168,6 +279,40 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 31 Dec 2026 12:31:00 +0000"
+  },
+  "frg6fi": {
+    "id": "frg6fi",
+    "type": "news",
+    "headline": "Henry Cavill's R-Rated Thriller Night Hunter Becomes a Massive Streaming Hit",
+    "dek": "Years after a disastrous theatrical run, David Raymond's psychological thriller Night Hunter has found new life on streaming platforms, securing a spot as one of the year's biggest digital successes.",
+    "entities": {
+      "people": [
+        "Henry Cavill",
+        "David Raymond",
+        "Ben Kingsley",
+        "Eliana Jones",
+        "Brendan Fletcher",
+        "Alexandra Daddario"
+      ],
+      "titles": [
+        "Night Hunter",
+        "Nomis"
+      ]
+    },
+    "keywords": [
+      "Night Hunter film",
+      "Henry Cavill Night Hunter",
+      "Night Hunter streaming hit",
+      "David Raymond Night Hunter"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/henry-cavill-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Henry Cavill's R-Rated Thriller Night Hunter Becomes a Massive Streaming Hit",
+        "source": "Collider"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 12:30:19 GMT"
   },
   "il9zcj": {
     "id": "il9zcj",
@@ -4736,160 +4881,47 @@ window.FA_HOME_ARTICLES = {
     "images": [],
     "published": "2026-12-30T09:46:03Z"
   },
-  "1blo2qy": {
-    "id": "1blo2qy",
+  "8li98g": {
+    "id": "8li98g",
     "type": "news",
-    "headline": "Tairaki Trailer Explores Competitive Swimming And Rural Resilience",
-    "dek": "Kunal Mehta's upcoming sports drama Tairaki has released its trailer, spotlighting a former swimming champion who mentors a talented rural boy.",
+    "headline": "Star Wars Executive Dave Filoni Defends Franchise Direction Amid Fan Criticism",
+    "dek": "Lucasfilm president and filmmaker Dave Filoni speaks out against claims that his live-action television projects rely too heavily on animated series characters, just weeks ahead of the upcoming Disney+ release.",
     "entities": {
       "people": [
-        "Kunal Mehta",
-        "Ankur Agrawal",
-        "Sanya Sagar",
-        "Vihan Vyas",
-        "Veer Murdia",
-        "Kaviraj Laique",
-        "Harshant Sharma",
-        "Rekha Bhardwaj",
-        "Shaan",
-        "Piyush Mishra",
-        "Sudhir Yaduvanshi",
-        "Vaishali Samant",
-        "Shahid Mallya",
-        "Shivam Pathak",
-        "Shraddha Murdia",
-        "Shipra",
-        "Dhula",
-        "Rohit Panikker",
-        "Nithilan Saminathan",
-        "Ram Kumar"
+        "Dave Filoni",
+        "Rosario Dawson",
+        "Natasha Liu Bordizzo",
+        "Eman Esfandi",
+        "Mary Elizabeth Winstead",
+        "Lars Mikkelsen",
+        "Hayden Christensen",
+        "Ahsoka Tano",
+        "Sabine Wren",
+        "Grand Admiral Thrawn",
+        "Ezra Bridger",
+        "Anakin Skywalker"
       ],
       "titles": [
-        "Tairaki",
-        "Maharaja",
-        "Irandu Vaanam"
+        "Ahsoka",
+        "Star Wars Rebels",
+        "The Mandalorian",
+        "The Book of Boba Fett"
       ]
     },
     "keywords": [
-      "Tairaki trailer",
-      "Kunal Mehta Tairaki",
-      "Sanya Sagar Tairaki",
-      "Ankur Agrawal film"
+      "Ahsoka Season 2",
+      "Dave Filoni Star Wars criticism",
+      "Star Wars Rebels comparison",
+      "Ahsoka Disney+ release date"
     ],
     "images": [
       {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/tairaki1798622659.jpg",
-        "caption": "Tairaki Trailer Explores Competitive Swimming And Rural Resilience",
-        "source": "Filmfare"
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/ahsoka-season-2.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Star Wars Executive Dave Filoni Defends Franchise Direction Amid Fan Criticism",
+        "source": "MovieWeb"
       }
     ],
-    "published": "2026-12-30T14:54:48+05:30"
-  },
-  "pkhhil": {
-    "id": "pkhhil",
-    "type": "news",
-    "headline": "Chiranjeevi Recalls Receiving Rs 1,116 For His Early Work While Discussing Paychecks On Megaverse",
-    "dek": "During a promo for an upcoming episode of his Netflix talk show Megaverse, Telugu megastar Chiranjeevi compared early career paychecks with guests Ravi Teja and Nani, while director Bobby Kolli made a playful remark about the star's political past.",
-    "entities": {
-      "people": [
-        "Chiranjeevi",
-        "Nani",
-        "Ravi Teja",
-        "Amitabh Bachchan",
-        "Bapu",
-        "Kamal Haasan",
-        "Bobby Kolli",
-        "Nagarjuna",
-        "Naga Chaitanya",
-        "Akhil Akkineni",
-        "Shah Rukh Khan"
-      ],
-      "titles": [
-        "Megaverse",
-        "Pranam Khareedu",
-        "Mana Voori Pandavulu",
-        "Aapadbandhavudu",
-        "Waltair Veerayya",
-        "Kaaka",
-        "King"
-      ]
-    },
-    "keywords": [
-      "Chiranjeevi",
-      "Megaverse",
-      "Nani",
-      "Ravi Teja",
-      "Chiranjeevi first fee"
-    ],
-    "images": [
-      {
-        "url": "https://images.indianexpress.com/2026/12/Megaverse.jpg",
-        "caption": "Chiranjeevi Recalls Receiving Rs 1,116 For His Early Work While Discussing Paychecks On Megaverse",
-        "source": "Indian Express — Entertainment"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 09:05:54 +0000"
-  },
-  "16dr4a4": {
-    "id": "16dr4a4",
-    "type": "news",
-    "headline": "BTS Member V Marks His 31st Birthday With Nostalgic Childhood Photo Collection",
-    "dek": "South Korean singer Kim Tae-hyung delighted fans on his special day by posting a heartfelt archival dump tracing his journey from childhood to the present.",
-    "entities": {
-      "people": [
-        "V",
-        "Kim Tae-hyung",
-        "Siddharth Thampi"
-      ],
-      "titles": [
-        "BTS"
-      ]
-    },
-    "keywords": [
-      "BTS V birthday",
-      "Kim Tae-hyung childhood pictures",
-      "BTS member V archival dump",
-      "V December 30 2026"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/photo-bts-band-member-v-celebrates-his-birthday-with-an-archival-dump-of-his1798621026.jpg",
-        "caption": "BTS Member V Marks His 31st Birthday With Nostalgic Childhood Photo Collection",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-30T14:29:05+05:30"
-  },
-  "1tagl46": {
-    "id": "1tagl46",
-    "type": "news",
-    "headline": "Dancing With the Stars Judge Carrie Ann Inaba Shares Big Wish for Season 36",
-    "dek": "Longtime reality television judge Carrie Ann Inaba reveals her top request for the upcoming season of the hit dance competition series.",
-    "entities": {
-      "people": [
-        "Carrie Ann Inaba",
-        "Ezra Frech",
-        "Daniella Karagach",
-        "Sibanee Gogoi"
-      ],
-      "titles": [
-        "Dancing With the Stars"
-      ]
-    },
-    "keywords": [
-      "Carrie Ann Inaba Dancing With the Stars",
-      "Dancing With the Stars Latin Night",
-      "Dancing With the Stars Season 36",
-      "Carrie Ann Inaba Season 36"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/dancing-with-the-stars-Carrie-Ann-Inaba.jpg?resize=1200,630",
-        "caption": "Dancing With the Stars Judge Carrie Ann Inaba Shares Big Wish for Season 36",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 08:27:02 +0000"
+    "published": "Tue, 29 Dec 2026 17:54:02 GMT"
   },
   "10xt7we": {
     "id": "10xt7we",
@@ -5354,6 +5386,59 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-24T17:00:02Z"
+  },
+  "cjef7": {
+    "id": "cjef7",
+    "type": "news",
+    "headline": "Full Trailer Unveiled for Mina Shum's Vancouver-Hong Kong Dance Film 'Whatcha Want'",
+    "dek": "Mongrel Media has released the official full trailer for Mina Shum's cross-cultural dance drama starring Isabella Wei, which explores themes of personal liberation and identity.",
+    "entities": {
+      "people": [
+        "Isabella Wei",
+        "Mina Shum",
+        "Helen Dang",
+        "Ming-Na Wen",
+        "Russell Lee",
+        "Tzi Ma",
+        "Hugh Tran",
+        "Stephen Hegyes",
+        "Raymond Massey",
+        "Alex Billington"
+      ],
+      "titles": [
+        "Whatcha Want",
+        "Double Happiness",
+        "Drive She Said",
+        "Long Life & Happiness & Prosperity",
+        "Mob Princess",
+        "Ninth Floor",
+        "Meditation Park",
+        "The Good Doctor",
+        "Murdoch Mysteries",
+        "Crazy Rich Asians",
+        "Flashdance",
+        "Ha-Chan, Shake Your Booty!",
+        "The Wandering Earth 3",
+        "Saba",
+        "The Man I Love",
+        "Al Michaels Was There",
+        "Hurricanna"
+      ]
+    },
+    "keywords": [
+      "Whatcha Want film",
+      "Isabella Wei Whatcha Want",
+      "Mina Shum Vancouver dance film",
+      "Whatcha Want trailer release"
+    ],
+    "images": [
+      {
+        "url": "https://media2.firstshowing.net/firstshowing/img18/watchawantpostermainbigimgtw.jpg",
+        "caption": "Full Trailer Unveiled for Mina Shum's Vancouver-Hong Kong Dance Film 'Whatcha Want'",
+        "source": "FirstShowing.net"
+      }
+    ],
+    "published": "Thu, 24 Dec 2026 16:58:50 +0000"
   },
   "cw1z6r": {
     "id": "cw1z6r",
