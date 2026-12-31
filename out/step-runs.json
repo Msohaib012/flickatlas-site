@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-29T23:52:12Z",
-    "run_id": "52640277899",
-    "status": "success",
-    "checked": {
-     "candidates": 259,
-     "detail": "RSS/Atom items across 136 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Werwulf: 3 Fascinating Details Behind Aaron Taylor-Johnson’s Terrifying Transformation!",
-      "Prabhas' 'Spirit' pre-teaser cleared by CBFC; gets UA 13+ certificate",
-      "Julianne Moore Told Us The Most Miserable Thing She's Ever Done For A Role",
-      "6 Elite Superhero Movies That Have Defined the 2020s, Ranked",
-      "We Officially Ranked the 8 Best Movies Set in Space",
-      "Diddy Gets Unexpected Prison Update as Release Date Moves Up Again",
-      "Star Wars: Anakin Skywalker’s New Ahsoka Season 2 Costume Gets Best Look Yet",
-      "Rebecca Ferguson 2026 Movies Ranked by Rotten Tomatoes Score",
-      "Superboy, Scrubs, & Seinfeld Star Barry Cutler Passes Away, Cause of Death Revealed",
-      "James Gunn’s DC Successor Jeremy Latcham Sparks Big Fan Questions After New Development",
-      "All 15 ‘Harry Potter’ HBO Scenes That Aren’t in the Books, Ranked",
-      "Ella Purnell's (Very) R-Rated 4-Part Thriller Is Officially a Streaming Smash",
-      "Florence Pugh's 7-Part Western Epic on Netflix Officially Ends 2026 as One of TV's Most Popular Shows",
-      "‘Hunger Games’ Prequel Crosses Major Box Office Milestone as It Exits Over 900 Theaters",
-      "Sydney Sweeney's New Gothic Thriller Reboot Gets Major Update Ahead of Release",
-      "28 Years Later, Jack O’Neill’s Best Quote In Stargate SG-1 Is Still Unmatched In The Sci-Fi Genre",
-      "Taylor Sheridan’s Best Sons Of Anarchy Line Is The Perfect Advice For The Dutton Family",
-      "Nathan Fillion’s Rookie Spinoff Crossover & Further Franchise Returns Get New Details From Star",
-      "Did Cliff Booth Die? His Fate & Final Line In The Further Mis-Adventures Of Cliff Booth Explained",
-      "Fantasy Books Better Than The Stormlight Archive"
-     ],
-     "updated": [],
-     "count": 219,
-     "detail": "229 stories, 0 duplicates removed, 30 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-30T00:51:43Z",
     "run_id": "52649296844",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "298 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T00:52:46Z",
-    "run_id": "52649296844",
+    "run_at": "2026-12-30T23:51:57Z",
+    "run_id": "52865312682",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 302,
+     "detail": "RSS/Atom items across 136 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "The Curse of La Llorona Sets 2027 4K Blu-ray Debut Ahead of Sequel",
-      "South Filmmakers Plead With Producers To Avert Massive Eight-Film Box Office Clash On January 1",
-      "Seventeen Member Joshua Celebrates Birthday With Brand New Acoustic Ballad 24Hours and Accompanying Music Video",
-      "Stray Kids Member Lee Know Channels Nostalgic Internet Fiction Vibes in Solo Project Teasers"
+      "Clint Eastwood's death certificate reveals final resting place",
+      "Kylie-Timothee spotted on a double date with Justin-Hailey - PICS",
+      "Margot-Johnny in talks for 'Pirates of the Caribbean' reboot",
+      "Wallace and Gromit creator and F1 champion star in UK New Year honours",
+      "I Watched Over 100 Movies In 2026, And 3 Things About My Top 26 Surprised Me",
+      "I’m Thrilled The Latest Update About The Star Trek Movie’s Characters Aligns With My Theory",
+      "The (Macaulay Culkin) Reason Scarlett Johansson Was Disappointed To Be In Home Alone 3",
+      "I Think Jacob Elordi’s Worst Film Of 2026 Could’ve Been Better As A TV Series",
+      "J.K. Rowling Gets Special Shout-Out After Harry Potter Breaks HBO Records",
+      "Jack Black Gives His Official Review of 2026’s Best Thriller",
+      "What’s the Funniest Movie of All Time? 10 Reasons It’s This 2008 Cult Classic",
+      "We Officially Ranked the 8 Best Network TV Sci-Fi Shows of All Time",
+      "Disney+ Officially Has Every Jumanji Movie on Streaming Charts Except Two",
+      "‘Game of Thrones’ Star Has a Problem With How James Bond Gets Cast",
+      "We Officially Ranked the Top 10 Horror Movies of All Time",
+      "The 8 Best Comedy Movies of 2026, Ranked",
+      "We Officially Ranked the 10 Best Movie Villains of All Time",
+      "Chris Hemsworth Trades Superhero Action for a Submarine Thriller in Subversion First Look",
+      "Project Hail Mary’s Most Overlooked Performance Deserves an Oscar Nomination",
+      "Doctor Strange, Star-Lord, & More Finally Return After Doomsday, But Not How MCU Fans Want"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 268,
+     "detail": "281 stories, 0 duplicates removed, 21 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,27 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-30T23:52:38Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Wallace and Gromit Creator and F1 Champion Star in UK New Year Honours",
+      "Scott Eastwood and Sylvester Stallone's Action Thriller Finds New Life on Streaming",
+      "EXO Members Chen, Baekhyun, and Xiumin to Leave K-Pop Group",
+      "Netflix Breaks Streaming Records With Historic NFL Christmas Gameday Viewership"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-29T23:52:56Z",
-    "run_id": "52640277899",
-    "status": "success",
-    "checked": {
-     "candidates": 863,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 861, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,30 +1901,27 @@
      "detail": "now 862, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-30T23:52:38Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": {
+     "candidates": 864,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 862, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-30T01:05:48Z",
-    "run_id": "52649296844",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "wsdg5i",
-      "jq3tyo",
-      "1lrc9bd"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2393,27 +2372,28 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-31T00:07:17Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1bbbzyp"
+     ],
+     "updated": [],
+     "count": 1
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-29T23:57:56Z",
-    "run_id": "52640277899",
-    "status": "success",
-    "checked": {
-     "candidates": 926,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 856 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2827,19 +2807,27 @@
      "detail": "+0 new rows, 12 updated rows, 859 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T00:07:14Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": {
+     "candidates": 929,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 859 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3076,32 +3064,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-30T01:05:47Z",
-    "run_id": "52649296844",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Stray Kids Member Lee Know Channels Nostalgic Internet Fiction Vibes in Solo Project Teasers",
-      "The Curse of La Llorona Sets 2027 4K Blu-ray Debut Ahead of Sequel",
-      "South Filmmakers Plead With Producers To Avert Massive Eight-Film Box Office Clash On January 1",
-      "Seventeen Member Joshua Celebrates Birthday With Brand New Acoustic Ballad 24Hours and Accompanying Music Video"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3635,19 +3610,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-31T00:07:16Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "EXO Members Chen, Baekhyun, and Xiumin to Leave K-Pop Group",
+      "Netflix Breaks Streaming Records With Historic NFL Christmas Gameday Viewership",
+      "Wallace and Gromit Creator and F1 Champion Star in UK New Year Honours",
+      "Scott Eastwood and Sylvester Stallone's Action Thriller Finds New Life on Streaming"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3917,19 +3905,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4234,31 +4222,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-29T23:52:55Z",
-    "run_id": "52640277899",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 219 still unprocessed; today by category: movies 10/6, tv_dramas 20/4, episodes 0/2, box_office 15/6, celebrities_events 26/5, upcoming_releases 6/4, ott_streaming 10/4, trailers 1/3, awards 3/2, music_ost 2/2, viral 3/2"
-    },
-    "changed": {
-     "added": [
-      "Hunger Games Prequel Crosses $300 Million Domestically Despite Losing Over 900 Theaters",
-      "Mardaani 4 Begins Filming in May 2027 with Rani Mukerji and Director Abhiraj Minawala",
-      "Sean Combs Facing Earlier Release Date As Prison Term Shifts Again",
-      "Youn Yuh Jung Inks Exclusive Management Deal with Galaxy Corporation"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4764,19 +4740,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-30T23:52:37Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 268 still unprocessed; today by category: movies 17/6, tv_dramas 18/4, episodes 0/2, box_office 17/6, celebrities_events 19/5, upcoming_releases 5/4, ott_streaming 9/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 3/2"
+    },
+    "changed": {
+     "added": [
+      "Wallace and Gromit Creator and F1 Champion Star in UK New Year Honours",
+      "Scott Eastwood and Sylvester Stallone's Action Thriller Finds New Life on Streaming",
+      "EXO Members Chen, Baekhyun, and Xiumin to Leave K-Pop Group",
+      "Netflix Breaks Streaming Records With Historic NFL Christmas Gameday Viewership"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5083,24 +5071,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-30T23:53:57Z",
+    "run_id": "52865312682",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 88,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5445,19 +5435,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 4,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5772,19 +5767,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6034,19 +6029,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6281,19 +6276,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6582,19 +6577,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6835,19 +6830,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7077,19 +7072,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7342,30 +7337,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-28T23:52:47Z",
-    "run_id": "52411718439",
-    "status": "success",
-    "checked": {
-     "candidates": 728,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 676"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)"
-     ],
-     "updated": [],
-     "count": 10
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7874,19 +7858,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-30T23:52:58Z",
+    "run_id": "52865312682",
+    "status": "success",
+    "checked": {
+     "candidates": 730,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 716"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8126,19 +8122,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-29T23:58:06Z",
-    "run_id": "52640277899",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8373,8 +8369,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-31T00:07:28Z",
+    "run_id": "52865312682",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-30T22:51:57Z"
+ "updated_at": "2026-12-31T00:07:28Z"
 }
