@@ -1,6 +1,6 @@
 {
  "bucket": "44",
- "count": 104,
+ "count": 105,
  "titles": {
   "movie:10144": {
    "d": "The Little Mermaid (1989): Animation/Family film. Story: This colorful adventure tells the story of an… See cast, budget $40M, and TMDB rating 7.4/10.",
@@ -2706,6 +2706,63 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>WOLF (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 4 January 2027</li><li>Director: Luca Pereș-Bota</li><li>Genres: Fantasy, Romance</li><li>Original language: NL</li><li>Spoken languages: NL</li><li>Status: Planned</li></ul>\n<h2>Top cast</h2>\n<ul><li>Stanislas Pira Bruynseels as Wolf</li><li>Tine Roggeman as Tess</li><li>Vincent Van Sande as Max</li><li>Tinne Oltmans as Lucie</li><li>Chloë Onyinye as Kiki</li><li>Nicolas Dillen as Otis</li><li>Peter Michel as Arnaud</li><li>Paulien De Bock as Charlotte</li></ul>\n</article>",
    "t": "WOLF (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2027"
+  },
+  "movie:1888244": {
+   "d": "Vianočný príbeh (2026): Family/Comedy film. See cast and release date 24 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/e7l9qT7zXszEP3mOv85eJPkcNjn.jpg",
+   "industry": "world",
+   "k": "Vianočný príbeh, Vianočný príbeh movie, Vianočný príbeh cast, Vianočný príbeh story, Vianočný príbeh box office collection, Vianočný príbeh budget, Vianočný príbeh review, Vianočný príbeh rating, Vianočný príbeh release date, Vianočný príbeh Family, Vianočný príbeh Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Timo Mann"
+     },
+     {
+      "@type": "Person",
+      "name": "Roman Luknár"
+     },
+     {
+      "@type": "Person",
+      "name": "Edo Naď"
+     },
+     {
+      "@type": "Person",
+      "name": "Peter Brajerčík"
+     },
+     {
+      "@type": "Person",
+      "name": "Martina Zábranská"
+     }
+    ],
+    "description": "Vianočný príbeh (2026): Family/Comedy film. See cast and release date 24 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Tomáš Jančo"
+     }
+    ],
+    "genre": [
+     "Family",
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/e7l9qT7zXszEP3mOv85eJPkcNjn.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1888244",
+    "name": "Vianočný príbeh",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-24"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1888244"
+   },
+   "modified": "",
+   "published": "2026-12-31",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Vianočný príbeh (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 24 December 2026</li><li>Director: Tomáš Jančo</li><li>Genres: Family, Comedy</li><li>Original language: SK</li><li>Spoken languages: SK</li><li>Production countries: SK</li></ul>\n<h2>Top cast</h2>\n<ul><li>Timo Mann as Lumi Laine</li><li>Roman Luknár as Jožo</li><li>Edo Naď as Lukáš Laine</li><li>Peter Brajerčík</li><li>Martina Zábranská</li><li>Dorota Demianová as Majka Sýkorová</li><li>Jana Nagyová Pulm</li><li>Peter Oszlík</li><li>Dominik György</li><li>Zuzana Kubovčíková Šebová</li></ul>\n</article>",
+   "t": "Vianočný príbeh (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
   },
   "movie:19344": {
    "d": "Loving Annabelle (2007): Drama/Romance film. Story: Annabelle is the wise-beyond-her-years newcomer to an… See cast, budget $900.0k, and TMDB rating 6.6/10.",

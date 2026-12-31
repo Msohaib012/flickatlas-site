@@ -26,6 +26,163 @@ window.FA_OTT = {
   "now": [
     {
       "country": "US",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1723238,
+      "providers": [
+        {
+          "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+          "name": "YouTube"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1848240,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1792335,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1753579,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1861975,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "AU",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1726816,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "MX",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1886802,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BY",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1887891,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "NZ",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1862437,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1849155,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "PH",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1794130,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-30",
+      "date_kind": "digital",
+      "id": 1888580,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-30",
+      "date_kind": "digital",
+      "id": 1888616,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "SE",
+      "date": "2026-12-30",
+      "date_kind": "digital",
+      "id": 1849854,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IL",
+      "date": "2026-12-30",
+      "date_kind": "digital",
+      "id": 1856357,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "EG",
+      "date": "2026-12-30",
+      "date_kind": "digital",
+      "id": 1753167,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BR",
+      "date": "2026-12-30",
+      "date_kind": "digital",
+      "id": 1816371,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BE",
+      "date": "2026-12-30",
+      "date_kind": "digital",
+      "id": 1870366,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "EG",
+      "date": "2026-12-30",
+      "date_kind": "digital",
+      "id": 1366585,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
       "date": "2026-12-28",
       "date_kind": "digital",
       "id": 1833576,
@@ -37,6 +194,14 @@ window.FA_OTT = {
       "date": "2026-12-28",
       "date_kind": "digital",
       "id": 1882998,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "DE",
+      "date": "2026-12-28",
+      "date_kind": "digital",
+      "id": 1849682,
       "providers": [],
       "type": "movie"
     },
@@ -923,6 +1088,14 @@ window.FA_OTT = {
       "date": "2026-12-18",
       "date_kind": "digital",
       "id": 1213643,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-18",
+      "date_kind": "digital",
+      "id": 1481529,
       "providers": [],
       "type": "movie"
     },

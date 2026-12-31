@@ -101594,11 +101594,11 @@ window.FA_PUBLISHED = {
     "title": "Jumanji: Open World",
     "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
     "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-    "vote_average": 7.768,
-    "vote_count": 28,
+    "vote_average": 6.94,
+    "vote_count": 142,
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "industry": "world",
-    "popularity": 92.6767,
+    "popularity": 221.831,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -101613,8 +101613,8 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-16",
     "source": "tmdb",
-    "budget": 0,
-    "revenue": 0,
+    "budget": 150000000,
+    "revenue": 122187087,
     "genres": [
       "Adventure",
       "Comedy",
@@ -109703,7 +109703,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An ancient king's invasion of a sacred Ganesha temple buries deep secrets across history. Centuries later, these hidden truths unexpectedly resurface inside a modern local bar, sparking a thrilling hunt for a lost heritage.",
     "industry": "bollywood",
-    "popularity": 0.5488,
+    "popularity": 0.8298,
     "original_language": "kn",
     "origin_country": [
       "IN"
@@ -109722,7 +109722,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -111085,11 +111085,11 @@ window.FA_PUBLISHED = {
     "title": "Pendulum",
     "poster_path": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
     "backdrop_path": "/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
-    "overview": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
+    "vote_average": 10.0,
+    "vote_count": 1,
+    "overview": "After a shared tragedy, married couple Patrick and Abigail travel to a secluded new-age retreat in New Mexico for healing. As Abigail leans deeper into the teachings of enigmatic group leader Ella-Rose, Patrick's paranoia mounts over whether they're dealing with a cult—or his own unraveling grip on reality.",
     "industry": "world",
-    "popularity": 3.8269,
+    "popularity": 6.6495,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -111107,11 +111107,12 @@ window.FA_PUBLISHED = {
     "budget": 0,
     "revenue": 0,
     "genres": [
+      "Mystery",
       "Horror",
-      "Mystery"
+      "Thriller"
     ],
     "tagline": "Surrender completely.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -111442,13 +111443,13 @@ window.FA_PUBLISHED = {
     "id": 1888713,
     "type": "movie",
     "title": "Les trésors du palais de l'Élysée",
-    "poster_path": "/25APM3kQLnSIhUGMeigyW4XpTtb.jpg",
+    "poster_path": "/tQEylCxy9VQ50PlU3tbMHWE0Uz3.jpg",
     "backdrop_path": "/pkmQubXN0WHyoQr3G5fRxkqmJnJ.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4161,
+    "popularity": 1.0302,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -111532,7 +111533,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.9561,
+    "popularity": 0.9037,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -111602,13 +111603,13 @@ window.FA_PUBLISHED = {
     "id": 1888616,
     "type": "movie",
     "title": "Pierre et le loup raconté par Alex Vizorek",
-    "poster_path": "/fzP1j1nTCM7EG5vcJCUu2Do13qI.jpg",
+    "poster_path": "/2KFGh04lT4dKoeDLqaKRu7CUhPc.jpg",
     "backdrop_path": "/wJ9DY1K3lV0smsWzFFrorEnBT4z.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.7516,
+    "popularity": 1.0973,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -111643,13 +111644,13 @@ window.FA_PUBLISHED = {
     "id": 1888580,
     "type": "movie",
     "title": "Les années 90, une génération de tubes",
-    "poster_path": "/9G92M3KfGaEmRXiLFA3G4EhRlnI.jpg",
-    "backdrop_path": "/kNeiES1xU7BwEX0y8Ozxu20pGEF.jpg",
+    "poster_path": "/jgEFbnFHUw5Wd4TeavlYOAAaFHH.jpg",
+    "backdrop_path": "/8lGKetc0VGHzhjLxXOyjGYpoYv2.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4046,
+    "popularity": 1.1844,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -111691,7 +111692,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3023,
+    "popularity": 0.4471,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -111726,7 +111727,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Shimi Jordan drops out of school at 16 and sets out on a mission to become the biggest rapper alive to save everyone from the trash mainstream music polluting their ears, and most importantly, surpass his arch nemesis: Shtivi Bitcoin.  But just as he's about to perform his concert debut, everything goes wrong. he gets into trouble with the Furry Mafia, he gets trapped inside of Dizengoff center, will he make it to the show in time?",
     "industry": "world",
-    "popularity": 0.6586,
+    "popularity": 0.9041,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -111768,7 +111769,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "How did Solsidan become such a hit with viewers? In this documentary, we meet actors Felix Herngren, Mia Skäringer, Johan Rheborg, Josephine Bornebusch, Henrik Dorsin, and Malin Cederbladh, who share memories and stories from their time working on the series. We also go behind the scenes to meet the people who helped create Solsidan.",
     "industry": "world",
-    "popularity": 0.5656,
+    "popularity": 0.9398,
     "original_language": "sv",
     "origin_country": [
       "SE"
@@ -111809,7 +111810,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A single gesture is enough to bring the truth to light. Don Bosco waves his finger, and with every movement, another fragment of a dark mystery is revealed. Piece by piece, the abyss of the Wielandstreifen unfolds: a hidden underworld built upon silence, guilt, betrayal, and long-forgotten truths.  What initially appears to be an inexplicable mystery gradually becomes a poetically dark journey through a web of secrets and sinister entanglements. Yet behind every shadow lies another revelation.  All clues lead to a single name: Sun Hacemolgu – The Finite Sun.  A mysterious thriller about the darkness lurking behind the truth, and a massacre whose true scale no one has yet begun to comprehend.",
     "industry": "world",
-    "popularity": 0.7983,
+    "popularity": 0.9449,
     "original_language": "de",
     "origin_country": [
       "DE"
@@ -111893,7 +111894,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2207,
+    "popularity": 0.3187,
     "original_language": "en",
     "origin_country": [],
     "trailer": null,
@@ -111926,7 +111927,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.7531,
+    "popularity": 0.6912,
     "original_language": "xx",
     "origin_country": [
       "BR"
@@ -111965,7 +111966,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "This film depicts the story of two Latter-day Saint sister missionaries serving in the Oregon Portland Mission, learning about life and how to help other people, mainly following the story of a Sister Roker.",
     "industry": "world",
-    "popularity": 1.2788,
+    "popularity": 1.579,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -113001,7 +113002,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A young woman wakes up alone on the cold floor of a gloomy forest with a sore throat, a small icon, and a blister pack in her pockets. Trapped in a repeating loop with a cold voice standing just behind her, she tries to pray her way out before realizing what she cannot outrun.",
     "industry": "world",
-    "popularity": 0.2477,
+    "popularity": 0.2368,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -113016,7 +113017,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "YOU CAN’T RUN FROM YOURSELF.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -113073,13 +113074,13 @@ window.FA_PUBLISHED = {
     "id": 1887718,
     "type": "movie",
     "title": "Begin Again",
-    "poster_path": "/r5TfQiXK8vTPb6mbnJNlhqlRaJR.jpg",
+    "poster_path": "/23soxt8u2yveXU1Ibq2B9zdeMoA.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.255,
+    "popularity": 0.8765,
     "original_language": "ko",
     "origin_country": [
       "KR"
@@ -113096,7 +113097,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "KR"
     ],
@@ -113162,7 +113163,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0951,
+    "popularity": 0.2715,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -113177,7 +113178,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -113240,7 +113241,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1555,
+    "popularity": 0.2866,
     "original_language": "es",
     "origin_country": [
       "MX"
@@ -113257,7 +113258,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "MX"
     ],
@@ -113319,7 +113320,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0903,
+    "popularity": 0.4051,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -113334,7 +113335,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -113354,7 +113355,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 2.03,
+    "popularity": 2.4523,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -113372,7 +113373,7 @@ window.FA_PUBLISHED = {
       "Romance"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "zh"
@@ -113394,7 +113395,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Three months after Bernard narrowly escapes a psychotic pizza delivery man, the attacks begin again. Meanwhile, a detective launches an investigation to uncover the truth behind the string of murders.",
     "industry": "world",
-    "popularity": 0.3539,
+    "popularity": 0.2315,
     "original_language": "en",
     "origin_country": [
       "NZ"
@@ -113411,7 +113412,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "Twice the slice, twice the terror.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -113433,7 +113434,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "before you go",
     "industry": "world",
-    "popularity": 0.2292,
+    "popularity": 1.0161,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -113448,7 +113449,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "Look around",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -113468,7 +113469,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 1.3451,
+    "popularity": 1.1098,
     "original_language": "zh",
     "origin_country": [
       "CN",
@@ -113487,7 +113488,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "cn"
@@ -113509,7 +113510,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 2.2159,
+    "popularity": 1.8351,
     "original_language": "zh",
     "origin_country": [
       "TW"
@@ -113551,7 +113552,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1163,
+    "popularity": 0.1873,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -113568,7 +113569,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "fr"
@@ -113590,7 +113591,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A school project based on the play by Matt Cameron. When young Ruby Moon goes missing, her father Ray goes out to ask the people on his street about what may have happened to his young daughter.",
     "industry": "world",
-    "popularity": 0.3885,
+    "popularity": 2.4776,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -113608,7 +113609,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "There was an attempt to fix it in post",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "AU"
     ],
@@ -113618,7 +113619,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-31",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 21,
     "providers": [],
     "providers_wtw": []
   },
@@ -113632,7 +113633,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A movie wherein I make a movie",
     "industry": "world",
-    "popularity": 0.76,
+    "popularity": 0.8886,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -113647,7 +113648,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -113667,7 +113668,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A melancholic and old-fashioned man arrives in an unfamiliar village and begins asking several rather peculiar guides what they know about 'The Honey Stream' and what connection they have to it.",
     "industry": "world",
-    "popularity": 0.6817,
+    "popularity": 1.2384,
     "original_language": "es",
     "origin_country": [
       "ES",
@@ -113688,7 +113689,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "They say whoever arrives stays. And that time doesn't pass there as it does here.",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ES",
       "CO"
@@ -113714,7 +113715,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Trapped in his isolated apartment during a late-night writing session, a struggling author finds himself unable to finish the book he is writing.",
     "industry": "world",
-    "popularity": 0.1019,
+    "popularity": 0.1564,
     "original_language": "en",
     "origin_country": [
       "PH"
@@ -113732,7 +113733,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "PH"
     ],
@@ -113754,7 +113755,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Spencer arrives in England to reunite with his estranged sister Joan on the evening of her fiancé's funeral. At dinner, tensions rise between the siblings and their close friends.",
     "industry": "world",
-    "popularity": 0.7351,
+    "popularity": 1.8479,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -113772,7 +113773,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "IT'S NOT A FUNERAL, IT'S A DINNER.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "GB",
       "CA"
@@ -113850,12 +113851,16 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Khmer horror movie",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 0.3453,
     "original_language": "km",
     "origin_country": [
       "KH"
     ],
-    "trailer": null,
+    "trailer": {
+      "key": "SnvYI5dcshs",
+      "name": "នាងបទុម - Trailer",
+      "site": "YouTube"
+    },
     "categories": [
       "movies"
     ],
@@ -113867,7 +113872,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "KH"
     ],
@@ -113992,7 +113997,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "NEVER SINCE is a short film about a man who, eight years after a breakup, remains trapped in the memory of a woman he once loved.  Unable to let go, he repeatedly reenacts the same conversation with different women, each encounter taking place at a different stage of his life. Beneath these changing faces is the same search: he is trying to find something of the woman he lost, in someone else.  As the years pass, the reenactments reveal not only his inability to move forward, but the ways in which memory has preserved a version of himself that no longer exists. The film gradually returns to the beginning, to a younger version of him sitting with the love of his life, fully aware that the ordinary moment he is living will one day become the memory he cannot escape.",
     "industry": "world",
-    "popularity": 0.104,
+    "popularity": 0.1867,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -114010,7 +114015,7 @@ window.FA_PUBLISHED = {
       "Romance"
     ],
     "tagline": "I was never loved and cared for as much as I was in your arms, NEVER BEFORE and NEVER SINCE",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "bn",
@@ -114076,7 +114081,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Because taming and caring for the wild horses is demanding, they are released back into the mountains before winter arrives, left to their fate in the hope of capturing them again the following year. Witnessed through the eyes of a young boy, this story explores, through images, the delicate balance between nature and humanity, and the tension between ownership and freedom.",
     "industry": "world",
-    "popularity": 0.2704,
+    "popularity": 0.6752,
     "original_language": "tr",
     "origin_country": [
       "TR"
@@ -114093,7 +114098,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "TR"
     ],
@@ -114152,7 +114157,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Kaia, a struggling artist, has been making things happen that she can't explain. Sadie, a young witch, must carry out a cruel ritual, or risk her coven's death. As Kaia and Sadie's fates become increasingly intertwined, the two will go down a path that will irreversibly alter both of their lives.",
     "industry": "world",
-    "popularity": 0.7565,
+    "popularity": 1.2774,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -114171,7 +114176,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "NR",
@@ -114231,7 +114236,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2317,
+    "popularity": 0.5305,
     "original_language": "it",
     "origin_country": [
       "IT"
@@ -114249,7 +114254,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "IT"
     ],
@@ -114271,7 +114276,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Evicted from his rental apartment, a Belarusian migrant finds himself distant among friends who have integrated into Polish society. Holding onto his mother tongue he's trying to find a way to move forward without losing his past.",
     "industry": "world",
-    "popularity": 0.1651,
+    "popularity": 0.1442,
     "original_language": "ru",
     "origin_country": [
       "PL"
@@ -114289,7 +114294,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "Short film about language and immigration",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "PL"
     ],
@@ -114316,7 +114321,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After being offered a record label deal before one of their gigs, a band ponders how this could change their lives, for better or for worse.",
     "industry": "world",
-    "popularity": 0.2985,
+    "popularity": 0.8343,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -114335,7 +114340,7 @@ window.FA_PUBLISHED = {
       "Music"
     ],
     "tagline": "Turn Up or Die!",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "AU"
     ],
@@ -114359,7 +114364,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "After a scientist crash-lands in a remote jungle, he is found by a solitary runaway hunter who has built her life deep in the forest. Despite their differences, the two form an uneasy alliance when they discover they’re hunted by the same enemy—the brutal president who possesses the mythical Golden Apple, a relic said to hold immense, world-shaping power.",
     "industry": "world",
-    "popularity": 0.7656,
+    "popularity": 0.9107,
     "original_language": "en",
     "origin_country": [
       "AU"
@@ -114377,7 +114382,7 @@ window.FA_PUBLISHED = {
       "Fantasy"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "AU"
     ],
@@ -114395,13 +114400,13 @@ window.FA_PUBLISHED = {
     "id": 1723238,
     "type": "movie",
     "title": "New Times",
-    "poster_path": "/tAXUrH0CPQgeqVpUiNVlInwZixA.jpg",
+    "poster_path": "/i0RfzbS7IYHxSTIDfyKyKTeDrAn.jpg",
     "backdrop_path": "/bqGgd5esdxfJD77vebpMEceBL96.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "A young and outgoing African-American boy living under the skies of 1950s Jim Crow Kentucky finds himself lost when he wakes up in the year 2026, where he must discover where he truly belongs.",
     "industry": "world",
-    "popularity": 0.528,
+    "popularity": 2.5126,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -114420,7 +114425,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "Where's the time?",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -114430,7 +114435,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2026-12-31",
     "date_kind": "release",
-    "runtime": 20,
+    "runtime": 18,
     "providers": [],
     "providers_wtw": []
   },
@@ -114444,7 +114449,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.5917,
+    "popularity": 0.7018,
     "original_language": "vi",
     "origin_country": [
       "VN"
@@ -114462,7 +114467,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "VN"
     ],
@@ -114486,7 +114491,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Can classical music be humorous? Absolutely!  The Berliner Philharmoniker and their chief conductor Kirill Petrenko will demonstrate this at the 2026 New Year’s Eve Concert: in his sparkling Symphonie classique, Sergei Prokofiev parodies the music of Haydn and Mozart.  Dmitri Shostakovich also had the First Viennese School in mind when he wrote his witty Double Concerto for Piano and Trumpet.  In this performance, pianist Alexander Malofeev, born in 2001, makes his debut alongside principal trumpeter David Guerrier.  Kirill Petrenko also sets off a fireworks display of mischief with Richard Strauss’s Till Eulenspiegel’s Merry Pranks.",
     "industry": "world",
-    "popularity": 0.4968,
+    "popularity": 0.7124,
     "original_language": "de",
     "origin_country": [
       "DE"
@@ -114501,7 +114506,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "U",
@@ -114521,7 +114526,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.6827,
+    "popularity": 0.9973,
     "original_language": "es",
     "origin_country": [
       "ES"
@@ -114538,7 +114543,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "ES"
     ],
@@ -114562,7 +114567,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 1.6174,
+    "popularity": 1.9305,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -114580,7 +114585,7 @@ window.FA_PUBLISHED = {
       "Romance"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "CN"
     ],
@@ -114604,7 +114609,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Nora is an eccentric young woman with a debilitating infatuation with her newspaper delivery man — a man she has never even dared to speak to... Things begin to change when one fateful night, he appears to her in a dreamlike vision where he promises her everything she has ever longed for. Convinced this is her chance at true love, Nora decides to take a leap of faith in pursuit of her prince charming’s undivided affection.",
     "industry": "world",
-    "popularity": 0.8942,
+    "popularity": 1.1642,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -114624,7 +114629,7 @@ window.FA_PUBLISHED = {
       "Fantasy"
     ],
     "tagline": "It's a Grand Gesture...",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -120498,7 +120503,7 @@ window.FA_PUBLISHED = {
     "vote_count": 1,
     "overview": "During the Northern Song Dynasty, Lin Chong, an instructor of the Imperial Army’s 800,000 troops, lived a quiet life in Bianliang. Yet fate played a cruel trick on him. One disaster after another drove Lin Chong to take refuge on Liangshan Mountain.",
     "industry": "world",
-    "popularity": 2.4908,
+    "popularity": 3.7676,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -122207,6 +122212,857 @@ window.FA_PUBLISHED = {
     "release_date": "2027-01-22",
     "date_kind": "release",
     "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1419019": {
+    "id": 1419019,
+    "type": "movie",
+    "title": "Dawn of Soengsang",
+    "poster_path": "/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
+    "backdrop_path": "/fSloCoc1aZBhEi8Q1ehSkX0WPsq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
+    "industry": "world",
+    "popularity": 13.9872,
+    "original_language": "th",
+    "origin_country": [
+      "TH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Horror",
+      "Adventure"
+    ],
+    "tagline": "The ultimate squad assembles!",
+    "status": "Released",
+    "production_countries": [
+      "TH"
+    ],
+    "spoken_languages": [
+      "th"
+    ],
+    "certification": "15",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 115,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1893724": {
+    "id": 1893724,
+    "type": "movie",
+    "title": "Sarhad Paar Muhabbat",
+    "poster_path": "/2zbFNUU80a1GzhpTCY2I4ECNxE9.jpg",
+    "backdrop_path": "/kkbgIzEZtQLoOT956uX1DWuwxtU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Zara, a fearless girl from Pakistan's northern mountains, comes to Islamabad to study engineering and fulfill her father's dream. There she meets Zayan, a quiet young man from abroad. Their first meeting is a clash, but it turns into friendship and then love. Bound by her family's trust and a match with her cousin Aaliyan, Zara turns him away. Three years later, Zayan returns, just as her wedding is about to take place. Will love find its way across the border?",
+    "industry": "pakistani",
+    "popularity": 0.0388,
+    "original_language": "ur",
+    "origin_country": [
+      "PK",
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "TV Movie"
+    ],
+    "tagline": "A beautiful love story that transcends borders.",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "ur",
+      "zh",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 130,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1889763": {
+    "id": 1889763,
+    "type": "movie",
+    "title": "Darkness Mother",
+    "poster_path": "/zyM2aPRb6H2fESLtxpPANr1G7gZ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Khmer horror movie",
+    "industry": "world",
+    "popularity": 0.2294,
+    "original_language": "km",
+    "origin_country": [
+      "KH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "KH"
+    ],
+    "spoken_languages": [
+      "km"
+    ],
+    "certification": "",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
+    "runtime": 80,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1399459": {
+    "id": 1399459,
+    "type": "movie",
+    "title": "Eurotrash",
+    "poster_path": "/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
+    "backdrop_path": "/u03b8k9KloAbeJo2GQgBVc9LVLu.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
+    "industry": "world",
+    "popularity": 5.6131,
+    "original_language": "de",
+    "origin_country": [
+      "DE",
+      "CH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "DE",
+      "CH"
+    ],
+    "spoken_languages": [
+      "de"
+    ],
+    "certification": "12",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 95,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1889740": {
+    "id": 1889740,
+    "type": "movie",
+    "title": "Bopha's Lover",
+    "poster_path": "/9DrLK4aK35lY24wo8yEYOl0eDih.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "khmer horror movie",
+    "industry": "world",
+    "popularity": 0.3433,
+    "original_language": "km",
+    "origin_country": [
+      "KH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "KH"
+    ],
+    "spoken_languages": [
+      "km"
+    ],
+    "certification": "",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
+    "runtime": 99,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1481529": {
+    "id": 1481529,
+    "type": "movie",
+    "title": "Frostbite",
+    "poster_path": "/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
+    "backdrop_path": "/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
+    "vote_average": 7.0,
+    "vote_count": 2,
+    "overview": "A \"controlled” avalanche blast goes terribly wrong, and environmental officer Martia and her family find themselves trapped under the ice in a crashed cable car. Battling their wounds, the cold, and inner demons, they soon learn that, just as bad as they want out, something wants in.",
+    "industry": "world",
+    "popularity": 3.3384,
+    "original_language": "en",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": {
+      "key": "0efDA5-SfYI",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Adventure"
+    ],
+    "tagline": "Surviving the disaster was only the beginning.",
+    "status": "Released",
+    "production_countries": [
+      "DE",
+      "DK"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 82,
+    "providers": [],
+    "providers_wtw": [
+      {
+        "name": "Amazon Video",
+        "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Apple TV Store",
+        "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Google Play Movies",
+        "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "YouTube",
+        "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Fandango At Home",
+        "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+        "region": "US",
+        "kind": "rent"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Apple TV Store",
+        "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Google Play Movies",
+        "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "YouTube",
+        "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+        "region": "US",
+        "kind": "buy"
+      },
+      {
+        "name": "Fandango At Home",
+        "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+        "region": "US",
+        "kind": "buy"
+      }
+    ]
+  },
+  "1889337": {
+    "id": 1889337,
+    "type": "movie",
+    "title": "I told Goddess Lakshmi about you",
+    "poster_path": "/yzaHO7WSkAncVWsDFSiJmYj0ia7.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On New Year’s Eve, best friends Pim and Friend visit Goddess Lakshmi to pray for love. But when Friend’s crush suddenly reveals his new girlfriend, she begins to question whether she should still wish for him to be hers.",
+    "industry": "world",
+    "popularity": 0.291,
+    "original_language": "th",
+    "origin_country": [
+      "TH"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tagline": "In Love, We Trust.",
+    "status": "In Production",
+    "production_countries": [
+      "TH"
+    ],
+    "spoken_languages": [
+      "th"
+    ],
+    "certification": "G",
+    "release_date": "2027-01-07",
+    "date_kind": "festival",
+    "runtime": 10,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1605869": {
+    "id": 1605869,
+    "type": "movie",
+    "title": "Beneran Horor",
+    "poster_path": "/pmwg8DtQyTph5491CaGjuS90ovl.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Joe, a film director, is shooting a horror movie on a remote island with his crew. A critical error, however, leads them to the wrong location—a mysterious territory inhabited by creatures that should never be disturbed. When Joe finds himself in need of extras, the crew encounters these \"inhabitants,\" mistakenly believing they were summoned by Opie. Unsuspecting, the crew treats the creatures just like ordinary extras—until the situation takes a turn that is both tense and absurd.",
+    "industry": "world",
+    "popularity": 2.3874,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "13+",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 90,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1876888": {
+    "id": 1876888,
+    "type": "movie",
+    "title": "Phoenix",
+    "poster_path": "/gZpjelTOPiVHnYMyuaqpVjfALtX.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a psychiatrist hypnotizes one of his most traumatized patients, he discovers something that changes both of their lives forever.",
+    "industry": "world",
+    "popularity": 0.7338,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 17,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Mystery",
+      "Drama"
+    ],
+    "tagline": "The mind forgets, the soul remembers.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
+    "runtime": 19,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1854843": {
+    "id": 1854843,
+    "type": "movie",
+    "title": "Der große Wurf",
+    "poster_path": "/ebhPFfnFXZBMSmoxjgUkx7q4sFp.jpg",
+    "backdrop_path": "/7HltYHU4WIKEAYhiUGZPyVFdctu.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.8357,
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1838881": {
+    "id": 1838881,
+    "type": "movie",
+    "title": "Ainsley McGregor Mysteries: A Case for the Model Maker",
+    "poster_path": "/8hQ5J0UiwbHy0X3aPoj4Y5WdXbv.jpg",
+    "backdrop_path": "/eMUM02VG4ktPJZcFFTogcn6GVuT.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Criminologist Ainsley McGregor is drawn into a murder investigation—and forced to clear her own name—after a killing at the university ties into hyper-realistic crime-scene dioramas.",
+    "industry": "world",
+    "popularity": 4.3982,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "TV Movie",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "CA",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "G",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1809981": {
+    "id": 1809981,
+    "type": "movie",
+    "title": "Klepto",
+    "poster_path": "/5HA6jgjWaeJVyFMi3W0zyNNb5GR.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Allison is a kleptomaniac. When she discovers the sweater she stole to gift her uncle is the same one he just donated to a thrift shop, she must find a way to replace it before her secret is discovered.",
+    "industry": "world",
+    "popularity": 0.6712,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 6000,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-07",
+    "date_kind": "festival",
+    "runtime": 12,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1890207": {
+    "id": 1890207,
+    "type": "movie",
+    "title": "Merry F-ing Christmas",
+    "poster_path": "/97i9sKA8VQT5o0HWd7K69lgxx4L.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Claire Donavan is plagued by nightmares after her father's mysterious death on Christmas Eve. One year later, when she goes to sell off his estate, she and her friends are hunted by the killer from her dreams, dressed in Crimson red.",
+    "industry": "world",
+    "popularity": 2.4844,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 81,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1800134": {
+    "id": 1800134,
+    "type": "movie",
+    "title": "Ibra Menembus Langit",
+    "poster_path": "/jyFeC5t1H12UCdflmCEYf3BfGug.jpg",
+    "backdrop_path": "/lWVNiz7GgZbaU1IAk3t1xgNKW5X.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Before entering the Islamic boarding school, Ibra's teenage life changes drastically after a traumatic event hits his family. Trapped in a vortex of anger and deep loss, Ibra must endure a heavy emotional journey to make peace with destiny. Supported by his family and friends, Ibra struggles to heal his inner wounds and rediscover his purpose in life.",
+    "industry": "world",
+    "popularity": 0.6447,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama",
+      "Family",
+      "Science Fiction"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "SU",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
+    "runtime": 99,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1891750": {
+    "id": 1891750,
+    "type": "movie",
+    "title": "A Child Called Stay",
+    "poster_path": "/1NrZG8rE48eQCUFKrr1wZYYkPX2.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After six years of trying to have a child, Ireoluwa and Durosimi face mounting pressure from their families. As disturbing dreams draw them into the past, a family secret threatens their marriage.",
+    "industry": "world",
+    "popularity": 2.718,
+    "original_language": "en",
+    "origin_country": [
+      "NG"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "NG"
+    ],
+    "spoken_languages": [
+      "en",
+      "yo"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 153,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1797424": {
+    "id": 1797424,
+    "type": "movie",
+    "title": "Of Love and Demons",
+    "poster_path": "/iADma6NgMybe1gT1DjTOLaWypGw.jpg",
+    "backdrop_path": "/pk81sJU8W4PL0NiB9xLXFXF75wl.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Alex grows up in a conservative village in the 1990s. Under pressure from this authoritarian father and in search of a sense of belonging, he falls in love with Sibel, a Turkish classmate. Through her, a new world opens up to him, but so do new conflicts: Sibel is already being courted by Iskender.",
+    "industry": "world",
+    "popularity": 1.4651,
+    "original_language": "de",
+    "origin_country": [
+      "DE"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "DE",
+      "BE"
+    ],
+    "spoken_languages": [
+      "de",
+      "tr"
+    ],
+    "certification": "",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
+    "runtime": 109,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1888244": {
+    "id": 1888244,
+    "type": "movie",
+    "title": "Vianočný príbeh",
+    "poster_path": "/e7l9qT7zXszEP3mOv85eJPkcNjn.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 3.4492,
+    "original_language": "sk",
+    "origin_country": [
+      "SK"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Family",
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "SK"
+    ],
+    "spoken_languages": [
+      "sk"
+    ],
+    "certification": "",
+    "release_date": "2026-12-24",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1773511": {
+    "id": 1773511,
+    "type": "movie",
+    "title": "Pervaneler",
+    "poster_path": "/rZLP3ZMj1DI6l3kAX5AIagV35SG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 1.4396,
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "TR"
+    ],
+    "spoken_languages": [
+      "tr"
+    ],
+    "certification": "",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1770196": {
+    "id": 1770196,
+    "type": "movie",
+    "title": "Gak Masuk Akal",
+    "poster_path": "/8a3h3VCcI3mVaiedtWAwlwn8R68.jpg",
+    "backdrop_path": "/sEem3E9MWkeptaxHvd9rDVKkA8W.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Three young men are trying to find work. However, because it’s so hard to make a living, they’ve taken an unusual path by opening a shamanic practice. Amid these mind-boggling economic conditions, there are still things that make life even more… absurd.",
+    "industry": "world",
+    "popularity": 2.1958,
+    "original_language": "id",
+    "origin_country": [
+      "ID"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2026-12-31",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "tagline": "#FilmGakMasukAkal",
+    "status": "Post Production",
+    "production_countries": [
+      "ID"
+    ],
+    "spoken_languages": [
+      "id"
+    ],
+    "certification": "13+",
+    "release_date": "2027-01-07",
+    "date_kind": "release",
+    "runtime": 114,
     "providers": [],
     "providers_wtw": []
   }

@@ -1,6 +1,6 @@
 {
  "bucket": "07",
- "count": 100,
+ "count": 101,
  "titles": {
   "movie:10207": {
    "d": "Message in a Bottle (1999): Romance/Drama film. Story: A woman finds a romantic letter in a bottle washed… See cast, budget $80M, and TMDB rating 6.3/10.",
@@ -2490,6 +2490,62 @@
    "robots": "noindex,follow",
    "ssr": "<article class=\"ssr-facts\">\n<h1>Borderline (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 6 December 2026</li><li>Director: Vincent Massip</li><li>Genres: Comedy</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li><li>TMDB rating: 6.0/10 (1 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Daniel Russo as Le médecin-psychiatre</li><li>Philippe Lelièvre as Le patient</li></ul>\n</article>",
    "t": "Borderline (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2026"
+  },
+  "movie:1890207": {
+   "d": "Merry F-ing Christmas (2026): Horror film. Story: Claire Donavan is plagued by nightmares after her… See cast and release date 26 December 2026.",
+   "img": "https://image.tmdb.org/t/p/w500/97i9sKA8VQT5o0HWd7K69lgxx4L.jpg",
+   "industry": "world",
+   "k": "Merry F-ing Christmas, Merry F-ing Christmas movie, Merry F-ing Christmas cast, Merry F-ing Christmas story, Merry F-ing Christmas box office collection, Merry F-ing Christmas budget, Merry F-ing Christmas review, Merry F-ing Christmas rating, Merry F-ing Christmas release date, Merry F-ing Christmas Horror, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Tiffany Toney"
+     },
+     {
+      "@type": "Person",
+      "name": "Andre McCoy"
+     },
+     {
+      "@type": "Person",
+      "name": "Massi Furlan"
+     },
+     {
+      "@type": "Person",
+      "name": "Mark Sorenson"
+     },
+     {
+      "@type": "Person",
+      "name": "Chip Hopper"
+     }
+    ],
+    "description": "Merry F-ing Christmas (2026): Horror film. Story: Claire Donavan is plagued by nightmares after her… See cast and release date 26 December 2026.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Stefano Milla"
+     }
+    ],
+    "duration": "PT81M",
+    "genre": [
+     "Horror"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/97i9sKA8VQT5o0HWd7K69lgxx4L.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1890207",
+    "name": "Merry F-ing Christmas",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2026-12-26"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1890207"
+   },
+   "modified": "",
+   "published": "2026-12-31",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Merry F-ing Christmas (2026)</h1>\n<p class=\"ssr-lead\">Claire Donavan is plagued by nightmares after her father&#x27;s mysterious death on Christmas Eve. One year later, when she goes to sell off his estate, she and her friends are hunted by the killer from her dreams, dressed in Crimson red.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 26 December 2026</li><li>Runtime: 81 minutes</li><li>Director: Stefano Milla</li><li>Genres: Horror</li><li>Original language: English</li><li>Spoken languages: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Tiffany Toney as Claire Donavan</li><li>Andre McCoy as Santa Killer</li><li>Massi Furlan as Anthony</li><li>Mark Sorenson as Mark</li><li>Chip Hopper as Mr. Donavan</li><li>Alex Vega as Eduardo</li></ul>\n</article>",
+   "t": "Merry F-ing Christmas (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
   },
   "movie:1892707": {
