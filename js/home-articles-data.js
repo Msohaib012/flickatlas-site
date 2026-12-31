@@ -105,6 +105,115 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 31 Dec 2026 13:53:08 +0200"
   },
+  "1l1s5qj": {
+    "id": "1l1s5qj",
+    "type": "news",
+    "headline": "Arijit Singh Ditches Car for Scooty to Beat Goa Traffic Jam and Reach Concert on Time",
+    "dek": "Popular playback singer Arijit Singh caught attention across social media after hopping onto a two-wheeler to bypass heavy New Year tourist congestion in North Goa and make it to his stage performance.",
+    "entities": {
+      "people": [
+        "Arijit Singh",
+        "Vatsal Shah"
+      ],
+      "titles": [
+        "Mangal Rang",
+        "Ramayana",
+        "Gehraiyaan",
+        "Pushpa 2",
+        "Vikram Vedha"
+      ]
+    },
+    "keywords": [
+      "Arijit Singh Goa concert",
+      "Arijit Singh viral scooty video",
+      "Arijit Singh traffic jam Goa",
+      "Home Festival Arijit Singh"
+    ],
+    "images": [
+      {
+        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/30/11320-arijit-singh.jpg",
+        "caption": "Arijit Singh Ditches Car for Scooty to Beat Goa Traffic Jam and Reach Concert on Time",
+        "source": "Zee News — Entertainment"
+      }
+    ],
+    "published": "2026-12-31T09:52:45Z"
+  },
+  "1beq8tw": {
+    "id": "1beq8tw",
+    "type": "news",
+    "headline": "Robert Eggers' horror feature Werwulf denied certification in India by CBFC",
+    "dek": "India's Central Board of Film Certification has refused to clear Robert Eggers' latest horror movie Werwulf for theatrical release due to concerns over cannibalism, satanism, and excessive depravity.",
+    "entities": {
+      "people": [
+        "Robert Eggers",
+        "Zac Ntim",
+        "Shashi Shekhar Vempati",
+        "Sjón",
+        "Aaron Taylor-Johnson",
+        "Lily-Rose Depp",
+        "Willem Dafoe",
+        "Chris Columbus",
+        "Eleanor Columbus"
+      ],
+      "titles": [
+        "Werwulf",
+        "Living Practical",
+        "Nosferatu",
+        "The Odyssey"
+      ]
+    },
+    "keywords": [
+      "Werwulf movie India certification",
+      "Robert Eggers Werwulf banned",
+      "CBFC Werwulf rejection",
+      "Aaron Taylor-Johnson Werwulf"
+    ],
+    "images": [
+      {
+        "url": "https://deadline.com/wp-content/uploads/2026/12/4251_D053_00127-00135_FF.jpg?w=1024",
+        "caption": "Robert Eggers' horror feature Werwulf denied certification in India by CBFC",
+        "source": "Deadline"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 09:29:37 +0000"
+  },
+  "a2bi29": {
+    "id": "a2bi29",
+    "type": "news",
+    "headline": "Producers of Shah Rukh Khan's 'King' Issue Public Apology Over Durga Puja Fight Scene",
+    "dek": "Red Chillies Entertainment and Marflix Pictures release a formal notice addressing religious concerns, confirming the removal of a controversial sequence from the action thriller.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Amita Sachdeva",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Siddhant Adlakha"
+      ],
+      "titles": [
+        "King",
+        "Pathaan"
+      ]
+    },
+    "keywords": [
+      "King film Durga Puja scene",
+      "Shah Rukh Khan King apology",
+      "Red Chillies Entertainment King cut",
+      "King box office collection Siddharth Anand"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/King-Durga-Puja.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Producers of Shah Rukh Khan's 'King' Issue Public Apology Over Durga Puja Fight Scene",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 09:16:24 +0000"
+  },
   "c4to79": {
     "id": "c4to79",
     "type": "news",
@@ -1482,6 +1591,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 31 Dec 2026 06:19:20 +0530"
+  },
+  "11fi37e": {
+    "id": "11fi37e",
+    "type": "news",
+    "headline": "Pasadena Rose Parade Postponed for the First Time in 137 Years Due to Severe Weather",
+    "dek": "Historic atmospheric river conditions force the cancellation of the legendary New Year event, marking a groundbreaking disruption in its century-plus run.",
+    "entities": {
+      "people": [
+        "Mario Tama",
+        "Elliott Smith",
+        "Wile E. Coyote"
+      ],
+      "titles": [
+        "Macy's Thanksgiving Day Parade",
+        "Rose Parade",
+        "Rose Bowl"
+      ]
+    },
+    "keywords": [
+      "Rose Parade postponed",
+      "Los Angeles super el niño",
+      "Tournament of Roses statement",
+      "Rose Bowl game schedule"
+    ],
+    "images": [
+      {
+        "url": "https://pyxis.nymag.com/v1/imgs/194/e56/84871c49ba5d1e76d4b9de6ec33952b67d-rose-parade.1x.rsocial.w1200.jpg",
+        "caption": "Pasadena Rose Parade Postponed for the First Time in 137 Years Due to Severe Weather",
+        "source": "Vulture"
+      }
+    ],
+    "published": "2026-12-31T00:32:25.789Z"
   },
   "pp5h1o": {
     "id": "pp5h1o",
@@ -4907,157 +5048,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-30T05:53:12Z"
-  },
-  "7s53gv": {
-    "id": "7s53gv",
-    "type": "news",
-    "headline": "Dar-e-Nijaat Writer Umera Ahmed Dedicates Final Episode to Audiences in India and Bangladesh",
-    "dek": "As the hit Pakistani drama heads towards its final episode on January 1, writer Umera Ahmed has shared a special note for her massive global following, particularly acknowledging viewers across India and Bangladesh.",
-    "entities": {
-      "people": [
-        "Umera Ahmed",
-        "Sheheryar Munawar",
-        "Dur-e-Fishan Saleem",
-        "Nawaz Javed Kochra"
-      ],
-      "titles": [
-        "Dar-e-Nijaat",
-        "Zindagi Gulzar Hai",
-        "Kafeel",
-        "Daam",
-        "Meri Zaat",
-        "Sinf-E-Ahaan",
-        "Rutba",
-        "Aap Ki Izzat",
-        "Durr-E-Shehwar",
-        "Jo Bachey Hai Sang Samait Lo"
-      ]
-    },
-    "keywords": [
-      "Dar-e-Nijaat final episode",
-      "Umera Ahmed Dar-e-Nijaat",
-      "Sheheryar Munawar Dar-e-Nijaat",
-      "Dar-e-Nijaat India views"
-    ],
-    "images": [
-      {
-        "url": "https://images.indianexpress.com/2026/12/Dar-e-Nijaat-final-episode.jpg",
-        "caption": "Dar-e-Nijaat Writer Umera Ahmed Dedicates Final Episode to Audiences in India and Bangladesh",
-        "source": "Indian Express — Entertainment"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 05:44:27 +0000"
-  },
-  "8cj2yr": {
-    "id": "8cj2yr",
-    "type": "news",
-    "headline": "Nandamuri Balakrishna's Action Drama Dada Crosses Rs 25 Crore Net on Day 6",
-    "dek": "The Telugu action drama starring Nandamuri Balakrishna experienced a dip in earnings on Tuesday but successfully surpassed the Rs 25 crore domestic net milestone during its opening week.",
-    "entities": {
-      "people": [
-        "Nandamuri Balakrishna",
-        "Gopichand Malineni",
-        "Manchu Manoj",
-        "Kajal Aggarwal",
-        "Samuthirakani",
-        "Sarath Kumar",
-        "Abhimanyu Singh",
-        "Upendra Limaye",
-        "Manish Wadhwa",
-        "Swasika",
-        "Venkata Satish Kilaru",
-        "Arvind S Kashyap ISC",
-        "Navin Nooli",
-        "A S Prakash",
-        "Ram-Laxman",
-        "V Venkat",
-        "Ravi Varma",
-        "Real Satish"
-      ],
-      "titles": [
-        "Dada"
-      ]
-    },
-    "keywords": [
-      "Dada box office collection",
-      "Nandamuri Balakrishna Dada",
-      "Gopichand Malineni Dada film",
-      "Dada Day 6 collection"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/dada-97951798609308.jpg",
-        "caption": "Nandamuri Balakrishna's Action Drama Dada Crosses Rs 25 Crore Net on Day 6",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 11:12:54 +0530"
-  },
-  "1a8evvk": {
-    "id": "1a8evvk",
-    "type": "news",
-    "headline": "Law Roach Reveals He Hasn't Invoiced Longtime Collaborator Zendaya in Ten Years",
-    "dek": "The renowned image architect opened up about his enduring professional bond with the Emmy-winning actress, explaining how their relationship evolved from a modest fee to a deep business partnership.",
-    "entities": {
-      "people": [
-        "Law Roach",
-        "Zendaya",
-        "Jillian Superstar"
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Euphoria",
-        "360 With Jillian"
-      ]
-    },
-    "keywords": [
-      "Law Roach Zendaya",
-      "Law Roach styling Zendaya",
-      "Zendaya stylist Law Roach",
-      "Law Roach 360 With Jillian"
-    ],
-    "images": [
-      {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Zendaya-Law-Roach-getty-H-2026.png?w=1296&#038;h=730&#038;crop=1",
-        "caption": "Law Roach Reveals He Hasn't Invoiced Longtime Collaborator Zendaya in Ten Years",
-        "source": "The Hollywood Reporter"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 05:36:55 +0000"
-  },
-  "3oj7d6": {
-    "id": "3oj7d6",
-    "type": "news",
-    "headline": "Ahn Jae Hyun and Seo Ha Jung Preview Fantasy Romance in Touch Me Not Stills",
-    "dek": "Channel A has shared new preview images for the upcoming series Touch Me Not, highlighting the centuries-spanning relationship between the main characters.",
-    "entities": {
-      "people": [
-        "Ahn Jae Hyun",
-        "Seo Ha Jung",
-        "Jo Rok Hwan"
-      ],
-      "titles": [
-        "Touch Me Not",
-        "The Real Has Come!",
-        "Face Me",
-        "Strangers Again",
-        "Voice Season 2: Generation of Disgust"
-      ]
-    },
-    "keywords": [
-      "Touch Me Not",
-      "Ahn Jae Hyun",
-      "Seo Ha Jung",
-      "Touch Me Not Channel A"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/oneLRE_2d.jpg",
-        "caption": "Ahn Jae Hyun and Seo Ha Jung Preview Fantasy Romance in Touch Me Not Stills",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 04:57:45 +0000"
   },
   "10xt7we": {
     "id": "10xt7we",
