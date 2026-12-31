@@ -151,6 +151,105 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-31T01:52:28Z"
   },
+  "1qx3ub": {
+    "id": "1qx3ub",
+    "type": "news",
+    "headline": "Woody Allen Dismisses Claims He Married His Daughter as 'Foolish'",
+    "dek": "During a recent podcast interview, the Oscar-winning filmmaker addressed long-running public perceptions regarding his marriage to Soon-Yi Previn.",
+    "entities": {
+      "people": [
+        "Woody Allen",
+        "Soon-Yi Previn",
+        "Michael Moynihan",
+        "Mia Farrow",
+        "Dylan Farrow"
+      ],
+      "titles": [
+        "The Moynihan Report",
+        "Apropos of Nothing",
+        "Annie Hall"
+      ]
+    },
+    "keywords": [
+      "Woody Allen interview",
+      "Soon-Yi Previn marriage",
+      "Woody Allen Moynihan Report",
+      "Woody Allen Memoir Apropos of Nothing"
+    ],
+    "images": [
+      {
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Woody-Allen-Soon-Yi-Previn-getty-H-2026.png?w=1296&#038;h=730&#038;crop=1",
+        "caption": "Woody Allen Dismisses Claims He Married His Daughter as 'Foolish'",
+        "source": "The Hollywood Reporter"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 01:45:26 +0000"
+  },
+  "xoeze0": {
+    "id": "xoeze0",
+    "type": "news",
+    "headline": "How Steven Spielberg and Emily Blunt Crafted an Alien Language for 'Disclosure Day'",
+    "dek": "Discover how director Steven Spielberg and star Emily Blunt skipped artificial intelligence to manually create a unique extraterrestrial language for the sci-fi epic Disclosure Day.",
+    "entities": {
+      "people": [
+        "Steven Spielberg",
+        "Emily Blunt",
+        "Josh O'Connor",
+        "Colin Firth"
+      ],
+      "titles": [
+        "Disclosure Day"
+      ]
+    },
+    "keywords": [
+      "Disclosure Day film",
+      "Emily Blunt Disclosure Day",
+      "Steven Spielberg alien language",
+      "Disclosure Day cast"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2025/07/20/1600x900/logo/hollywood_1753008115803_1753008127492.jpeg",
+        "caption": "How Steven Spielberg and Emily Blunt Crafted an Alien Language for 'Disclosure Day'",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 07:11:16 +0530"
+  },
+  "1119w33": {
+    "id": "1119w33",
+    "type": "news",
+    "headline": "Rapper Lil Tony Arrested on Murder Charge for Atlanta Fatal Shooting",
+    "dek": "The 22-year-old artist, whose real name is Tekai Elijah Key, was taken into custody by authorities following an ongoing investigation into a deadly incident from last year.",
+    "entities": {
+      "people": [
+        "Lil Tony",
+        "Tekai Elijah Key",
+        "McKinley Hodges"
+      ],
+      "titles": [
+        "Christmas in Atlanta",
+        "Boogers",
+        "3AM",
+        "2 Sides to Every Story"
+      ]
+    },
+    "keywords": [
+      "Lil Tony arrest",
+      "Tekai Elijah Key murder charge",
+      "Lil Tony Atlanta shooting",
+      "McKinley Hodges New Hope Road",
+      "Lil Tony Boogers project"
+    ],
+    "images": [
+      {
+        "url": "https://www.billboard.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-4.59.54-PM.png?w=1024",
+        "caption": "Rapper Lil Tony Arrested on Murder Charge for Atlanta Fatal Shooting",
+        "source": "Billboard"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 01:25:27 +0000"
+  },
   "1w05stz": {
     "id": "1w05stz",
     "type": "news",
@@ -226,6 +325,38 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 31 Dec 2026 01:15:18 GMT"
+  },
+  "t1czpk": {
+    "id": "t1czpk",
+    "type": "news",
+    "headline": "Kate Middleton Substitutes Famous Sapphire Ring with Eternity Band During Christmas Walk",
+    "dek": "The Princess of Wales sparked curiosity during the annual Christmas Day church service by leaving her signature 12-carat oval-cut sapphire at home in favor of an alternate diamond piece.",
+    "entities": {
+      "people": [
+        "Kate Middleton",
+        "Prince William",
+        "Prince George",
+        "Princess Charlotte",
+        "Prince Louis",
+        "Princess Diana",
+        "King Charles III"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Kate Middleton Christmas ring",
+      "Kate Middleton engagement ring",
+      "Prince William Kate Middleton Christmas walk",
+      "Sandringham Estate Christmas service"
+    ],
+    "images": [
+      {
+        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261230/f4bd2429-d6e7-446b-b053-bcb2fbf701e2_1798679077.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+        "caption": "Kate Middleton Substitutes Famous Sapphire Ring with Eternity Band During Christmas Walk",
+        "source": "E! News"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 01:05:58 GMT"
   },
   "1u8kyq9": {
     "id": "1u8kyq9",
@@ -4851,154 +4982,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Tue, 29 Dec 2026 23:41:47 +0000"
-  },
-  "1nxdcw5": {
-    "id": "1nxdcw5",
-    "type": "news",
-    "headline": "Hunger Games Prequel Crosses $300 Million Domestically Despite Losing Over 900 Theaters",
-    "dek": "Lionsgate's latest return to Panem reaches a major domestic milestone as the holiday release schedule claims hundreds of theater screens.",
-    "entities": {
-      "people": [
-        "Omar Faruque",
-        "Suzanne Collins",
-        "Francis Lawrence",
-        "Joseph Zada",
-        "Mckenna Grace",
-        "Ralph Fiennes",
-        "Jesse Plemons",
-        "Elle Fanning",
-        "Glenn Close",
-        "Jennifer Lawrence",
-        "Katniss Everdeen",
-        "Haymitch Abernathy"
-      ],
-      "titles": [
-        "The Hunger Games: Sunrise on the Reaping",
-        "The Ballad of Songbirds Snakes",
-        "The Hunger Games"
-      ]
-    },
-    "keywords": [
-      "The Hunger Games Sunrise on the Reaping box office",
-      "Sunrise on the Reaping domestic collection",
-      "Francis Lawrence The Hunger Games",
-      "Joseph Zada Haymitch Abernathy"
-    ],
-    "images": [
-      {
-        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/09/joseph-zada-in-hunger-games-sunrise-on-the-reaping.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Hunger Games Prequel Crosses $300 Million Domestically Despite Losing Over 900 Theaters",
-        "source": "MovieWeb"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 23:00:20 GMT"
-  },
-  "19judmv": {
-    "id": "19judmv",
-    "type": "news",
-    "headline": "HBO's Harry Potter Adaptation Draws 46.8 Million Viewers and Sets Streaming Record",
-    "dek": "The ambitious television adaptation of JK Rowling's wizarding world has broken network records with a massive global audience during its first three days.",
-    "entities": {
-      "people": [
-        "JK Rowling",
-        "Casey Bloys",
-        "Francesca Gardiner",
-        "Mark Mylod",
-        "Dominic McLaughlin",
-        "Arabella Stanton",
-        "Alstain Stout"
-      ],
-      "titles": [
-        "Harry Potter",
-        "Harry Potter and the Philosopher's Stone",
-        "House of the Dragon",
-        "The Last of Us",
-        "Game of Thrones"
-      ]
-    },
-    "keywords": [
-      "Harry Potter HBO series",
-      "Harry Potter and the Philosopher's Stone adaptation",
-      "Dominic McLaughlin Harry Potter",
-      "HBO Max streaming record"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156736148,thumbsize-95467,width-1280,height-720,resizemode-75/156736148.jpg",
-        "caption": "HBO's Harry Potter Adaptation Draws 46.8 Million Viewers and Sets Streaming Record",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-29T22:52:21Z"
-  },
-  "lfifh1": {
-    "id": "lfifh1",
-    "type": "news",
-    "headline": "Amitabh Bachchan Reportedly Offers Rs 200 Crore to Ramola Bachchan to Resolve Jalsa Property Dispute",
-    "dek": "Veteran actor Amitabh Bachchan has allegedly attempted to settle the ongoing legal battle over the Jalsa bungalow by offering a significant financial sum to his sister-in-law, though the proposal has reportedly been turned down.",
-    "entities": {
-      "people": [
-        "Amitabh Bachchan",
-        "Ramola Bachchan",
-        "Jaya Bachchan",
-        "Ajitabh Bachchan",
-        "Gautam Nath Sabharwal"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Amitabh Bachchan Jalsa",
-      "Ramola Bachchan Jalsa dispute",
-      "Jaya Bachchan Jalsa property",
-      "Jalsa bungalow ownership row"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156737587,thumbsize-775133,width-1280,height-720,resizemode-75/156737587.jpg",
-        "caption": "Amitabh Bachchan Reportedly Offers Rs 200 Crore to Ramola Bachchan to Resolve Jalsa Property Dispute",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-29T22:52:21Z"
-  },
-  "834upm": {
-    "id": "834upm",
-    "type": "news",
-    "headline": "Youn Yuh Jung Inks Exclusive Management Deal with Galaxy Corporation",
-    "dek": "The acclaimed Oscar-winning veteran actress has officially joined the agency's heavy-hitting roster, which includes fellow global stars like Song Kang Ho and G-Dragon.",
-    "entities": {
-      "people": [
-        "Youn Yuh Jung",
-        "Song Kang Ho",
-        "G-Dragon",
-        "Taemin",
-        "Ryu Jun Yeol",
-        "Jung Il Woo",
-        "Kim Jong Kook",
-        "Lee Jung Hoo",
-        "Lee Sang Joon",
-        "Lee Sung Jin"
-      ],
-      "titles": [
-        "Minari",
-        "Pachinko",
-        "Beef"
-      ]
-    },
-    "keywords": [
-      "Youn Yuh Jung Galaxy Corporation",
-      "Youn Yuh Jung exclusive contract",
-      "Song Kang Ho Galaxy Corporation",
-      "Youn Yuh Jung Beef season 2"
-    ],
-    "images": [
-      {
-        "url": "https://www.allkpop.com/upload/2026/12/content/291629/1798579789-allkpop-header-photo.jpg",
-        "caption": "Youn Yuh Jung Inks Exclusive Management Deal with Galaxy Corporation",
-        "source": "allkpop"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 17:49:00 EST"
   },
   "10xt7we": {
     "id": "10xt7we",
