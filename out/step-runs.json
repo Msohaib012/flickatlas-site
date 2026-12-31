@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T07:51:46Z",
-    "run_id": "52706351236",
-    "status": "success",
-    "checked": {
-     "candidates": 248,
-     "detail": "RSS/Atom items across 136 sources; 7 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Spirit Pre-Teaser: Is Sandeep Reddy Vanga Planning A Big New Year Surprise For Prabhas Fans?",
-      "Eetha: Padmini Kolhapure Reviews Niece Shraddha Kapoor Film; Gives 5 Stars! 'Taken My Pride To Another Level''",
-      "Neetu Kapoor Parties With Pak Actor Humayun Saeed In Dubai Amid Indo-Pak Content Ban Row; Watch",
-      "Arijit Singh Ditches Car, Rides Scooty To Reach Goa Concert Amid Massive Traffic Jam",
-      "Dune 3 North America Box Office: Needs A 72% Jump To Beat Dune 2 & Claim The #1 Spot In The Franchise Domestically!",
-      "Reality India Box Office: Kiran Abbavaram’s Film Storms Ahead Of Nandamuri Balakrishna’s Dada In 5 Days!",
-      "Circle First Poster Out: Kangana Ranaut & R. Madhavan Reunite After A Decade For A Psychological Thriller!",
-      "Irandu Vaanam Box Office: Beats Gatta Kusthi 2 To Become Vishnu Vishal’s Highest Grosser In Just 5 Days!",
-      "Irandu Vaanam and the Rise of Content-Driven Tamil Cinema at the Box Office in 2026",
-      "Irandu Vaanam vs Premalu - Two Remarkable Box Office Journeys for Mamitha Baiju",
-      "Irandu Vaanam vs Tamil Cinema's Biggest Recent Sleeper Hits",
-      "Saumya denies calling Naseeruddin’s Dhurandhar comments cheap",
-      "Ajith Kumar's 'Gladiators' trailer unveils emotional moments of the actor",
-      "A.R. Rahman and Mehra in talks to reunite 20 years",
-      "Kriti Sanon to star in psychological horror film",
-      "Arshdeep Singh shares romantic post with fiancée Samreen Kaur",
-      "Supreme Court extends status quo order in Sridevi’s Chennai property dispute",
-      "Circle Poster: Kangana Ranaut and R. Madhavan reunite after decade; film to release on Jan 29",
-      "Did You Know? Rishab Shetty’s 'Kirik Party' completed 365-day run",
-      "Kangana Ranaut, R Madhavan reunite a decade after Tanu Weds Manu Returns for psychological thriller Circle"
-     ],
-     "updated": [],
-     "count": 240,
-     "detail": "240 stories, 0 duplicates removed, 8 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-30T08:51:54Z",
     "run_id": "52715330282",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "237 stories, 0 duplicates removed, 7 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T09:46:03Z",
-    "run_id": "52723869940",
+    "run_at": "2026-12-31T07:00:35Z",
+    "run_id": "52919902280",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 273,
+     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "New Harry Potter Series Trailer Spotlights Age-Appropriate Casting for James and Lily Potter",
-      "4 Telugu OTT Releases to Watch This Week: Nithiin and Aafiya Sayed's Alias Rukmini Leads the Lineup",
-      "‘Stick’ Creator Jason Keller Teases Big Changes and Personal Growth for Season 3",
-      "Dancing With the Stars Judge Carrie Ann Inaba Shares Big Wish for Season 36"
+      "article aicwa condemns neetu kapoor b town celebs gathering with pakistan artistes 3166316",
+      "article kangana ranaut hits back at karan johar calls his account of 2017 koffee with karan episode fake 3166314",
+      "article mahhi vij seeks blessings at mumbais siddhivinayak temple with daughters 3166265",
+      "article viral video arijit singh hops on to scooty to reach concert venue amid massive traffic jam in goa 3166228",
+      "article ganderbal police bar tourist movement sonamarg heavy snow regulated timings essential vehicles 3166321",
+      "article jnu student arrested for allegedly killing roommate with dumbbells over mental harassment 3166318",
+      "article kashmir on alert as police ramp up security and disaster response before new year celebrations 3166323",
+      "article telangana woman arrested over toddlers murder minor allegedly lured to kill 3166320",
+      "bigg boss 20s gullu faces backlash after fan rally brings gurugram traffic to halt watch video",
+      "guru randhawa apologises after sharing ai generated picture with guru nanak more details inside",
+      "jumanji open world review dwayne johnson cannot save this redundant sequel",
+      "kit harington addresses jk rowling transgender rights debate says it needs compassion and nuance",
+      "ladke pagal ho gaye hai kusha kapila shares vulgar requests men send her on instagram from feet to armpits",
+      "nikhil taneja calls kusha kapila swati sachdeva panel segment editorial oversight after viral backlash",
+      "robert eggers werwulf not to release in indian theatres cbfc reportedly refuses certification",
+      "cuba trump war pepe fanjul 1235684983",
+      "anti abortion movement reeling midterms 1235680069",
+      "chevy chase national lampoon event health issues recovery 1235685037",
+      "clint eastwood dina ruiz tribute marriage ex wife 1235685033",
+      "dune part three openchina theaters dalai lama controversy 1235685068"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 229,
+     "detail": "259 stories, 0 duplicates removed, 14 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-31T07:01:31Z",
+    "run_id": "52919902280",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Why Prime Video's Animated Sci-Fi Series Undone Remains an Underrated Masterpiece of Visual Storytelling",
+      "Fahadh Faasil's Asareeri Postponed Due to Censor Delays With January Release Promised",
+      "Christopher Nolan’s The Odyssey Dominates 2026 Portland Critics Association Nominations",
+      "Robert Eggers' Werwulf Faces Theatrical Roadblock in India Following Reported CBFC Refusal"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-30T07:53:12Z",
-    "run_id": "52706351236",
-    "status": "success",
-    "checked": {
-     "candidates": 863,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 861, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,29 +1896,27 @@
      "detail": "now 883, coming 2"
     },
     "reason": null
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-31T07:01:31Z",
+    "run_id": "52919902280",
+    "status": "success",
+    "checked": {
+     "candidates": 885,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 883, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-30T09:55:14Z",
-    "run_id": "52723869940",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "16ccoy9",
-      "ll2uyl"
-     ],
-     "updated": [],
-     "count": 2
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2383,27 +2363,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T08:06:54Z",
-    "run_id": "52706351236",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-31T07:07:27Z",
+    "run_id": "52919902280",
     "status": "success",
     "checked": {
-     "candidates": 929,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
-     "detail": "+0 new rows, 13 updated rows, 858 unchanged"
+     "count": 0
     },
     "reason": null
-   },
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2817,19 +2796,27 @@
      "detail": "+0 new rows, 12 updated rows, 862 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T07:07:23Z",
+    "run_id": "52919902280",
+    "status": "success",
+    "checked": {
+     "candidates": 932,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3066,32 +3053,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-30T09:55:13Z",
-    "run_id": "52723869940",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "‘Stick’ Creator Jason Keller Teases Big Changes and Personal Growth for Season 3",
-      "Dancing With the Stars Judge Carrie Ann Inaba Shares Big Wish for Season 36",
-      "New Harry Potter Series Trailer Spotlights Age-Appropriate Casting for James and Lily Potter",
-      "4 Telugu OTT Releases to Watch This Week: Nithiin and Aafiya Sayed's Alias Rukmini Leads the Lineup"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3620,19 +3594,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-31T07:07:26Z",
+    "run_id": "52919902280",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Why Prime Video's Animated Sci-Fi Series Undone Remains an Underrated Masterpiece of Visual Storytelling",
+      "Fahadh Faasil's Asareeri Postponed Due to Censor Delays With January Release Promised",
+      "Christopher Nolan’s The Odyssey Dominates 2026 Portland Critics Association Nominations",
+      "Robert Eggers' Werwulf Faces Theatrical Roadblock in India Following Reported CBFC Refusal"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3902,19 +3889,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4218,31 +4205,19 @@
      "count": 19
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-30T07:53:11Z",
-    "run_id": "52706351236",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 240 still unprocessed; today by category: movies 7/6, tv_dramas 2/4, episodes 0/2, box_office 6/6, celebrities_events 3/5, upcoming_releases 5/4, ott_streaming 2/4, trailers 1/3, awards 2/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "KING Box Office Day 6: Shah Rukh Khan's Action Thriller Nears Rs 400 Crore Worldwide",
-      "Teen Cop Unveils Character Teasers Featuring Kim Hye Yoon and Yoon Kyung Ho",
-      "Prabhas And Sandeep Reddy Vanga's Upcoming Film Spirit Sees Pre-Teaser Clear Censor Board Certification",
-      "Lee Jun Hyuk and Oh Ye Ju Featured in Suspenseful Poster for New Drama Excitatio"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4748,26 +4723,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-31T07:01:30Z",
+    "run_id": "52919902280",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 229 still unprocessed; today by category: movies 5/6, tv_dramas 7/4, episodes 0/2, box_office 4/6, celebrities_events 7/5, upcoming_releases 2/4, ott_streaming 4/4, trailers 1/3, awards 2/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "Why Prime Video's Animated Sci-Fi Series Undone Remains an Underrated Masterpiece of Visual Storytelling",
+      "Fahadh Faasil's Asareeri Postponed Due to Censor Delays With January Release Promised",
+      "Christopher Nolan’s The Odyssey Dominates 2026 Portland Critics Association Nominations",
+      "Robert Eggers' Werwulf Faces Theatrical Roadblock in India Following Reported CBFC Refusal"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-30T07:54:40Z",
-    "run_id": "52706351236",
-    "status": "success",
-    "checked": {
-     "candidates": 88,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5074,24 +5054,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5436,24 +5411,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5773,19 +5748,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6035,19 +6010,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6282,19 +6257,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6579,19 +6554,19 @@
      "count": 45
     },
     "reason": null
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6832,19 +6807,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7074,19 +7049,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7335,6 +7310,16 @@
     "category": "Trending News",
     "run_at": "2026-12-31T06:54:35Z",
     "run_id": "52918781811",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7877,16 +7862,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-30T08:56:21Z",
     "run_id": "52715330282",
     "status": "skipped",
@@ -8123,19 +8098,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-30T08:07:15Z",
-    "run_id": "52706351236",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8370,8 +8345,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-31T07:07:34Z",
+    "run_id": "52919902280",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2026-12-31T06:54:35Z"
+ "updated_at": "2026-12-31T07:07:34Z"
 }
