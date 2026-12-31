@@ -105,6 +105,140 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 31 Dec 2026 13:53:08 +0200"
   },
+  "t2vkxl": {
+    "id": "t2vkxl",
+    "type": "news",
+    "headline": "Dune: Part Three Set to Open in China Following Dalai Lama Costume Controversy",
+    "dek": "Despite canceled premieres, pulled promotional trips, and political backlash over costume design remarks, the sci-fi sequel will officially hit Chinese cinemas on December 31.",
+    "entities": {
+      "people": [
+        "Daniel Kreps",
+        "Timothée Chalamet",
+        "Jacqueline West",
+        "Denis Villeneuve",
+        "Macaulay Culkin",
+        "Catherine O'Hara",
+        "Clint Eastwood",
+        "Dina Ruiz",
+        "Pattie Boyd",
+        "Aimee Lou Wood",
+        "George Harrison",
+        "Suki Ewers",
+        "Chevy Chase",
+        "Francesca Eastwood",
+        "Anna Cathcart",
+        "Kory Grow",
+        "Larisha Paul",
+        "Emily Zemler",
+        "Aaron Carter",
+        "Neil Young",
+        "Patti Smith",
+        "Morgan",
+        "James Cameron",
+        "Law Roach",
+        "Ariana Grande",
+        "Sidney Kimmel",
+        "Daniel Chong"
+      ],
+      "titles": [
+        "Dune: Part Three",
+        "Dune",
+        "XO, Kitty",
+        "Fantastic Four",
+        "Year of Horses",
+        "Avatar",
+        "Hoppers"
+      ]
+    },
+    "keywords": [
+      "Dune Part Three China release",
+      "Jacqueline West Dalai Lama controversy",
+      "Denis Villeneuve Beijing trip canceled",
+      "Timothée Chalamet Paul Atreides robe"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2310835697.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Dune: Part Three Set to Open in China Following Dalai Lama Costume Controversy",
+        "source": "Rolling Stone"
+      }
+    ],
+    "published": "2026-12-31T10:54:56Z"
+  },
+  "112h5hb": {
+    "id": "112h5hb",
+    "type": "news",
+    "headline": "Italy Box Office Surges in 2026 Driven by The Odyssey and Buen Camino",
+    "dek": "Italy's movie theaters witness a major resurgence in 2026, reaching pre-pandemic attendance levels and recording the best box office results in a decade.",
+    "entities": {
+      "people": [
+        "Checco Zalone",
+        "Dany Boon",
+        "Paola Randi"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Buen Camino",
+        "Spider-Man: Brand New Day",
+        "Bentornati al Sud",
+        "Welcome to the Sticks",
+        "Se domani non torno"
+      ]
+    },
+    "keywords": [
+      "Italy 2026 box office",
+      "The Odyssey box office Italy",
+      "Buen Camino Checco Zalone",
+      "Cinetel box office report Italy"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Italy Box Office Surges in 2026 Driven by The Odyssey and Buen Camino",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 10:40:56 +0000"
+  },
+  "qy5965": {
+    "id": "qy5965",
+    "type": "news",
+    "headline": "Lust The Series Episode 3 Delayed: Why the Thai BL Drama Is Skipping Its New Year Release",
+    "dek": "Fans eagerly tracking Lust The Series will have to wait an extra week for Episode 3 due to a scheduled holiday break on iQIYI.",
+    "entities": {
+      "people": [
+        "Korn Palat",
+        "Donut Phattharapon",
+        "Tan Buranrat",
+        "Focus Wchirawit",
+        "MAME",
+        "Talay",
+        "Akin",
+        "Ian",
+        "Tear",
+        "Yok"
+      ],
+      "titles": [
+        "Lust The Series",
+        "Fool In Love",
+        "Lust Lessons"
+      ]
+    },
+    "keywords": [
+      "Lust The Series",
+      "Lust Episode 3 release date",
+      "Donut Korn Lust BL",
+      "iQIYI Thai BL drama"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-31t153913-657-74341798711770.jpg",
+        "caption": "Lust The Series Episode 3 Delayed: Why the Thai BL Drama Is Skipping Its New Year Release",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 15:57:03 +0530"
+  },
   "1l1s5qj": {
     "id": "1l1s5qj",
     "type": "news",
@@ -314,6 +448,40 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-31T07:01:31Z"
+  },
+  "1fqf66f": {
+    "id": "1fqf66f",
+    "type": "news",
+    "headline": "Robert Eggers horror film Werwulf denied certification by CBFC for graphic content",
+    "dek": "The period horror movie Werwulf, directed by Robert Eggers and starring Aaron Taylor-Johnson, Lily-Rose Depp, and Willem Dafoe, has reportedly been refused certification by the Central Board of Film Certification in India.",
+    "entities": {
+      "people": [
+        "Robert Eggers",
+        "Aaron Taylor-Johnson",
+        "Lily-Rose Depp",
+        "Willem Dafoe"
+      ],
+      "titles": [
+        "Werwulf",
+        "The Witch",
+        "The Lighthouse",
+        "Nosferatu"
+      ]
+    },
+    "keywords": [
+      "Werwulf film",
+      "Robert Eggers Werwulf",
+      "CBFC certification Werwulf",
+      "Aaron Taylor-Johnson Werwulf"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/Werwulf-censor-board-1.jpg",
+        "caption": "Robert Eggers horror film Werwulf denied certification by CBFC for graphic content",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 06:54:23 +0000"
   },
   "1m0n62f": {
     "id": "1m0n62f",
@@ -4786,268 +4954,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 30 Dec 2026 11:58:29 +0530"
-  },
-  "1nfm237": {
-    "id": "1nfm237",
-    "type": "news",
-    "headline": "Sukesh Chandrashekhar Challenges Netflix Documentary Order Before Division Bench",
-    "dek": "Sukesh Chandrashekhar has moved a Division Bench of the Delhi High Court to appeal a single judge's refusal of interim relief regarding a Netflix documentary based on his life.",
-    "entities": {
-      "people": [
-        "Sukesh Chandrashekhar",
-        "Sheikh Hasina",
-        "Irfan Pathan"
-      ],
-      "titles": [
-        "Netflix documentary"
-      ]
-    },
-    "keywords": [
-      "Sukesh Chandrashekhar Netflix documentary",
-      "Delhi High Court Division Bench",
-      "Juvenile Justice Act Section 74",
-      "Netflix Entertainment Services India LLP"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/29/11235-sukesh-chandrasekhar.jpg",
-        "caption": "Sukesh Chandrashekhar Challenges Netflix Documentary Order Before Division Bench",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-30T05:53:12Z"
-  },
-  "1unxavp": {
-    "id": "1unxavp",
-    "type": "news",
-    "headline": "Netflix Cancels 'XO, Kitty' After Three Seasons as Star Anna Cathcart and Creator Jenny Han Bid Farewell",
-    "dek": "The 'To All the Boys I Loved Before' television spin-off has reached its end at Netflix after three seasons, prompting emotional goodbyes from lead actor Anna Cathcart and creator Jenny Han.",
-    "entities": {
-      "people": [
-        "Larisha Paul",
-        "Anna Cathcart",
-        "Jenny Han",
-        "Macaulay Culkin",
-        "Catherine O'Hara",
-        "John Kennedy",
-        "Foghorn Leghorn",
-        "David Bowie",
-        "Zac Brown",
-        "Kendra Scott",
-        "Lana Candor",
-        "Pattie Boyd",
-        "Aimee Lou Wood",
-        "George Harrison",
-        "Clint Eastwood",
-        "Francesca Eastwood",
-        "Fred Armisen",
-        "Andy Greene",
-        "Willem Dafoe",
-        "David Fear",
-        "Neal Schon",
-        "Jonathan Cain",
-        "Elizabeth Holmes",
-        "PJ Harvey",
-        "Kim Gordon"
-      ],
-      "titles": [
-        "XO, Kitty",
-        "To All the Boys I Loved Before",
-        "The Wire"
-      ]
-    },
-    "keywords": [
-      "XO Kitty canceled Netflix",
-      "Anna Cathcart XO Kitty",
-      "Jenny Han XO Kitty",
-      "To All the Boys I Loved Before"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/xo-kitty-canceled-anna.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Netflix Cancels 'XO, Kitty' After Three Seasons as Star Anna Cathcart and Creator Jenny Han Bid Farewell",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2026-12-30T05:53:12Z"
-  },
-  "ijbaqa": {
-    "id": "ijbaqa",
-    "type": "news",
-    "headline": "Most-Anticipated Indian Web Series Coming to OTT Platforms in 2027",
-    "dek": "As the entertainment industry prepares for the new year, fifteen major digital series are slated to premiere across various streaming platforms throughout 2027.",
-    "entities": {
-      "people": [
-        "Jaideep Ahlawat",
-        "Abhishek Banerjee",
-        "Barun Sobti",
-        "Hansal Mehta",
-        "Siddharth Bodke",
-        "Babil Khan",
-        "Cwaayal Singh",
-        "Abhijit Deshpande",
-        "Vinod Kambli",
-        "Huma Qureshi",
-        "Vipin Sharma",
-        "Shardul Bharadwaj",
-        "Puneet Prakash",
-        "Saurabh Bhave",
-        "Naren Kumar",
-        "Dimple Kharbanda",
-        "Divyang Thakkar",
-        "Akarsh Khurana",
-        "Nipun Dharmadhikari",
-        "Gazal Dhaliwal",
-        "Ronnie Screwvala",
-        "Prajakta Koli",
-        "Rohit Saraf",
-        "Rannvijay Singha",
-        "Vidya Malavade",
-        "Anil Kapoor",
-        "Vijay Varma",
-        "Rhea Chakraborty",
-        "Neha Dhupia",
-        "Akash Khurana",
-        "Anant Nag",
-        "Dhruv Sehgal",
-        "Tina Desai",
-        "Arshad Warsi",
-        "Dhananjay Rajput",
-        "Nikhil Nair",
-        "Ridhi Dogra",
-        "Anupriya Goenka",
-        "Vishesh Bansal",
-        "Ahsaas Channa",
-        "Shweta Basu Prasad",
-        "Sapna Pabbi",
-        "Sandeepa Dhar",
-        "Manoj Bajpayee",
-        "Srikant Tiwari",
-        "Priyamani",
-        "Sharib Hashmi",
-        "Ashlesha Thakur",
-        "Vedant Sinha",
-        "Shreya Dhanwanthary",
-        "Raj Nidimoru",
-        "Krishna DK",
-        "Shahid Kapoor",
-        "Sunny",
-        "Vijay Sethupathi",
-        "Michael Vedanayagam",
-        "Bhuvan Arora",
-        "Firoz",
-        "Kay Kay Menon",
-        "Mansoor Dalal",
-        "Raashii Khanna",
-        "Megha Vyas",
-        "Kubbra Sait",
-        "Saira",
-        "Suman Kumar",
-        "Tusshar Seyth",
-        "Rangita Pritish Nandy",
-        "Ishita Pritish Nandy",
-        "Ambiecka Pandit",
-        "Manan Rawat",
-        "Tabu",
-        "Nawazuddin Siddiqui",
-        "Rohan Sippy",
-        "Dr Hassan",
-        "Dia Mirza",
-        "Dr Palak Jain",
-        "Faisal Rashid",
-        "Dr Vivek Bhargav",
-        "Rehmat Rattan",
-        "Jason Tham",
-        "Divya Prakash Dubey",
-        "Anand Tiwari",
-        "Vishal Jethwa",
-        "Palak Tiwari",
-        "Sanjay Mishra",
-        "Sharman Joshi",
-        "Saurabh Shukla",
-        "Shilpa Shukla",
-        "Vishwanath Chatterjee",
-        "Pragati Deshmukh",
-        "Balwinder Singh Janjua"
-      ],
-      "titles": [
-        "Asur Season 3",
-        "Mismatched Season 4",
-        "Pushpak Vimaan",
-        "Scam 2010: The Subrata Roy Saga",
-        "Fauj",
-        "Kambli",
-        "Maharani Season 5",
-        "Scam: Leaked",
-        "Family Business",
-        "The Family Man Season 4",
-        "Farzi Season 2",
-        "The Royals Season 2",
-        "The Tunnel Men",
-        "Dr. Hassan",
-        "Janta Inter College"
-      ]
-    },
-    "keywords": [
-      "Asur Season 3",
-      "Mismatched Season 4",
-      "Scam 2010 The Subrata Roy Saga",
-      "Farzi Season 2",
-      "The Family Man Season 4"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/29/11223-ott.jpg",
-        "caption": "Most-Anticipated Indian Web Series Coming to OTT Platforms in 2027",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-30T05:53:12Z"
-  },
-  "ofyd3u": {
-    "id": "ofyd3u",
-    "type": "news",
-    "headline": "Cheryl Bosa Reacts to Travis Kelce Giving Nick Bosa the Middle Finger",
-    "dek": "San Francisco 49ers star Nick Bosa's mother, Cheryl Bosa, shared social media clips criticizing NFL officiating after Travis Kelce flashed a middle finger at her son during a game.",
-    "entities": {
-      "people": [
-        "Nick Bosa",
-        "Travis Kelce",
-        "Cheryl Bosa",
-        "Fred Warner",
-        "Xavier Worthy",
-        "Sydney Warner",
-        "Dan Campbell",
-        "Isaac TeSlaa",
-        "Brian Branch",
-        "Jeremy Fowler",
-        "J.J.",
-        "Julia Roberts",
-        "Reese Witherspoon",
-        "Jennifer Aniston",
-        "Kendall Jenner",
-        "Gwyneth Paltrow",
-        "Kyle Richards",
-        "Dakota Johnson",
-        "Jennifer Lawrence"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Nick Bosa",
-      "Travis Kelce",
-      "Cheryl Bosa",
-      "Fred Warner",
-      "Sydney Warner"
-    ],
-    "images": [
-      {
-        "url": "https://www.usmagazine.com/wp-content/uploads/2026/12/4-Nick-Bosas-Mom-Throws-Shade-at-Travis-Kelce-NFL-Officials-After-Her-Son-Was-Given-the-Middle-Finger.jpg?crop=0px%2C0px%2C2000px%2C1051px&#038;resize=1200%2C630&#038;quality=70&#038;strip=all",
-        "caption": "Cheryl Bosa Reacts to Travis Kelce Giving Nick Bosa the Middle Finger",
-        "source": "US Weekly"
-      }
-    ],
-    "published": "2026-12-30T05:53:12Z"
   },
   "10xt7we": {
     "id": "10xt7we",
