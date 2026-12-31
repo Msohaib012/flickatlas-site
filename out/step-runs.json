@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T21:52:07Z",
-    "run_id": "52847141526",
-    "status": "success",
-    "checked": {
-     "candidates": 345,
-     "detail": "RSS/Atom items across 136 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "King Day 8 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
-      "I Did Some Sleuthing, And I Think I Know Why Adam Levine Isn’t Back On The Voice Next Season",
-      "The Best Superhero Show Of 2026 Is A Deep Cut Not Enough People Watched",
-      "Why Isn't Ben Affleck Traveling The Globe Filming Like Pal Matt Damon Did For The Odyssey?",
-      "How Does James Garner's Family Feel About David Boreanaz Redoing The Rockford Files?",
-      "Fourth Wing’s Rebecca Yarros Just Rung In The Holidays With The Best Announcement, But It Also Has Me Panicking",
-      "My Jaw Dropped When Frankie Grande Shared His Big Brother-Related Take About Sunrise On The Reaping",
-      "Win Tickets to Our Early 'Blue Eye Samurai' Season 2 Screening, Q&A, and Reception",
-      "8 Greatest Sci-Fi Movies Released Since 'Alien,' Ranked",
-      "6 Netflix Series That Are Better for Never Getting a Second Season",
-      "‘Doctor Who’ Meets ‘Gilmore Girls’ in Prime Video’s 5-Season Sci-Fi Series",
-      "Marvel Officially Confirms New Theater Release for ‘Avengers: Doomsday’",
-      "Scarlett Johansson Set for Return to Major Sci-Fi Franchise",
-      "James Cameron’s ‘Titanic’ Is No Longer a Top 10 Box Office Hit Thanks to ‘Avengers: Doomsday’",
-      "3 Best Fantasy Audiobooks To Listen to Right Now",
-      "‘Don’t Fumble’: MCU Fans Know Who Should Play Gambit After Channing Tatum Recasting News",
-      "Rune King Thor & Loki Unite Against God Emperor Doom Before Secret Wars, But There’s a Catch",
-      "Denise Richards Makes Surprising Comparison Between Charlie Sheen & Aaron Phypers’ Divorces",
-      "5 Best 2026 Horror Movies Ranked by RT Score",
-      "New Star Trek Movie Gets Its Biggest & Most Exciting Casting Update Yet, Details Revealed"
-     ],
-     "updated": [],
-     "count": 298,
-     "detail": "309 stories, 0 duplicates removed, 36 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-30T22:51:18Z",
     "run_id": "52856489819",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "238 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T23:52:38Z",
-    "run_id": "52865312682",
+    "run_at": "2026-12-31T21:51:52Z",
+    "run_id": "53043911112",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 307,
+     "detail": "RSS/Atom items across 136 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Wallace and Gromit Creator and F1 Champion Star in UK New Year Honours",
-      "Scott Eastwood and Sylvester Stallone's Action Thriller Finds New Life on Streaming",
-      "EXO Members Chen, Baekhyun, and Xiumin to Leave K-Pop Group",
-      "Netflix Breaks Streaming Records With Historic NFL Christmas Gameday Viewership"
+      "King Day 9 Box Office Collection: Early Estimates, Occupancy & Total Earnings",
+      "Dar E Nijaat Finale: Dur-E-Fishan's Zaryab Might Have Won Hearts, But I Wept For Hamna; Here's Why",
+      "Manoj slams Bollywood stars present at Dubai qawwali night with Pakistani artistes",
+      "Lana Del Rey announces two new albums, 'Stove' and 'You've Got A Friend'",
+      "Matt Damon Isn’t Salty About No Oscar Nod For The Departed (But Does Have One Awards Season Regret)",
+      "I Was Putting Together A Top 5 New Streaming Shows List And Realized 3 Already Got Canceled",
+      "Joseph Gordon-Levitt Is Giving Me Bruce Campbell Vibes While Talking About Pendulum’s Fake Blood",
+      "I Wanted To Walk Out Of Werwulf (Like Many Are Reportedly Doing), But Thank Goodness I Stayed",
+      "I Can't Get Over What Zendaya Said About Her 'Future' Plans When She Was Still On Shake It Up",
+      "Sydney Sweeney’s (Very) R-Rated Thriller Dominates 2026’s Streaming Charts",
+      "‘Sherlock’ Meets ‘The Pitt’ in the CBS Series Officially Hitting Netflix",
+      "Keira Knightley’s Near-Perfect Netflix Spy Thriller Becomes a Global Streaming Hit",
+      "Walton Goggins Channels His Inner Alan Ritchson for Hulu’s New Action Movie Next Month",
+      "8 Great 2026 Animated Movies That Aren't Disney or DreamWorks",
+      "7 Fantasy Books That Are Near-Perfect Masterpieces",
+      "Jamie Dornan’s (Very) R-Rated 6-Part Thriller Officially Hits Netflix Tomorrow",
+      "Gina Rodriguez Officially Returns for Multiple Episodes of ‘Matlock’ in 2027",
+      "Jake Gyllenhaal's Return in Cult Classic Sci-Fi Thriller Sequel Officially Addressed 25 Years Later",
+      "All 11 MCU Series From Before Disney+, Ranked",
+      "Taylor Sheridan's Best Franchise Officially Dominated 2026 Television With 2 New Spin-Offs"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 272,
+     "detail": "278 stories, 0 duplicates removed, 29 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,45 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-31T21:52:23Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Collection Reaches ₹217 Cr After Eight Days",
+      "Gina Rodriguez Returns for Multiple Episodes in Matlock Season 3",
+      "Dar E Nijaat Finale: Why Hamna's Heartbreaking Journey Stole the Spotlight Over Zaryab",
+      "Kiefer Sutherland Faces Criminal Charges Over Alleged Uber Driver Assault"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-30T22:51:47Z",
-    "run_id": "52856489819",
-    "status": "success",
-    "checked": {
-     "candidates": 864,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 862, coming 2"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-30T23:52:38Z",
-    "run_id": "52865312682",
-    "status": "success",
-    "checked": {
-     "candidates": 864,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 862, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,28 +1878,45 @@
      "detail": "now 883, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-31T21:52:31Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": {
+     "candidates": 885,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 883, coming 2"
+    },
+    "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-31T21:52:31Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": {
+     "candidates": 885,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 883, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-31T00:07:17Z",
-    "run_id": "52865312682",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1bbbzyp"
-     ],
-     "updated": [],
-     "count": 1
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2392,27 +2373,35 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-31T21:57:57Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1wue6ug",
+      "1mgtya6",
+      "1hu3ul7",
+      "v7ucoe",
+      "e4xtyo",
+      "1beq8tw",
+      "1fqf66f",
+      "wqeveo"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T22:05:27Z",
-    "run_id": "52847141526",
-    "status": "success",
-    "checked": {
-     "candidates": 929,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 859 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2826,19 +2815,27 @@
      "detail": "+0 new rows, 12 updated rows, 862 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T21:57:31Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": {
+     "candidates": 932,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3075,32 +3072,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-31T00:07:16Z",
-    "run_id": "52865312682",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "EXO Members Chen, Baekhyun, and Xiumin to Leave K-Pop Group",
-      "Netflix Breaks Streaming Records With Historic NFL Christmas Gameday Viewership",
-      "Wallace and Gromit Creator and F1 Champion Star in UK New Year Honours",
-      "Scott Eastwood and Sylvester Stallone's Action Thriller Finds New Life on Streaming"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3630,19 +3614,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-31T21:57:56Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Dar E Nijaat Finale: Why Hamna's Heartbreaking Journey Stole the Spotlight Over Zaryab",
+      "Kiefer Sutherland Faces Criminal Charges Over Alleged Uber Driver Assault",
+      "Gina Rodriguez Returns for Multiple Episodes in Matlock Season 3",
+      "King Box Office Collection Reaches ₹217 Cr After Eight Days"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3912,19 +3909,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4245,31 +4242,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-30T21:53:07Z",
-    "run_id": "52847141526",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 298 still unprocessed; today by category: movies 16/6, tv_dramas 18/4, episodes 0/2, box_office 16/6, celebrities_events 15/5, upcoming_releases 5/4, ott_streaming 8/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "King Day 8 Box Office Collection: Early Trends And Earnings Update",
-      "A Look At The Filmmakers Who Made Their Directorial Debuts In 2026",
-      "Wife Swap: The Real Housewives Edition Season 2 Cast and Episode Schedule Announced",
-      "Titanic Shoved Out of Domestic Top 10 Box Office by Marvel Entry"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4775,26 +4760,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-31T21:52:22Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 272 still unprocessed; today by category: movies 14/6, tv_dramas 22/4, episodes 1/2, box_office 10/6, celebrities_events 14/5, upcoming_releases 7/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 6/2"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Collection Reaches ₹217 Cr After Eight Days",
+      "Gina Rodriguez Returns for Multiple Episodes in Matlock Season 3",
+      "Dar E Nijaat Finale: Why Hamna's Heartbreaking Journey Stole the Spotlight Over Zaryab",
+      "Kiefer Sutherland Faces Criminal Charges Over Alleged Uber Driver Assault"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-30T21:54:30Z",
-    "run_id": "52847141526",
-    "status": "success",
-    "checked": {
-     "candidates": 88,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5101,24 +5091,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5463,19 +5448,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5740,19 +5730,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6002,19 +5992,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6249,19 +6239,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6546,19 +6536,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6799,19 +6789,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7041,19 +7031,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7302,6 +7292,16 @@
     "category": "Trending News",
     "run_at": "2026-12-31T21:08:07Z",
     "run_id": "53036278845",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7844,16 +7844,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-30T22:51:57Z",
     "run_id": "52856489819",
     "status": "skipped",
@@ -8090,19 +8080,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-30T22:06:03Z",
-    "run_id": "52847141526",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8337,8 +8327,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-31T21:58:05Z",
+    "run_id": "53043911112",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-31T21:08:07Z"
+ "updated_at": "2026-12-31T21:58:05Z"
 }
