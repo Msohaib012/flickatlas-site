@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T02:06:10Z",
-    "run_id": "52659815986",
-    "status": "success",
-    "checked": {
-     "candidates": 279,
-     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "cricketer arshdeep singh romantic photos fiancee actress samreen kaur fans reacts tmovj 2734109 2026 12 29",
-      "mouni roy flaunts bikini look slim figure thailand holiday calls 2026 post divorce suraj nambiar tmovj 2734277 2026 12 29",
-      "amitabh bachchan sent voice note raju srivastava during 41 days coma helped recover health improvement tmovj dskc 2734193 2026 12 29",
-      "arijit singh scooty ride goa traffic home festival 2026 jasmine walia dj sukhbir viral video tmovj dskc 2734368 2026 12 30",
-      "dar e nijaat mystery girl zhale ibrahimli profile seen with abu bakr alvida alvida song vanished from show tmovj 2734295 2026 12 29",
-      "amrapali dubey slams mc stan throwing bigg boss trophy in toilet disrespected fans tmova dskc 2734043 2026 12 29",
-      "best directors 2026 round table imtiaz ali says good films always find audience as he reflects on main vaapas aaunga success exclusive article 156738667",
-      "best directors 2026 round table sriram raghavan recalls being shocked at ikkis box office failure exclusive article 156738687",
-      "fukrey to taish 7 pulkit samrat roles that showcase his acting range photo gallery 156736923",
-      "honey trehan recalls punjab police response to satluj whatever support you need we are there exclusive article 156738795",
-      "is there more to shah rukh khans name vijay in king article 156737865",
-      "king box office collection day 6 shah rukh khan film enters rs 200 crore club amid controversies article 156738741",
-      "king indian embassy in romania announces free screening of shah rukh khan film article 156738350",
-      "king is a visual spectacle arshad warsi lauds shah rukh khan suhana khans actioner pens note for team article 156737863",
-      "king row suicide bomber amreen bhui on burqa scene controversy allegations of hurting religious sentiments exclusive article 156737786",
-      "king shah rukh khan retro old songs srk nostalgia musical legacy woh ladki dil se article 156738209",
-      "sara ali khan race 4 casting update father saif exit franchise article 156737617",
-      "shah rukh khan king new promo suhana fans reaction woh ladki song durga puja controversy article 156737969",
-      "shah rukh khan unveils new king promo after trailer disappears from red chillies entertainments youtube channel article 156737739",
-      "avengers doomsday joe russo explains dinosaurs in post credits scene teases battleworld in marvel 2027 sequel article 156738616"
-     ],
-     "updated": [],
-     "count": 204,
-     "detail": "212 stories, 5 duplicates removed, 67 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-30T03:51:53Z",
     "run_id": "52674172771",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "221 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T04:52:38Z",
-    "run_id": "52682028418",
+    "run_at": "2026-12-31T02:51:51Z",
+    "run_id": "52889304301",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 277,
+     "detail": "RSS/Atom items across 136 sources; 4 source(s) errored"
     },
     "changed": {
      "added": [
-      "Golmaal 5 Secures IMAX Release Slot Ahead of January Arrival",
-      "1X Begins First Home Deliveries of NEO Humanoid Robot",
-      "Irandu Vaanam Crosses Rs 50 Crore India Gross in Five Days",
-      "Heat 2 Filming Start Date Confirmed for January"
+      "Irandu Vaanam Box Office Collection Day 6: Vishnu Vishal And Mamitha Baiju's Film Crosses ₹70 Crore Worldwide",
+      "'King' box office collections day 7",
+      "Most anticipated Hollywood movies of 2027",
+      "Rajinikanth's special praise Vishnu Vishal and Dhibu for 'Irandu Vaanam'",
+      "'Dada' BO day 7: Nandamuri Balakrishna starrer hits Rs 37.28 cr",
+      "SRK weighs in on next film; signs director Nelson Dilipkumar",
+      "Deepak Tijori announces second marriage",
+      "'Train' OTT: Vijay Sethupathi's latest thriller eyes Pongal release",
+      "Salman Khan has not paid for Dinesh Shailendra’s treatment",
+      "'Irandu Vaanam' BO day 6: Mamitha Baiju starrer hits Rs 70.10 cr",
+      "How Spielberg, Emily Blunt made up alien language for 'Disclosure Day'",
+      "All India Cine Workers Association slams Neetu Kapoor, other celebs for Dubai bash with Pakistani artistes: ‘Terror and friendship cannot go together’",
+      "John Abraham says many actors do social work and then 'scream about it' to get brownie points: 'Do it quietly, don't tell your publicist'",
+      "Lisa Mishra on multiple director changes in The Royals 2, Bhumi Pednekar's absence and how the series is evolving after major changes | Interview",
+      "Werwulf denied certification in India over Satanism, violence? Here's what we know",
+      "Film body slams Neetu Kapoor, celebs for partying with Pak artistes; seeks apology",
+      "I Appreciate Seth MacFarlane’s Honest (And Hilarious) Response About The Orville’s Status",
+      "Quentin Tarantino’s (Very) R-Rated Sequel Officially Debuts With 21 Million Views on Netflix",
+      "Netflix’s New Crime Movie Sensation Officially Hits 40 Million Views",
+      "HBO’s ‘Harry Potter’ Series Falls Short of the Original Classic in Key Way"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 256,
+     "detail": "259 stories, 0 duplicates removed, 18 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-31T02:52:42Z",
+    "run_id": "52889304301",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "HBO's Harry Potter Series Breaks Records With Massive Premiere Viewership",
+      "Why HBO's The Outsider Remains a Flawless Ten-Episode Masterpiece",
+      "Screen Awards 2026 Reveals Top Nominees for Best Reality or Competition Series",
+      "Lisa Mishra Discusses Production Changes and Artistic Evolution in The Royals Season 2"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-30T02:20:14Z",
-    "run_id": "52659815986",
-    "status": "success",
-    "checked": {
-     "candidates": 863,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 861, coming 2"
-    },
-    "reason": null
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1896,27 @@
      "detail": "now 862, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-30T04:56:33Z",
-    "run_id": "52682028418",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-31T03:05:15Z",
+    "run_id": "52889304301",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 864,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 862, coming 2"
     },
-    "reason": "no-new-data"
-   },
+    "reason": null
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2386,27 +2369,26 @@
      "count": 3
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T02:20:15Z",
-    "run_id": "52659815986",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-31T03:05:30Z",
+    "run_id": "52889304301",
     "status": "success",
     "checked": {
-     "candidates": 928,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 858 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2820,19 +2802,27 @@
      "detail": "+0 new rows, 12 updated rows, 862 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T03:05:15Z",
+    "run_id": "52889304301",
+    "status": "success",
+    "checked": {
+     "candidates": 932,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3069,34 +3059,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-30T04:56:32Z",
-    "run_id": "52682028418",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Golmaal 5 Secures IMAX Release Slot Ahead of January Arrival",
-      "1X Begins First Home Deliveries of NEO Humanoid Robot",
-      "Irandu Vaanam Crosses Rs 50 Crore India Gross in Five Days",
-      "Heat 2 Filming Start Date Confirmed for January",
-      "Major Visual Change Discovered in Shah Rukh Khan's King Theatrical Cut",
-      "Shah Rukh Khan Starrer King Expands Opening Day Allocations Past 20,000 Shows Nationwide"
-     ],
-     "updated": [],
-     "count": 6,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3624,19 +3599,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-31T03:05:29Z",
+    "run_id": "52889304301",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "HBO's Harry Potter Series Breaks Records With Massive Premiere Viewership",
+      "Why HBO's The Outsider Remains a Flawless Ten-Episode Masterpiece",
+      "Screen Awards 2026 Reveals Top Nominees for Best Reality or Competition Series",
+      "Lisa Mishra Discusses Production Changes and Artistic Evolution in The Royals Season 2"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3906,19 +3894,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4223,31 +4211,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-30T02:06:58Z",
-    "run_id": "52659815986",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 204 still unprocessed; today by category: movies 4/6, tv_dramas 0/4, episodes 0/2, box_office 2/6, celebrities_events 1/5, upcoming_releases 1/4, ott_streaming 0/4, trailers 0/3, awards 2/2, music_ost 2/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "King Box Office Collection Day 6: Shah Rukh Khan Film Enters Rs 200 Crore Club In Style Amid Controversies",
-      "CORTIS, ILLIT, and &TEAM Triumph at the 68th Japan Record Awards",
-      "Prabhas and Sandeep Reddy Vanga's Spirit Pre-Teaser Secures CBFC Certification",
-      "Celebrating the Best in Genre Filmmaking at the Fourth Annual Horror Honors"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4753,19 +4729,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-31T02:52:42Z",
+    "run_id": "52889304301",
+    "status": "success",
+    "checked": {
+     "candidates": 7,
+     "detail": "news queue items drafted this run; 256 still unprocessed; today by category: movies 0/6, tv_dramas 3/4, episodes 0/2, box_office 1/6, celebrities_events 2/5, upcoming_releases 0/4, ott_streaming 4/4, trailers 1/3, awards 1/2, music_ost 0/2, viral 0/2"
+    },
+    "changed": {
+     "added": [
+      "HBO's Harry Potter Series Breaks Records With Massive Premiere Viewership",
+      "Why HBO's The Outsider Remains a Flawless Ten-Episode Masterpiece",
+      "Screen Awards 2026 Reveals Top Nominees for Best Reality or Competition Series",
+      "Lisa Mishra Discusses Production Changes and Artistic Evolution in The Royals Season 2"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5079,24 +5067,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5441,19 +5424,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5778,19 +5766,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 21,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6040,19 +6033,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6287,19 +6280,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6588,33 +6581,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
-    "run_at": "2026-12-30T02:20:14Z",
-    "run_id": "52659815986",
-    "status": "success",
-    "checked": {
-     "candidates": 2001,
-     "processed": 2001,
-     "succeeded": 2001,
-     "failed": 0,
-     "already_have_providers": 551,
-     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2001
-    },
-    "reason": null
-   },
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
     "run_at": "2026-12-30T04:07:08Z",
     "run_id": "52674172771",
     "status": "skipped",
@@ -6841,22 +6823,33 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-31T03:05:14Z",
+    "run_id": "52889304301",
+    "status": "success",
+    "checked": {
+     "candidates": 2031,
+     "processed": 2031,
+     "succeeded": 2031,
+     "failed": 0,
+     "already_have_providers": 552,
+     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2031
+    },
+    "reason": null
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-30T04:07:08Z",
     "run_id": "52674172771",
     "status": "success",
@@ -7083,19 +7076,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7344,6 +7337,16 @@
     "category": "Trending News",
     "run_at": "2026-12-31T02:09:21Z",
     "run_id": "52881682169",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7887,16 +7890,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-30T04:07:08Z",
     "run_id": "52674172771",
     "status": "skipped",
@@ -8133,19 +8126,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-30T02:20:26Z",
-    "run_id": "52659815986",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8380,8 +8373,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-31T03:05:40Z",
+    "run_id": "52889304301",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2026-12-31T02:09:21Z"
+ "updated_at": "2026-12-31T03:05:40Z"
 }

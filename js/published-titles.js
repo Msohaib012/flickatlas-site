@@ -4176,7 +4176,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Zee5",
-        "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+        "logo_path": "/pfeITyrBqroo4i1L9yuyHOuF8qJ.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -5299,7 +5299,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -6470,7 +6470,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -6675,7 +6675,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Hulu",
-        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -24891,13 +24891,13 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Amazon Prime Video",
-        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
         "region": "US",
         "type": "flatrate"
       },
       {
         "name": "Amazon Prime Video with Ads",
-        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -26143,7 +26143,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -29201,7 +29201,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Hulu",
-        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -30019,7 +30019,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -46820,7 +46820,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -46972,7 +46972,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "JioHotstar",
-        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -56503,13 +56503,13 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Philo",
-        "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+        "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
         "region": "US",
         "type": "flatrate"
       },
       {
         "name": "Shudder",
-        "logo_path": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+        "logo_path": "/utSkEJ65ZskJt5EzNNZjSIPXjvr.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -67534,7 +67534,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -67683,7 +67683,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -81659,13 +81659,13 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Peacock Premium",
-        "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+        "logo_path": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
         "region": "US",
         "type": "flatrate"
       },
       {
         "name": "Peacock Premium Plus",
-        "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+        "logo_path": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -92763,8 +92763,14 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [
       {
+        "name": "Disney Plus",
+        "logo_path": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
         "name": "Hulu",
-        "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+        "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -92960,7 +92966,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -93443,7 +93449,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -93595,7 +93601,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Netflix",
-        "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -94638,7 +94644,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "VI movies and tv",
-        "logo_path": "/9SVVjJ89csOM0xoeVVK8BryUf9a.png",
+        "logo_path": "/ePHvOQ7SUumUwIctSsXV7K95So5.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -94822,13 +94828,13 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Amazon Prime Video",
-        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
         "region": "IN",
         "type": "flatrate"
       },
       {
         "name": "Amazon Prime Video with Ads",
-        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -95100,19 +95106,19 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "fuboTV",
-        "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+        "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
         "region": "US",
         "type": "flatrate"
       },
       {
         "name": "Peacock Premium",
-        "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+        "logo_path": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
         "region": "US",
         "type": "flatrate"
       },
       {
         "name": "Peacock Premium Plus",
-        "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+        "logo_path": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png",
         "region": "US",
         "type": "flatrate"
       }
@@ -96023,13 +96029,13 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Amazon Prime Video",
-        "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+        "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
         "region": "IN",
         "type": "flatrate"
       },
       {
         "name": "Amazon Prime Video with Ads",
-        "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+        "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -96228,13 +96234,13 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "Crunchyroll",
-        "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+        "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
         "region": "IN",
         "type": "flatrate"
       },
       {
         "name": "Crunchyroll Amazon Channel",
-        "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+        "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -96558,7 +96564,7 @@ window.FA_PUBLISHED = {
     "providers": [
       {
         "name": "JioHotstar",
-        "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+        "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
         "region": "IN",
         "type": "flatrate"
       }
@@ -102875,7 +102881,20 @@ window.FA_PUBLISHED = {
     "release_date": "2026-12-24",
     "date_kind": "release",
     "runtime": 96,
-    "providers": [],
+    "providers": [
+      {
+        "name": "Amazon Prime Video",
+        "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+        "region": "IN",
+        "type": "flatrate"
+      },
+      {
+        "name": "Amazon Prime Video with Ads",
+        "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
+        "region": "IN",
+        "type": "flatrate"
+      }
+    ],
     "providers_wtw": []
   },
   "1876736": {
