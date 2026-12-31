@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T18:52:03Z",
-    "run_id": "52817053812",
-    "status": "success",
-    "checked": {
-     "candidates": 326,
-     "detail": "RSS/Atom items across 136 sources; 10 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Purple Dahlia Episodes 10-12 Release Time: Early Access To The Finale? When & Where To Watch LAST Eps?",
-      "Best Malayalam Movies of 2026: Nivin Pauly, Mamitha Baiju’s Bethlehem Kudumba Unit, Mohiniyattam to Hail Mary",
-      "Jumanji Open World EXCLUSIVE: The Rock Takes Dig at Kevin Hart Over Jungle Survival Pick: ‘I Care About My Kids’",
-      "Doomsday Box Office Day 11 Reaches $658.41M in North America",
-      "King Box Office Day 6 Ends Just ₹1.30 Crore Short of ₹200 Crore",
-      "Sunrise on the Reaping Box Office Climbs Three Places on Day 39",
-      "AICWA slams Neetu Kapoor and others for attending Pak singer's Qawwali night in Dubai",
-      "Bollywood movies to watch in 2027: From 'Love & War' and Salman Khan's 'Monster' to 'Tumbbad 2'",
-      "KJo reveals why he refused to cut Kangana's nepotism remark from 'KWK': 'Proud of my decision'",
-      "Julianne Hough’s Process To Figure Out DWTS Interview Questions Sounds So Stressful",
-      "I’m (Unfortunately) Confident Dexter: Resurrection Season 2 Could End With Dex In Serious Trouble",
-      "Michael Jai White Opened Up About His Grand Theft Auto VI Pay, But Was Shocked By One Thing",
-      "Austin Powers Will Return in 2027 With a (Very) R-Rated Twist",
-      "Every 'Harry Potter' Movie, Ranked by How Easy It Is to Rewatch",
-      "Channing Tatum’s Gambit Will Be Recast for the MCU’s X-Men Reboot",
-      "‘I Owe You’: Clint Eastwood’s Ex-Wife Dina Ruiz Breaks Silence on Late Actor’s Death",
-      "The Boys’ Karen Fukuhara Heats Things Up With NSFW Lingerie Photos, Erin Moriarty Responds",
-      "David Boreanaz’s Next Big TV Show After Bones & SEAL Team Earns Incredibly Rare RT Score",
-      "Christina Aguilera Turns Heads With Revealing Holiday Photos & Fans Are Loving Them",
-      "Classic Trailer Rewatch: Pierce Brosnan's Infamous 'Die Another Day'"
-     ],
-     "updated": [],
-     "count": 309,
-     "detail": "318 stories, 0 duplicates removed, 8 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-30T19:52:18Z",
     "run_id": "52827343499",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "279 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-30T20:52:02Z",
-    "run_id": "52837397515",
+    "run_at": "2026-12-31T18:52:20Z",
+    "run_id": "53020173520",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 459,
+     "detail": "RSS/Atom items across 136 sources; 6 source(s) errored"
     },
     "changed": {
      "added": [
-      "Karan Johar Drops Major Hints Regarding Shah Rukh Khan's Potential Appearance on Koffee With Karan 9 Finale",
-      "Original Dr. Doom Actor Joseph Culp Promotes Petition to Release Roger Corman’s Shelved 1994 ‘Fantastic Four’ Movie",
-      "Top 10 Highest-Earning Movies Of 2026: Ramayana, Dhurandhar 2, And King Lead The Box Office",
-      "Chopard and Golden Globes Reveal Official Partnership for 84th Annual Ceremony"
+      "Happy New Year 2027: From Heartfelt Wishes To WhatsApp Status, Here's Everything You Can Share With Loved Ones",
+      "Indian Idol 17 Full Contestants List: Aaroh Shankar, Rishika Roy, Satyajit Deb Roy- Who Will Reach Top 16",
+      "Kashika Kapoor Opens Up About Struggles As Outsider: Would Cry In Shower After Rejections- EXCLUSIVE",
+      "Yeh Rishta Kya Kehlata Hai: Samridhii Shukla On Working With Rohit Purohit: There Is So Much...'- EXCLUSIVE",
+      "Chiranjeevi as Supervisor Satyam: What We Know About Kaaka",
+      "Koffee With Karan 9 Episode 12 Dailymotion: Who Won Best Rapid Fire? Great Koffee Guest Winner Is...",
+      "SLB Or Imtiaz Ali- Who Is Kanikka Kapur's Dream Director? Rangbaaz Actress Reveals Hidden Talent- EXCLUSIVE",
+      "Indian Idol Legends Return Winner Ashish Reveals Marathi Serial Inspired His Singing Journey- EXCLUSIVE",
+      "Tum Dena Saath Mera 2 EXCLUSIVE: Tanish Mahendru Reveals What Makes His Bond With Shabir Ahluwalia Special",
+      "Will Sardarnipreet Participate In Bigg Boss? Anupamaa Actress Reveals Her Choice- EXCLUSIVE",
+      "Salman-Tiger's Fitness Coach Raakesh Yadhav Reveals His Biggest New Year 2027 Resolution - EXCLUSIVE",
+      "Koffee With Karan Season 9 Finale: SRK, Vicky Kaushal And Diljit Dosanjh On One Couch? Here's What We Know",
+      "Ranveer Singh and Aditya Dhar to Reunite After Dhurandhar; Film to Go On Floors in July 2027",
+      "goodbye 2026 8 controversies ft bollywood celebs 87994.html",
+      "peter walker hollywoods original marlboro man and veteran actor passes away at 99_ 87992.html",
+      "year ender 2026 performances that stood out in tamil cinema this year 87991.html",
+      "exclusive i have tried to run away from acting but it keeps pulling me back pragati srivastava 87990.html",
+      "year ender 2026 ranveer singh kani kusruti suhana khan more performances that stood out 87986.html",
+      "rajinikanth showers praise on irandu vaanam team ram kumar calls meeting unforgettable 87989.html",
+      "love today actor ivana announces engagement shares pictures from intimate ceremony 87988.html"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 373,
+     "detail": "383 stories, 4 duplicates removed, 76 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1480,27 +1457,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2026-12-31T18:53:28Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Koffee With Karan Season 9 Semi-Finale Crowns Top Guests and Awards",
+      "Secret R-Rated King Kong Indie Reboot Teaser Surfaces Online",
+      "Samridhii Shukla Celebrates 1000 Episodes of Yeh Rishta Kya Kehlata Hai and Praises Co-star Rohit Purohit",
+      "Why The Canceled Netflix Fantasy Series Dead Boy Detectives Is Still Worth Your Weekend"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-30T19:53:00Z",
-    "run_id": "52827343499",
-    "status": "success",
-    "checked": {
-     "candidates": 864,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 862, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1914,26 +1896,27 @@
      "detail": "now 883, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-30T20:55:17Z",
-    "run_id": "52837397515",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2026-12-31T18:53:28Z",
+    "run_id": "53020173520",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 885,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 883, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2377,27 +2360,35 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2026-12-31T19:10:43Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "v7ucoe",
+      "e4xtyo",
+      "1beq8tw",
+      "1fqf66f",
+      "wqeveo",
+      "v5i6ub",
+      "13t02gx",
+      "8li98g"
+     ],
+     "updated": [],
+     "count": 8
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T18:59:30Z",
-    "run_id": "52817053812",
-    "status": "success",
-    "checked": {
-     "candidates": 929,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 859 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2811,19 +2802,27 @@
      "detail": "+0 new rows, 12 updated rows, 862 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T19:10:05Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": {
+     "candidates": 932,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3060,32 +3059,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-30T20:55:16Z",
-    "run_id": "52837397515",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Karan Johar Drops Major Hints Regarding Shah Rukh Khan's Potential Appearance on Koffee With Karan 9 Finale",
-      "Original Dr. Doom Actor Joseph Culp Promotes Petition to Release Roger Corman’s Shelved 1994 ‘Fantastic Four’ Movie",
-      "Top 10 Highest-Earning Movies Of 2026: Ramayana, Dhurandhar 2, And King Lead The Box Office",
-      "Chopard and Golden Globes Reveal Official Partnership for 84th Annual Ceremony"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3615,19 +3601,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2026-12-31T19:10:42Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Secret R-Rated King Kong Indie Reboot Teaser Surfaces Online",
+      "Samridhii Shukla Celebrates 1000 Episodes of Yeh Rishta Kya Kehlata Hai and Praises Co-star Rohit Purohit",
+      "Why The Canceled Netflix Fantasy Series Dead Boy Detectives Is Still Worth Your Weekend",
+      "Koffee With Karan Season 9 Semi-Finale Crowns Top Guests and Awards"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3897,48 +3896,19 @@
      "count": 6
     },
     "reason": null
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T18:52:33Z",
-    "run_id": "52817053812",
-    "status": "success",
-    "checked": {
-     "candidates": 510,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 37,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 36,
-      "pk_movies": 17
-     },
-     "picked": 4,
-     "skipped": 1,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Operation Tral (1652778)",
-      "Sathya Son of Harishchandra (1884062)",
-      "Vaanavedikai (1738613)"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4213,31 +4183,65 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-30T18:53:37Z",
-    "run_id": "52817053812",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T18:52:57Z",
+    "run_id": "53020173520",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 309 still unprocessed; today by category: movies 13/6, tv_dramas 15/4, episodes 0/2, box_office 12/6, celebrities_events 14/5, upcoming_releases 5/4, ott_streaming 7/4, trailers 4/3, awards 2/2, music_ost 2/2, viral 2/2"
+     "candidates": 510,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 37,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 36,
+      "pk_movies": 17
+     },
+     "picked": 20,
+     "skipped": 0,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Purple Dahlia Finale Release Timings And Early Access Details",
-      "Johnny Depp Expected to Return for Pirates of the Caribbean 6 in Supporting Role Alongside Margot Robbie",
-      "Avengers: Doomsday Reaches $658.41 Million on Day 11 in US and Canada",
-      "King Box Office Day 6 Reaches ₹198.70 Crore India Net"
+      "The Unicorn That Said No (1619903)",
+      "VAZHITHIRIVU (1831050)",
+      "Fatima (1770195)",
+      "A Cool Fish 3 (1357301)",
+      "Hvad stiller vi op med far? (1762653)",
+      "Kazım: The Voice of Rebellion (1764175)",
+      "O Homem do Fraque Verde (1717013)",
+      "Breaking the Machine: Making the Hunger Games: Sunrise on the Reaping (1892333)",
+      "Damien Gillard - Rude (1702045)",
+      "Delitto al Club Privé (1698024)",
+      "Gone Part Three (1680032)",
+      "Knee High By the Fourth of July (1668391)",
+      "Ночной гость (1667840)",
+      "Dirty Angel (1608560)",
+      "Zac Power (1566727)",
+      "Aquí (1548931)",
+      "Old New Former (1464326)",
+      "The Riverbank (1405205)",
+      "Ningsih: Dendam Arwah Penghuni Pabrik Tahu (1358215)",
+      "Danger in the Dorm (1300104)"
      ],
      "updated": [],
-     "count": 4
+     "count": 20
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4743,19 +4747,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2026-12-31T18:53:27Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 373 still unprocessed; today by category: movies 13/6, tv_dramas 17/4, episodes 0/2, box_office 7/6, celebrities_events 13/5, upcoming_releases 7/4, ott_streaming 7/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 6/2"
+    },
+    "changed": {
+     "added": [
+      "Koffee With Karan Season 9 Semi-Finale Crowns Top Guests and Awards",
+      "Secret R-Rated King Kong Indie Reboot Teaser Surfaces Online",
+      "Samridhii Shukla Celebrates 1000 Episodes of Yeh Rishta Kya Kehlata Hai and Praises Co-star Rohit Purohit",
+      "Why The Canceled Netflix Fantasy Series Dead Boy Detectives Is Still Worth Your Weekend"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5062,24 +5078,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2026-12-31T18:54:51Z",
+    "run_id": "53020173520",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 88,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5424,24 +5442,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 33,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5706,24 +5724,24 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 62,
+     "count": 68,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -5968,19 +5986,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 79,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6215,19 +6238,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6512,19 +6535,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6765,19 +6788,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7007,19 +7030,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7272,31 +7295,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-29T17:53:57Z",
-    "run_id": "52579034078",
-    "status": "success",
-    "checked": {
-     "candidates": 729,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 17; attempt cooldown deferred: 712"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7804,24 +7815,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2026-12-31T18:53:50Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": {
+     "candidates": 732,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 16; attempt cooldown deferred: 716"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 67,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8056,19 +8074,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 111,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-30T18:59:51Z",
-    "run_id": "52817053812",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8303,8 +8326,23 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2026-12-31T19:10:54Z",
+    "run_id": "53020173520",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 14264,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ]
  },
- "updated_at": "2026-12-31T17:52:56Z"
+ "updated_at": "2026-12-31T19:10:54Z"
 }

@@ -1,101 +1,95 @@
 {
   "connected": true,
-  "generated": "2026-12-31T06:01:25Z",
+  "generated": "2026-12-31T19:10:51Z",
   "realtime": {
     "active_users": 0
   },
   "today": {
-    "users": 23,
-    "pageviews": 23,
-    "sessions": 23,
-    "avg_session_seconds": 3.9
+    "users": 0,
+    "pageviews": 0,
+    "sessions": 0,
+    "avg_session_seconds": 0
   },
   "last7": {
-    "users": 656,
-    "pageviews": 854,
-    "sessions": 674,
-    "avg_session_seconds": 14.7
+    "users": 245,
+    "pageviews": 410,
+    "sessions": 260,
+    "avg_session_seconds": 30.3
   },
   "top_pages": [
     {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 255,
-      "avg_time_seconds": 3.4
-    },
-    {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 71,
-      "avg_time_seconds": 3.0
-    },
-    {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 36,
-      "avg_time_seconds": 95.8
+      "views": 31,
+      "avg_time_seconds": 115.5
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
-      "views": 18,
-      "avg_time_seconds": 23.8
+      "views": 16,
+      "avg_time_seconds": 26.8
     },
     {
       "path": "/box-office/",
       "title": "Box Office Collections: Today, 7-Day & Totals | FlickAtlas",
-      "views": 16,
-      "avg_time_seconds": 27.1
+      "views": 14,
+      "avg_time_seconds": 29.5
+    },
+    {
+      "path": "/most-awaited",
+      "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
+      "views": 11,
+      "avg_time_seconds": 22.9
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
-      "views": 13,
-      "avg_time_seconds": 12.3
+      "views": 11,
+      "avg_time_seconds": 12.9
     },
     {
       "path": "/ott/",
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
-      "views": 13,
+      "views": 11,
       "avg_time_seconds": 10.6
     },
     {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
-      "views": 13,
-      "avg_time_seconds": 8.0
+      "views": 11,
+      "avg_time_seconds": 7.2
     },
     {
       "path": "/episode-guides/",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
-      "views": 12,
-      "avg_time_seconds": 20.0
+      "views": 10,
+      "avg_time_seconds": 21.8
     },
     {
-      "path": "/most-awaited",
-      "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 12,
-      "avg_time_seconds": 21.9
+      "path": "/person",
+      "title": "Actor & Filmmaker Profiles | FlickAtlas",
+      "views": 10,
+      "avg_time_seconds": 4.0
+    },
+    {
+      "path": "/news-item",
+      "title": "Dar-E-Nijaat Episode 41 — Watch Online on ARY Digital",
+      "views": 9,
+      "avg_time_seconds": 44.1
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 654,
-      "users": 636
+      "sessions": 244,
+      "users": 229
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 9,
-      "users": 9
-    },
-    {
-      "source": "google",
-      "medium": "organic",
-      "sessions": 4,
-      "users": 4
+      "sessions": 7,
+      "users": 7
     },
     {
       "source": "instagram.com",
@@ -114,58 +108,64 @@
       "medium": "referral",
       "sessions": 2,
       "users": 2
+    },
+    {
+      "source": "google",
+      "medium": "organic",
+      "sessions": 2,
+      "users": 2
     }
   ],
   "countries": [
     {
       "country": "United States",
-      "users": 249
-    },
-    {
-      "country": "Brazil",
-      "users": 86
-    },
-    {
-      "country": "Indonesia",
-      "users": 73
-    },
-    {
-      "country": "Singapore",
-      "users": 59
+      "users": 92
     },
     {
       "country": "China",
-      "users": 35
-    },
-    {
-      "country": "Pakistan",
       "users": 31
     },
     {
-      "country": "Argentina",
-      "users": 21
+      "country": "Brazil",
+      "users": 20
+    },
+    {
+      "country": "Indonesia",
+      "users": 17
+    },
+    {
+      "country": "Pakistan",
+      "users": 17
     },
     {
       "country": "United Kingdom",
-      "users": 19
+      "users": 13
+    },
+    {
+      "country": "Argentina",
+      "users": 10
     },
     {
       "country": "Bangladesh",
-      "users": 13
+      "users": 7
     },
     {
       "country": "Colombia",
-      "users": 13
+      "users": 6
+    },
+    {
+      "country": "India",
+      "users": 4
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 610
+      "users": 206
     },
     {
       "device": "mobile",
-      "users": 47
+      "users": 40
     }
   ],
   "per_post": {}
