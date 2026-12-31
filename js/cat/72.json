@@ -1,6 +1,6 @@
 {
  "bucket": "72",
- "count": 71,
+ "count": 72,
  "titles": {
   "movie:10372": {
    "backdrop_path": "/xdH8k2O6mpLv4szeLkQGiM1aSOC.jpg",
@@ -811,6 +811,188 @@
    "type": "movie",
    "vote_average": 7.489,
    "vote_count": 311
+  },
+  "movie:127372": {
+   "backdrop_path": "/yjxbplcGynDo3qTHNKyQblUdzYX.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "General Bonner Fellers",
+     "n": "Matthew Fox"
+    },
+    {
+     "c": "General Douglas MacArthur",
+     "n": "Tommy Lee Jones"
+    },
+    {
+     "c": "Aya Shimada",
+     "n": "Eriko Hatsune"
+    },
+    {
+     "c": "Takahashi",
+     "n": "Masayoshi Haneda"
+    },
+    {
+     "c": "Mitsuko Kajima",
+     "n": "Kaori Momoi"
+    },
+    {
+     "c": "General Kajima",
+     "n": "Toshiyuki Nishida"
+    },
+    {
+     "c": "General Richter",
+     "n": "Colin Moy"
+    },
+    {
+     "c": "Koichi Kido",
+     "n": "Masatô Ibu"
+    },
+    {
+     "c": "Teizaburo Sekiya",
+     "n": "Isao Natsuyagi"
+    },
+    {
+     "c": "Emperor Hirohito",
+     "n": "Takatarô Kataoka"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "Peter Webber"
+   ],
+   "genres": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "id": 127372,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "As the Japanese surrender at the end of WWII, Gen. Fellers is tasked with deciding if Emperor Hirohito will be hanged as a war criminal. Influencing his ruling is his quest to find Aya, an exchange student he met years earlier in the U.S.",
+   "popularity": 3.8289,
+   "poster_path": "/lKcRXcffQM2KxNruljrd7H3gUe5.jpg",
+   "production_countries": [
+    "JP",
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Lionsgate+ Amazon Channel"
+    },
+    {
+     "name": "Howdy Amazon Channel"
+    },
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/hSrJzi0npZvTlE1u4b9Xg0tYoV.png",
+     "name": "Lionsgate+ Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/9O6CD5RT5SgPVmJorTBcPpvbAUf.png",
+     "name": "Howdy Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-31",
+   "release_date": "2012-09-14",
+   "revenue": 14858240,
+   "runtime": 105,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en",
+    "ja"
+   ],
+   "status": "Released",
+   "tagline": "After the war was won, the battle for peace began.",
+   "title": "Emperor",
+   "trailer": {
+    "key": "fUTQrOGYhGI",
+    "name": "Official Theatrical Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.158,
+   "vote_count": 300
   },
   "movie:1280672": {
    "backdrop_path": "/t25z4ggC2Uvs3EhI66lxVO2jDp5.jpg",

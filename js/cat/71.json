@@ -1,6 +1,6 @@
 {
  "bucket": "71",
- "count": 86,
+ "count": 87,
  "titles": {
   "movie:100271": {
    "backdrop_path": "/2vc5hXc4pMXcKOOsOuyI2MQ1AdK.jpg",
@@ -4496,6 +4496,175 @@
    "type": "movie",
    "vote_average": 6.8,
    "vote_count": 999
+  },
+  "movie:28571": {
+   "backdrop_path": "/56eHAxXfZTz5pGiVDCFnuiHw2fp.jpg",
+   "budget": 2600000,
+   "cast": [
+    {
+     "c": "Catherine Sloper",
+     "n": "Olivia de Havilland"
+    },
+    {
+     "c": "Morris Townsend",
+     "n": "Montgomery Clift"
+    },
+    {
+     "c": "Dr. Austin Sloper",
+     "n": "Ralph Richardson"
+    },
+    {
+     "c": "Lavinia Penniman",
+     "n": "Miriam Hopkins"
+    },
+    {
+     "c": "Maria",
+     "n": "Vanessa Brown"
+    },
+    {
+     "c": "Maria Almond",
+     "n": "Mona Freeman"
+    },
+    {
+     "c": "Jefferson Almond",
+     "n": "Ray Collins"
+    },
+    {
+     "c": "Mme. Montgomery",
+     "n": "Betty Linley"
+    },
+    {
+     "c": "Elizabeth Almond",
+     "n": "Selena Royle"
+    },
+    {
+     "c": "Arthur Townsend",
+     "n": "Paul Lees"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "William Wyler"
+   ],
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "id": 28571,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "In 1840s New York, the uneventful and boring days of the daughter of a wealthy doctor come to an end when she meets a dashing poorer man — who may or may not be after her inheritance.",
+   "popularity": 3.2186,
+   "poster_path": "/1oN0zsjw3iS1HaOLoZbmptzrD1W.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+     "name": "Amazon Prime Video",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-31",
+   "release_date": "1949-12-28",
+   "revenue": 2300000,
+   "runtime": 115,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "A truly great motion picture.",
+   "title": "The Heiress",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.755,
+   "vote_count": 300
   },
   "movie:288171": {
    "backdrop_path": "/dpVCvwNaKRE8bKQDNwVP4vIR90U.jpg",

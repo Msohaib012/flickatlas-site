@@ -1,6 +1,6 @@
 {
  "bucket": "52",
- "count": 76,
+ "count": 77,
  "titles": {
   "movie:10052": {
    "backdrop_path": "/kM9D0sVUiaOclaw1dLNm6a2jEG7.jpg",
@@ -1236,6 +1236,150 @@
    "type": "movie",
    "vote_average": 6.5,
    "vote_count": 336
+  },
+  "movie:13652": {
+   "backdrop_path": "/29QmGDwH367as9B4fkSDANzuOZL.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Cash",
+     "n": "Jean Dujardin"
+    },
+    {
+     "c": "Maxime - Dubreuil",
+     "n": "Jean Reno"
+    },
+    {
+     "c": "Julia",
+     "n": "Valeria Golino"
+    },
+    {
+     "c": "Garance",
+     "n": "Alice Taglioni"
+    },
+    {
+     "c": "François",
+     "n": "François Berléand"
+    },
+    {
+     "c": "Léa",
+     "n": "Caroline Proust"
+    },
+    {
+     "c": "Vincent",
+     "n": "Mehdi Nebbou"
+    },
+    {
+     "c": "Mickey",
+     "n": "Cyril Couton"
+    },
+    {
+     "c": "Letallec",
+     "n": "Ériq Ebouaney"
+    },
+    {
+     "c": "Barnes",
+     "n": "Ciarán Hinds"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "12",
+   "date_kind": "release",
+   "director": [
+    "Éric Besnard"
+   ],
+   "genres": [
+    "Comedy",
+    "Thriller",
+    "Crime"
+   ],
+   "id": 13652,
+   "industry": "world",
+   "origin_country": [
+    "FR"
+   ],
+   "original_language": "fr",
+   "overview": "A man meets up with two \"good guys\" to recover what is unlawfully his, taking them on his whirlwind ride, doing things they never would have imagined, just to survive.",
+   "popularity": 3.0795,
+   "poster_path": "/4Lwmsz1qQ0fNBLf5KBBrlzsozee.jpg",
+   "production_countries": [
+    "FR"
+   ],
+   "providers": [
+    {
+     "name": "Amazon Prime Video"
+    },
+    {
+     "name": "Amazon Prime Video with Ads"
+    },
+    {
+     "name": "France Channel Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+     "name": "Amazon Prime Video",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
+     "name": "Amazon Prime Video with Ads",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/3eC343yrBj2IQFK1iHmpsT2PCpI.png",
+     "name": "France Channel Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    }
+   ],
+   "published_at": "2026-12-31",
+   "release_date": "2008-04-23",
+   "revenue": 0,
+   "runtime": 100,
+   "source": "catalogue",
+   "spoken_languages": [
+    "fr",
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Never lose sight of the money",
+   "title": "Ca$h",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 5.723,
+   "vote_count": 300
   },
   "movie:13752": {
    "backdrop_path": "/ji8AsF2vqsg88LzbOXakGGbRXSC.jpg",

@@ -1,6 +1,6 @@
 {
  "bucket": "11",
- "count": 78,
+ "count": 79,
  "titles": {
   "movie:1019411": {
    "backdrop_path": "/c3tOvnxFp2uUfLs6U8ew52N3FhO.jpg",
@@ -7335,6 +7335,119 @@
    "type": "movie",
    "vote_average": 6.5,
    "vote_count": 330
+  },
+  "movie:73211": {
+   "backdrop_path": "/pKeCuOheX2KQtD2W2dqMtMsRF1Z.jpg",
+   "budget": 10000000,
+   "cast": [
+    {
+     "c": "Bestyrer Håkon",
+     "n": "Stellan Skarsgård"
+    },
+    {
+     "c": "Erling / C-19",
+     "n": "Benjamin Helstad"
+    },
+    {
+     "c": "Husfar Bråthen",
+     "n": "Kristoffer Joner"
+    },
+    {
+     "c": "Olav / C-1",
+     "n": "Trond Nilssen"
+    },
+    {
+     "c": "Øystein",
+     "n": "Morten Løvstad"
+    },
+    {
+     "c": "Johan",
+     "n": "Daniel Berg"
+    },
+    {
+     "c": "Axel",
+     "n": "Odin Gineson Brøderud"
+    },
+    {
+     "c": "Lillegutt",
+     "n": "Magnar Botten"
+    },
+    {
+     "c": "Ivar / C-5",
+     "n": "Magnus Langlete"
+    },
+    {
+     "c": "Brustad",
+     "n": "Markus"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "12",
+   "date_kind": "release",
+   "director": [
+    "Marius Holst"
+   ],
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Crime",
+    "Action"
+   ],
+   "id": 73211,
+   "industry": "world",
+   "origin_country": [
+    "NO",
+    "FR",
+    "SE",
+    "PL"
+   ],
+   "original_language": "no",
+   "overview": "Norwegian winter, 1915. On the island Bastøy, outside Oslo, a group of young boys aged 11 to 18, are held in an institution for delinquent youth, notorious for its sadistic regime.  One day a new boy, Erling, arrives, determined to escape from the island. After a tragic incident, he ends up leading the boys in a violent uprising. When the boys manage to take over the island, 150 soldiers are sent in to restore order.",
+   "popularity": 2.8995,
+   "poster_path": "/6jlkzkNqJkzgINeDqYfUDbxpcK8.jpg",
+   "production_countries": [
+    "NO",
+    "FR",
+    "SE",
+    "PL"
+   ],
+   "providers": [
+    {
+     "name": "Viaplay Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-31",
+   "release_date": "2010-12-16",
+   "revenue": 0,
+   "runtime": 117,
+   "source": "catalogue",
+   "spoken_languages": [
+    "no",
+    "sv"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "King of Devil's Island",
+   "trailer": {
+    "key": "4cRiT5VFSNk",
+    "name": "KING OF DEVIL'S ISLAND - Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 7.119,
+   "vote_count": 302
   },
   "movie:745611": {
    "backdrop_path": "/j2rCXGUk11O34kyGpYrRP2SFm03.jpg",

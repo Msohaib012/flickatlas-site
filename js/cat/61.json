@@ -1,6 +1,6 @@
 {
  "bucket": "61",
- "count": 71,
+ "count": 72,
  "titles": {
   "movie:10361": {
    "backdrop_path": "/lhiLBuFJcRC0wkjsj04vfAfZWPm.jpg",
@@ -2108,6 +2108,117 @@
    "type": "movie",
    "vote_average": 7.411,
    "vote_count": 246
+  },
+  "movie:1561": {
+   "backdrop_path": "/uwF6l5rNtxwkgA2TuXoSJXJrchD.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Mouchette",
+     "n": "Nadine Nortier"
+    },
+    {
+     "c": "Arsène",
+     "n": "Jean-Claude Guilbert"
+    },
+    {
+     "c": "Mouchette's Mother",
+     "n": "Marie Cardinal"
+    },
+    {
+     "c": "Mouchette's Father",
+     "n": "Paul Hébert"
+    },
+    {
+     "c": "Mathieu",
+     "n": "Jean Vimenet"
+    },
+    {
+     "c": "Mathieu's Wife",
+     "n": "Marie Susini"
+    },
+    {
+     "c": "Luisa",
+     "n": "Marine Trichet"
+    },
+    {
+     "c": "School Teacher",
+     "n": "Liliane Princet"
+    },
+    {
+     "c": "Undertaker",
+     "n": "Suzanne Huguenin"
+    },
+    {
+     "c": "Grocery Shop Owner",
+     "n": "Raymonde Chabrun"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "NR",
+   "date_kind": "release",
+   "director": [
+    "Robert Bresson"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "id": 1561,
+   "industry": "world",
+   "origin_country": [
+    "FR"
+   ],
+   "original_language": "fr",
+   "overview": "A young girl living in the French countryside suffers constant indignities at the hand of alcoholism and her fellow man.",
+   "popularity": 1.7254,
+   "poster_path": "/cITZsSQ7VG122xQ0xAN3NHZF0OH.jpg",
+   "production_countries": [
+    "FR"
+   ],
+   "providers": [
+    {
+     "name": "MUBI"
+    },
+    {
+     "name": "MUBI Amazon Channel"
+    },
+    {
+     "name": "Criterion Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
+     "name": "MUBI",
+     "region": "IN"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/xiiodRUXebLtKOGKhoseLST1V74.png",
+     "name": "MUBI Amazon Channel",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2026-12-31",
+   "release_date": "1967-03-28",
+   "revenue": 0,
+   "runtime": 81,
+   "source": "catalogue",
+   "spoken_languages": [
+    "fr"
+   ],
+   "status": "Released",
+   "tagline": "",
+   "title": "Mouchette",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.421,
+   "vote_count": 299
   },
   "movie:16061": {
    "backdrop_path": "/6NRBZsOi3sRIbjhYIu1I7IKtqub.jpg",
