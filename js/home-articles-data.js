@@ -105,6 +105,139 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 31 Dec 2026 13:53:08 +0200"
   },
+  "hum0va": {
+    "id": "hum0va",
+    "type": "news",
+    "headline": "Coronation Street Unveils Underworld's Twist After Early ITVX Release",
+    "dek": "Idris Nazir's ambitious plans for the Underworld factory hit a massive roadblock when niece Alya steps in, leading to an unexpected partnership with Carla Connor-Swain.",
+    "entities": {
+      "people": [
+        "Idris Nazir",
+        "Carla Connor-Swain",
+        "Alya",
+        "Leanne",
+        "Adam"
+      ],
+      "titles": [
+        "Coronation Street",
+        "Speed Daal",
+        "Underworld"
+      ]
+    },
+    "keywords": [
+      "Coronation Street Underworld",
+      "Idris Nazir Coronation Street",
+      "Carla Connor-Swain",
+      "Coronation Street ITVX episode"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/20e7c8c3-a5b9-477f-af12-62fef85cf9a4.png?crop=1.00xw:0.895xh;0,0.0439xh&amp;resize=1200:*",
+        "caption": "Coronation Street Unveils Underworld's Twist After Early ITVX Release",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 11:50:00 +0000"
+  },
+  "1ub5p5h": {
+    "id": "1ub5p5h",
+    "type": "news",
+    "headline": "BTS Sells Out All 77 Dates of the 'Arirang' World Tour in 2026",
+    "dek": "K-pop group BTS concluded their massive 2026 live run with 4.8 million attendees across 30 cities, breaking records and topping international industry charts.",
+    "entities": {
+      "people": [
+        "Naman Ramachandran",
+        "Bruno Mars",
+        "Beyonce",
+        "Taylor Swift",
+        "Airlangga Hartarto"
+      ],
+      "titles": [
+        "Arirang",
+        "Eras Tour"
+      ]
+    },
+    "keywords": [
+      "BTS Arirang world tour",
+      "BTS 2026 tour dates",
+      "BigHit Music BTS concert",
+      "BTS Pollstar Billboard chart"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/09/BTS-World-Tour-Arirang.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "BTS Sells Out All 77 Dates of the 'Arirang' World Tour in 2026",
+        "source": "Variety"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 11:31:56 +0000"
+  },
+  "fetseh": {
+    "id": "fetseh",
+    "type": "news",
+    "headline": "Diljit Dosanjh Addresses Ludhiana Aura Tour Rumours Ahead of New Year's Eve Concert",
+    "dek": "Singer Diljit Dosanjh has responded to speculation surrounding the cancellation of his Aura Tour finale in Ludhiana, assuring fans that preparations are on track.",
+    "entities": {
+      "people": [
+        "Diljit Dosanjh",
+        "Dr. Saab"
+      ],
+      "titles": [
+        "Aura Tour",
+        "Dil-Luminati tour"
+      ]
+    },
+    "keywords": [
+      "Diljit Dosanjh Ludhiana",
+      "Diljit Dosanjh Aura Tour",
+      "Diljit Dosanjh concert Ludhiana 2026",
+      "Diljit Dosanjh High Court petition"
+    ],
+    "images": [
+      {
+        "url": "https://images.indianexpress.com/2026/12/Diljit-Dosanjh-1-1.jpg",
+        "caption": "Diljit Dosanjh Addresses Ludhiana Aura Tour Rumours Ahead of New Year's Eve Concert",
+        "source": "Indian Express — Entertainment"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 11:23:19 +0000"
+  },
+  "l9ctdt": {
+    "id": "l9ctdt",
+    "type": "news",
+    "headline": "Prabhas Travels to Mussoorie to Begin Next Schedule for Upcoming Film Spirit",
+    "dek": "Telugu star Prabhas has reached Mussoorie to commence filming for director Sandeep Reddy Vanga's action drama Spirit, with airport clips spreading quickly online.",
+    "entities": {
+      "people": [
+        "Prabhas",
+        "Sandeep Reddy Vanga",
+        "Triptii Dimri",
+        "Vivek Oberoi",
+        "Kanchana",
+        "K Janani"
+      ],
+      "titles": [
+        "Spirit",
+        "Arjun Reddy",
+        "Kabir Singh",
+        "Animal"
+      ]
+    },
+    "keywords": [
+      "Prabhas Spirit",
+      "Spirit Mussoorie shoot",
+      "Sandeep Reddy Vanga Spirit",
+      "Triptii Dimri Spirit release date"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/prabhas-in-spirrit-315948449-16x9_0.jpeg?VersionId=8kJsIszvgQFItqr9eoE2_IkPGbu1SEpG",
+        "caption": "Prabhas Travels to Mussoorie to Begin Next Schedule for Upcoming Film Spirit",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Thu, 31 Dec 2026 16:34:32 +0530"
+  },
   "t2vkxl": {
     "id": "t2vkxl",
     "type": "news",
@@ -4793,167 +4926,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Wed, 30 Dec 2026 13:02:20 +0530"
-  },
-  "1kc558p": {
-    "id": "1kc558p",
-    "type": "news",
-    "headline": "Prabhas And Sandeep Reddy Vanga's Upcoming Film Spirit Sees Pre-Teaser Clear Censor Board Certification",
-    "dek": "The highly anticipated promotional pre-teaser for the upcoming film Spirit has reportedly received a UA 13+ certification from the Central Board of Film Certification.",
-    "entities": {
-      "people": [
-        "Prabhas",
-        "Sandeep Reddy Vanga",
-        "Triptii Dimri",
-        "Vivek Oberoi",
-        "Kanchana",
-        "Bhushan Kumar"
-      ],
-      "titles": [
-        "Spirit",
-        "Arjun Reddy",
-        "Kabir Singh",
-        "Animal"
-      ]
-    },
-    "keywords": [
-      "Spirit pre teaser",
-      "Prabhas Spirit film",
-      "Sandeep Reddy Vanga Spirit",
-      "Spirit CBFC certificate",
-      "Spirit release date"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/spirit-48681798615522.jpg",
-        "caption": "Prabhas And Sandeep Reddy Vanga's Upcoming Film Spirit Sees Pre-Teaser Clear Censor Board Certification",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 13:01:52 +0530"
-  },
-  "5c6yvh": {
-    "id": "5c6yvh",
-    "type": "news",
-    "headline": "Arijit Singh Borrows Scooter From Fan After Getting Stuck In Goa Traffic",
-    "dek": "Popular singer Arijit Singh had to ditch his car and ride a fan's scooter to reach his concert venue on time after getting caught in heavy traffic caused by his own admirers.",
-    "entities": {
-      "people": [
-        "Arijit Singh",
-        "Sukhbir Singh Bhatia",
-        "Siddharth Thampi",
-        "Qazi Touqeer"
-      ],
-      "titles": [
-        "Home Festival 2026",
-        "Bigg Boss 20"
-      ]
-    },
-    "keywords": [
-      "Arijit Singh Goa concert",
-      "Arijit Singh scooter",
-      "Home Festival 2026 Vagator",
-      "DJ Sukhbir Singh Bhatia"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/arijit-singh-gets-stuck-in-traffic-enroute-to-his-concert-borrows-scooter-from1798613713.jpg",
-        "caption": "Arijit Singh Borrows Scooter From Fan After Getting Stuck In Goa Traffic",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-30T12:30:33+05:30"
-  },
-  "qttttg": {
-    "id": "qttttg",
-    "type": "news",
-    "headline": "Teen Cop Unveils Character Teasers Featuring Kim Hye Yoon and Yoon Kyung Ho",
-    "dek": "The upcoming comedy-action film Teen Cop has released fresh promotional material introducing its quirky main characters ahead of its theatrical debut.",
-    "entities": {
-      "people": [
-        "Kim Hye Yoon",
-        "Yoon Kyung Ho",
-        "Yoo Su Bin",
-        "Lee Seo Hwan",
-        "R Suhaila"
-      ],
-      "titles": [
-        "Teen Cop",
-        "Good Partner 2",
-        "The Legend of Kitchen Soldier"
-      ]
-    },
-    "keywords": [
-      "Teen Cop",
-      "Kim Hye Yoon Teen Cop",
-      "Yoon Kyung Ho Teen Cop",
-      "Teen Cop release date"
-    ],
-    "images": [
-      {
-        "url": "https://0.soompi.io/wp-content/uploads/2026/12/30145102/teen-cop-6-1.jpg",
-        "caption": "Teen Cop Unveils Character Teasers Featuring Kim Hye Yoon and Yoon Kyung Ho",
-        "source": "Soompi"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 06:28:53 +0000"
-  },
-  "1mr0k14": {
-    "id": "1mr0k14",
-    "type": "news",
-    "headline": "4 Telugu OTT Releases to Watch This Week: Nithiin and Aafiya Sayed's Alias Rukmini Leads the Lineup",
-    "dek": "A fresh batch of Telugu movies and talk show episodes has arrived on streaming platforms, featuring romantic comedies, mystical fantasy adventures, and festive specials.",
-    "entities": {
-      "people": [
-        "Nithiin",
-        "Aafiya Sayed",
-        "P. Sai Kumar",
-        "Harsha Vardhan",
-        "Raichal Rabecca",
-        "Nithin Prasanna",
-        "Muralikanth Devasoth",
-        "Arwin Tej",
-        "Snehal Kamat",
-        "Harsha Chemudu",
-        "Vennela Kishore",
-        "Getup Srinu",
-        "Sameera Bharadwaj",
-        "Mirchi Kiran",
-        "Vijay Kumar Kalivarapu",
-        "Chiranjeevi",
-        "Nani",
-        "Ravi Teja",
-        "Nagarjuna Akkineni",
-        "Kamal Haasan",
-        "Harsha Narra",
-        "Tanmai Kushi",
-        "Pramodini Pammi",
-        "Shiju A R",
-        "Badhram",
-        "Sivannarayana",
-        "Sai Baba"
-      ],
-      "titles": [
-        "Alias Rukmini",
-        "Bala 369 Atajani Kaanche",
-        "Chiranjeevis Megaverse",
-        "Modern Missamma"
-      ]
-    },
-    "keywords": [
-      "Alias Rukmini",
-      "Bala 369 Atajani Kaanche",
-      "Chiranjeevis Megaverse",
-      "Modern Missamma",
-      "Telugu OTT releases"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2026-12/854852997_telugu-ott-jan-1-webp.webp",
-        "caption": "4 Telugu OTT Releases to Watch This Week: Nithiin and Aafiya Sayed's Alias Rukmini Leads the Lineup",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Wed, 30 Dec 2026 11:58:29 +0530"
   },
   "10xt7we": {
     "id": "10xt7we",
