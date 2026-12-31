@@ -1,10 +1,10 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2026-12-31T06:52:10Z",
-   "last_run": "2026-12-31T06:52:10Z",
+   "last_attempt_at": "2026-12-31T12:51:24Z",
+   "last_run": "2026-12-31T12:51:24Z",
    "last_status": "success",
-   "last_success": "2026-12-31T06:52:10Z",
+   "last_success": "2026-12-31T12:51:24Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
@@ -17,10 +17,10 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "fnn_boxoffice": {
-   "last_attempt_at": "2026-12-31T08:57:25Z",
-   "last_run": "2026-12-31T08:57:25Z",
+   "last_attempt_at": "2026-12-31T12:57:08Z",
+   "last_run": "2026-12-31T12:57:08Z",
    "last_status": "success",
-   "last_success": "2026-12-31T08:57:25Z",
+   "last_success": "2026-12-31T12:57:08Z",
    "consecutive_failures": 0,
    "detail": "validated 283 rows; 0 staging files changed"
   },
@@ -33,12 +33,12 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "ott_digital": {
-   "last_attempt_at": "2026-12-31T06:52:27Z",
-   "last_run": "2026-12-31T06:52:27Z",
-   "last_status": "success",
+   "last_attempt_at": "2026-12-31T12:52:31Z",
+   "last_run": "2026-12-31T12:52:31Z",
+   "last_status": "failed",
    "last_success": "2026-12-31T06:52:27Z",
-   "consecutive_failures": 0,
-   "detail": "447 digital titles; registry 915; checked 64 this run"
+   "consecutive_failures": 1,
+   "detail": "invalid release_dates response for 1874645"
   },
   "wp_boxoffice": {
    "last_attempt_at": "2026-12-31T07:06:37Z",
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2026-12-31T11:01:51Z"
+ "updated_at": "2026-12-31T12:57:08Z"
 }
