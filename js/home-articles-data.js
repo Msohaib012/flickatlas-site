@@ -159,6 +159,53 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 31 Dec 2026 04:01:16 +0530"
   },
+  "1lzvw9s": {
+    "id": "1lzvw9s",
+    "type": "news",
+    "headline": "The Angry Birds Movie 3 Struggles at the Box Office Despite Holiday Launch",
+    "dek": "Paramount's animated adventure faces a challenging start during the Christmas holiday corridor, delivering the weakest opening weekend in the franchise's history.",
+    "entities": {
+      "people": [
+        "Omar Faruque",
+        "Jason Sudeikis",
+        "Josh Gad",
+        "Danny McBride",
+        "Emma Myers",
+        "Walker Scobell",
+        "John Rice",
+        "Thurop Van Orman",
+        "Toru Nakahara",
+        "Keke Palmer",
+        "Lily James",
+        "Tim Robinson"
+      ],
+      "titles": [
+        "The Angry Birds Movie 3",
+        "The Angry Birds Movie",
+        "The Angry Birds Movie 2",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Jumanji: Open World",
+        "Sonic the Hedgehog",
+        "Wednesday",
+        "Percy Jackson and the Olympians"
+      ]
+    },
+    "keywords": [
+      "The Angry Birds Movie 3",
+      "The Angry Birds Movie 3 box office",
+      "Jason Sudeikis Angry Birds 3",
+      "The Angry Birds Movie 3 release date"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/06/paramount-pictures-logo.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "The Angry Birds Movie 3 Struggles at the Box Office Despite Holiday Launch",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Wed, 30 Dec 2026 21:54:21 GMT"
+  },
   "osaevj": {
     "id": "osaevj",
     "type": "news",
@@ -4881,48 +4928,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-29T18:53:23Z"
-  },
-  "na37o1": {
-    "id": "na37o1",
-    "type": "news",
-    "headline": "‘The Rookie’ and ‘The Rookie: North’ Crossover Plans and Premiere Details Revealed",
-    "dek": "Jay Ellis shares exciting details about upcoming crossover episodes between ABC police dramas The Rookie and The Rookie: North, including guest appearances by Tim Bradford and Lucy Chen.",
-    "entities": {
-      "people": [
-        "Jay Ellis",
-        "Eric Winter",
-        "Melissa O'Neil",
-        "Nathan Fillion",
-        "Alex Holland",
-        "Alexi Hawley",
-        "Charlotte Dru",
-        "Janet Montgomery",
-        "Karen Fukuhara",
-        "Chris Sullivan",
-        "Froy Gutierrez",
-        "Mya Lowe",
-        "Malik Watson",
-        "John Nolan"
-      ],
-      "titles": [
-        "The Rookie",
-        "The Rookie: North"
-      ]
-    },
-    "keywords": [
-      "The Rookie North crossover episodes",
-      "Tim and Lucy The Rookie North",
-      "The Rookie Season 9 premiere date",
-      "Jay Ellis The Rookie North"
-    ],
-    "images": [
-      {
-        "url": "https://www.justjared.com/wp-content/uploads/2026/12/the-rookie-north-crossover-episodes.jpg",
-        "caption": "‘The Rookie’ and ‘The Rookie: North’ Crossover Plans and Premiere Details Revealed",
-        "source": "Just Jared"
-      }
-    ],
-    "published": "Tue, 29 Dec 2026 18:35:41 +0000"
   },
   "10xt7we": {
     "id": "10xt7we",
