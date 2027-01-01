@@ -36,6 +36,159 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 01 Jan 2027 19:44:39 +0200"
   },
+  "10dtyjg": {
+    "id": "10dtyjg",
+    "type": "news",
+    "headline": "Avengers: Doomsday Becomes the Biggest Hollywood Grosser in India, Surpasses Spider-Man: Brand New Day",
+    "dek": "Marvel Studios' superhero blockbuster Avengers: Doomsday has etched its name in history by crossing the 600 crore gross mark in India and dethroning Spider-Man: Brand New Day.",
+    "entities": {
+      "people": [
+        "Sunit Jangir",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Avengers: Doomsday",
+        "Spider-Man: Brand New Day",
+        "Avengers: Endgame",
+        "Avatar: The Way of Water",
+        "Avengers: Infinity War",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Avengers Doomsday",
+      "Avengers Doomsday India box office",
+      "SpiderMan Brand New Day gross",
+      "highest grossing Hollywood film in India"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029442.jpg",
+        "caption": "Avengers: Doomsday Becomes the Biggest Hollywood Grosser in India, Surpasses Spider-Man: Brand New Day",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 15:50:28 +0000"
+  },
+  "11rjo2x": {
+    "id": "11rjo2x",
+    "type": "news",
+    "headline": "Louie Perez, Co-Founder of Grammy-Winning Band Los Lobos, Passes Away at 73",
+    "dek": "The acclaimed musician and lyricist, renowned for the timeless 1987 cover of La Bamba, has died, leaving behind a rich legacy spanning over five decades.",
+    "entities": {
+      "people": [
+        "Louie Perez",
+        "David Hidalgo",
+        "Cesar Rosas",
+        "Conrad Lozano",
+        "Frank Gonzalez",
+        "Ritchie Valens",
+        "Bob Dylan",
+        "U2",
+        "Neil Young",
+        "The Blasters",
+        "The Clash",
+        "Elvis Costello",
+        "Waylon Jennings",
+        "Robert Plant",
+        "Mary Savaglio Pérez"
+      ],
+      "titles": [
+        "La Bamba",
+        "Los Lobos del Este de Los Angeles",
+        "Anselma",
+        "Native Sons",
+        "Los Lobos Native Sons",
+        "Good Morning, Aztlán"
+      ]
+    },
+    "keywords": [
+      "Louie Perez",
+      "Los Lobos band",
+      "La Bamba singer",
+      "Louie Perez death"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2027/01/perez-08.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Louie Perez, Co-Founder of Grammy-Winning Band Los Lobos, Passes Away at 73",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 10:49:07 -0500"
+  },
+  "6yld5k": {
+    "id": "6yld5k",
+    "type": "news",
+    "headline": "Fans Debate Fantasy Casting Tom Hiddleston as Severus Snape in HBO’s Harry Potter Series",
+    "dek": "A viral social media post imagining Tom Hiddleston as Professor Snape has sparked widespread discussion among fans about attractiveness, character descriptions, and upcoming adaptations.",
+    "entities": {
+      "people": [
+        "Tom Hiddleston",
+        "Paapa Essiedu",
+        "John Lithgow",
+        "Alan Rickman",
+        "Hayley Atwell",
+        "James Potter",
+        "Lily"
+      ],
+      "titles": [
+        "Harry Potter",
+        "Avengers: Doomsday",
+        "Much Ado About Nothing",
+        "Harry Snape and the Sorcerer’s Stone"
+      ]
+    },
+    "keywords": [
+      "Tom Hiddleston Harry Potter Snape",
+      "Paapa Essiedu Harry Potter Snape",
+      "HBO Harry Potter series cast",
+      "John Lithgow Dumbledore"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.mos.cms.futurecdn.net/kho3S6fbTCyshq7gE6Ye84-2000-80.jpg",
+        "caption": "Fans Debate Fantasy Casting Tom Hiddleston as Severus Snape in HBO’s Harry Potter Series",
+        "source": "CinemaBlend"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 15:40:15 +0000"
+  },
+  "1xv72yr": {
+    "id": "1xv72yr",
+    "type": "news",
+    "headline": "Val Chmerkovskiy Chases Masked Intruders While Naked and Armed",
+    "dek": "The Dancing with the Stars professional dancer shared security footage revealing how he confronted two home invaders in the middle of a December night.",
+    "entities": {
+      "people": [
+        "Val Chmerkovskiy",
+        "Jenna Johnson",
+        "Rome",
+        "Carrie Ann Inaba",
+        "Harry Shum Jr.",
+        "Jenna Dewan",
+        "Alan Bersten",
+        "Will Smith"
+      ],
+      "titles": [
+        "Dancing with the Stars"
+      ]
+    },
+    "keywords": [
+      "Val Chmerkovskiy home invasion",
+      "Val Chmerkovskiy naked intruders",
+      "Val Chmerkovskiy Dancing with the Stars",
+      "Val Chmerkovskiy Jenna Johnson"
+    ],
+    "images": [
+      {
+        "url": "https://pagesix.com/wp-content/uploads/sites/3/2027/01/val-intruder.jpg?quality=75&amp;strip=all&amp;w=1024",
+        "caption": "Val Chmerkovskiy Chases Masked Intruders While Naked and Armed",
+        "source": "Page Six"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 10:34:13 -0500"
+  },
   "4tewwy": {
     "id": "4tewwy",
     "type": "news",
@@ -4567,134 +4720,48 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 31 Dec 2026 11:37:00 +0000"
   },
-  "1dwaq8c": {
-    "id": "1dwaq8c",
+  "uunmlv": {
+    "id": "uunmlv",
     "type": "news",
-    "headline": "Todo Crew Becomes Steam's Latest Free Hit Sandbox Construction Game",
-    "dek": "A newly released free-to-play construction simulator on Steam called Todo Crew is drawing immense player attention for its cooperative skyscraper-building mechanics.",
-    "entities": {
-      "people": [],
-      "titles": [
-        "Todo Crew",
-        "Warframe",
-        "World of Warcraft",
-        "Destiny 2",
-        "League of Legends"
-      ]
-    },
-    "keywords": [
-      "Todo Crew",
-      "Todo Crew Steam free game",
-      "Todo Crew construction simulator",
-      "Todo Crew co-op game"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/todo-crew-79061680358782727293e07fb51ad2ec.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Todo Crew Becomes Steam's Latest Free Hit Sandbox Construction Game",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 11:36:16 GMT"
-  },
-  "1ub5p5h": {
-    "id": "1ub5p5h",
-    "type": "news",
-    "headline": "BTS Sells Out All 77 Dates of the 'Arirang' World Tour in 2026",
-    "dek": "K-pop group BTS concluded their massive 2026 live run with 4.8 million attendees across 30 cities, breaking records and topping international industry charts.",
+    "headline": "Heat 2 Filming Schedule Unveiled with Leonardo DiCaprio and Christian Bale",
+    "dek": "Exciting production updates emerge for Michael Mann's Heat 2, detailing a multi-city shoot starring Leonardo DiCaprio and Christian Bale.",
     "entities": {
       "people": [
-        "Naman Ramachandran",
-        "Bruno Mars",
-        "Beyonce",
-        "Taylor Swift",
-        "Airlangga Hartarto"
+        "Leonardo DiCaprio",
+        "Christian Bale",
+        "Michael Mann",
+        "Meg Gardiner",
+        "Scott Stuber",
+        "Jerry Bruckheimer",
+        "Nick Nesbitt",
+        "Eric Roth",
+        "Shane Salerno",
+        "Al Pacino",
+        "Val Kilmer",
+        "Adam Driver",
+        "Stephen Graham",
+        "Robert De Niro",
+        "Jason Clarke"
       ],
       "titles": [
-        "Arirang",
-        "Eras Tour"
+        "Heat 2",
+        "Heat"
       ]
     },
     "keywords": [
-      "BTS Arirang world tour",
-      "BTS 2026 tour dates",
-      "BigHit Music BTS concert",
-      "BTS Pollstar Billboard chart"
+      "Heat 2 film",
+      "Leonardo DiCaprio Heat 2",
+      "Christian Bale Heat 2",
+      "Michael Mann Heat 2"
     ],
     "images": [
       {
-        "url": "https://variety.com/wp-content/uploads/2026/09/BTS-World-Tour-Arirang.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "BTS Sells Out All 77 Dates of the 'Arirang' World Tour in 2026",
-        "source": "Variety"
+        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Dicaprio.jpg?resize=1200,630",
+        "caption": "Heat 2 Filming Schedule Unveiled with Leonardo DiCaprio and Christian Bale",
+        "source": "ComingSoon.net"
       }
     ],
-    "published": "Thu, 31 Dec 2026 11:31:56 +0000"
-  },
-  "fetseh": {
-    "id": "fetseh",
-    "type": "news",
-    "headline": "Diljit Dosanjh Addresses Ludhiana Aura Tour Rumours Ahead of New Year's Eve Concert",
-    "dek": "Singer Diljit Dosanjh has responded to speculation surrounding the cancellation of his Aura Tour finale in Ludhiana, assuring fans that preparations are on track.",
-    "entities": {
-      "people": [
-        "Diljit Dosanjh",
-        "Dr. Saab"
-      ],
-      "titles": [
-        "Aura Tour",
-        "Dil-Luminati tour"
-      ]
-    },
-    "keywords": [
-      "Diljit Dosanjh Ludhiana",
-      "Diljit Dosanjh Aura Tour",
-      "Diljit Dosanjh concert Ludhiana 2026",
-      "Diljit Dosanjh High Court petition"
-    ],
-    "images": [
-      {
-        "url": "https://images.indianexpress.com/2026/12/Diljit-Dosanjh-1-1.jpg",
-        "caption": "Diljit Dosanjh Addresses Ludhiana Aura Tour Rumours Ahead of New Year's Eve Concert",
-        "source": "Indian Express — Entertainment"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 11:23:19 +0000"
-  },
-  "l9ctdt": {
-    "id": "l9ctdt",
-    "type": "news",
-    "headline": "Prabhas Travels to Mussoorie to Begin Next Schedule for Upcoming Film Spirit",
-    "dek": "Telugu star Prabhas has reached Mussoorie to commence filming for director Sandeep Reddy Vanga's action drama Spirit, with airport clips spreading quickly online.",
-    "entities": {
-      "people": [
-        "Prabhas",
-        "Sandeep Reddy Vanga",
-        "Triptii Dimri",
-        "Vivek Oberoi",
-        "Kanchana",
-        "K Janani"
-      ],
-      "titles": [
-        "Spirit",
-        "Arjun Reddy",
-        "Kabir Singh",
-        "Animal"
-      ]
-    },
-    "keywords": [
-      "Prabhas Spirit",
-      "Spirit Mussoorie shoot",
-      "Sandeep Reddy Vanga Spirit",
-      "Triptii Dimri Spirit release date"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/prabhas-in-spirrit-315948449-16x9_0.jpeg?VersionId=8kJsIszvgQFItqr9eoE2_IkPGbu1SEpG",
-        "caption": "Prabhas Travels to Mussoorie to Begin Next Schedule for Upcoming Film Spirit",
-        "source": "India Today — Movies"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 16:34:32 +0530"
+    "published": "Wed, 30 Dec 2026 19:25:03 +0000"
   },
   "khwygt": {
     "id": "khwygt",
@@ -4872,6 +4939,46 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2026-12-29T15:00:37Z"
   },
+  "12zkjkb": {
+    "id": "12zkjkb",
+    "type": "news",
+    "headline": "Emma Stone-Produced Comedy The Debut Expands Nationwide Following Strong Box Office and Critical Praise",
+    "dek": "Jesse Eisenberg's R-rated comedy-drama starring Julianne Moore and Paul Giamatti surges to 1,230 theaters after a record-breaking limited opening weekend.",
+    "entities": {
+      "people": [
+        "Emma Stone",
+        "Jesse Eisenberg",
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Halle Bailey",
+        "Bernadette Peters",
+        "Bill Goodykoontz",
+        "Randy Myers",
+        "Sarah Vincent"
+      ],
+      "titles": [
+        "The Debut",
+        "A Real Pain",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ]
+    },
+    "keywords": [
+      "The Debut film",
+      "Emma Stone Fruit Tree",
+      "Jesse Eisenberg The Debut",
+      "Julianne Moore Paul Giamatti movie",
+      "The Debut box office"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/06/emma-stone.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Emma Stone-Produced Comedy The Debut Expands Nationwide Following Strong Box Office and Critical Praise",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 22:10:55 GMT"
+  },
   "aknoha": {
     "id": "aknoha",
     "type": "news",
@@ -4949,6 +5056,55 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-28T15:00:00Z"
+  },
+  "1h62zbz": {
+    "id": "1h62zbz",
+    "type": "news",
+    "headline": "Emma Stone’s Greatest Dramatic Performances Ranked",
+    "dek": "Explore the top dramatic films starring Emma Stone, highlighting her range, critical acclaim, and notable collaborations with visionary directors.",
+    "entities": {
+      "people": [
+        "Emma Stone",
+        "Marcel Ardivan",
+        "Yorgos Lanthimos",
+        "Michael Keaton",
+        "Alejandro G. Iñárritu",
+        "Jesse Plemons",
+        "Olivia Colman",
+        "Rachel Weisz",
+        "Ryan Gosling",
+        "Damien Chazelle",
+        "Willem Dafoe",
+        "Mark Ruffalo",
+        "Alasdair Gray"
+      ],
+      "titles": [
+        "Superbad",
+        "Easy A",
+        "The Amazing Spider-Man",
+        "Kinds of Kindness",
+        "Birdman or (The Unexpected Virtue of Ignorance)",
+        "Bugonia",
+        "The Favourite",
+        "La La Land",
+        "Poor Things",
+        "The Lobster"
+      ]
+    },
+    "keywords": [
+      "Emma Stone drama movies",
+      "Poor Things Emma Stone",
+      "La La Land Emma Stone",
+      "Yorgos Lanthimos Emma Stone films"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/emma-stone.jpeg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Emma Stone’s Greatest Dramatic Performances Ranked",
+        "source": "Collider"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 11:32:12 GMT"
   },
   "ax15dl": {
     "id": "ax15dl",
@@ -5101,65 +5257,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-26T15:00:34Z"
-  },
-  "1q3m7fl": {
-    "id": "1q3m7fl",
-    "type": "news",
-    "headline": "Netflix Set to Release New Six-Part Thriller The Twin",
-    "dek": "Jamie Dornan and Mackenzie Davis star in Netflix's upcoming limited series, taking over the platform's New Year's slot.",
-    "entities": {
-      "people": [
-        "Hannah Hunt",
-        "Curry Barker",
-        "Nicola",
-        "Adam",
-        "Lee",
-        "Mackenzie Davis",
-        "Jamie Dornan",
-        "Jeremy Lovering",
-        "Iain De Caestecker",
-        "Gary Lewis",
-        "Kristoffer Metcalfe",
-        "Sarah Dollard",
-        "Hanna Jameson",
-        "Scout Cripps",
-        "Kam Odedra",
-        "Joy Wilkinson",
-        "Mabel Strachan",
-        "Sophie Munro",
-        "Marty Munro",
-        "Keith"
-      ],
-      "titles": [
-        "The Twin",
-        "Twin",
-        "The Undertow",
-        "Scream",
-        "Evil Dead",
-        "Halloween",
-        "Marvel's Spider-Man",
-        "Star Wars",
-        "Five Nights at Freddy's",
-        "Obsession",
-        "Senua's Saga: Hellblade II",
-        "The Tourist"
-      ]
-    },
-    "keywords": [
-      "The Twin Netflix series",
-      "Jamie Dornan The Twin",
-      "Mackenzie Davis The Twin",
-      "The Twin release date",
-      "The Undertow Netflix"
-    ],
-    "images": [
-      {
-        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-twin-netflix-miniseries-07.jpeg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix Set to Release New Six-Part Thriller The Twin",
-        "source": "Collider"
-      }
-    ],
-    "published": "Sat, 26 Dec 2026 03:50:12 GMT"
   },
   "dtl985": {
     "id": "dtl985",
