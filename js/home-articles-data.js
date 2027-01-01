@@ -36,6 +36,199 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 01 Jan 2027 19:44:39 +0200"
   },
+  "4tewwy": {
+    "id": "4tewwy",
+    "type": "news",
+    "headline": "Mera Ghar Episode 46 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 46 aired on 2027-01-01 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/RXwnBkT9D-U/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 46",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2027-01-01T15:00:06Z"
+  },
+  "zm48ly": {
+    "id": "zm48ly",
+    "type": "news",
+    "headline": "Hilary Duff Wraps Up Her Comeback Year With New Year's Rockin' Eve Performance",
+    "dek": "The singer and actress took the Las Vegas stage during Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027 to perform her classic hit from The Lizzie Maguire Movie.",
+    "entities": {
+      "people": [
+        "Hilary Duff",
+        "Matthew Koma",
+        "Ryan Seacrest",
+        "Dick Clark",
+        "Lainey Wilson",
+        "Raye",
+        "Carly Rae Jepsen"
+      ],
+      "titles": [
+        "Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027",
+        "The Lizzie Maguire Movie",
+        "Luck ... or Something"
+      ]
+    },
+    "keywords": [
+      "Hilary Duff New Year's Rockin' Eve",
+      "Hilary Duff What Dreams Are Made Of",
+      "Luck or Something Hilary Duff album",
+      "Hilary Duff Lucky Me Tour"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2309766486-1.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Hilary Duff Wraps Up Her Comeback Year With New Year's Rockin' Eve Performance",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 14:37:27 +0000"
+  },
+  "1m7zzrt": {
+    "id": "1m7zzrt",
+    "type": "news",
+    "headline": "Raye Rings In the New Year With a Spectacular Performance on Dick Clark's New Year's Rockin' Eve",
+    "dek": "The acclaimed singer and songwriter closed out a monumental year by taking the stage on the annual end-of-year special alongside her sisters.",
+    "entities": {
+      "people": [
+        "Raye",
+        "Amma",
+        "Absolutely",
+        "Ryan Seacrest",
+        "Dick Clark",
+        "Lainey Wilson",
+        "Hilary Duff",
+        "Carly Rae Jepsen",
+        "Al Green",
+        "Rob Sheffield"
+      ],
+      "titles": [
+        "Dick Clark's New Year's Rockin' Eve With Ryan Seacrest 2027",
+        "This Music May Contain Hope",
+        "Where Is My Husband!",
+        "Joy",
+        "Goodbye Henry",
+        "Winter Woman"
+      ]
+    },
+    "keywords": [
+      "Raye New Years Rockin Eve",
+      "Raye Joy performance",
+      "This Music May Contain Hope",
+      "Raye Grammy nominations 2027"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/raye.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Raye Rings In the New Year With a Spectacular Performance on Dick Clark's New Year's Rockin' Eve",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 14:26:36 +0000"
+  },
+  "z50qn3": {
+    "id": "z50qn3",
+    "type": "news",
+    "headline": "Carly Rae Jepsen Rings in 2027 With 'Run Away With Me' Performance in Times Square",
+    "dek": "The pop star took the stage during Dick Clark’s New Year’s Rockin’ Eve to deliver her viral hit following a massive resurgence driven by Grand Theft Auto VI.",
+    "entities": {
+      "people": [
+        "Carly Rae Jepsen",
+        "Althea Legaspi",
+        "Ryan Seacrest",
+        "Dick Clark"
+      ],
+      "titles": [
+        "Run Away With Me",
+        "Emotion",
+        "Grand Theft Auto VI",
+        "Day and Night",
+        "Day and Night (Continued)",
+        "10 Things I Hate About You",
+        "Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027"
+      ]
+    },
+    "keywords": [
+      "Carly Rae Jepsen Run Away With Me",
+      "Dick Clark New Years Rockin Eve 2027",
+      "Carly Rae Jepsen Day and Night",
+      "Grand Theft Auto VI music"
+    ],
+    "images": [
+      {
+        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2311834484-1.jpg?w=1600&#038;h=900&#038;crop=1",
+        "caption": "Carly Rae Jepsen Rings in 2027 With 'Run Away With Me' Performance in Times Square",
+        "source": "Rolling Stone Music"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 14:11:52 +0000"
+  },
+  "19w4fr1": {
+    "id": "19w4fr1",
+    "type": "news",
+    "headline": "Rewatching The Blacklist Season 1 Exposes the Fall of James Spader's Hit Series",
+    "dek": "A look back at the inaugural season of The Blacklist highlights how the NBC crime thriller slowly lost its dark edge and transformed into a conventional procedural over its 218-episode run.",
+    "entities": {
+      "people": [
+        "James Spader",
+        "Raymond Reddington",
+        "Cathal Gunning",
+        "Cooper",
+        "Ressler",
+        "Navabi",
+        "Liz"
+      ],
+      "titles": [
+        "The Blacklist",
+        "The Blacklist: Redemption",
+        "Bosch",
+        "NYPD Blue",
+        "NCIS",
+        "CSI",
+        "Law & Order",
+        "Law & Order: SVU",
+        "9-1-1",
+        "FBI",
+        "True Detective",
+        "The Killing",
+        "Sharp Objects",
+        "Cross",
+        "Reacher",
+        "Tracker",
+        "White Collar",
+        "Silence of the Lambs",
+        "The Shield"
+      ]
+    },
+    "keywords": [
+      "The Blacklist season 1",
+      "James Spader The Blacklist",
+      "Raymond Reddington",
+      "The Blacklist NBC"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/james-spader-s-raymond-reddington-in-the-blacklist-season-1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Rewatching The Blacklist Season 1 Exposes the Fall of James Spader's Hit Series",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 14:03:21 GMT"
+  },
   "pjf2rk": {
     "id": "pjf2rk",
     "type": "news",
@@ -4503,208 +4696,6 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Thu, 31 Dec 2026 16:34:32 +0530"
   },
-  "t2vkxl": {
-    "id": "t2vkxl",
-    "type": "news",
-    "headline": "Dune: Part Three Set to Open in China Following Dalai Lama Costume Controversy",
-    "dek": "Despite canceled premieres, pulled promotional trips, and political backlash over costume design remarks, the sci-fi sequel will officially hit Chinese cinemas on December 31.",
-    "entities": {
-      "people": [
-        "Daniel Kreps",
-        "Timothée Chalamet",
-        "Jacqueline West",
-        "Denis Villeneuve",
-        "Macaulay Culkin",
-        "Catherine O'Hara",
-        "Clint Eastwood",
-        "Dina Ruiz",
-        "Pattie Boyd",
-        "Aimee Lou Wood",
-        "George Harrison",
-        "Suki Ewers",
-        "Chevy Chase",
-        "Francesca Eastwood",
-        "Anna Cathcart",
-        "Kory Grow",
-        "Larisha Paul",
-        "Emily Zemler",
-        "Aaron Carter",
-        "Neil Young",
-        "Patti Smith",
-        "Morgan",
-        "James Cameron",
-        "Law Roach",
-        "Ariana Grande",
-        "Sidney Kimmel",
-        "Daniel Chong"
-      ],
-      "titles": [
-        "Dune: Part Three",
-        "Dune",
-        "XO, Kitty",
-        "Fantastic Four",
-        "Year of Horses",
-        "Avatar",
-        "Hoppers"
-      ]
-    },
-    "keywords": [
-      "Dune Part Three China release",
-      "Jacqueline West Dalai Lama controversy",
-      "Denis Villeneuve Beijing trip canceled",
-      "Timothée Chalamet Paul Atreides robe"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2310835697.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Dune: Part Three Set to Open in China Following Dalai Lama Costume Controversy",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2026-12-31T10:54:56Z"
-  },
-  "112h5hb": {
-    "id": "112h5hb",
-    "type": "news",
-    "headline": "Italy Box Office Surges in 2026 Driven by The Odyssey and Buen Camino",
-    "dek": "Italy's movie theaters witness a major resurgence in 2026, reaching pre-pandemic attendance levels and recording the best box office results in a decade.",
-    "entities": {
-      "people": [
-        "Checco Zalone",
-        "Dany Boon",
-        "Paola Randi"
-      ],
-      "titles": [
-        "The Odyssey",
-        "Buen Camino",
-        "Spider-Man: Brand New Day",
-        "Bentornati al Sud",
-        "Welcome to the Sticks",
-        "Se domani non torno"
-      ]
-    },
-    "keywords": [
-      "Italy 2026 box office",
-      "The Odyssey box office Italy",
-      "Buen Camino Checco Zalone",
-      "Cinetel box office report Italy"
-    ],
-    "images": [
-      {
-        "url": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg?w=1000&#038;h=563&#038;crop=1",
-        "caption": "Italy Box Office Surges in 2026 Driven by The Odyssey and Buen Camino",
-        "source": "Variety"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 10:40:56 +0000"
-  },
-  "qy5965": {
-    "id": "qy5965",
-    "type": "news",
-    "headline": "Lust The Series Episode 3 Delayed: Why the Thai BL Drama Is Skipping Its New Year Release",
-    "dek": "Fans eagerly tracking Lust The Series will have to wait an extra week for Episode 3 due to a scheduled holiday break on iQIYI.",
-    "entities": {
-      "people": [
-        "Korn Palat",
-        "Donut Phattharapon",
-        "Tan Buranrat",
-        "Focus Wchirawit",
-        "MAME",
-        "Talay",
-        "Akin",
-        "Ian",
-        "Tear",
-        "Yok"
-      ],
-      "titles": [
-        "Lust The Series",
-        "Fool In Love",
-        "Lust Lessons"
-      ]
-    },
-    "keywords": [
-      "Lust The Series",
-      "Lust Episode 3 release date",
-      "Donut Korn Lust BL",
-      "iQIYI Thai BL drama"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/feature-2026-12-31t153913-657-74341798711770.jpg",
-        "caption": "Lust The Series Episode 3 Delayed: Why the Thai BL Drama Is Skipping Its New Year Release",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 15:57:03 +0530"
-  },
-  "1l1s5qj": {
-    "id": "1l1s5qj",
-    "type": "news",
-    "headline": "Arijit Singh Ditches Car for Scooty to Beat Goa Traffic Jam and Reach Concert on Time",
-    "dek": "Popular playback singer Arijit Singh caught attention across social media after hopping onto a two-wheeler to bypass heavy New Year tourist congestion in North Goa and make it to his stage performance.",
-    "entities": {
-      "people": [
-        "Arijit Singh",
-        "Vatsal Shah"
-      ],
-      "titles": [
-        "Mangal Rang",
-        "Ramayana",
-        "Gehraiyaan",
-        "Pushpa 2",
-        "Vikram Vedha"
-      ]
-    },
-    "keywords": [
-      "Arijit Singh Goa concert",
-      "Arijit Singh viral scooty video",
-      "Arijit Singh traffic jam Goa",
-      "Home Festival Arijit Singh"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/30/11320-arijit-singh.jpg",
-        "caption": "Arijit Singh Ditches Car for Scooty to Beat Goa Traffic Jam and Reach Concert on Time",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-31T09:52:45Z"
-  },
-  "1r8wx00": {
-    "id": "1r8wx00",
-    "type": "news",
-    "headline": "King Day 7 Box Office: Shah Rukh Khan's Action-Drama Crosses Rs. 400 Crores Worldwide",
-    "dek": "Shah Rukh Khan's action-drama King has crossed the Rs. 400 crore milestone globally within seven days of its theatrical release.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Arshad Warsi",
-        "Siddharth Thampi",
-        "Aditi Sandhya Sharma",
-        "Hrithik Roshan",
-        "Shahid Kapoor"
-      ],
-      "titles": [
-        "King",
-        "Gajab Raat"
-      ]
-    },
-    "keywords": [
-      "King movie box office",
-      "Shah Rukh Khan King collections",
-      "King crosses 400 crores",
-      "Arshad Warsi King praise"
-    ],
-    "images": [
-      {
-        "url": "https://filmfare.wwmindia.com/content/2026/dec/10000288701798705494.jpg",
-        "caption": "King Day 7 Box Office: Shah Rukh Khan's Action-Drama Crosses Rs. 400 Crores Worldwide",
-        "source": "Filmfare"
-      }
-    ],
-    "published": "2026-12-31T15:17:18+05:30"
-  },
   "khwygt": {
     "id": "khwygt",
     "type": "news",
@@ -5603,25 +5594,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-21T15:00:25Z"
-  },
-  "1by6zuh": {
-    "id": "1by6zuh",
-    "type": "news",
-    "headline": "Zehar-e-Mohabbat Episode 36 — Watch Online on HUM TV",
-    "dek": "Zehar-e-Mohabbat episode 36 aired on 2026-12-20 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Zehar-e-Mohabbat"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/SQCuh7bJK_c/hqdefault.jpg",
-        "caption": "Zehar-e-Mohabbat Episode 36",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-20T17:00:15Z"
   }
 };

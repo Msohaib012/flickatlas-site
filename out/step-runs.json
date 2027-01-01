@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T14:51:18Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": {
-     "candidates": 354,
-     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bombay High Court grants interim relief to Excel Entertainment in Half distribution dispute with Fragrant Nature Film Creations",
-      "Trouble In Paradise Again? Yuvika & Prince Unfollow Each Other On Social Media; Spark Divorce Rumours",
-      "Prince-Yuvika's Instagram Follow-Unfollow Drama Leaves Fans Frustrated; Netizens Call It 'A Pattern Now'",
-      "King Week 1 Worldwide Box Office: SRK's Film Beats Happy New Year Lifetime Collection But Fails To Touch 425Cr",
-      "Box Office: Amid Margot Robbie’s Pirates Of The Caribbean Lead Role Buzz, Here’s How Barbie Fared Against The Biggest POTC Hit Ft. Johnny Depp!",
-      "Werwulf Worldwide Box Office: Surpasses Robert Pattinson & Robert Eggers’ The Lighthouse In Just 5 Days!",
-      "Brad Pitt Box Office Report Card 2026: 0% Success Ratio After His Only Wide Release Falls Short Of Break-Even",
-      "Harry Potter: Janet McTeer’s McGonagall Could Finally Showcase These 5 Magical Abilities That The Movies Skipped!",
-      "With Ramayana, Ranbir Kapoor Repeats An Exciting Box Office Feat From 2018 In 2026!",
-      "2026 Box Office: Which Billion-Dollar Movie Delivered The Highest Returns Against Its Budget?",
-      "Box Office: Shah Rukh Khan Enters Koimoi Star Ranking’s Top 3, Overtaking Ranbir Kapoor!",
-      "Golmaal 5 Gets U/A Certificate With No Cuts, Runs 2 Hours 40 Minutes",
-      "Archana's 40 acre childhood holiday home in Mussoorie is now a heritage museum",
-      "Big B's Jalsa named in FRESH BOMB THREAT email ahead of New Year, Mumbai Police launch probe",
-      "Sanjay Dutt, Vivek Oberoi, Madhur Bhandarkar and others also attended Dubai qawwali night",
-      "Throwback: When Mammootty’s car hit a schoolboy during Ooty shoot",
-      "'Really unkind': Chinmayi Sripaada slams Kusha Kapila, Swati Sachdeva over jokes on serving staff",
-      "Is Tu Aa Bhi Ja the title of Ahaan and Aneet's next?",
-      "Jwala Gutta recalls predicting Irandu Vaanam becoming Vishnu Vishal's first  ₹100 crore hit while pregnant",
-      "Mahira Khan says she rejected multiple Bollywood offers after Raees debut; is unsure of returning if ban is lifted"
-     ],
-     "updated": [],
-     "count": 287,
-     "detail": "293 stories, 0 duplicates removed, 61 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-31T15:39:02Z",
     "run_id": "52992093655",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "325 stories, 2 duplicates removed, 26 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T15:40:17Z",
-    "run_id": "52992093655",
+    "run_at": "2027-01-01T15:51:10Z",
+    "run_id": "53161435165",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 318,
+     "detail": "RSS/Atom items across 136 sources; 1 source(s) errored"
     },
     "changed": {
      "added": [
-      "SBS Drama Awards 2026: Complete Winners List Unveiled on New Year's Eve",
-      "A Complete Guide to the Chinese Fantasy Anthology Series Liao Zhai",
-      "Allu Arjun and Atlee's Sci-Fi Action Film 'Raaka' Pushed to 2028 Due to Extended Production and VFX Timelines",
-      "Harry Potter Fans Spot Burger Continuity Blunder Involving Hagrid in HBO Series Episode Two"
+      "Frankenstein Original vs. Extended Cut: 4 Major Changes That Make Guillermo del Toro’s Movie Different!",
+      "Mayan- Beyond The Shadows: Chapter 1 Movie Review: After Lokah, Jayasurya Starrer Builds A Mystical World That You Can’t Afford To Watch Distracted!",
+      "Avengers: Secret Wars Could Bring Doctor Doom’s Wildest Marvel Comics Kingdom to the MCU!",
+      "Jumanji: Open World North America Box Office: Set To Surpass The Marvels’ Entire Run In Just 7 Days",
+      "Dada India Box Office Day 8: Nandamuri Balakrishna’s Film Earns Only 35% Of Akhanda 2’s Opening Week Collection",
+      "Dune 3 Korea Box Office: Surpasses Dune’s Lifetime Gross, Now Closing In On Dune 2",
+      "Obsession Box Office: Made For Less Than $1M, It Ends 2026 As The Year’s Highest-Grossing Horror & Original Film Worldwide!",
+      "The Rescue North America Box Office: Can Brandon Sklenar’s Man-And-Dog Adventure Match Brad Pitt’s Heart Of The Beast?",
+      "Shah Rukh Khan and Nelson's Potential Film – How South Directors Rewrote Bollywood's Box Office History From Ghajini to Jawan",
+      "Sukesh Chandra Shekar announces biopic 'Enigma' in two parts: 'Fraudster, fixer or toxic lover?'",
+      "‘Have you forgotten Pahalgam so soon?’: Manoj Muntashir calls out Bollywood stars over Dubai bash with Pakistani artistes",
+      "Father review: Darling Krishna's film is a lovely idea, badly looked after",
+      "Big year 2027 for queer love? Heated Rivalry, Red, White & Royal Wedding return",
+      "Unfazed by Dubai event row, Neetu Kapoor parties into 2027 with Riddhima",
+      "With Bob Iger Stepping Away, I Wonder If Disney Will Take His Brutal Honesty About Marvel To Heart",
+      "Alexandra Daddario Kicked Off 2027 In Bikini Weather, And It’s Giving White Lotus",
+      "Seth Meyers’ First Weekend Update Win Got Deflated Quickly After A Misunderstanding With A Producer",
+      "The MCU’s First and Only R-Rated Movie Is a Streaming Hit as ‘Avengers: Doomsday’ Dominates Theaters",
+      "‘The Rookie’ Officially Leaves Nathan Fillion Behind With New 2027 Release",
+      "Russell Crowe’s (Very) R-Rated Action Movie Officially Crowned #1 on Streaming"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 298,
+     "detail": "318 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-01T15:52:42Z",
+    "run_id": "53161435165",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Hilary Duff Wraps Up Her Comeback Year With New Year's Rockin' Eve Performance",
+      "Rewatching The Blacklist Season 1 Exposes the Fall of James Spader's Hit Series",
+      "Raye Rings In the New Year With a Spectacular Performance on Dick Clark's New Year's Rockin' Eve",
+      "Carly Rae Jepsen Rings in 2027 With 'Run Away With Me' Performance in Times Square"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-31T17:52:43Z",
-    "run_id": "53011654792",
-    "status": "success",
-    "checked": {
-     "candidates": 885,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 883, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,26 +1900,27 @@
      "detail": "now 905, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-31T15:45:20Z",
-    "run_id": "52992093655",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-01T15:52:42Z",
+    "run_id": "53161435165",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 907,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 905, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2451,27 +2434,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-01T15:52:45Z",
+    "run_id": "53161435165",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "4tewwy",
+      "za07kz",
+      "cjd2kv",
+      "1q3m7fl"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T15:01:58Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": {
-     "candidates": 932,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2869,19 +2856,27 @@
      "detail": "+0 new rows, 12 updated rows, 869 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T15:52:42Z",
+    "run_id": "53161435165",
+    "status": "success",
+    "checked": {
+     "candidates": 939,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 869 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3118,33 +3113,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-31T15:45:19Z",
-    "run_id": "52992093655",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "A Complete Guide to the Chinese Fantasy Anthology Series Liao Zhai",
-      "Allu Arjun and Atlee's Sci-Fi Action Film 'Raaka' Pushed to 2028 Due to Extended Production and VFX Timelines",
-      "SBS Drama Awards 2026: Complete Winners List Unveiled on New Year's Eve",
-      "Mera Ghar Episode 45 — Watch Online on ARY Digital",
-      "Harry Potter Fans Spot Burger Continuity Blunder Involving Hagrid in HBO Series Episode Two"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3676,19 +3657,33 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-01T15:52:44Z",
+    "run_id": "53161435165",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Hilary Duff Wraps Up Her Comeback Year With New Year's Rockin' Eve Performance",
+      "Rewatching The Blacklist Season 1 Exposes the Fall of James Spader's Hit Series",
+      "Raye Rings In the New Year With a Spectacular Performance on Dick Clark's New Year's Rockin' Eve",
+      "Carly Rae Jepsen Rings in 2027 With 'Run Away With Me' Performance in Times Square",
+      "Mera Ghar Episode 46 — Watch Online on ARY Digital"
+     ],
+     "updated": [],
+     "count": 5,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3958,19 +3953,30 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-01T15:51:34Z",
+    "run_id": "53161435165",
+    "status": "success",
+    "checked": {
+     "candidates": 16,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 9 new detected"
+    },
+    "changed": {
+     "added": [
+      "Mera Ghar Ep 46"
+     ],
+     "updated": [
+      "Mera Ghar Ep 46"
+     ],
+     "count": 2
+    },
+    "reason": null
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4292,31 +4298,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-31T14:51:46Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 287 still unprocessed; today by category: movies 10/6, tv_dramas 10/4, episodes 0/2, box_office 6/6, celebrities_events 13/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 1/3, awards 2/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
-      "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
-      "Henry Cavill's R-Rated Thriller Night Hunter Becomes a Massive Streaming Hit",
-      "Mahira Khan Opens Up About Rejecting Bollywood Offers After Raees and Uncertainty Over Future Projects"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4822,26 +4816,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-01T15:52:41Z",
+    "run_id": "53161435165",
+    "status": "success",
+    "checked": {
+     "candidates": 8,
+     "detail": "news queue items drafted this run; 298 still unprocessed; today by category: movies 8/6, tv_dramas 11/4, episodes 0/2, box_office 7/6, celebrities_events 11/5, upcoming_releases 7/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Hilary Duff Wraps Up Her Comeback Year With New Year's Rockin' Eve Performance",
+      "Rewatching The Blacklist Season 1 Exposes the Fall of James Spader's Hit Series",
+      "Raye Rings In the New Year With a Spectacular Performance on Dick Clark's New Year's Rockin' Eve",
+      "Carly Rae Jepsen Rings in 2027 With 'Run Away With Me' Performance in Times Square"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-31T14:53:02Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": {
-     "candidates": 88,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5172,24 +5171,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5534,19 +5528,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 4,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5846,19 +5845,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6108,19 +6112,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6355,19 +6359,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6657,19 +6661,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6910,19 +6914,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7152,19 +7156,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7413,6 +7417,16 @@
     "category": "Trending News",
     "run_at": "2027-01-01T15:02:55Z",
     "run_id": "53154392726",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7953,16 +7967,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-31T15:45:30Z",
     "run_id": "52992093655",
     "status": "skipped",
@@ -8199,19 +8203,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-31T15:02:16Z",
-    "run_id": "52985061515",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8461,8 +8465,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2027-01-01T15:02:55Z"
+ "updated_at": "2027-01-01T15:52:55Z"
 }
