@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2027-01-01T09:05:56Z",
+  "generated": "2027-01-01T09:58:37Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 1
   },
   "today": {
-    "users": 33,
-    "pageviews": 54,
-    "sessions": 34,
-    "avg_session_seconds": 17.4
+    "users": 35,
+    "pageviews": 57,
+    "sessions": 36,
+    "avg_session_seconds": 17.0
   },
   "last7": {
-    "users": 277,
-    "pageviews": 464,
-    "sessions": 294,
-    "avg_session_seconds": 28.9
+    "users": 279,
+    "pageviews": 467,
+    "sessions": 296,
+    "avg_session_seconds": 28.7
   },
   "top_pages": [
     {
@@ -36,16 +36,16 @@
       "avg_time_seconds": 29.5
     },
     {
+      "path": "/person",
+      "title": "Actor & Filmmaker Profiles | FlickAtlas",
+      "views": 14,
+      "avg_time_seconds": 4.2
+    },
+    {
       "path": "/most-awaited",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
       "views": 13,
       "avg_time_seconds": 20.4
-    },
-    {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 13,
-      "avg_time_seconds": 3.8
     },
     {
       "path": "/movies/",
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 275,
-      "users": 258
+      "sessions": 277,
+      "users": 260
     },
     {
       "source": "(not set)",
@@ -127,7 +127,7 @@
     },
     {
       "country": "Brazil",
-      "users": 24
+      "users": 25
     },
     {
       "country": "Pakistan",
@@ -154,18 +154,18 @@
       "users": 7
     },
     {
-      "country": "Mexico",
+      "country": "India",
       "users": 5
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 236
+      "users": 237
     },
     {
       "device": "mobile",
-      "users": 42
+      "users": 43
     }
   ],
   "per_post": {}
