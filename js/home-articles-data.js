@@ -40,6 +40,44 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 01 Jan 2027 12:30:21 GMT"
   },
+  "1autltb": {
+    "id": "1autltb",
+    "type": "news",
+    "headline": "Netflix's Eight-Episode Medical Drama Emerges As The Ultimate Weekend Binge",
+    "dek": "While major hospital shows dominate conversations, an acclaimed Netflix K-drama offers high-octane medical action, complex characters, and an ideal eight-episode binge.",
+    "entities": {
+      "people": [
+        "Shealyn Scott",
+        "Baek Kang-hyuk",
+        "Yang Jae-won",
+        "Ju Ji-hoon",
+        "Choo Young-woo",
+        "Lee Do-yoon",
+        "Choi Tae-gang",
+        "Hong Woo-jin",
+        "An Jung-heon"
+      ],
+      "titles": [
+        "The Pitt",
+        "The Trauma Code: Heroes on Call",
+        "Yellowstone"
+      ]
+    },
+    "keywords": [
+      "The Trauma Code Heroes on Call",
+      "Ju Ji-hoon Netflix drama",
+      "Hankuk National University Hospital show",
+      "Choo Young-woo medical series"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/robby-in-the-pitt-1x1-6d1243d87bc0fa8ea6ffd72fa9b563b1.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix's Eight-Episode Medical Drama Emerges As The Ultimate Weekend Binge",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 12:00:21 GMT"
+  },
   "1jbk8op": {
     "id": "1jbk8op",
     "type": "news",
@@ -158,6 +196,50 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 01 Jan 2027 11:52:43 +0000"
   },
+  "wwvp7w": {
+    "id": "wwvp7w",
+    "type": "news",
+    "headline": "10 Returning TV Shows of 2027, Ranked by Hype",
+    "dek": "Exploring the most anticipated television series returning in 2027, featuring major titles like Silo and Daredevil: Born Again.",
+    "entities": {
+      "people": [
+        "Michael Block",
+        "Graham Yost",
+        "Hugh Howey",
+        "Rebecca Ferguson",
+        "Ashley Zukerman",
+        "Jessica Henwick",
+        "Charlie Cox",
+        "Vincent D'Onofrio",
+        "Krysten Ritter",
+        "Mike Colter",
+        "Finn Jones",
+        "Margarita Levieva",
+        "Matthew Lillard",
+        "Julia Louis-Dreyfus",
+        "Mike White"
+      ],
+      "titles": [
+        "Silo",
+        "Daredevil: Born Again",
+        "The White Lotus"
+      ]
+    },
+    "keywords": [
+      "Silo Season 4",
+      "Daredevil Born Again Season 3",
+      "The White Lotus Season 4",
+      "returning TV shows 2027"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/a-knight-of-the-seven-kingdoms-peter-claffey.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "10 Returning TV Shows of 2027, Ranked by Hype",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 11:48:18 GMT"
+  },
   "ctxy4z": {
     "id": "ctxy4z",
     "type": "news",
@@ -213,6 +295,69 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2027-01-01T11:43:10Z"
+  },
+  "c0webs": {
+    "id": "c0webs",
+    "type": "news",
+    "headline": "Yash and Ranveer Singh Reportedly Set to Share Screen in Aditya Dhar's Next Project",
+    "dek": "Kannada superstar Yash is rumored to join Ranveer Singh as a parallel lead in director Aditya Dhar's upcoming venture, which is slated to begin production in July 2027.",
+    "entities": {
+      "people": [
+        "Yash",
+        "Ranveer Singh",
+        "Aditya Dhar"
+      ],
+      "titles": [
+        "Dhurandhar",
+        "Ramayana",
+        "Toxic: A Fairy Tale for Grown-Ups",
+        "KGF"
+      ]
+    },
+    "keywords": [
+      "Yash Aditya Dhar film",
+      "Ranveer Singh Aditya Dhar",
+      "Yash Ranveer Singh movie",
+      "Aditya Dhar next film"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029436.jpg",
+        "caption": "Yash and Ranveer Singh Reportedly Set to Share Screen in Aditya Dhar's Next Project",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 11:22:17 +0000"
+  },
+  "1yan9l8": {
+    "id": "1yan9l8",
+    "type": "news",
+    "headline": "Mahhi Vij Mourns the Loss of Her Father Vinod Vij Following a Heart Attack",
+    "dek": "Television star and Bigg Boss 20 participant Mahhi Vij is grieving the death of her father, Vinod Vij, who passed away on January 1, 2027.",
+    "entities": {
+      "people": [
+        "Mahhi Vij",
+        "Vinod Vij",
+        "Jay Bhanushali"
+      ],
+      "titles": [
+        "Bigg Boss 20"
+      ]
+    },
+    "keywords": [
+      "Mahhi Vij father death",
+      "Vinod Vij heart attack",
+      "Jay Bhanushali Mahhi Vij",
+      "Bigg Boss 20 Mahhi Vij"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2027/01/feature-2027-01-01t163735-138-50591798801659.jpg",
+        "caption": "Mahhi Vij Mourns the Loss of Her Father Vinod Vij Following a Heart Attack",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 16:46:44 +0530"
   },
   "za07kz": {
     "id": "za07kz",
@@ -4555,201 +4700,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 31 Dec 2026 02:40:00 EST"
-  },
-  "tqkvk2": {
-    "id": "tqkvk2",
-    "type": "news",
-    "headline": "Nikhil Taneja Addresses Viral Backlash Over Yuvaa Women in Comedy Panel Segment",
-    "dek": "Moderator Nikhil Taneja admits to editorial oversight after an online uproar targets remarks made by Kusha Kapila and Swati Sachdeva during a comedy panel discussion.",
-    "entities": {
-      "people": [
-        "Nikhil Taneja",
-        "Kusha Kapila",
-        "Swati Sachdeva",
-        "Gurleen Pannu",
-        "Pranjali Papnai",
-        "Shreya Priyam Roy",
-        "Ishitta Arun",
-        "Anu Menon",
-        "Sunita Rajwar"
-      ],
-      "titles": [
-        "Yuvaa Women in Comedy"
-      ]
-    },
-    "keywords": [
-      "Kusha Kapila Swati Sachdeva panel",
-      "Nikhil Taneja Yuvaa Women in Comedy",
-      "Yuvaa Women in Comedy panel controversy",
-      "Kusha Kapila Swati Sachdeva video backlash"
-    ],
-    "images": [
-      {
-        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/30130402/cover-supplied-kusha-nikhil-1980x1020-1.jpg",
-        "caption": "Nikhil Taneja Addresses Viral Backlash Over Yuvaa Women in Comedy Panel Segment",
-        "source": "MissMalini"
-      }
-    ],
-    "published": "2026-12-31T07:09:31Z"
-  },
-  "utptna": {
-    "id": "utptna",
-    "type": "news",
-    "headline": "Robert Eggers' Werwulf Faces Theatrical Roadblock in India Following Reported CBFC Refusal",
-    "dek": "Reports indicate that the Central Board of Film Certification has withheld clearance for Robert Eggers' medieval horror film Werwulf, casting uncertainty over its theatrical arrival in the country.",
-    "entities": {
-      "people": [
-        "Robert Eggers",
-        "Aaron Taylor Johnson",
-        "Willem Dafoe",
-        "Lily Rose Depp",
-        "Ralph Ineson",
-        "Sjon"
-      ],
-      "titles": [
-        "Werwulf",
-        "The Witch",
-        "The Lighthouse",
-        "The Northman",
-        "Nosferatu"
-      ]
-    },
-    "keywords": [
-      "Werwulf film",
-      "Robert Eggers Werwulf",
-      "Aaron Taylor Johnson Werwulf",
-      "Werwulf CBFC certification"
-    ],
-    "images": [
-      {
-        "url": "https://mm-wp-prod-uploads.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/12/30140426/cover-v3-1980x1020-1.jpg",
-        "caption": "Robert Eggers' Werwulf Faces Theatrical Roadblock in India Following Reported CBFC Refusal",
-        "source": "MissMalini"
-      }
-    ],
-    "published": "2026-12-31T07:01:31Z"
-  },
-  "1fqf66f": {
-    "id": "1fqf66f",
-    "type": "news",
-    "headline": "Robert Eggers horror film Werwulf denied certification by CBFC for graphic content",
-    "dek": "The period horror movie Werwulf, directed by Robert Eggers and starring Aaron Taylor-Johnson, Lily-Rose Depp, and Willem Dafoe, has reportedly been refused certification by the Central Board of Film Certification in India.",
-    "entities": {
-      "people": [
-        "Robert Eggers",
-        "Aaron Taylor-Johnson",
-        "Lily-Rose Depp",
-        "Willem Dafoe"
-      ],
-      "titles": [
-        "Werwulf",
-        "The Witch",
-        "The Lighthouse",
-        "Nosferatu"
-      ]
-    },
-    "keywords": [
-      "Werwulf film",
-      "Robert Eggers Werwulf",
-      "CBFC certification Werwulf",
-      "Aaron Taylor-Johnson Werwulf"
-    ],
-    "images": [
-      {
-        "url": "https://images.indianexpress.com/2026/12/Werwulf-censor-board-1.jpg",
-        "caption": "Robert Eggers horror film Werwulf denied certification by CBFC for graphic content",
-        "source": "Indian Express — Entertainment"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 06:54:23 +0000"
-  },
-  "1m0n62f": {
-    "id": "1m0n62f",
-    "type": "news",
-    "headline": "Bollywood's Biggest Releases In 2027: Love And War, Monster Lead Massive Lineup",
-    "dek": "From Ranbir Kapoor, Alia Bhatt and Vicky Kaushal's Love War to Salman Khan's Monster, several Hindi films are scheduled for theatrical releases in 2027.",
-    "entities": {
-      "people": [
-        "Ranbir Kapoor",
-        "Alia Bhatt",
-        "Vicky Kaushal",
-        "Salman Khan",
-        "Rohit Shetty",
-        "Ajay Devgn",
-        "Arshad Warsi",
-        "Shreyas Talpade",
-        "Tusshar Kapoor",
-        "Kunal Kemmu",
-        "Sharman Joshi",
-        "Akshay Kumar",
-        "Sanjay Leela Bhansali",
-        "Kartik Aaryan",
-        "Mrighdeep Singh Lamba",
-        "Tiger Shroff",
-        "Amit Sadh",
-        "Suniel Shetty",
-        "Sanjana Sanghi",
-        "Sachin B Ravi",
-        "Aneet Padda",
-        "Aditya Sarpotdar",
-        "Anees Bazmee",
-        "Ahaan Panday",
-        "Ali Abbas Zafar",
-        "Sharvari",
-        "Aditya Chopra",
-        "Janhvi Kapoor",
-        "Lakshya",
-        "Raj Mehta",
-        "Vamshi Paidipally",
-        "Nayanthara",
-        "Anil Kapoor",
-        "Kanishk Verma",
-        "Adesh Prasad",
-        "Sohum Shah",
-        "Nawazuddin Siddiqui",
-        "Mohit Suri",
-        "Ranveer Singh",
-        "Jai Mehta",
-        "Kalyani Priyadarshan"
-      ],
-      "titles": [
-        "Love War",
-        "Monster",
-        "Dhurandhar: The Revenge",
-        "Ramayana",
-        "Samuk",
-        "Shakti Shalini",
-        "Golmaal 5",
-        "Heeramandi: The Diamond Bazaar",
-        "Naagzilla",
-        "Hitman",
-        "Baaghi 4",
-        "Mauja Hi Mauja",
-        "Beparwah",
-        "Saiyaara",
-        "Lag Ja Gale",
-        "Good Newwz",
-        "Jugjugg Jeeyo",
-        "Selfiee",
-        "Tumbbad 2",
-        "Pralay"
-      ]
-    },
-    "keywords": [
-      "Love War film 2027",
-      "Golmaal 5 release date",
-      "Monster Salman Khan movie",
-      "Naagzilla Kartik Aaryan",
-      "Bollywood 2027 releases"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156743325,thumbsize-1138566,width-1280,height-720,resizemode-75/156743325.jpg",
-        "caption": "Bollywood's Biggest Releases In 2027: Love And War, Monster Lead Massive Lineup",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-31T06:54:09Z"
   },
   "khwygt": {
     "id": "khwygt",
