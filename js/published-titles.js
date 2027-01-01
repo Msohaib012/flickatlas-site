@@ -124952,5 +124952,772 @@ window.FA_PUBLISHED = {
     "runtime": 0,
     "providers": [],
     "providers_wtw": []
+  },
+  "1894748": {
+    "id": 1894748,
+    "type": "movie",
+    "title": "Rahul Dua: Allow Me",
+    "poster_path": "/pg3RhPM1XOn3xLwpGcP1jK26FeW.jpg",
+    "backdrop_path": "/jK7PnOpQaiak4712xVeYzHV27a5.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Rahul Dua takes a trip down memory lane, revisiting his engineering and MBA days, his experiences preparing for the CAT exam, while offering a sharp and humorous take on India's education system. In his second stand-upp special, Dua delves into the everyday absurdities of Indian life, touching upon relationships, family expectations, social norms and the chaos of adulting.",
+    "industry": "bollywood",
+    "popularity": 0,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "en",
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 72,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1273690": {
+    "id": 1273690,
+    "type": "movie",
+    "title": "The Wizard of the Emerald City, Part II",
+    "poster_path": "/ilCFiXsB8H9OZIrd7sTg1jQgDVY.jpg",
+    "backdrop_path": "/a9svbYraNNu5AL2MxbVOOHhgiZF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The heroes journey to the Purple Country and confront the witch Bastinda.",
+    "industry": "world",
+    "popularity": 2.5868,
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "trailer": {
+      "key": "b48AUEmKsEc",
+      "name": "Official Trailer (Dubbed)",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Fantasy",
+      "Family",
+      "Adventure"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "certification": "6+",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1894699": {
+    "id": 1894699,
+    "type": "movie",
+    "title": "Tilasmi",
+    "poster_path": "/rbzDoTom2rsFx1BIC9iKoC3Ka4m.jpg",
+    "backdrop_path": "/efH9Bl6pe8LyXlh3OaZR17SWnnh.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Plot to be announced.",
+    "industry": "world",
+    "popularity": 0,
+    "original_language": "ne",
+    "origin_country": [
+      "NP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "ne"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1883770": {
+    "id": 1883770,
+    "type": "movie",
+    "title": "Ata Demirer Gazinosu 2",
+    "poster_path": "/jySOr0OXY0op2RFzz7bf18MdUWZ.jpg",
+    "backdrop_path": "/8FMlJdy06CSJVsUqz5iyWnravXB.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "overview": "Produced by BKM, Ata Demirer Gazinosu 2—in which Ata Demirer blends traditional cabaret culture with stand-up comedy, storytelling, and live music by the Taşkın Sabah Orchestra—will premiere on Prime Video on New Year’s Eve, December 31. Directed by Hakan Algül, the show aims to send off 2026 with laughter through beloved songs and humorous memories.",
+    "industry": "world",
+    "popularity": 13.9937,
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Music"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "tr"
+    ],
+    "certification": "13+",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1880043": {
+    "id": 1880043,
+    "type": "movie",
+    "title": "Judgment House",
+    "poster_path": "/oCPHKmnNSdrBdM5caIKgCYWJVMv.jpg",
+    "backdrop_path": "/b2xT3E9lud4PRxvyFrOCxjbXrOA.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A failed theater director returns to his hometown for a paid gig staging a religious alternative to haunted houses.",
+    "industry": "world",
+    "popularity": 3.1024,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "tagline": "Jojo gave his life to theater... Now it's time to get paid.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "festival",
+    "runtime": 16,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1890951": {
+    "id": 1890951,
+    "type": "movie",
+    "title": "Ludwig. Christmas Special",
+    "poster_path": "/rDhkyxNOLs4D5KBfMdUkai7rIy0.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A sudden blackout at a Yorkshire hotel turns the Taylor's festivities into a locked-room murder mystery.",
+    "industry": "world",
+    "popularity": 2.4612,
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Mystery",
+      "Comedy",
+      "Crime"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2026-12-26",
+    "date_kind": "release",
+    "runtime": 57,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1878230": {
+    "id": 1878230,
+    "type": "movie",
+    "title": "Espoir de nos Ombres",
+    "poster_path": "/joaiapT0gkOiUd5MJwPyQBCY4Xc.jpg",
+    "backdrop_path": "/jMDxZFpaMQyVSMN0xoyMk9JKAIn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.4664,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "fr"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1866902": {
+    "id": 1866902,
+    "type": "movie",
+    "title": "Nothing Left But Courage",
+    "poster_path": "/itBGeicDez2m7OGRsosSHrdOCT6.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2317,
+    "original_language": "zh",
+    "origin_country": [
+      "TW"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "TW"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1859619": {
+    "id": 1859619,
+    "type": "movie",
+    "title": "Drink: The Poisoning of America",
+    "poster_path": "/tsxzUyGIdjv4zdbICKa8qxxBizJ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Featuring experts and whistleblowers, this documentary exposes how Big Alcohol spends billions on marketing and lobbying to hide alcohol’s deadly carcinogenic risks, and reveals how the industry suppresses health warnings to protect profits.",
+    "industry": "world",
+    "popularity": 0.1508,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 250000,
+    "revenue": 0,
+    "genres": [
+      "Documentary"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "festival",
+    "runtime": 91,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1856226": {
+    "id": 1856226,
+    "type": "movie",
+    "title": "Arthur Jay: To Tha Bone",
+    "poster_path": "/zoRTQQj3OIUjkLjkiZywsS2loid.jpg",
+    "backdrop_path": "/iNnm4jB11vwsAIE1MqRaz5ZtIwR.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Filmmaker James Will Day captures the raw energy and thoughts of the young independent Hip-Hop artist Arthur Jay one night at a small bar.",
+    "industry": "world",
+    "popularity": 0.1904,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "tagline": "\"This is the new era for Hip-Hop\"",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "festival",
+    "runtime": 20,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1825069": {
+    "id": 1825069,
+    "type": "movie",
+    "title": "Baaru",
+    "poster_path": "/ru0G9gBiBKAWZTRBJCK84fOjgXN.jpg",
+    "backdrop_path": "/eXa14r9nLpSnvkfjMYFv7a619RU.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Rooted in the Magar tradition of Baaru, Lali gets caught in a love triangle between two cousins, unaware that one of them is hiding his true identity. Her choice sparks a family conflict, testing the bonds of love, trust, and tradition while threatening to divide generations.",
+    "industry": "world",
+    "popularity": 0.3571,
+    "original_language": "ne",
+    "origin_country": [
+      "NP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Family"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "ne"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1824051": {
+    "id": 1824051,
+    "type": "movie",
+    "title": "Lái Chị Vào Tim Em",
+    "poster_path": "/oMnhv3uiKYFQ3Jq2TMC9kUCRerg.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.4746,
+    "original_language": "vi",
+    "origin_country": [
+      "VN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "VN"
+    ],
+    "spoken_languages": [
+      "vi"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1820982": {
+    "id": 1820982,
+    "type": "movie",
+    "title": "Vigo, Aella",
+    "poster_path": "/neENLMvZ2ZueWs3Wx3P96ZcMsOC.jpg",
+    "backdrop_path": "/uEjsnrB5xCWlO4VUORJMjRj70iI.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Beneath the humid haze of Mexico City, two ephemeral presences drift in and out of each other's lives. Vigo searches for Aella somewhere between the tangible and the imagined, while an unspoken desire keeps them at a distance. In a city where everything seems to dissolve, they long to touch, but struggle to let themselves be found.",
+    "industry": "world",
+    "popularity": 1.423,
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "tagline": "BODY. STRENGTH. LEAF.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "B-15",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 17,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1820676": {
+    "id": 1820676,
+    "type": "movie",
+    "title": "浜田省吾『ON THE ROAD 1988』",
+    "poster_path": "/acgVatOvx7oGoUrjdqNgokJpSA6.jpg",
+    "backdrop_path": "/idF3quUD4FdqnBbRTvNQZZznYqK.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2397,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Music"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1801053": {
+    "id": 1801053,
+    "type": "movie",
+    "title": "Take Over Sofia",
+    "poster_path": "/qOupsUcDItxRhKwDnoLzd8AKCMw.jpg",
+    "backdrop_path": "/gQ0Ae0IM26eMgX86hcKBgFCv4hk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Roza and Marko leave their small Bulgarian town for Sofia in search of a new life. Recruited by rival political parties, the married couple become opponents in an election campaign. Their private conflicts turn into televised confrontations as the pursuit of fame becomes a public battle for power.",
+    "industry": "world",
+    "popularity": 0.2114,
+    "original_language": "bg",
+    "origin_country": [
+      "BG"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1796599": {
+    "id": 1796599,
+    "type": "movie",
+    "title": "TEENAGE YEARS",
+    "poster_path": "/sK1qW4aiKnVyegOheckpunOVEc2.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "(Coming to YouTube) A upcoming short film capturing the essence of teenage life through the lens of a teenager and their camcorder. A raw, nostalgic glimpse into growing up, finding joy in the little things, and discovering who we are along the way. The film explores the different ways we experience our teenage years, reminding us that life can be just as meaningful when surrounded by others as it is when we’re alone with ourselves. It’s about embracing individuality, finding fun in the ordinary, and understanding that there’s no single way to experience youth.  Directed by Ethan Fernandez  Produced by Ethan Fernandez  Director of Photography  Ethan Fernandez, David Ramirez, Irson Valentin  Starting  Ethan Fernandez  Shane Fernandez  Cameron Tompkins  Irson Valentin  David Ramirez",
+    "industry": "world",
+    "popularity": 0.8337,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Documentary",
+      "Music"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1771174": {
+    "id": 1771174,
+    "type": "movie",
+    "title": "Heroic: Sabin Howard Sculpts the National WWI Memorial",
+    "poster_path": "/dMiPhILcNDTPWVVwqkwfDd8izy2.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Imagine watching Michelangelo bring the Sistine Chapel to life. HEROIC is an electrifying, behind-the-scenes cinematic journey that plunges viewers into the high-stakes world of Master Sculptor Sabin Howard.  With the eyes of a nation upon him, Howard faces an impossible deadline: to create a 58-foot-long bronze masterpiece, \"A Soldier's Journey,\" in just four years. The result will become the sculptural heart of America's new National WWI Memorial, unveiled steps from the White House on September 14, 2024.  Shot over 4,000 hours by award-winning filmmaker and producer Traci L. Slatton, HEROIC captures not only the awe-inspiring process of classical creation but the emotional and philosophical crucible of an artist wrestling with war, humanity, and the sacred purpose of art. What unfolds is more than a film; it is a testament to love, sacrifice, and the sheer will to leave something eternal behind.",
+    "industry": "world",
+    "popularity": 0.6809,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Documentary",
+      "History",
+      "War"
+    ],
+    "tagline": "Give Everything.",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 99,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1752240": {
+    "id": 1752240,
+    "type": "movie",
+    "title": "The Last Bullet",
+    "poster_path": "/wTZlDfAImNLb1j2DYTvCwqEb6LZ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Inspired by the life and career of Hoang Xuan Vinh, Vietnamese sport shooter and Vietnam's first Olympics gold medalist.",
+    "industry": "world",
+    "popularity": 0.7362,
+    "original_language": "vi",
+    "origin_country": [
+      "VN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [
+      "VN",
+      "KR"
+    ],
+    "spoken_languages": [
+      "vi",
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1751673": {
+    "id": 1751673,
+    "type": "movie",
+    "title": "arithMADtic",
+    "poster_path": "/iF7wu0p5els2YRbxSswjc0kKAcq.jpg",
+    "backdrop_path": "/oKTfWUicyBAhrpwS0et1hpV2jlF.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When a young student transfers to an elite international school, she soon finds herself drawn into a string of disturbing tragedies and inexplicable supernatural events. Determined to uncover the truth, she ventures deeper into a world where privilege masks corruption and sinister secrets lurk beneath the school's pristine facade. But as the pieces begin to fall into place, one question remains: how much is she willing to sacrifice for the truth?",
+    "industry": "world",
+    "popularity": 0.5083,
+    "original_language": "vi",
+    "origin_country": [
+      "VN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Drama",
+      "Mystery"
+    ],
+    "tagline": "Có những phép tính, đáp án là một mạng người.",
+    "status": "Post Production",
+    "production_countries": [
+      "VN"
+    ],
+    "spoken_languages": [
+      "vi",
+      "en",
+      "cn"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };

@@ -1,6 +1,6 @@
 {
  "bucket": "53",
- "count": 91,
+ "count": 92,
  "titles": {
   "movie:1008953": {
    "d": "Incoming (2024): Comedy film. Story: Their first week of high school. The biggest party of… See cast, TMDB rating 6.4/10, and release date 22 August 2024.",
@@ -1764,6 +1764,57 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>A Tropa de Goiânia! (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 12 November 2026</li><li>Director: João Lucas Ribeiro, Iuri Moreno</li><li>Genres: Documentary</li><li>Original language: PT</li><li>Spoken languages: PT</li><li>Production countries: Brazil</li></ul>\n</article>",
    "t": "A Tropa de Goiânia! (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1801053": {
+   "d": "Take Over Sofia (2027): Comedy film. Story: Roza and Marko leave their small Bulgarian town for… See cast and release date 8 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/gQ0Ae0IM26eMgX86hcKBgFCv4hk.jpg",
+   "industry": "world",
+   "k": "Take Over Sofia, Take Over Sofia movie, Take Over Sofia cast, Take Over Sofia story, Take Over Sofia box office collection, Take Over Sofia budget, Take Over Sofia review, Take Over Sofia rating, Take Over Sofia release date, Take Over Sofia Comedy, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Zlatka Raykova"
+     },
+     {
+      "@type": "Person",
+      "name": "Цецо Андреев"
+     },
+     {
+      "@type": "Person",
+      "name": "Ivayla Bakalova"
+     },
+     {
+      "@type": "Person",
+      "name": "Milen Keremedchiev"
+     }
+    ],
+    "description": "Take Over Sofia (2027): Comedy film. Story: Roza and Marko leave their small Bulgarian town for… See cast and release date 8 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Isidor Karadimov"
+     }
+    ],
+    "genre": [
+     "Comedy"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/gQ0Ae0IM26eMgX86hcKBgFCv4hk.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1801053",
+    "name": "Take Over Sofia",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1801053"
+   },
+   "modified": "",
+   "published": "2027-01-01",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Take Over Sofia (2027)</h1>\n<p class=\"ssr-lead\">Roza and Marko leave their small Bulgarian town for Sofia in search of a new life. Recruited by rival political parties, the married couple become opponents in an election campaign. Their private conflicts turn into televised confrontations as the pursuit of fame becomes a public battle for power.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 January 2027</li><li>Director: Isidor Karadimov</li><li>Genres: Comedy</li><li>Original language: BG</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Zlatka Raykova as Roza</li><li>Цецо Андреев as Marko</li><li>Ivayla Bakalova as Monika</li><li>Milen Keremedchiev as George Aleksiev</li></ul>\n</article>",
+   "t": "Take Over Sofia (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:1812553": {
    "d": "Unboxing (2026): Science Fiction/Drama film. See cast and release date 8 November 2026.",

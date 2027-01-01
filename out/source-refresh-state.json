@@ -1,10 +1,10 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2027-01-01T12:54:21Z",
-   "last_run": "2027-01-01T12:54:21Z",
+   "last_attempt_at": "2027-01-01T18:54:58Z",
+   "last_run": "2027-01-01T18:54:58Z",
    "last_status": "success",
-   "last_success": "2027-01-01T12:54:21Z",
+   "last_success": "2027-01-01T18:54:58Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
@@ -33,11 +33,11 @@
    "detail": "reader timed out; last-good staging retained"
   },
   "ott_digital": {
-   "last_attempt_at": "2027-01-01T16:52:36Z",
-   "last_run": "2027-01-01T16:52:36Z",
+   "last_attempt_at": "2027-01-01T18:55:06Z",
+   "last_run": "2027-01-01T18:55:06Z",
    "last_status": "failed",
    "last_success": "2027-01-01T03:06:15Z",
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "detail": "invalid release_dates response for 1874645"
   },
   "wp_boxoffice": {
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2027-01-01T18:02:59Z"
+ "updated_at": "2027-01-01T18:55:06Z"
 }
