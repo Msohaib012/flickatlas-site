@@ -153,8 +153,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2027-01-01T06:52:18Z",
-   "last_attempt": "2027-01-01T06:52:18Z",
+   "last_success": "2027-01-01T12:54:21Z",
+   "last_attempt": "2027-01-01T12:54:21Z",
    "status": "success"
   },
   "sacnilk_boxoffice": {
@@ -201,8 +201,8 @@
     1
    ],
    "interval_hours": 4,
-   "last_success": "2027-01-01T08:58:38Z",
-   "last_attempt": "2027-01-01T08:58:38Z",
+   "last_success": "2027-01-01T12:59:25Z",
+   "last_attempt": "2027-01-01T12:59:25Z",
    "status": "success"
   },
   "wp_boxoffice": {
@@ -343,8 +343,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2027-01-01T11:04:23Z",
-   "last_attempt": "2027-01-01T11:04:23Z",
+   "last_success": "2027-01-01T13:09:40Z",
+   "last_attempt": "2027-01-01T13:09:40Z",
    "status": "success"
   },
   "home_boxoffice_worldwide": {
@@ -370,8 +370,8 @@
    ],
    "interval_hours": 3,
    "last_success": "2027-01-01T09:58:39Z",
-   "last_attempt": "2027-01-01T09:58:39Z",
-   "status": "success"
+   "last_attempt": "2027-01-01T13:09:40Z",
+   "status": "failure"
   },
   "gemini_reviews": {
    "hours_utc": [
@@ -439,8 +439,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2027-01-01T11:04:14Z",
-   "last_attempt": "2027-01-01T11:04:14Z",
+   "last_success": "2027-01-01T13:09:29Z",
+   "last_attempt": "2027-01-01T13:09:29Z",
    "status": "success"
   },
   "overseas_ai": {
@@ -497,8 +497,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2027-01-01T11:04:23Z",
-   "last_attempt": "2027-01-01T11:04:23Z",
+   "last_success": "2027-01-01T13:09:40Z",
+   "last_attempt": "2027-01-01T13:09:40Z",
    "status": "success"
   },
   "advance_booking": {
@@ -529,8 +529,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2027-01-01T07:22:19Z",
-   "last_attempt": "2027-01-01T07:22:19Z",
+   "last_success": "2027-01-01T13:09:40Z",
+   "last_attempt": "2027-01-01T13:09:40Z",
    "status": "success"
   },
   "stats_health": {
@@ -580,8 +580,8 @@
    ],
    "interval_hours": 12,
    "last_success": "2027-01-01T03:06:15Z",
-   "last_attempt": "2027-01-01T03:06:15Z",
-   "status": "success"
+   "last_attempt": "2027-01-01T12:54:54Z",
+   "status": "failed"
   },
   "keywords_refresh": {
    "hours_utc": [
