@@ -128,6 +128,180 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 01 Jan 2027 18:00:21 GMT"
   },
+  "ulf44g": {
+    "id": "ulf44g",
+    "type": "news",
+    "headline": "Stephen King's Cult Classic Horror Thriller Lands on Paramount+ for January 2027",
+    "dek": "Both the celebrated 1989 original adaptation and its 2019 remake have arrived on streaming platforms, putting Stephen King's most terrifying tale back in the spotlight.",
+    "entities": {
+      "people": [
+        "Stephen King",
+        "Mary Lambert",
+        "Tabitha King",
+        "Dale Midkiff",
+        "Fred Gwynne",
+        "Jason Clarke",
+        "John Lithgow"
+      ],
+      "titles": [
+        "Carrie",
+        "The Shining",
+        "Misery",
+        "It",
+        "Revival",
+        "The Long Walk",
+        "Pet Sematary"
+      ]
+    },
+    "keywords": [
+      "Pet Sematary streaming",
+      "Stephen King Pet Sematary",
+      "Pet Sematary 1989 and 2019",
+      "Paramount Plus January 2027 releases"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2025/09/msdpese_ec007.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Stephen King's Cult Classic Horror Thriller Lands on Paramount+ for January 2027",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 18:00:20 GMT"
+  },
+  "1yivceo": {
+    "id": "1yivceo",
+    "type": "news",
+    "headline": "Jennifer Connelly’s Classic 1990 Thriller 'The Hot Spot' Lands on Free Streaming",
+    "dek": "Dennis Hopper's neo-noir erotic thriller starring Don Johnson, Jennifer Connelly, and Virginia Madsen is now available to watch for free on Plex.",
+    "entities": {
+      "people": [
+        "Jennifer Connelly",
+        "Don Johnson",
+        "Virginia Madsen",
+        "Dennis Hopper",
+        "Charles Williams",
+        "Nona Tyson",
+        "Robert Mitchum",
+        "Mike Figgis",
+        "Jerry Hardin",
+        "William Sadler",
+        "Melanie Griffith",
+        "Dakota Johnson",
+        "Paul Lewis",
+        "Stephen Ujlaki",
+        "Bill Gavin",
+        "Charles Martin Smith"
+      ],
+      "titles": [
+        "The Hot Spot",
+        "Hell Hath No Fury",
+        "Dead Calm",
+        "Colors",
+        "Leaving Las Vegas",
+        "The X-Files",
+        "Die Hard 2"
+      ]
+    },
+    "keywords": [
+      "The Hot Spot streaming",
+      "Jennifer Connelly The Hot Spot",
+      "Don Johnson Plex movie",
+      "Dennis Hopper 1990 thriller"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/jennifer-connelly.jpg?w=1200&amp;h=675&amp;fit=crop",
+        "caption": "Jennifer Connelly’s Classic 1990 Thriller 'The Hot Spot' Lands on Free Streaming",
+        "source": "Collider"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 18:00:18 GMT"
+  },
+  "2dorr0": {
+    "id": "2dorr0",
+    "type": "news",
+    "headline": "2027 Critics Choice Awards: Five Burning Questions Ahead of Sunday's Ceremony",
+    "dek": "As the 2027 Critics Choice Awards approach, critics and prognosticators weigh in on major races involving Christopher Nolan's The Odyssey, the documentary hybrid You Can See Everything, and other top contenders.",
+    "entities": {
+      "people": [
+        "Ethan Alter",
+        "Janelle James",
+        "Christopher Nolan",
+        "Olivia Wilde",
+        "Florence Pugh",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Elizabeth Holmes",
+        "Amanda Seyfried",
+        "Samantha Morton",
+        "Tao Okamoto",
+        "Penélope Cruz",
+        "Anne Hathaway",
+        "Sophie Okonedo",
+        "Jessie Buckley",
+        "Rose Byrne",
+        "Sope Dirisu",
+        "Jeon De-yeon",
+        "John Turturro",
+        "Andrew Scott",
+        "John Malkovich",
+        "Matt Damon",
+        "Ryan Gosling",
+        "Anthony Ippolito",
+        "Inde Navarrette",
+        "Sandra Hüller",
+        "Emily Blunt",
+        "Lee Chang-dong"
+      ],
+      "titles": [
+        "The Odyssey",
+        "Furious",
+        "The Invite",
+        "The Pitt",
+        "Widow's Bay",
+        "East of Eden",
+        "You Can See Everything",
+        "Hamnet",
+        "My Father's Shadow",
+        "Possible Love",
+        "The Only Living Pickpocket in New York",
+        "Elsinore",
+        "The Debut",
+        "Obsession",
+        "Rose",
+        "Disclosure Day",
+        "Wild Horse Nine",
+        "All of a Sudden",
+        "Mouse",
+        "Project Hail Mary",
+        "I Play Rocky",
+        "Minotaur",
+        "Fatherland",
+        "Fjord",
+        "Toy Story 5",
+        "Wildwood",
+        "Coyote vs. Acme",
+        "Tangles",
+        "Ray Gunn",
+        "Hoppers"
+      ]
+    },
+    "keywords": [
+      "Critics Choice Awards 2027",
+      "The Odyssey Christopher Nolan",
+      "You Can See Everything film",
+      "John Malkovich Wild Horse Nine",
+      "Julianne Moore The Debut"
+    ],
+    "images": [
+      {
+        "url": "https://www.goldderby.com/wp-content/uploads/2026/12/CCA-Questions.jpg?w=650",
+        "caption": "2027 Critics Choice Awards: Five Burning Questions Ahead of Sunday's Ceremony",
+        "source": "Gold Derby"
+      }
+    ],
+    "published": "Fri, 01 Jan 2027 18:00:00 +0000"
+  },
   "1f72eq4": {
     "id": "1f72eq4",
     "type": "news",
@@ -2404,6 +2578,66 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 01 Jan 2027 04:25:21 +0000"
   },
+  "hes9c5": {
+    "id": "hes9c5",
+    "type": "news",
+    "headline": "Subhrajit Mitra Announces Two-Part Biopic on Sri Ramakrishna, 1st Instalment Set for Kali Puja 2027",
+    "dek": "National Award-winning filmmaker Subhrajit Mitra is developing Yugavatar Sri Ramakrishna, an expansive two-part biographical feature chronicling the spiritual journey of Sri Ramakrishna Paramahamsa.",
+    "entities": {
+      "people": [
+        "Subhrajit Mitra",
+        "Sri Ramakrishna Paramahamsa",
+        "Gadadhar Chattopadhyay",
+        "Swami Vivekananda",
+        "Sri Sarada Devi",
+        "Maharshi Debendranath Tagore",
+        "Keshab Chandra Sen",
+        "Ishwar Chandra Vidyasagar",
+        "Girish Chandra Ghosh",
+        "Binodini Dasi",
+        "Mahendranath Gupta",
+        "Dr Mahendralal Sarkar",
+        "Swami Saradananda",
+        "Romain Rolland",
+        "Achintya Kumar Sengupta",
+        "F. Max Müller",
+        "Christopher Isherwood",
+        "Swami Gambhirananda",
+        "Adi Shankaracharya",
+        "Rabindranath Tagore",
+        "Ramprasad Sen",
+        "Kamalakanta Bhattacharya",
+        "Swami Ranganathananda Maharaj"
+      ],
+      "titles": [
+        "Yugavatar Sri Ramakrishna",
+        "Part One: Lilaprasanga",
+        "Part Two: Kathamrita",
+        "Sri Sri Ramakrishna Lilaprasanga",
+        "Sri Sri Ramakrishna Kathamrita",
+        "The Life of Ramakrishna",
+        "My Master",
+        "Paramapurush Sri Sri Ramakrishna",
+        "Ramakrishna: His Life and Sayings",
+        "Ramakrishna and His Disciples",
+        "Sri Ramakrishna Bhaktamalika"
+      ]
+    },
+    "keywords": [
+      "Subhrajit Mitra Sri Ramakrishna biopic",
+      "Yugavatar Sri Ramakrishna movie",
+      "Lilaprasanga Kathamrita film",
+      "Subhrajit Mitra upcoming movie"
+    ],
+    "images": [
+      {
+        "url": "https://filmfare.wwmindia.com/content/2026/dec/subhrajit-mitra-announces-two-part-biopic-on-sri-ramakrishna-1st-instalment-set1798729234.jpg",
+        "caption": "Subhrajit Mitra Announces Two-Part Biopic on Sri Ramakrishna, 1st Instalment Set for Kali Puja 2027",
+        "source": "Filmfare"
+      }
+    ],
+    "published": "2027-01-01T09:46:08+05:30"
+  },
   "lugicj": {
     "id": "lugicj",
     "type": "news",
@@ -4677,145 +4911,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 31 Dec 2026 19:04:13 +0530"
-  },
-  "libbva": {
-    "id": "libbva",
-    "type": "news",
-    "headline": "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
-    "dek": "Rohit Shetty's upcoming comedy entertainer Golmaal 5 has cleared the Central Board of Film Certification with a U/A rating and zero cuts, boasting a total runtime of 160 minutes ahead of its theatrical release.",
-    "entities": {
-      "people": [
-        "Rohit Shetty",
-        "Ajay Devgn",
-        "Arshad Warsi",
-        "Shreyas Talpade",
-        "Akshay Kumar",
-        "Sharman Joshi"
-      ],
-      "titles": [
-        "Golmaal 5",
-        "Golmaal: Fun Unlimited",
-        "Golmaal 3",
-        "Dhamaal 4",
-        "Raid 2",
-        "Son of Sardaar 2"
-      ]
-    },
-    "keywords": [
-      "Golmaal 5",
-      "Rohit Shetty",
-      "Ajay Devgn",
-      "Akshay Kumar"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.sacnilk.com/image/news300/1000029423.jpg",
-        "caption": "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
-        "source": "Sacnilk"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 13:03:58 +0000"
-  },
-  "1umi050": {
-    "id": "1umi050",
-    "type": "news",
-    "headline": "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
-    "dek": "Amazon MGM Studios has officially slated the streaming premiere date for the crime comedy How to Rob a Bank, starring Nicholas Hoult and Zoë Kravitz.",
-    "entities": {
-      "people": [
-        "Nicholas Hoult",
-        "Zoë Kravitz",
-        "David Leitch",
-        "Mark Bianculli",
-        "Anna Sawai",
-        "Rhenzy Feliz",
-        "Pete Davidson",
-        "John C. Reilly",
-        "Christian Slater",
-        "Tati Gabrielle",
-        "Paul Sparks",
-        "Young Mazino"
-      ],
-      "titles": [
-        "How to Rob a Bank",
-        "The Batman"
-      ]
-    },
-    "keywords": [
-      "How to Rob a Bank film",
-      "Nicholas Hoult How to Rob a Bank",
-      "Zoë Kravitz How to Rob a Bank",
-      "How to Rob a Bank streaming date",
-      "MGM plus How to Rob a Bank"
-    ],
-    "images": [
-      {
-        "url": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/warnerb.webp?resize=1200,630",
-        "caption": "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
-        "source": "ComingSoon.net"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 13:00:00 +0000"
-  },
-  "e4xtyo": {
-    "id": "e4xtyo",
-    "type": "news",
-    "headline": "Tiffani Thiessen Jokes Husband Brady Smith Wants to Break the Internet in New TikTok",
-    "dek": "Following her massively viral cocktail-spilling video, the Saved by the Bell star shares a lighthearted birthday post featuring her husband, Brady Smith.",
-    "entities": {
-      "people": [
-        "Tiffani Thiessen",
-        "Brady Smith",
-        "Kelly Kapowski",
-        "Lil Jon",
-        "Harper Renn",
-        "Holt"
-      ],
-      "titles": [
-        "Saved by the Bell",
-        "Beverly Hills, 90210",
-        "Alexa Katie",
-        "Snap Yo Fingers"
-      ]
-    },
-    "keywords": [
-      "Tiffani Thiessen TikTok",
-      "Brady Smith birthday",
-      "Tiffani Thiessen cocktail video",
-      "Saved by the Bell star"
-    ],
-    "images": [
-      {
-        "url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/bltf3eda2d255b87560/6b36505375aa85772acd38a8/tiffani-thiesson.png",
-        "caption": "Tiffani Thiessen Jokes Husband Brady Smith Wants to Break the Internet in New TikTok",
-        "source": "LADbible"
-      }
-    ],
-    "published": "2026-12-31T12:54:19.976Z"
-  },
-  "h95j5m": {
-    "id": "h95j5m",
-    "type": "news",
-    "headline": "Jawaharlal Nehru University Engineering Student Arrested for Roommate Murder",
-    "dek": "A 20-year-old engineering student at Jawaharlal Nehru University has been arrested by Delhi Police for the alleged murder of his roommate following ongoing disputes.",
-    "entities": {
-      "people": [],
-      "titles": []
-    },
-    "keywords": [
-      "JNU student arrested",
-      "Jawaharlal Nehru University murder",
-      "JNU hostel room killing",
-      "Delhi Police JNU case"
-    ],
-    "images": [
-      {
-        "url": "https://cdn-english.zeenews.com/sites/default/files/2026/12/31/11421-1-2026-12-31t101423872.jpg",
-        "caption": "Jawaharlal Nehru University Engineering Student Arrested for Roommate Murder",
-        "source": "Zee News — Entertainment"
-      }
-    ],
-    "published": "2026-12-31T12:52:23Z"
   },
   "1m0n62f": {
     "id": "1m0n62f",

@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T18:52:20Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": {
-     "candidates": 459,
-     "detail": "RSS/Atom items across 136 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Happy New Year 2027: From Heartfelt Wishes To WhatsApp Status, Here's Everything You Can Share With Loved Ones",
-      "Indian Idol 17 Full Contestants List: Aaroh Shankar, Rishika Roy, Satyajit Deb Roy- Who Will Reach Top 16",
-      "Kashika Kapoor Opens Up About Struggles As Outsider: Would Cry In Shower After Rejections- EXCLUSIVE",
-      "Yeh Rishta Kya Kehlata Hai: Samridhii Shukla On Working With Rohit Purohit: There Is So Much...'- EXCLUSIVE",
-      "Chiranjeevi as Supervisor Satyam: What We Know About Kaaka",
-      "Koffee With Karan 9 Episode 12 Dailymotion: Who Won Best Rapid Fire? Great Koffee Guest Winner Is...",
-      "SLB Or Imtiaz Ali- Who Is Kanikka Kapur's Dream Director? Rangbaaz Actress Reveals Hidden Talent- EXCLUSIVE",
-      "Indian Idol Legends Return Winner Ashish Reveals Marathi Serial Inspired His Singing Journey- EXCLUSIVE",
-      "Tum Dena Saath Mera 2 EXCLUSIVE: Tanish Mahendru Reveals What Makes His Bond With Shabir Ahluwalia Special",
-      "Will Sardarnipreet Participate In Bigg Boss? Anupamaa Actress Reveals Her Choice- EXCLUSIVE",
-      "Salman-Tiger's Fitness Coach Raakesh Yadhav Reveals His Biggest New Year 2027 Resolution - EXCLUSIVE",
-      "Koffee With Karan Season 9 Finale: SRK, Vicky Kaushal And Diljit Dosanjh On One Couch? Here's What We Know",
-      "Ranveer Singh and Aditya Dhar to Reunite After Dhurandhar; Film to Go On Floors in July 2027",
-      "goodbye 2026 8 controversies ft bollywood celebs 87994.html",
-      "peter walker hollywoods original marlboro man and veteran actor passes away at 99_ 87992.html",
-      "year ender 2026 performances that stood out in tamil cinema this year 87991.html",
-      "exclusive i have tried to run away from acting but it keeps pulling me back pragati srivastava 87990.html",
-      "year ender 2026 ranveer singh kani kusruti suhana khan more performances that stood out 87986.html",
-      "rajinikanth showers praise on irandu vaanam team ram kumar calls meeting unforgettable 87989.html",
-      "love today actor ivana announces engagement shares pictures from intimate ceremony 87988.html"
-     ],
-     "updated": [],
-     "count": 373,
-     "detail": "383 stories, 4 duplicates removed, 76 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-31T19:52:01Z",
     "run_id": "53028376249",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "254 stories, 3 duplicates removed, 5 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T19:52:37Z",
-    "run_id": "53028376249",
+    "run_at": "2027-01-01T19:51:26Z",
+    "run_id": "53190573544",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 245,
+     "detail": "RSS/Atom items across 136 sources; 2 source(s) errored"
     },
     "changed": {
      "added": [
-      "Rishab Shetty Celebrates A Decade Of Kirik Party With Nostalgic Photo Dump",
-      "HBO Reveals Harry Potter Episode 3 Runtime",
-      "King Day 7 Box Office: Shah Rukh Khan's Action-Drama Crosses Rs. 400 Crores Worldwide",
-      "Why Netflix’s Norse Mythology Series Ragnarok Is the Ideal Binge-Watch Despite Its Controversial Finale"
+      "ScoutOP Confirms Breakup With Kaashvi After Bigg Boss 20; Reveals Real Reason Behind Their Split",
+      "A trumpet, a spotlight, and an ID badge: what is Naslen up to in Dapram Brocode?",
+      "The Story Behind Samuel L. Jackson's Frisco King ‘Who F—ed Up?’ T-Shirts Has Me Laughing",
+      "Mckenna Grace’s Hunger Games Prequel Takes Over Digital After Leaving 2K Theaters",
+      "We Officially Ranked the 8 Best Sci-Fi Movies of the 2010s",
+      "Jennifer Connelly’s (Very) R-Rated 130-Minute Thriller Is Officially Coming to Free Streaming 36 Years Later",
+      "3 Incredibly Divisive Alien Sci-Fi Movies & 1 Classic Hit Peacock Streaming Today",
+      "First Promo Teaser for '50 Years of Star Wars' Celebrations in 2027",
+      "One More '2026 Film Tribute' Video Recap of the Past Year in Cinema",
+      "Stephen King's 103-Minute Cult Thriller Based on His Most Terrifying Book Arrives on Streaming",
+      "3 Great HBO Max Series to Binge-Watch This Weekend (Jan 2-3)",
+      "The Elder Scrolls 2: Daggerfall Returns In January 2027 With A Fan-Made Overhaul",
+      "ABC Legitimizes High Potential’s Main Character Exit",
+      "Anne Rice’s Immortal Universe Crossover Plans Get New Update From Mayfair Witches Showrunners",
+      "A 1996 PlayStation 1 Masterpiece Is Finally Getting An Official Remaster",
+      "Best Anime Main Characters of 2026: Screen Awards Nominees",
+      "New Green Lantern Writers Are Putting On A Masterclass In Character Building",
+      "Chrono Trigger Meets Final Fantasy And Zelda In New PS1-Inspired Game",
+      "Every MCU Character Replaced By A Variant",
+      "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 239,
+     "detail": "245 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-01T19:51:57Z",
+    "run_id": "53190573544",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "2027 Critics Choice Awards: Five Burning Questions Ahead of Sunday's Ceremony",
+      "Subhrajit Mitra Announces Two-Part Biopic on Sri Ramakrishna, 1st Instalment Set for Kali Puja 2027",
+      "Stephen King's Cult Classic Horror Thriller Lands on Paramount+ for January 2027",
+      "Jennifer Connelly’s Classic 1990 Thriller 'The Hot Spot' Lands on Free Streaming"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-31T21:52:31Z",
-    "run_id": "53043911112",
-    "status": "success",
-    "checked": {
-     "candidates": 885,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 883, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,26 +1900,27 @@
      "detail": "now 905, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-31T19:53:12Z",
-    "run_id": "53028376249",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-01T19:51:58Z",
+    "run_id": "53190573544",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 907,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 905, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2461,27 +2444,26 @@
      "count": 8
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T19:10:05Z",
-    "run_id": "53020173520",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-01T19:52:30Z",
+    "run_id": "53190573544",
     "status": "success",
     "checked": {
-     "candidates": 932,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2879,19 +2861,27 @@
      "detail": "+0 new rows, 12 updated rows, 869 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T19:51:58Z",
+    "run_id": "53190573544",
+    "status": "success",
+    "checked": {
+     "candidates": 939,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 869 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3128,32 +3118,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-01T19:52:28Z",
+    "run_id": "53190573544",
+    "status": "success",
+    "checked": {
+     "candidates": 1438,
+     "detail": "released movies without a review; examined 12, Tavily searches: 24"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-31T19:53:11Z",
-    "run_id": "53028376249",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Rishab Shetty Celebrates A Decade Of Kirik Party With Nostalgic Photo Dump",
-      "HBO Reveals Harry Potter Episode 3 Runtime",
-      "Why Netflix’s Norse Mythology Series Ragnarok Is the Ideal Binge-Watch Despite Its Controversial Finale",
-      "King Day 7 Box Office: Shah Rukh Khan's Action-Drama Crosses Rs. 400 Crores Worldwide"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3685,19 +3669,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-01T19:52:29Z",
+    "run_id": "53190573544",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "2027 Critics Choice Awards: Five Burning Questions Ahead of Sunday's Ceremony",
+      "Stephen King's Cult Classic Horror Thriller Lands on Paramount+ for January 2027",
+      "Jennifer Connelly’s Classic 1990 Thriller 'The Hot Spot' Lands on Free Streaming",
+      "Subhrajit Mitra Announces Two-Part Biopic on Sri Ramakrishna, 1st Instalment Set for Kali Puja 2027"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3965,65 +3962,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-01T19:51:30Z",
+    "run_id": "53190573544",
+    "status": "success",
+    "checked": {
+     "candidates": 13,
+     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 6 new detected"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0
+    },
+    "reason": "no-new-data"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T18:52:57Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": {
-     "candidates": 510,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 37,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 36,
-      "pk_movies": 17
-     },
-     "picked": 20,
-     "skipped": 0,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "The Unicorn That Said No (1619903)",
-      "VAZHITHIRIVU (1831050)",
-      "Fatima (1770195)",
-      "A Cool Fish 3 (1357301)",
-      "Hvad stiller vi op med far? (1762653)",
-      "Kazım: The Voice of Rebellion (1764175)",
-      "O Homem do Fraque Verde (1717013)",
-      "Breaking the Machine: Making the Hunger Games: Sunrise on the Reaping (1892333)",
-      "Damien Gillard - Rude (1702045)",
-      "Delitto al Club Privé (1698024)",
-      "Gone Part Three (1680032)",
-      "Knee High By the Fourth of July (1668391)",
-      "Ночной гость (1667840)",
-      "Dirty Angel (1608560)",
-      "Zac Power (1566727)",
-      "Aquí (1548931)",
-      "Old New Former (1464326)",
-      "The Riverbank (1405205)",
-      "Ningsih: Dendam Arwah Penghuni Pabrik Tahu (1358215)",
-      "Danger in the Dorm (1300104)"
-     ],
-     "updated": [],
-     "count": 20
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4344,31 +4302,19 @@
      "count": 19
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-31T18:53:27Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 373 still unprocessed; today by category: movies 13/6, tv_dramas 17/4, episodes 0/2, box_office 7/6, celebrities_events 13/5, upcoming_releases 7/4, ott_streaming 7/4, trailers 2/3, awards 2/2, music_ost 2/2, viral 6/2"
-    },
-    "changed": {
-     "added": [
-      "Koffee With Karan Season 9 Semi-Finale Crowns Top Guests and Awards",
-      "Secret R-Rated King Kong Indie Reboot Teaser Surfaces Online",
-      "Samridhii Shukla Celebrates 1000 Episodes of Yeh Rishta Kya Kehlata Hai and Praises Co-star Rohit Purohit",
-      "Why The Canceled Netflix Fantasy Series Dead Boy Detectives Is Still Worth Your Weekend"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4874,26 +4820,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-01T19:51:57Z",
+    "run_id": "53190573544",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 239 still unprocessed; today by category: movies 9/6, tv_dramas 13/4, episodes 0/2, box_office 11/6, celebrities_events 14/5, upcoming_releases 9/4, ott_streaming 9/4, trailers 4/3, awards 3/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "2027 Critics Choice Awards: Five Burning Questions Ahead of Sunday's Ceremony",
+      "Subhrajit Mitra Announces Two-Part Biopic on Sri Ramakrishna, 1st Instalment Set for Kali Puja 2027",
+      "Stephen King's Cult Classic Horror Thriller Lands on Paramount+ for January 2027",
+      "Jennifer Connelly’s Classic 1990 Thriller 'The Hot Spot' Lands on Free Streaming"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-31T18:54:51Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": {
-     "candidates": 88,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5224,24 +5175,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5586,24 +5532,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 68,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5918,24 +5864,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 79,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6185,19 +6126,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6432,19 +6373,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6734,19 +6675,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6987,19 +6928,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7229,19 +7170,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7490,6 +7431,16 @@
     "category": "Trending News",
     "run_at": "2027-01-01T19:07:30Z",
     "run_id": "53183343568",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -8030,21 +7981,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 111,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-31T19:53:22Z",
     "run_id": "53028376249",
     "status": "skipped",
@@ -8281,24 +8217,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-31T19:10:54Z",
-    "run_id": "53020173520",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 14264,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8548,8 +8479,18 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2027-01-01T19:07:30Z"
+ "updated_at": "2027-01-01T19:52:40Z"
 }
