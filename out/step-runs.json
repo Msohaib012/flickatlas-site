@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T09:51:57Z",
-    "run_id": "52942822044",
-    "status": "success",
-    "checked": {
-     "candidates": 239,
-     "detail": "RSS/Atom items across 136 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Aditya Dhar’s B62 studios leases three commercial properties in Mumbai’s Bandra for Rs 15.79 crores",
-      "Bollywood Party Songs for Your New Year’s Eve Playlist",
-      "Ginny & Georgia Season 4: 5 Unanswered Questions Netflix’s Returning Series Needs To Address",
-      "Rajinikanth Box Office Report Card 2026: A Glorious Year For The Superstar With A 100% Success Rate!",
-      "King Box Office VS Top 5 Opening Weeks Of 2026: Shah Rukh Khan Already Claims 5th Spot Even Before The Last Day Of The Week Begins!",
-      "Irandu Vaanam Worldwide Box Office Day 6: Becomes Vishnu Vishal’s Highest-Grossing Film Ever, Ranks 6th Among Mamitha Baiju’s Top Grossers",
-      "Blockbuster Irandu Vaanam Reportedly Bags 33 Crore OTT and Satellite Deal",
-      "From Drishyam 3 2 to Welcome 3: How Franchise Films Reshaped Bollywood's Box Office in 2026",
-      "'King' box office collection day 8 (LIVE)",
-      "Hollywood films that crossed USD 1 billion in 2026",
-      "Pawan Kalyan visits Karnataka temples, donates Rs 24 lakh for annadana",
-      "'Seyon' director Sivakumar denies creative differences with Sivakarthikeyan",
-      "Lily Collins, Philippine Leroy-Beaulieu pose with their Emily in Paris wax figures in Paris",
-      "10 best underrated films of 2026: From Pyre to Babita Singh Reporting",
-      "Best of 2026: Ranveer Singh-Deepika Padukone, Sonam Kapoor-Anand Ahuja, Samantha Ruth Prabhu-Raj Nidimoru, Celebrities Who Embraced Parenthood This Year",
-      "Russia Has Effectively Banned One Of 2027's Biggest Games",
-      "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
-      "Robert Eggers’ ‘Werwulf’ Denied Certification In India",
-      "Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer’s “Lost” Years",
-      "The Daily SpoilerTV Community Open Discussion Thread - 31st December 2026"
-     ],
-     "updated": [],
-     "count": 230,
-     "detail": "231 stories, 1 duplicates removed, 8 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-31T10:54:38Z",
     "run_id": "52951177258",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "256 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T10:54:57Z",
-    "run_id": "52951177258",
+    "run_at": "2027-01-01T10:51:46Z",
+    "run_id": "53127990216",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 314,
+     "detail": "RSS/Atom items across 136 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "Italy Box Office Surges in 2026 Driven by The Odyssey and Buen Camino",
-      "Robert Eggers horror film Werwulf denied certification by CBFC for graphic content",
-      "Dune: Part Three Set to Open in China Following Dalai Lama Costume Controversy",
-      "Lust The Series Episode 3 Delayed: Why the Thai BL Drama Is Skipping Its New Year Release"
+      "Irandu Vaanam Box Office Collection Day 8: Vishnu Vishal And Mamitha Baiju's Film Crosses ₹101 Crore Worldwide",
+      "Mahhi Vij Father Death: Actress's Father Vinod Vij Passes Away On New Year's Day After Suffering Heart Attack",
+      "Samantha Ruth Prabhu, Raj Nidimoru Welcome 2027 Together, First Public Appearance After Baby Dev's Birth",
+      "The Hunger Games: Sunrise On The Reaping: Can Its North American Run Reach The Break-Even Mark?",
+      "Shah Rukh Khan's 'King' box office collection Day 9 [LIVE]",
+      "Yogi Babu thanks film industry after featuring in 16 films in 2026",
+      "From Varun's daughter time to Suniel's candlelit dinner, how Bollywood stars welcomed 2027 - PICS",
+      "Sunny Deol's 'Suryaa' gets CBFC clearance after legal storm over portrayal of doctors",
+      "RGV praises ‘Spirit’ pre-teaser, takes dig at big-budget films",
+      "Emma Heming Willis celebrates 19th anniversary with Bruce Willis",
+      "Exclusive | Rashmika Mandanna on completing 10 years: I wanted to do variety of characters",
+      "Exclusive | Rashmika Mandanna on public scrutiny: You’re not going to be everyone’s cup of tea",
+      "Inside Bollywood’s New Year 2027: Varun Dhawan shares photos with daughter Lara as Hrithik Roshan celebrates with Javed, Farhan Akhtar and family",
+      "Mysaa Twitter review: Rashmika Mandanna’s fierce avatar wins praise, but film's incoherent narrative and weak 2nd half disappoint fans",
+      "Nushrratt Bharuccha looks back at 2026 before spinal fracture",
+      "Pokémon GO Officially Celebrates One of Ash’s Strongest Pokémon With a 3-Hour Event",
+      "3 Best Movies on Netflix This Weekend (Jan 2-3)",
+      "‘Harry Potter’ Readers Only Need to Revisit 2 Chapters Before HBO’s Next Episode",
+      "Lee Child Replaces His Brother With New Co-Author For 2027 Reacher Book",
+      "Best Fantasy Books Of The 20th Century"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 263,
+     "detail": "275 stories, 1 duplicates removed, 39 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-01T10:52:06Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Coronation Street Prepares for Devastating Fire and Special Caregiver Episode in Debbie and Ronnie Storyline",
+      "Meet the Fresh Voices and Debut Directors Shaping Cinema in 2027",
+      "Heo Nam Jun Dives Into High-Stakes Inheritance Battle in Deadly Rich Teaser",
+      "ICICI Bank restores digital banking services after hours-long New Year’s Eve outage"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-31T12:52:31Z",
-    "run_id": "52967752566",
-    "status": "success",
-    "checked": {
-     "candidates": 885,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 883, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,30 +1900,27 @@
      "detail": "now 905, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-01T10:52:07Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": {
+     "candidates": 907,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 905, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-31T11:11:23Z",
-    "run_id": "52951177258",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1beq8tw",
-      "utptna",
-      "1svpsrb"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2448,27 +2427,31 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-01T11:04:16Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1lsc3br",
+      "d5eea9",
+      "q2ptdc",
+      "1q3m7fl"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T09:52:46Z",
-    "run_id": "52942822044",
-    "status": "success",
-    "checked": {
-     "candidates": 932,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2866,19 +2849,27 @@
      "detail": "+0 new rows, 12 updated rows, 869 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T11:04:12Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": {
+     "candidates": 939,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 869 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3115,32 +3106,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-31T11:11:22Z",
-    "run_id": "52951177258",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Italy Box Office Surges in 2026 Driven by The Odyssey and Buen Camino",
-      "Robert Eggers horror film Werwulf denied certification by CBFC for graphic content",
-      "Dune: Part Three Set to Open in China Following Dalai Lama Costume Controversy",
-      "Lust The Series Episode 3 Delayed: Why the Thai BL Drama Is Skipping Its New Year Release"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3673,19 +3651,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-01T11:04:15Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Coronation Street Prepares for Devastating Fire and Special Caregiver Episode in Debbie and Ronnie Storyline",
+      "Heo Nam Jun Dives Into High-Stakes Inheritance Battle in Deadly Rich Teaser",
+      "ICICI Bank restores digital banking services after hours-long New Year’s Eve outage",
+      "Meet the Fresh Voices and Debut Directors Shaping Cinema in 2027"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3955,19 +3946,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4289,31 +4280,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-31T09:52:45Z",
-    "run_id": "52942822044",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 230 still unprocessed; today by category: movies 7/6, tv_dramas 7/4, episodes 0/2, box_office 5/6, celebrities_events 9/5, upcoming_releases 4/4, ott_streaming 4/4, trailers 1/3, awards 2/2, music_ost 0/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Producers of Shah Rukh Khan's 'King' Issue Public Apology Over Durga Puja Fight Scene",
-      "Arijit Singh Ditches Car for Scooty to Beat Goa Traffic Jam and Reach Concert on Time",
-      "Pasadena Rose Parade Postponed for the First Time in 137 Years Due to Severe Weather",
-      "Robert Eggers' horror feature Werwulf denied certification in India by CBFC"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4819,19 +4798,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-01T10:52:05Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 263 still unprocessed; today by category: movies 6/6, tv_dramas 5/4, episodes 0/2, box_office 6/6, celebrities_events 7/5, upcoming_releases 5/4, ott_streaming 4/4, trailers 3/3, awards 1/2, music_ost 1/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Coronation Street Prepares for Devastating Fire and Special Caregiver Episode in Debbie and Ronnie Storyline",
+      "Meet the Fresh Voices and Debut Directors Shaping Cinema in 2027",
+      "Heo Nam Jun Dives Into High-Stakes Inheritance Battle in Deadly Rich Teaser",
+      "ICICI Bank restores digital banking services after hours-long New Year’s Eve outage"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5162,24 +5153,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-01T10:53:29Z",
+    "run_id": "53127990216",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 89,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5524,19 +5517,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5816,19 +5814,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 15,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6078,19 +6081,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6325,19 +6328,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6627,19 +6630,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6880,19 +6883,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7122,19 +7125,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7387,32 +7390,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-30T07:53:43Z",
-    "run_id": "52706351236",
-    "status": "success",
-    "checked": {
-     "candidates": 731,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 24; attempt cooldown deferred: 707"
-    },
-    "changed": {
-     "added": [
-      "Dada (1494621)",
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 15
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7918,19 +7908,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2027-01-01T10:52:26Z",
+    "run_id": "53127990216",
+    "status": "success",
+    "checked": {
+     "candidates": 718,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 704"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8170,19 +8172,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-31T09:52:58Z",
-    "run_id": "52942822044",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8432,8 +8434,18 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2027-01-01T09:58:39Z"
+ "updated_at": "2027-01-01T11:04:23Z"
 }

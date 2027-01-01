@@ -23,13 +23,6 @@ window.FA_WORLDWIDE = {
     "title": "Fall 2: Deadpoint",
     "total_usd": 9256541
   },
-  "1127282": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://filmdb.co.uk/box-office/movie/national-theatre-live-prima-facie-2022-filmdb-254267",
-    "title": "Prima Facie",
-    "total_usd": 11155370
-  },
   "1178602": {
     "as_of": "2026-10-28",
     "note": "Released 2025-08-27 — outside the fresh window; included only because a TMDB total exists.",
@@ -47,82 +40,25 @@ window.FA_WORLDWIDE = {
     "title": "Wicker",
     "total_usd": 5750000
   },
-  "1217954": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://www.movienco.co.uk/films/lucy-lost/box-office",
-    "title": "Lucy Lost",
-    "total_usd": 13469
-  },
-  "1234054": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://www.boxofficemojo.com/release/rl762347777?ref_=bo_in_table_20",
-    "title": "Rafadan Tayfa: Gordion",
-    "total_usd": 1656662
-  },
-  "1236857": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://www.boxofficemojo.com/release/rl2422505729/weekend?sort=perTheaterAverageGross&ref_=bo_rl__resort",
-    "title": "Liberated from Paradise: Resonance of the Heart",
-    "total_usd": 1091444
-  },
-  "1248820": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://www.filmink.com.au/public-notice/imax-posts-record-quarter-in-australia-as-box-office-surges-and-expansion-accelerates",
-    "title": "Quarter",
-    "total_usd": 712000000
-  },
-  "1255833": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://wisevoter.com/world/us/2026/11/09/whalefall-pulled-from-most-theaters",
-    "title": "Whalefall",
-    "total_usd": 60000000
-  },
-  "1260649": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://collider.com/dwayne-johnson-jumanji-open-world-box-office-25-million",
-    "title": "Jumanji: Open World",
-    "total_usd": 25000000
-  },
-  "1281331": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://boxofficehype.com/the-social-reckoning-2026-box-office-worldwide-domestic-international",
-    "title": "The Social Reckoning",
-    "total_usd": 9480000
-  },
-  "1400837": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://dknetwork.draftkings.com/2026/10/11/how-much-money-did-other-mommy-make-at-the-box-office-this-weekend",
-    "title": "Other Mommy",
-    "total_usd": 45200000
-  },
-  "1430841": {
-    "as_of": "2027-01-01",
-    "scope": "worldwide",
-    "source": "https://www.lovemoney.com/gallerylist/361908/highestgrossing-movie-musicals-ranking-wicked-phantom-of-the-opera-and-m",
-    "title": "The Phantom of the Opera",
-    "total_usd": 154000000
-  },
   "791523": {
-    "as_of": "2027-01-01",
+    "as_of": "2026-10-28",
+    "domestic_usd": 13700000,
+    "intl_usd": 2900000,
+    "note": "Still in theatres — total will rise; refresh weekly. TMDB revenue ($4,289,386) is a stale opening estimate and was NOT used.",
     "scope": "worldwide",
-    "source": "https://www.senpairanks.com/news/wildwood-box-office-60-million-worldwide-laika-is-it-a-hit-where-to-watch",
+    "source": "Koimoi / Zoom TV (Rentrak estimates)",
     "title": "Wildwood",
-    "total_usd": 60000000
+    "total_usd": 16600000
   },
   "858035": {
-    "as_of": "2027-01-01",
+    "as_of": "2026-10-27",
+    "domestic_usd": 701059,
+    "intl_usd": 668601,
+    "note": "Wikipedia box office $1.4M agrees (rounded).",
     "scope": "worldwide",
-    "source": "https://wisevoter.com/world/us/2026/12/11/klara-and-the-sun-box-office-gross",
+    "source": "The Numbers, via Techloy",
     "title": "Klara and the Sun",
-    "total_usd": 3200000
+    "total_usd": 1370000
   },
   "969681": {
     "as_of": "2026-10-28",
