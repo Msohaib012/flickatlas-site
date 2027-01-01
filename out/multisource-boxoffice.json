@@ -284,6 +284,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 40.0,
               "overseas-backfill": 40.0
             },
             "value": 4226096
@@ -313,6 +314,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 35.0,
               "overseas-backfill": 35.0
             },
             "value": 3697834
@@ -400,6 +402,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 7.0,
               "overseas-backfill": 7.0
             },
             "value": 739567
@@ -8065,6 +8068,17 @@
             },
             "value": 46.2
           },
+          "overseas": {
+            "crore": 0.31,
+            "currency": "USD",
+            "date": "2026-12-25",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.31
+            },
+            "value": 32752
+          },
           "shows": {
             "sources": {
               "overseas-backfill": 1329
@@ -8360,6 +8374,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 1.0,
               "overseas-backfill": 1.0
             },
             "value": 105652
@@ -8389,6 +8404,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 1.0,
               "overseas-backfill": 1.0
             },
             "value": 105652
@@ -8418,6 +8434,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 1.25,
               "overseas-backfill": 1.25
             },
             "value": 132066
@@ -12208,26 +12225,27 @@
             "value": 56.5
           },
           "overseas": {
-            "crore": 5.4,
+            "crore": 5.52,
             "currency": "USD",
             "date": "2026-10-16",
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
-              "overseas-ai": 5.4,
+              "overseas-ai": 5.75,
               "overseas-backfill": 5.4,
               "sacnilk": 5.4
             },
-            "value": 570523
+            "value": 583201
           },
           "shows": {
             "sources": {
               "filmynewsnetwork": 2329,
               "moviemint": 2858,
+              "overseas-ai": 2515,
               "overseas-backfill": 2515,
               "sacnilk": 2515
             },
-            "value": 2554
+            "value": 2546
           },
           "tickets": {
             "sources": {
@@ -12377,6 +12395,17 @@
             },
             "value": 17.3
           },
+          "overseas": {
+            "crore": 0.05,
+            "currency": "USD",
+            "date": "2026-10-27",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.05
+            },
+            "value": 5283
+          },
           "shows": {
             "sources": {
               "filmynewsnetwork": 1430,
@@ -12419,6 +12448,17 @@
               "sacnilk": 19.0
             },
             "value": 16.8
+          },
+          "overseas": {
+            "crore": 0.05,
+            "currency": "USD",
+            "date": "2026-10-28",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-ai": 0.05
+            },
+            "value": 5283
           },
           "shows": {
             "sources": {
@@ -12464,15 +12504,15 @@
             "value": 15.9
           },
           "overseas": {
-            "crore": 0.15,
+            "crore": 0.03,
             "currency": "USD",
             "date": "2026-10-29",
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
-              "overseas-ai": 0.15
+              "overseas-ai": 0.03
             },
-            "value": 15848
+            "value": 3170
           },
           "shows": {
             "sources": {
@@ -12732,16 +12772,17 @@
             "value": 52.4
           },
           "overseas": {
-            "crore": 2.1,
+            "crore": 2.07,
             "currency": "USD",
             "date": "2026-10-17",
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 2.0,
               "overseas-backfill": 2.1,
               "sacnilk": 2.1
             },
-            "value": 221870
+            "value": 218700
           },
           "shows": {
             "sources": {
@@ -13240,16 +13281,16 @@
             "value": 54.5
           },
           "overseas": {
-            "crore": 0.75,
+            "crore": 0.79,
             "currency": "USD",
             "date": "2026-10-20",
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
-              "overseas-ai": 0.75,
+              "overseas-ai": 0.83,
               "overseas-backfill": 0.75
             },
-            "value": 79239
+            "value": 83465
           },
           "shows": {
             "sources": {
@@ -13296,15 +13337,16 @@
             "value": 44.3
           },
           "overseas": {
-            "crore": 0.5,
+            "crore": 0.48,
             "currency": "USD",
             "date": "2026-10-21",
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 0.47,
               "overseas-backfill": 0.5
             },
-            "value": 52826
+            "value": 50713
           },
           "shows": {
             "sources": {
@@ -15881,6 +15923,7 @@
           },
           "shows": {
             "sources": {
+              "overseas-ai": 877,
               "overseas-backfill": 878
             },
             "value": 878
@@ -16787,6 +16830,7 @@
             "date_disagreed": false,
             "scope": "overseas_gross",
             "sources": {
+              "overseas-ai": 2.0,
               "overseas-backfill": 2.0
             },
             "value": 211305

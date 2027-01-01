@@ -1488,8 +1488,8 @@ window.FA_DAYWISE = {
       "date": "2026-10-16",
       "day": "Day 1",
       "collection": 770206,
-      "overseas": 570523,
-      "shows": 2554,
+      "overseas": 583201,
+      "shows": 2546,
       "occupancy": 56.5,
       "tickets": 493793
     },
@@ -1497,7 +1497,7 @@ window.FA_DAYWISE = {
       "date": "2026-10-17",
       "day": "Day 2",
       "collection": 738510,
-      "overseas": 221870,
+      "overseas": 218700,
       "shows": 2281,
       "occupancy": 52.4,
       "tickets": 398571
@@ -1524,7 +1524,7 @@ window.FA_DAYWISE = {
       "date": "2026-10-20",
       "day": "Day 5",
       "collection": 587850,
-      "overseas": 79239,
+      "overseas": 83465,
       "shows": 2246,
       "occupancy": 54.5,
       "tickets": 405606
@@ -1533,7 +1533,7 @@ window.FA_DAYWISE = {
       "date": "2026-10-21",
       "day": "Day 6",
       "collection": 461278,
-      "overseas": 52826,
+      "overseas": 50713,
       "shows": 2234,
       "occupancy": 44.3,
       "tickets": 323960
@@ -1598,7 +1598,8 @@ window.FA_DAYWISE = {
       "collection": 101426,
       "shows": 1476,
       "occupancy": 16.8,
-      "tickets": 77021
+      "tickets": 77021,
+      "overseas": 5283
     },
     {
       "date": "2026-10-29",
@@ -1607,7 +1608,7 @@ window.FA_DAYWISE = {
       "shows": 1486,
       "occupancy": 15.9,
       "tickets": 76546,
-      "overseas": 15848
+      "overseas": 3170
     },
     {
       "date": "2026-10-30",
@@ -6900,7 +6901,8 @@ window.FA_DAYWISE = {
       "day": "Day 1",
       "collection": 9667195,
       "shows": 1329,
-      "occupancy": 46.2
+      "occupancy": 46.2,
+      "overseas": 32752
     },
     {
       "date": "2026-12-30",

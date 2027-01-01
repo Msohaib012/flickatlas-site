@@ -7,6 +7,26 @@
       "source": "overseas-ai"
     }
   ],
+  "1145110": [
+    {
+      "date": "2026-12-24",
+      "day": 1,
+      "overseas_inr_cr": 40.0,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-12-25",
+      "day": 2,
+      "overseas_inr_cr": 35.0,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-12-28",
+      "day": 5,
+      "overseas_inr_cr": 7.0,
+      "source": "overseas-ai"
+    }
+  ],
   "1234139": [
     {
       "date": "2026-10-15",
@@ -144,6 +164,34 @@
       "source": "overseas-ai"
     }
   ],
+  "1318314": [
+    {
+      "date": "2026-12-25",
+      "day": 1,
+      "overseas_inr_cr": 0.31,
+      "source": "overseas-ai"
+    }
+  ],
+  "1322273": [
+    {
+      "date": "2026-11-23",
+      "day": 4,
+      "overseas_inr_cr": 1.0,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-11-24",
+      "day": 5,
+      "overseas_inr_cr": 1.0,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-11-26",
+      "day": 7,
+      "overseas_inr_cr": 1.25,
+      "source": "overseas-ai"
+    }
+  ],
   "1375156": [
     {
       "date": "2026-10-23",
@@ -236,7 +284,14 @@
     {
       "date": "2026-10-16",
       "day": 1,
-      "overseas_inr_cr": 5.4,
+      "overseas_inr_cr": 5.75,
+      "shows": 2515,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-10-17",
+      "day": 2,
+      "overseas_inr_cr": 2.0,
       "source": "overseas-ai"
     },
     {
@@ -254,7 +309,13 @@
     {
       "date": "2026-10-20",
       "day": 5,
-      "overseas_inr_cr": 0.75,
+      "overseas_inr_cr": 0.83,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-10-21",
+      "day": 6,
+      "overseas_inr_cr": 0.47,
       "source": "overseas-ai"
     },
     {
@@ -286,9 +347,27 @@
       "tickets": 122065
     },
     {
+      "date": "2026-10-27",
+      "day": 12,
+      "overseas_inr_cr": 0.05,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-10-28",
+      "day": 13,
+      "overseas_inr_cr": 0.05,
+      "source": "overseas-ai"
+    },
+    {
       "date": "2026-10-29",
       "day": 14,
-      "overseas_inr_cr": 0.15,
+      "overseas_inr_cr": 0.03,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-10-30",
+      "day": 15,
+      "overseas_inr_cr": 0.01,
       "source": "overseas-ai"
     }
   ],
@@ -362,6 +441,14 @@
       "source": "overseas-ai"
     }
   ],
+  "1440539": [
+    {
+      "date": "2026-11-13",
+      "day": 1,
+      "shows": 877,
+      "source": "overseas-ai"
+    }
+  ],
   "1475768": [
     {
       "date": "2026-12-07",
@@ -417,6 +504,14 @@
       "date": "2026-09-17",
       "day": 7,
       "overseas_inr_cr": 0.1,
+      "source": "overseas-ai"
+    }
+  ],
+  "1489396": [
+    {
+      "date": "2026-12-05",
+      "day": 2,
+      "overseas_inr_cr": 2.0,
       "source": "overseas-ai"
     }
   ],

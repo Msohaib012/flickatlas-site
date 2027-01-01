@@ -201,8 +201,8 @@
     1
    ],
    "interval_hours": 4,
-   "last_success": "2027-01-01T04:57:42Z",
-   "last_attempt": "2027-01-01T04:57:42Z",
+   "last_success": "2027-01-01T08:58:38Z",
+   "last_attempt": "2027-01-01T08:58:38Z",
    "status": "success"
   },
   "wp_boxoffice": {
@@ -343,9 +343,9 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2027-01-01T02:07:38Z",
-   "last_attempt": "2027-01-01T07:22:19Z",
-   "status": "failure"
+   "last_success": "2027-01-01T09:05:57Z",
+   "last_attempt": "2027-01-01T09:05:57Z",
+   "status": "success"
   },
   "home_boxoffice_worldwide": {
    "hours_utc": [
@@ -439,8 +439,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2027-01-01T07:21:53Z",
-   "last_attempt": "2027-01-01T07:21:53Z",
+   "last_success": "2027-01-01T09:05:47Z",
+   "last_attempt": "2027-01-01T09:05:47Z",
    "status": "success"
   },
   "overseas_ai": {
@@ -497,8 +497,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2027-01-01T07:22:19Z",
-   "last_attempt": "2027-01-01T07:22:19Z",
+   "last_success": "2027-01-01T09:05:57Z",
+   "last_attempt": "2027-01-01T09:05:57Z",
    "status": "success"
   },
   "advance_booking": {
