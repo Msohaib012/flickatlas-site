@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T06:51:47Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": {
-     "candidates": 244,
-     "detail": "RSS/Atom items across 136 sources; 10 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Yeh Hai Mohabbatein actress Krishna Mukherjee and Chirag Batliwala announce separation in joint statement: “We tried, we learned, we made memories”",
-      "Dubai Year-End Bash: From Sanjay Dutt To Sonakshi Sinha, Celebs Spotted At Controversial Party",
-      "ENT Live Updates (Dec 31): King Crosses 400Cr Worldwide; Deepak Tijori Announces Second Marriage To Mandeep",
-      "Dubai Party Row: AICWA Demands Neetu Kapoor's Apology For Partying With Pakistani Stars",
-      "Anup Jalota Backs Neetu Kapoor Amid Row Over Partying With Pak Actor Humayun Saeed: A Pure Soul Enjoying Music",
-      "King: After Durga Puja Row, SRK's Film Faces Fresh Controversy Over Hurting Muslim Sentiments - Deets",
-      "King Box Office Collection Day 7: Surpasses Bhooth Bangla To Become Bollywood’s 7th Highest-Grossing Film Of 2026",
-      "Avengers: Doomsday North America Box Office: MCU Biggie Dethrones Infinity War In 12 Days, Also Ends Titanic’s 29-Year Reign In Domestic Top 10!",
-      "Sai Pallavi and Sara Arjun Lead India's Highest-Grossing Actresses at the Box Office – Year Ender 2026",
-      "Avengers: Doomsday and King Lead December's 1500+ Crore Gross Box Office Haul as Eetha and Irandu Vaanam Strike Gold",
-      "Mahesh Babu Praises Vishnu Vishal's Irandu Vaanam, Calls It Honest And Beautifully Made",
-      "Jiiva's 'Thagappan' director Ra Venkat's ex-wife files police complaint",
-      "'If you get Botox and run out of work, won't your skin sag?': Shwetha",
-      "'Ramayana' screening draws 3,000 in Bihar village - WATCH",
-      "'Love Today' actress Ivana gets engaged to longtime partner Rijin Sam",
-      "From a  ₹1900-crore blockbuster to a film that streamed for just two days: The 10 best Indian films of 2026",
-      "Yeh Hai Mohabbatein actor Krishna Mukherjee and husband Chirag Batliwala announce separation after 3 years of marriage",
-      "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
-      "Kangana Ranaut calls Karan Johar a 'clown, sore loser’ over his claim that he refused to cut her nepotism remark from Koffee With Karan",
-      "John Abraham calls AI a positive for film industry, says it can make a  ₹100 crore film in  ₹30 crore"
-     ],
-     "updated": [],
-     "count": 225,
-     "detail": "237 stories, 0 duplicates removed, 7 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-31T07:00:35Z",
     "run_id": "52919902280",
     "status": "success",
@@ -936,27 +897,48 @@
      "detail": "247 stories, 0 duplicates removed, 7 dropped"
     },
     "reason": null
+   },
+   {
+    "step": "fetch",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:52:07Z",
+    "run_id": "53109230537",
+    "status": "success",
+    "checked": {
+     "candidates": 294,
+     "detail": "RSS/Atom items across 136 sources; 8 source(s) errored"
+    },
+    "changed": {
+     "added": [
+      "Mayan Now Streaming On OTT: Where To Watch Jayasurya's Fantasy Thriller Film Online?",
+      "Qazi Touqeer Hyderabad Concert: Qazi Roasts Manish Over 'Professor' Drama; Actor Hits Back For 'Mockery'",
+      "Millie Bobby Brown & David Harbor’s New Netflix Series Could Fix Stranger Things Season 5’s Biggest Emotional Shortcoming",
+      "Athimanoharam Box Office Vs Top 10 Opening Weeks Of Mollywood In 2026: Where Does Mohanlal Starrer Stand?",
+      "Mamitha Baiju Box Office: 5 Films, 1000 Crore Worldwide In 2026 – Achieves A Massive Milestone On The Last Day Of The Year",
+      "Avengers: Doomsday Theory Reveals How Spider-Man: No Way Home Secretly Changed the Raimi-Verse!",
+      "Irandu Vaanam Opening Week India Box Office: Vishnu Vishal and Mamitha Baiju starrer refuses to slow down, grosses Rs 78 crore in 7 days",
+      "King Opening Week Box Office Collections: Shah Rukh Khan-led action thriller collects Rs 210 crore in 8 days in India",
+      "Dragon First Look Out: Jr NTR is all set to be seen in an intense avatar in Prashanth Neel's action drama",
+      "meet the new faces to watch out for in 2027_ 87996.html",
+      "meet the debut filmmakers of 2027_ 87995.html",
+      "subhrajit mitra announces two part biopic on sri ramakrishna 1st instalment set for kali puja 2027_ 87993.html",
+      "‘Dragon’: Jr NTR unveils bloodied New Year poster",
+      "Samantha Ruth Prabhu and Raj Nidimoru make first public appearance after baby",
+      "Neetu Kapoor brushes aside Dubai event backlash",
+      "Brad Pitt officially drops one of the main claims in his legal battle for Château Miraval Winery",
+      "Justin Bieber rides a $2,500 ski bike during Aspen getaway",
+      "Celebrities share their New Year's wishes online",
+      "Ahaan and Aneet's next tentatively titled 'Tu Aa Bhi Ja'?",
+      "Qazi Touqeer breaks down in tears while singing Mohammed Rafi's song at first concert after Bigg Boss 20"
+     ],
+     "updated": [],
+     "count": 218,
+     "detail": "223 stories, 11 duplicates removed, 71 dropped"
+    },
+    "reason": null
    }
   ],
   "apply_auto": [
-   {
-    "step": "apply_auto",
-    "category": "Trending News",
-    "run_at": "2026-12-31T07:24:41Z",
-    "run_id": "52920816062",
-    "status": "success",
-    "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "+0 articles, +0 box-office rows, 3 rows updated"
-    },
-    "reason": null
-   },
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1479,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:52:24Z",
+    "run_id": "53109230537",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Collections: Shah Rukh Khan starrer totals Rs 210 crore across its first eight days",
+      "Pedro Pascal Fires Back at Online Trolls Over Box Office Performance of Drama Behemoth!",
+      "Dragon First Look Out: Jr NTR rocks an intense avatar in Prashanth Neel's action drama",
+      "Prime Video's 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge"
+     ],
+     "updated": [],
+     "count": 5,
+     "detail": "+4 articles, +0 box-office rows, 1 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-31T09:52:46Z",
-    "run_id": "52942822044",
-    "status": "success",
-    "checked": {
-     "candidates": 885,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 883, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1913,28 +1900,27 @@
      "detail": "now 905, coming 2"
     },
     "reason": null
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-01T07:52:25Z",
+    "run_id": "53109230537",
+    "status": "success",
+    "checked": {
+     "candidates": 907,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 905, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-31T07:24:42Z",
-    "run_id": "52920816062",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "17uq0n2"
-     ],
-     "updated": [],
-     "count": 1
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2439,27 +2425,34 @@
      "count": 7
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-01T07:52:27Z",
+    "run_id": "53109230537",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "ccwb4j",
+      "1f25q9o",
+      "hum0va",
+      "1iu3lfg",
+      "1xk79v4",
+      "7bk58d",
+      "130ysi3"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T06:54:11Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": {
-     "candidates": 932,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2857,19 +2850,27 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:52:25Z",
+    "run_id": "53109230537",
+    "status": "success",
+    "checked": {
+     "candidates": 939,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 23,
+     "detail": "+0 new rows, 23 updated rows, 858 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3106,30 +3107,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-31T07:24:42Z",
-    "run_id": "52920816062",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Nikhil Taneja Addresses Viral Backlash Over Yuvaa Women in Comedy Panel Segment",
-      "EastEnders airs two surprise returns, gunman cliffhanger and mysteries solved in early New Year's Eve BBC iPlayer release"
-     ],
-     "updated": [],
-     "count": 2,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3661,19 +3651,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:52:26Z",
+    "run_id": "53109230537",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Collections: Shah Rukh Khan starrer totals Rs 210 crore across its first eight days",
+      "Pedro Pascal Fires Back at Online Trolls Over Box Office Performance of Drama Behemoth!",
+      "Dragon First Look Out: Jr NTR rocks an intense avatar in Prashanth Neel's action drama",
+      "Prime Video's 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3943,64 +3946,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T06:52:27Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": {
-     "candidates": 510,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 37,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 36,
-      "pk_movies": 17
-     },
-     "picked": 20,
-     "skipped": 1,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "Dawn of Soengsang (1419019)",
-      "Sarhad Paar Muhabbat (1893724)",
-      "Darkness Mother (1889763)",
-      "Eurotrash (1399459)",
-      "Bopha's Lover (1889740)",
-      "Frostbite (1481529)",
-      "I told Goddess Lakshmi about you (1889337)",
-      "Beneran Horor (1605869)",
-      "Phoenix (1876888)",
-      "Der große Wurf (1854843)",
-      "Ainsley McGregor Mysteries: A Case for the Model Maker (1838881)",
-      "Klepto (1809981)",
-      "Merry F-ing Christmas (1890207)",
-      "Ibra Menembus Langit (1800134)",
-      "A Child Called Stay (1891750)",
-      "Of Love and Demons (1797424)",
-      "Vianočný príbeh (1888244)",
-      "Pervaneler (1773511)",
-      "Gak Masuk Akal (1770196)"
-     ],
-     "updated": [],
-     "count": 19
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4322,31 +4280,19 @@
      "count": 20
     },
     "reason": null
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-31T06:54:09Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 225 still unprocessed; today by category: movies 3/6, tv_dramas 6/4, episodes 0/2, box_office 4/6, celebrities_events 7/5, upcoming_releases 2/4, ott_streaming 4/4, trailers 1/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "NCT Member Jaehyun Announces Landmark First Solo Concert and 11-Show Tour Across Asia",
-      "Shah Rukh Khan Starrer King Encounters Fresh Controversy Over Hospital Explosion Scene",
-      "Why HBO And BBC's Fantasy Series His Dark Materials Excelled At Worldbuilding Across Its 23 Episodes",
-      "Bollywood's Biggest Releases In 2027: Love And War, Monster Lead Massive Lineup"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4852,19 +4798,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:52:24Z",
+    "run_id": "53109230537",
+    "status": "success",
+    "checked": {
+     "candidates": 4,
+     "detail": "news queue items drafted this run; 218 still unprocessed; today by category: movies 5/6, tv_dramas 3/4, episodes 0/2, box_office 5/6, celebrities_events 4/5, upcoming_releases 3/4, ott_streaming 4/4, trailers 1/3, awards 1/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "King Box Office Collections: Shah Rukh Khan starrer totals Rs 210 crore across its first eight days",
+      "Pedro Pascal Fires Back at Online Trolls Over Box Office Performance of Drama Behemoth!",
+      "Dragon First Look Out: Jr NTR rocks an intense avatar in Prashanth Neel's action drama",
+      "Prime Video's 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5187,24 +5145,19 @@
      "count": 7
     },
     "reason": null
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5549,19 +5502,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5826,24 +5784,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 76,
+     "count": 14,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6093,24 +6051,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6345,74 +6298,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "metadata_refresh": [
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T06:52:58Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": {
-     "candidates": 50,
-     "valid": 50,
-     "failed": 0,
-     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "Jumanji: Open World (1260649)",
-      "Sangeetha Bar & Restaurant (1819995)",
-      "Pendulum (1380163)",
-      "May God Help You (1887891)",
-      "Begin Again (1887718)",
-      "Postcode Loterij: Spel van het Jaar (1887456)",
-      "Relicario (1886802)",
-      "Stars on stage oud & nieuw 2026 (1886102)",
-      "见春天 (1866931)",
-      "Psycho Pizza 2 (1862437)",
-      "Summer leaves (1861975)",
-      "骗我一辈子 (1858780)",
-      "MAYDAYLAND: Encore of Yesterday (1858633)",
-      "Une sexualité filmée (1849155)",
-      "Ruby Moon (1848240)",
-      "The Backs of My Eyelids (1822928)",
-      "El Arroyo de la Miel (1821180)",
-      "MOBIUS (1794130)",
-      "Fallout (1792335)",
-      "Neang Botum (1889749)",
-      "Never Since (1787605)",
-      "The Breath Of Freedom (1769785)",
-      "Bone Singer (1753579)",
-      "Tra le righe (1739299)",
-      "MOVA (1727763)",
-      "Make or Break (1726816)",
-      "Bow and Apple (1723435)",
-      "New Times (1723238)",
-      "Người Mẹ Xấu (1713003)",
-      "New Year’s Eve Concert with Berliner Philharmoniker (1711927)",
-      "Lostnilght (1711813)",
-      "活久久 (1710414)",
-      "Limerence (1702398)",
-      "Lin Chong: Wind and Snow Mountain Shrine (1424330)",
-      "Les trésors du palais de l'Élysée (1888713)",
-      "Caroline Vigneaux - In Vigneaux Veritas (1888679)",
-      "Pierre et le loup raconté par Alex Vizorek (1888616)",
-      "Les années 90, une génération de tubes (1888580)",
-      "Tien Om Te Zien - Back to the 90s (1870366)",
-      "Shimi Jordan: King of rap (1856357)",
-      "Hemligheten bakom Solsidan (1849854)",
-      "Luca di Mert's The Wielandstreifen Massacre (1849682)",
-      "Lego Spiderman united (1825954)",
-      "It's gonna get far worse before it gets better (1816371)",
-      "Sisters (1802863)"
-     ],
-     "count": 45
-    },
-    "reason": null
-   },
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6702,19 +6600,19 @@
      "count": 50
     },
     "reason": null
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6955,19 +6853,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7197,19 +7095,19 @@
     "checked": null,
     "changed": null,
     "reason": "error"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7458,6 +7356,16 @@
     "category": "Trending News",
     "run_at": "2027-01-01T07:22:19Z",
     "run_id": "53102999659",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7999,21 +7907,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 245,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-31T07:07:34Z",
     "run_id": "52919902280",
     "status": "skipped",
@@ -8250,19 +8143,19 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-31T06:54:35Z",
-    "run_id": "52918781811",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8507,8 +8400,18 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2027-01-01T07:22:19Z"
+ "updated_at": "2027-01-01T07:52:35Z"
 }
