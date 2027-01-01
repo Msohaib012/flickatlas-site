@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2027-01-01T03:12:40Z",
+  "generated": "2027-01-01T05:21:41Z",
   "realtime": {
-    "active_users": 8
+    "active_users": 3
   },
   "today": {
-    "users": 10,
-    "pageviews": 20,
-    "sessions": 10,
-    "avg_session_seconds": 32.0
+    "users": 20,
+    "pageviews": 28,
+    "sessions": 20,
+    "avg_session_seconds": 17.7
   },
   "last7": {
-    "users": 254,
-    "pageviews": 430,
-    "sessions": 270,
-    "avg_session_seconds": 30.4
+    "users": 264,
+    "pageviews": 438,
+    "sessions": 280,
+    "avg_session_seconds": 29.5
   },
   "top_pages": [
     {
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 254,
-      "users": 238
+      "sessions": 262,
+      "users": 246
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 9,
-      "users": 9
+      "sessions": 10,
+      "users": 10
     },
     {
       "source": "instagram.com",
@@ -119,11 +119,11 @@
   "countries": [
     {
       "country": "United States",
-      "users": 98
+      "users": 99
     },
     {
       "country": "China",
-      "users": 31
+      "users": 39
     },
     {
       "country": "Brazil",
@@ -139,7 +139,7 @@
     },
     {
       "country": "United Kingdom",
-      "users": 13
+      "users": 14
     },
     {
       "country": "Argentina",
@@ -154,14 +154,14 @@
       "users": 6
     },
     {
-      "country": "India",
-      "users": 4
+      "country": "Mexico",
+      "users": 5
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 214
+      "users": 224
     },
     {
       "device": "mobile",
