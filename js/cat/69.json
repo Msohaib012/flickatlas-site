@@ -1,6 +1,6 @@
 {
  "bucket": "69",
- "count": 70,
+ "count": 71,
  "titles": {
   "movie:10069": {
    "backdrop_path": "/4TMrgGFbH22eQXy6hTcY0BzEPot.jpg",
@@ -1903,6 +1903,103 @@
    "type": "movie",
    "vote_average": 7.367,
    "vote_count": 60
+  },
+  "movie:16769": {
+   "backdrop_path": "/Aa4UDJWVckGXwPZxY5qpRifQFYp.jpg",
+   "budget": 15000000,
+   "cast": [
+    {
+     "c": "Loretta Lynn",
+     "n": "Sissy Spacek"
+    },
+    {
+     "c": "'Mooney' Lynn",
+     "n": "Tommy Lee Jones"
+    },
+    {
+     "c": "Ted Webb",
+     "n": "Levon Helm"
+    },
+    {
+     "c": "Patsy Cline",
+     "n": "Beverly D'Angelo"
+    },
+    {
+     "c": "Lee Dollarhide",
+     "n": "William Sanderson"
+    },
+    {
+     "c": "'Clary' Webb",
+     "n": "Phyllis Boyens"
+    },
+    {
+     "c": "Webb child",
+     "n": "Bill Anderson Jr."
+    },
+    {
+     "c": "Webb child",
+     "n": "Foister Dickerson"
+    },
+    {
+     "c": "Webb child",
+     "n": "Malla McCown"
+    },
+    {
+     "c": "Webb child",
+     "n": "Pamela McCown"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG",
+   "date_kind": "release",
+   "director": [
+    "Michael Apted"
+   ],
+   "genres": [
+    "Music",
+    "Drama",
+    "History"
+   ],
+   "id": 16769,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Biography of Loretta Lynn, a country and western singer who went from poverty to fame.",
+   "popularity": 1.9026,
+   "poster_path": "/bzHFDAdUad4QcHPi2UOqvaQKNWA.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2027-01-01",
+   "release_date": "1980-03-07",
+   "revenue": 67182787,
+   "runtime": 125,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "She became a singer because it was the only thing she could do. She became a star because it was the only way she could do it.",
+   "title": "Coal Miner's Daughter",
+   "trailer": null,
+   "type": "movie",
+   "vote_average": 7.218,
+   "vote_count": 300
   },
   "movie:16869": {
    "backdrop_path": "/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
