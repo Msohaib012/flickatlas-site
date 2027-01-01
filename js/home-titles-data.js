@@ -34822,10 +34822,10 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Mysaa",
     "poster_path": "/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
-    "backdrop_path": "/eomkOPUAGgNoTXhgvcgkrBtTBGF.jpg",
+    "backdrop_path": "/9izlbZYeFAciUgUFRY1hrXPEDc2.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Unafraid of war and unwilling to stop until she finds that one answer. She carries no doubts. Only the ache of an answer she's searched her whole life.",
+    "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
     "industry": "bollywood",
     "original_language": "te",
     "origin_country": [
@@ -34839,10 +34839,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-11-20",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 2.2996
+    "popularity": 3.6209
   },
   "1831364": {
     "id": 1831364,
@@ -54413,7 +54413,7 @@ window.FA_PUBLISHED = {
     "id": 1450457,
     "type": "movie",
     "title": "Lex Julia",
-    "poster_path": "/lqd7WfdWtPgLlXyG3mPcBdXlvQd.jpg",
+    "poster_path": "/zIkF7TguyE8XfmbAPeWRxEmN5sf.jpg",
     "backdrop_path": "/fK1ow66IZRzONspS1zICvGwBSMR.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -54438,7 +54438,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.5015
+    "popularity": 1.859
   },
   "1413403": {
     "id": 1413403,
@@ -59608,13 +59608,12 @@ window.FA_PUBLISHED = {
     "title": "The Angry Birds Movie 3",
     "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
     "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 6.775,
+    "vote_count": 20,
     "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
-      "FI",
       "US"
     ],
     "production_countries": [
@@ -59632,8 +59631,8 @@ window.FA_PUBLISHED = {
     "date_kind": "release",
     "status": "Released",
     "providers": [],
-    "release_date": "2027-01-01",
-    "popularity": 20.2538
+    "release_date": "2027-01-08",
+    "popularity": 52.2797
   },
   "1826423": {
     "id": 1826423,
@@ -65973,10 +65972,10 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Asareeri",
     "poster_path": "/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
-    "backdrop_path": "/hWJ3zmKTxewsyyNXTBS7mSq3Stm.jpg",
+    "backdrop_path": "/c4fzKxps8Xy3mlGdxCBGWcXdoNU.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Raja Manickyam, a man with violent tendencies, experiences a severe mental breakdown that leads him to undergo shock treatment as he struggles with his eccentric behavior.",
+    "overview": "As Raja approaches fifty, an eerie phone call sets off a dark unraveling where his violent impulses and erratic acts escalate.",
     "industry": "bollywood",
     "original_language": "ta",
     "origin_country": [
@@ -65993,14 +65992,14 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 3.1936
+    "popularity": 3.2695
   },
   "1827631": {
     "id": 1827631,
     "type": "movie",
     "title": "Navoria",
-    "poster_path": "/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
-    "backdrop_path": null,
+    "poster_path": "/zaVVxC1i3chs8ZX0GN38Bhdy91o.jpg",
+    "backdrop_path": "/yPYox9qokh0W9haw6Q74Dh0BV5R.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Adhi and his friends travel to their native place and enter a mountainous cave, where they discover mystical elements and a Yogi who tells them they've been chosen for a mission by a force called Navoria.",
@@ -66020,7 +66019,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 2.3126
+    "popularity": 2.3781
   },
   "1886737": {
     "id": 1886737,
@@ -66600,16 +66599,16 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-20",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.8384
+    "popularity": 1.6094
   },
   "1607621": {
     "id": 1607621,
     "type": "movie",
     "title": "Arjunan Per Paththu",
-    "poster_path": "/pZiRQ7hVuDzFkCVmzw9slhjSLhO.jpg",
+    "poster_path": "/bhTfgftrdyo8doIfEPHlnkfZ9pB.jpg",
     "backdrop_path": "/bI9hY9LOpegpsDCXq4B4UFf5ukr.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
@@ -66619,16 +66618,18 @@ window.FA_PUBLISHED = {
     "origin_country": [
       "IN"
     ],
-    "production_countries": [],
+    "production_countries": [
+      "IN"
+    ],
     "spoken_languages": [
       "ta"
     ],
     "published_at": "2026-12-20",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.7182
+    "popularity": 2.5931
   },
   "1079927": {
     "id": 1079927,
@@ -66653,10 +66654,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-20",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.7338
+    "popularity": 1.2843
   },
   "981361": {
     "id": 981361,
@@ -67077,10 +67078,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.557
+    "popularity": 1.7233
   },
   "1424261": {
     "id": 1424261,
@@ -67100,17 +67101,17 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.5538
+    "popularity": 0.533
   },
   "1873541": {
     "id": 1873541,
     "type": "movie",
     "title": "Premaku Namaskaram",
     "poster_path": "/3v0rbwZbXzzONpgK8ZUFej3S8vK.jpg",
-    "backdrop_path": "/zlmfSverKvsKLOsBHEE6YM4tGXF.jpg",
+    "backdrop_path": "/3lMFLRDipNFLZBZXcTm7lbciFQf.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
@@ -67127,10 +67128,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.3795
+    "popularity": 1.2551
   },
   "1887418": {
     "id": 1887418,
@@ -67331,7 +67332,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Vidiyum Kaathiru",
     "poster_path": "/sAsPblpgHLMbTonTfOjGPIT7yaJ.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/e0e6Lc1cstDgIiQFndbo3omgBYh.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Two police officers, sent to protect the bodies of a doctor and his family at their home, are confronted by a series of chilling, unexplained occurrences.",
@@ -67348,10 +67349,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1858
+    "popularity": 0.793
   },
   "1887213": {
     "id": 1887213,
@@ -67375,10 +67376,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-21",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "In Production",
     "providers": [],
-    "release_date": "2027-01-01",
-    "popularity": 0.1553
+    "release_date": "2027-01-08",
+    "popularity": 0.7788
   },
   "346490": {
     "id": 346490,
@@ -68795,7 +68796,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Dear Astronaut",
     "poster_path": "/vXG8WVb7UU2xu9QqOf9sbApKbNd.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/vDGTcQj6gHnfHYEPtMXfioWQOKN.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
@@ -68812,10 +68813,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.2857
+    "popularity": 2.7903
   },
   "1888647": {
     "id": 1888647,
@@ -68839,10 +68840,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-23",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
-    "release_date": "2027-01-01",
-    "popularity": 0.0582
+    "release_date": "2026-12-31",
+    "popularity": 1.7633
   },
   "1888314": {
     "id": 1888314,
@@ -70142,10 +70143,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.332
+    "popularity": 2.6941
   },
   "1657317": {
     "id": 1657317,
@@ -70194,10 +70195,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1887
+    "popularity": 0.8677
   },
   "1579433": {
     "id": 1579433,
@@ -70253,10 +70254,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.124
+    "popularity": 0.1382
   },
   "1621673": {
     "id": 1621673,
@@ -70303,10 +70304,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1251
+    "popularity": 0.316
   },
   "1664241": {
     "id": 1664241,
@@ -70355,10 +70356,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1371
+    "popularity": 0.2404
   },
   "1724161": {
     "id": 1724161,
@@ -70390,25 +70391,27 @@ window.FA_PUBLISHED = {
   "1887136": {
     "id": 1887136,
     "type": "movie",
-    "title": "映画 ノーマン・ザ・スノーマン ～こどもたちのひとつ星～",
+    "title": "Norman the Snowman: The Children's Star",
     "poster_path": "/pdknIPL8dBbe9RaEDWcxOeC4ulr.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "Norman the Snowman, the stop-motion series loved by planetarium audiences, comes to cinemas. A young man who knew Norman as a boy returns to his hometown and is reunited with his snowman friend. Joined by a mysterious child searching for a \"snow flower,\" they venture deep into the snow-covered forest. The new chapter is presented with condensed versions of the first two shorts: a train journey in search of the aurora, and a meteor-shower night when a strange young man arrives by balloon.",
     "industry": "world",
     "original_language": "ja",
     "origin_country": [
       "JP"
     ],
     "production_countries": [],
-    "spoken_languages": [],
+    "spoken_languages": [
+      "ja"
+    ],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.3685
+    "popularity": 1.4302
   },
   "1698043": {
     "id": 1698043,
@@ -70455,10 +70458,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.2073
+    "popularity": 1.9595
   },
   "1888422": {
     "id": 1888422,
@@ -70509,10 +70512,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.3752
+    "popularity": 0.5135
   },
   "1890099": {
     "id": 1890099,
@@ -70561,10 +70564,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
-    "release_date": "2027-01-01",
-    "popularity": 0
+    "release_date": "2026-12-30",
+    "popularity": 1.3619
   },
   "1889045": {
     "id": 1889045,
@@ -70613,10 +70616,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.0582
+    "popularity": 0.6538
   },
   "1886097": {
     "id": 1886097,
@@ -70636,10 +70639,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.3885
+    "popularity": 0.4323
   },
   "1885954": {
     "id": 1885954,
@@ -70661,10 +70664,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1406
+    "popularity": 1.1317
   },
   "1885855": {
     "id": 1885855,
@@ -70688,10 +70691,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1752
+    "popularity": 0.1423
   },
   "1881416": {
     "id": 1881416,
@@ -70713,10 +70716,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.3416
+    "popularity": 0.613
   },
   "1881050": {
     "id": 1881050,
@@ -70736,10 +70739,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.2774
+    "popularity": 1.8227
   },
   "1879458": {
     "id": 1879458,
@@ -70759,10 +70762,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.2168
+    "popularity": 0.2839
   },
   "1873295": {
     "id": 1873295,
@@ -70790,7 +70793,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.9181
+    "popularity": 2.4043
   },
   "1872816": {
     "id": 1872816,
@@ -70812,10 +70815,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1643
+    "popularity": 0.2672
   },
   "1870786": {
     "id": 1870786,
@@ -70837,10 +70840,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.3233
+    "popularity": 0.5536
   },
   "1870326": {
     "id": 1870326,
@@ -70889,10 +70892,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.3103
+    "popularity": 1.439
   },
   "1861823": {
     "id": 1861823,
@@ -70912,10 +70915,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.739
+    "popularity": 1.4597
   },
   "1861086": {
     "id": 1861086,
@@ -70935,10 +70938,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.0926
+    "popularity": 0.1477
   },
   "1860884": {
     "id": 1860884,
@@ -70958,10 +70961,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.0328
+    "popularity": 0.3247
   },
   "1859795": {
     "id": 1859795,
@@ -70985,10 +70988,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "festival",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.4465
+    "popularity": 0.5383
   },
   "1858721": {
     "id": 1858721,
@@ -71010,10 +71013,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.4277
+    "popularity": 0.8092
   },
   "1890365": {
     "id": 1890365,
@@ -71517,7 +71520,7 @@ window.FA_PUBLISHED = {
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "On New Years Eve, May and Leo finally talk about their pent up \"will they, won't they\" feelings.",
+    "overview": "On New Year's Eve, May and Leo finally talk about their pent up \"will they, won't they\" feelings.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
@@ -71527,20 +71530,20 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.2589
+    "popularity": 0.4691
   },
   "1692461": {
     "id": 1692461,
     "type": "movie",
     "title": "Marriage Story",
-    "poster_path": "/mm9oKhCR58y3NiKYach1lP1o5MI.jpg",
-    "backdrop_path": null,
+    "poster_path": "/dHm0rBFVjzP88lbkrH5AQuQ85Td.jpg",
+    "backdrop_path": "/67j6kFwjJeBgjRaBHBqx8OzAcxq.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "The film delves into the depths of friendship, love, relationships, and the journey of marriage.",
+    "overview": "Set in 2015, the story follows Darshan and Kavi, long-time lovers who met in college. When Kavi's family arranges her marriage, the couple decides to elope. With the help of his friends, Darshan plans to take Kavi away from Chennai, but betrayal and deception threaten their relationship. Even Kavi's closest friend, Rinisha, becomes caught in the conflict. The story culminates in an emotional climax that reveals whether Darshan and Kavi are able to get married.",
     "industry": "bollywood",
     "original_language": "ta",
     "origin_country": [
@@ -71557,7 +71560,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 2.0515
+    "popularity": 2.0408
   },
   "1280790": {
     "id": 1280790,
@@ -71594,22 +71597,24 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/vuFDOZXCYjOaTJlF33K29Wqw54V.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "On a December night, three friends embark on a quest through campus in the middle of finals season. One of them starts recording.",
+    "overview": "On a December night, three friends embark on a quest through campus in the middle of finals season. One of them starts recording, unraveling a night of stories, incantations, and cultural reckonings.",
     "industry": "world",
     "original_language": "en",
     "origin_country": [
       "US"
     ],
-    "production_countries": [],
+    "production_countries": [
+      "US"
+    ],
     "spoken_languages": [
       "en"
     ],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.0454
+    "popularity": 0.491
   },
   "1889225": {
     "id": 1889225,
@@ -71922,7 +71927,7 @@ window.FA_PUBLISHED = {
   "1890962": {
     "id": 1890962,
     "type": "movie",
-    "title": "Wally Meeds Dick Tracy",
+    "title": "Wally Meets Dick Tracy",
     "poster_path": "/l3R4YtVUPgoluAvxcs6umP5CaGt.jpg",
     "backdrop_path": "/pMrfu2qw4QSwqVgN45hccEyT09D.jpg",
     "vote_average": 0.0,
@@ -71938,11 +71943,11 @@ window.FA_PUBLISHED = {
     ],
     "spoken_languages": [],
     "published_at": "2026-12-27",
-    "date_kind": "release",
-    "status": "In Production",
+    "date_kind": "festival",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.0388
+    "popularity": 0.7219
   },
   "1890787": {
     "id": 1890787,
@@ -71966,10 +71971,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-27",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1553
+    "popularity": 0.5981
   },
   "1563585": {
     "id": 1563585,
@@ -72904,11 +72909,11 @@ window.FA_PUBLISHED = {
     "id": 1891884,
     "type": "movie",
     "title": "Srotas",
-    "poster_path": "/m3FKNOcCCqTyv4wyFvdSjHaEml8.jpg",
-    "backdrop_path": "/uh9al1zyZOUivqPb39wGuXquS9p.jpg",
+    "poster_path": "/kGup8FjvUZ3NzT03f9B2QB9vF7l.jpg",
+    "backdrop_path": "/cDSSyanwinK9fLoC62HdEBh0XRO.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "A man struck by the gods' wrath wanders into another country with unknown people, trying to find his way home.",
+    "overview": "A man, struck by the gods' wrath, wanders into a foreign land among unfamiliar people, trying to find his way home.",
     "industry": "bollywood",
     "original_language": "en",
     "origin_country": [
@@ -72923,10 +72928,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-28",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0
+    "popularity": 0.7921
   },
   "1888276": {
     "id": 1888276,
@@ -73456,7 +73461,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.0582
+    "popularity": 0.2476
   },
   "1891830": {
     "id": 1891830,
@@ -73501,10 +73506,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-29",
     "date_kind": "festival",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0
+    "popularity": 0.1897
   },
   "1424330": {
     "id": 1424330,
@@ -73554,7 +73559,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0
+    "popularity": 0.1488
   },
   "1324893": {
     "id": 1324893,
@@ -74316,7 +74321,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.0402
+    "popularity": 1.2992
   },
   "300527": {
     "id": 300527,
@@ -75566,5 +75571,529 @@ window.FA_PUBLISHED = {
     ],
     "release_date": "2027-01-07",
     "popularity": 0.8706
+  },
+  "1837082": {
+    "id": 1837082,
+    "type": "movie",
+    "title": "NO MERCY",
+    "poster_path": "/1XJYaGbnIva89sJmw1K8cMdT3ia.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After his brother’s death, Mannu sets out to uncover the truth and find those responsible. But as he gets closer to the truth, betrayal and revenge threaten to change everything.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 0.941
+  },
+  "346563": {
+    "id": 346563,
+    "type": "tv",
+    "title": "Cafe Firaaq",
+    "poster_path": "/yfaCTqy2112jIEL7KLh0Hjfl2Uz.jpg",
+    "backdrop_path": "/3CUWdPE2q9nRYAulAYkzq2ABe9Y.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "During a train journey to Quetta, two strangers meet by chance. Their encounter sets an unexpected romance in motion, drawing them into a story of connection, longing, and the possibilities that emerge when life takes an unplanned turn.",
+    "industry": "pakistani",
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "published_at": "2027-01-01",
+    "status": "In Production",
+    "providers": [],
+    "first_air_date": "2027-01-08",
+    "popularity": 0.3479
+  },
+  "339650": {
+    "id": 339650,
+    "type": "tv",
+    "title": "The Day",
+    "poster_path": "/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+    "backdrop_path": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+    "vote_average": 5.7,
+    "vote_count": 3,
+    "overview": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US",
+      "GB"
+    ],
+    "production_countries": [
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-01",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-31",
+    "popularity": 31.0791
+  },
+  "337733": {
+    "id": 337733,
+    "type": "tv",
+    "title": "The Fledgling Demon Lord's Starter Shop",
+    "poster_path": "/AoP1cwERjCibz1QFfQdAkBksNag.jpg",
+    "backdrop_path": "/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "published_at": "2027-01-01",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2027-01-04",
+    "popularity": 9.6962
+  },
+  "1888603": {
+    "id": 1888603,
+    "type": "movie",
+    "title": "Baawri",
+    "poster_path": "/2fvC6tXWr7kQptVMJusK4ZvUiw3.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in rural Rajasthan, an unlikely pair of police officers come together to investigate a series of suspicious deaths. As their contrasting personalities lead to witty exchanges and unexpected twists, each secret they uncover takes them deeper into a web of mystery.",
+    "industry": "bollywood",
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 2.0648
+  },
+  "1893255": {
+    "id": 1893255,
+    "type": "movie",
+    "title": "Beyond the Wind",
+    "poster_path": "/exStnyJ3yKfG0rlhUoFtrgrxzi9.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The film tells the story of short track speed skating youth Lin Nian, who, after a race accident, falls into guilt. After entering university, he joins a cross-country skiing team, and with the support of friends and coaches, he faces his past and regains his courage. The film uses ice and snow sports as a medium to showcase the values of youth growth, responsibility, cherishing partners, respecting rules, and moving forward bravely.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 0.1747
+  },
+  "1829321": {
+    "id": 1829321,
+    "type": "movie",
+    "title": "Rewind: Encore",
+    "poster_path": "/uIcacleKNuiyplY5eSJzaKjPWud.jpg",
+    "backdrop_path": "/zjKCQoN8hfwaEdZhnH1vgug1z9e.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A once stable group of friends are set on a deadly collision once an existential threat begins to take control of one of their own.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US",
+      "CA"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 2.5119
+  },
+  "290897": {
+    "id": 290897,
+    "type": "tv",
+    "title": "We Live in Nanjing",
+    "poster_path": "/iE38sP4dLeWktFfdaKtKZ2KUyBP.jpg",
+    "backdrop_path": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+    "vote_average": 8.7,
+    "vote_count": 3,
+    "overview": "In 2045, Nanjing is a post-apocalyptic city reclaimed by the wilderness. Banxia uses a 725 shortwave radio to search for other survivors. In 2024, high school student Bai Yang unexpectedly picks up her signal and discovers that she is from the future. Communicating across time, they face the challenges of surviving the apocalypse.",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "published_at": "2027-01-01",
+    "status": "Returning Series",
+    "providers": [],
+    "first_air_date": "2026-12-31",
+    "popularity": 23.7978
+  },
+  "1607127": {
+    "id": 1607127,
+    "type": "movie",
+    "title": "One Last Shot",
+    "poster_path": "/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
+    "backdrop_path": "/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg",
+    "vote_average": 7.208,
+    "vote_count": 192,
+    "overview": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "release_date": "2026-09-22",
+    "popularity": 16.0016
+  },
+  "1893054": {
+    "id": 1893054,
+    "type": "movie",
+    "title": "Alesky",
+    "poster_path": "/aQYjWbdtV0jrISuHd6T5JWVZuk6.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 0.2351
+  },
+  "1505506": {
+    "id": 1505506,
+    "type": "movie",
+    "title": "Rocky Wake",
+    "poster_path": "/pGv6LSJKgu1gs5oXJN5u7QwQvix.jpg",
+    "backdrop_path": "/6ddPeTjd8f8PTTBBIi4qhgdjrIL.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Elise, long estranged from her mother Megan, visits her as she lies on her deathbed. Her mother recounts a life-changing moment from the early 80s, her father’s devastating diagnosis and a serial killer stalking the town. Elise reconstructs her mother’s memories, drawing them closer as the night unfolds.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 2.1963
+  },
+  "1887429": {
+    "id": 1887429,
+    "type": "movie",
+    "title": "Hun Ane Anand",
+    "poster_path": "/A98ByyHabTrN6bWvYzlZeNO9qG0.jpg",
+    "backdrop_path": "/uCRjHT8EUGXdxsmHeDmvMOf59Nn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "original_language": "gu",
+    "origin_country": [
+      "IN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "gu"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 1.2825
+  },
+  "1891874": {
+    "id": 1891874,
+    "type": "movie",
+    "title": "天使的守望",
+    "poster_path": "/81m00YQwOWOqhbIj3B9ziHZQ6eq.jpg",
+    "backdrop_path": "/hzf0N2fBmXzhTMjQFZJfpgDgeXw.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 0.3113
+  },
+  "1893765": {
+    "id": 1893765,
+    "type": "movie",
+    "title": "Hasan vs Ronny",
+    "poster_path": "/nlcgfw2vR7dsyFuJywUnnvgCNiO.jpg",
+    "backdrop_path": "/liR9RnShU61RI4eqe4CUYsY4TxA.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "overview": "Comedians Hasan Minhaj and Ronny Chieng go head-to-head in a no-holds-barred, roast-style debate fueled by cultural grievances and personal grudges.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 2.5622
+  },
+  "1891870": {
+    "id": 1891870,
+    "type": "movie",
+    "title": "诛恶",
+    "poster_path": "/UQnQuat9DA2zkOex6XIXYP2tBF.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 0.2512
+  },
+  "1443069": {
+    "id": 1443069,
+    "type": "movie",
+    "title": "3xHelô",
+    "poster_path": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A girl just broke up with her boyfriend and needs to talk.",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 2.3311
+  },
+  "1891179": {
+    "id": 1891179,
+    "type": "movie",
+    "title": "COAL",
+    "poster_path": "/gva1lCl1Ypso5XoJDWPsaVu9GEY.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "2 Brothers. 24 Hours. Told Backwards.  Billy Jack & Joe Don Jennings bleed Black Coal, West Virginia—chasin' freedom & having nothing to lose... until they lose it all.  COAL is a four-part short film about brotherhood, freedom and the unbreakable spirit of coal country.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 0.2311
+  },
+  "1470906": {
+    "id": 1470906,
+    "type": "movie",
+    "title": "Sigo Aquí",
+    "poster_path": "/9TNhFAmpXIpbM7bI1HN65V6b9Kr.jpg",
+    "backdrop_path": "/y0dbyhjHv4x7tgpqN5VRsMNJXpq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Regina is a 17-year-old girl who has just lost her best friend, Natalia. Now, she only has the support of her friend, Eder. As she tries to cope with her loss, Regina will have to face her problems with her mother and decide what to do with her future.",
+    "industry": "world",
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-25",
+    "popularity": 2.8612
+  },
+  "1889723": {
+    "id": 1889723,
+    "type": "movie",
+    "title": "Kamen Rider Gavv -Stomach Sweet Home-",
+    "poster_path": "/7k17vzw4ndRce7cpIHRFqOXdu5p.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Stomach Inc. is a company that manufactures and sells confectionery in the Granute World. Bouche, the son of the company's founder Zonb, hoped that one day he could make his family happy with the sweets he made himself. Then, Potio Gorge, a lovely woman who loves sweets, comes to marry Bouche. Despite their awkwardness, the two are drawn to each other and build a warm and loving family together. They were blessed with children, and it seemed like happy days would continue.",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 1.3874
+  },
+  "1887140": {
+    "id": 1887140,
+    "type": "movie",
+    "title": "イルカがせめてきたぞっ",
+    "poster_path": "/8BFCJjCQ9OMwi0h211oiCbEGZ7c.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-01",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-08",
+    "popularity": 2.3339
   }
 };

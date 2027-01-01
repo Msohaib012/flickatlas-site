@@ -655,10 +655,10 @@
    "year": "1987"
   },
   "movie:1300926": {
-   "d": "The Angry Birds Movie 3 (2027): Adventure/Animation film. Story: Red faces his greatest challenge yet—surviving… See cast and release date 1 January 2027.",
+   "d": "The Angry Birds Movie 3 (2027): Animation/Adventure film. Story: Red faces his greatest challenge yet—surviving… See cast, budget $63M, and TMDB rating 6.8/10.",
    "img": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
    "industry": "world",
-   "k": "The Angry Birds Movie 3, The Angry Birds Movie 3 movie, The Angry Birds Movie 3 cast, The Angry Birds Movie 3 story, The Angry Birds Movie 3 box office collection, The Angry Birds Movie 3 budget, The Angry Birds Movie 3 review, The Angry Birds Movie 3 rating, The Angry Birds Movie 3 release date, The Angry Birds Movie 3 trailer, The Angry Birds Movie 3 Adventure, The Angry Birds Movie 3 Animation, international movies, FlickAtlas",
+   "k": "The Angry Birds Movie 3, The Angry Birds Movie 3 movie, The Angry Birds Movie 3 cast, The Angry Birds Movie 3 story, The Angry Birds Movie 3 box office collection, The Angry Birds Movie 3 budget, The Angry Birds Movie 3 review, The Angry Birds Movie 3 rating, The Angry Birds Movie 3 release date, The Angry Birds Movie 3 trailer, The Angry Birds Movie 3 Animation, The Angry Birds Movie 3 Adventure, international movies, FlickAtlas",
    "ld": {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -684,30 +684,37 @@
       "name": "Emma Myers"
      }
     ],
-    "description": "The Angry Birds Movie 3 (2027): Adventure/Animation film. Story: Red faces his greatest challenge yet—surviving… See cast and release date 1 January 2027.",
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "bestRating": 10,
+     "ratingCount": 20,
+     "ratingValue": 6.8,
+     "worstRating": 0
+    },
+    "description": "The Angry Birds Movie 3 (2027): Animation/Adventure film. Story: Red faces his greatest challenge yet—surviving… See cast, budget $63M, and TMDB rating 6.8/10.",
     "director": [
      {
       "@type": "Person",
       "name": "John Rice"
      }
     ],
-    "duration": "PT96M",
+    "duration": "PT98M",
     "genre": [
-     "Adventure",
-     "Animation"
+     "Animation",
+     "Adventure"
     ],
     "image": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
     "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1300926",
     "name": "The Angry Birds Movie 3",
     "releasedEvent": {
      "@type": "PublicationEvent",
-     "startDate": "2027-01-01"
+     "startDate": "2027-01-08"
     },
     "url": "https://flickatlas.co.uk/movie?id=1300926"
    },
    "modified": "",
    "published": "2026-12-13",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>The Angry Birds Movie 3 (2027)</h1>\n<p class=\"ssr-lead\">Red faces his greatest challenge yet—surviving fatherhood… while saving the world.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Runtime: 96 minutes</li><li>Director: John Rice</li><li>Genres: Adventure, Animation, Comedy, Family</li><li>Tagline: One big angry family.</li><li>Certification: PG</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: FI, Japan, United States, India, HK, United Kingdom</li><li>Official trailer: Official Trailer 2</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jason Sudeikis as Red (voice)</li><li>Josh Gad as Chuck (voice)</li><li>Danny McBride as Bomb (voice)</li><li>Rachel Bloom as Silver (voice)</li><li>Emma Myers as June (voice)</li><li>Walker Scobell as Glider (voice)</li><li>Psalm West as Olly (voice)</li><li>James Austin Johnson as Fuzzy / Leonard (voice)</li><li>Tim Robinson as Porkchop (voice)</li><li>Lily James as Sheila Featherington (voice)</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>The Angry Birds Movie 3 (2027)</h1>\n<p class=\"ssr-lead\">Red faces his greatest challenge yet—surviving fatherhood… while saving the world.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 January 2027</li><li>Runtime: 98 minutes</li><li>Director: John Rice</li><li>Genres: Animation, Adventure, Comedy, Family, Science Fiction</li><li>Tagline: One big angry family.</li><li>Certification: PG</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: FI, Japan, United States, India, HK, United Kingdom</li><li>Official trailer: Official Trailer 2</li><li>Budget: $63M</li><li>TMDB rating: 6.8/10 (20 votes)</li></ul>\n<h2>Top cast</h2>\n<ul><li>Jason Sudeikis as Red (voice)</li><li>Josh Gad as Chuck (voice)</li><li>Danny McBride as Bomb (voice)</li><li>Rachel Bloom as Silver (voice)</li><li>Emma Myers as June (voice)</li><li>Walker Scobell as Glider (voice)</li><li>Psalm West as Olly (voice)</li><li>James Austin Johnson as Fuzzy / Leonard (voice)</li><li>Tim Robinson as Porkchop (voice)</li><li>Lily James as Sheila Featherington (voice)</li></ul>\n</article>",
    "t": "The Angry Birds Movie 3 (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2027"
   },

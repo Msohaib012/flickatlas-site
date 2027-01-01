@@ -41,10 +41,34 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "CA",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1885954,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2027-01-01",
       "date_kind": "digital",
       "id": 1858721,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1891884,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1870786,
       "providers": [],
       "type": "movie"
     },
@@ -65,7 +89,7 @@ window.FA_OTT = {
       "country": "US",
       "date": "2027-01-01",
       "date_kind": "digital",
-      "id": 1870786,
+      "id": 1889795,
       "providers": [],
       "type": "movie"
     },
@@ -78,30 +102,6 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "CA",
-      "date": "2027-01-01",
-      "date_kind": "digital",
-      "id": 1885954,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "PL",
-      "date": "2027-01-01",
-      "date_kind": "digital",
-      "id": 1887221,
-      "providers": [],
-      "type": "movie"
-    },
-    {
-      "country": "US",
-      "date": "2027-01-01",
-      "date_kind": "digital",
-      "id": 1889795,
-      "providers": [],
-      "type": "movie"
-    },
-    {
       "country": "US",
       "date": "2027-01-01",
       "date_kind": "digital",
@@ -110,10 +110,10 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
-      "country": "IN",
+      "country": "PL",
       "date": "2027-01-01",
       "date_kind": "digital",
-      "id": 1891884,
+      "id": 1887221,
       "providers": [],
       "type": "movie"
     },
@@ -8495,6 +8495,22 @@ window.FA_OTT = {
         }
       ],
       "type": "tv"
+    },
+    {
+      "date": "2026-09-22",
+      "date_kind": "release",
+      "id": 1607127,
+      "providers": [
+        {
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+          "name": "Netflix"
+        },
+        {
+          "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
+          "name": "Netflix Standard with Ads"
+        }
+      ],
+      "type": "movie"
     },
     {
       "country": "GE",

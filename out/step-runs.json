@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T05:51:34Z",
-    "run_id": "52911371788",
-    "status": "success",
-    "checked": {
-     "candidates": 314,
-     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "dar e nijaat abu bakar and his real life zaryab throwback sheheryar munawar and maheen wedding photos tmovg 2735196 2026 12 30",
-      "kriti kharbanda pulkit samrat marriage trouble in two years actress reacts on divorce rumours tmovh 2735402 2026 12 31",
-      "deepak tijori second marriage with mandeep kaur at 65 age after divorce father of one daughter tmovb dskc 2735215 2026 12 31",
-      "kangana ranaut r madhavan reunite psychological thriller circle after 12 years tmovg dskc 2735213 2026 12 31",
-      "kangana ranaut slams karan johar koffee with karan nepotism edit statement called him sore loser controversy tmova dskc 2735346 2026 12 31",
-      "mahakumbh viral girl cries alleged hindu muslim riot suicide threat slams family farman khan arrest tmovh dskc 2735295 2026 12 31",
-      "aakasamlo oka tara bijli aka ruhani sharma said i looked like an aunty recalls old days tmovg dskc 2735237 2026 12 31",
-      "debina bonnerjee gurmeet choudhary luxury farmhouse in mountains construction site private pool kitchen griha pravesh next year tmovh 2735343 2026 12 31",
-      "big upcoming reality shows 2027 lock upp alliance laughter chefs indian idol 17 govinda comeback trp tmovh dskc 2734399 2026 12 30",
-      "kaun banega crorepati 18 johnny lever selling pens struggle mimicry amitabh bachchan emotional tmovb dskc 2735172 2026 12 31",
-      "kumkum bhagya fame srishti jain got married to wellness coach shrey gupta cried during varmala love story tmova dskc 2734989 2026 12 31",
-      "buying your first electric car in 2027 check 5 top evs under rs 15 lakh article 156742833",
-      "roommate confesses to killing 20 year old jnu student with dumbbells arrested article 156742884",
-      "bollywoods biggest releases in 2027 love and war monster lead massive lineup article 156742900",
-      "kangana ranaut reacts to karan johar not editing koffee with karan 5 nepotism remark calls him sore loser article 156742928",
-      "king box office collection day 7 shah rukh khan actioner remains strong after crossing rs 200 crore mark article 156742250",
-      "king song tere bina piya song video shah rukh khan deepika padukone sonu nigam shreya ghoshal timeless romantic track watch article 156741963",
-      "salman khan hasnt paid single rupee for dinesh shailendras treatment wife natasha denies getting financial help article 156742743",
-      "jumanji 3 open world previous movies watch guide dwayne johnson article 156742233",
-      "seyi vibez wanted police lagos concert violence no show three dead investigation article 156742323"
-     ],
-     "updated": [],
-     "count": 240,
-     "detail": "260 stories, 7 duplicates removed, 54 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-31T06:51:47Z",
     "run_id": "52918781811",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "240 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T07:01:31Z",
-    "run_id": "52919902280",
+    "run_at": "2027-01-01T06:51:51Z",
+    "run_id": "53102999659",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 254,
+     "detail": "RSS/Atom items across 136 sources; 7 source(s) errored"
     },
     "changed": {
      "added": [
-      "Why Prime Video's Animated Sci-Fi Series Undone Remains an Underrated Masterpiece of Visual Storytelling",
-      "Fahadh Faasil's Asareeri Postponed Due to Censor Delays With January Release Promised",
-      "Christopher Nolan’s The Odyssey Dominates 2026 Portland Critics Association Nominations",
-      "Robert Eggers' Werwulf Faces Theatrical Roadblock in India Following Reported CBFC Refusal"
+      "Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film; project to go on floors in July 2027: Report",
+      "Kusha Kapila apologises for “Paani pairon pe” remark at Women in Comedy Roundtable: “It was a bad joke; it was in terrible taste, and I am really sorry”",
+      "Dada OTT Release Date Update: When And Where To Watch Nandamuri Balakrishna's Action Drama Film Online",
+      "Qazi Touqeer New Year Concert | Qazi Hugs An Emotional Fan As She Breaks Down On Stage: Because Of You People.",
+      "Irandu Vaanam Box Office Collection Day 7: Vishnu Vishal And Mamitha Baiju's Film Nears ₹92 Crore Worldwide",
+      "ENT Live Updates Today (Jan 1,2027): King Crosses 430Cr Worldwide; Prabhas-Triptii's Spirit Pre-Teaser Out",
+      "Avengers: Doomsday North America Box Office: Joins Spider-Man: Brand New Day As Fastest Films To Cross $700M In Just 13 Days!",
+      "Irandu Vaanam Box Office vs Top 10 Kollywood Opening Weeks of 2026: Mamitha Baiju’s Film Misses 5th Spot By 10 Lakhs",
+      "King Box Office Day 9 Advance Booking & Prediction: SRK Begins 2027 With 2.1 Lakh Sold Tickets & 15 Houseful Shows Even Before The 1st Show!",
+      "Spirit Pre Teaser: Prabhas and Triptii Dimri share an intense emotional reunion in upcoming action drama film",
+      "Vishnu Vishal and Mamitha Baiju's Irandu Vaanam Tops 100 Crore Worldwide Gross Amid Sensational Box Office Trend; Eyes Bigger Milestones",
+      "Upcoming Indian Movies in 2027: Complete Release Calendar From Golmaal 5 to Varanasi and Spirit",
+      "Irandu Vaanam Beats Jailer 2 in BMS Sales Again, Enters Kollywood's 2026 Week 1 Top 5",
+      "Prabhas' 'Spirit' Pre-Teaser Out, Film Set For October 29, 2027 Diwali Release",
+      "Irandu Vaanam Week 1 Box Office Crosses Rs 90 Crore Worldwide, Ranks Sixth Among 2026 Tamil Films in India",
+      "Rajinikanth welcomes 2027 by greeting fans outside Chennai home",
+      "Ram Gopal Varma praises Sandeep Reddy Vanga's 'Spirit' pre-teaser",
+      "Veteran star Meenakshi Seshadri confirms second innings in 2027",
+      "CBFC deems 'Werwulf' 'unsuitable' for viewing in India",
+      "'Mattancherry Mafia' and 'Odiyan' first looks out; netizens REACT"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 245,
+     "detail": "247 stories, 0 duplicates removed, 7 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1479,27 +1456,32 @@
      "detail": "+4 articles, +0 box-office rows, 1 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-01T06:53:29Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Irandu Vaanam Crosses Rs 100 Crore Worldwide on Day Eight",
+      "Prabhas And Director Sandeep Reddy Vanga Unveil Spirit Pre-Teaser For Diwali 2027",
+      "All Seventeen Episodes Of Winning Time: The Rise of the Lakers Dynasty Now Available On Prime Video",
+      "Hasan Minhaj Breaks Ronny Chieng's Arm With Wooden Stool During Netflix Special"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-31T08:52:54Z",
-    "run_id": "52934480471",
-    "status": "success",
-    "checked": {
-     "candidates": 885,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 883, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1913,26 +1895,27 @@
      "detail": "now 904, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-31T07:07:27Z",
-    "run_id": "52919902280",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-01T06:53:30Z",
+    "run_id": "53102999659",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 907,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 905, coming 2"
     },
     "reason": null
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2431,27 +2414,34 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-01T07:21:55Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1f25q9o",
+      "a0s355",
+      "hum0va",
+      "1iu3lfg",
+      "1xk79v4",
+      "7bk58d",
+      "130ysi3"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T06:01:14Z",
-    "run_id": "52911371788",
-    "status": "success",
-    "checked": {
-     "candidates": 932,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2857,19 +2847,19 @@
      "detail": "+0 new rows, 28 updated rows, 850 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3106,32 +3096,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-31T07:07:26Z",
-    "run_id": "52919902280",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Why Prime Video's Animated Sci-Fi Series Undone Remains an Underrated Masterpiece of Visual Storytelling",
-      "Fahadh Faasil's Asareeri Postponed Due to Censor Delays With January Release Promised",
-      "Christopher Nolan’s The Odyssey Dominates 2026 Portland Critics Association Nominations",
-      "Robert Eggers' Werwulf Faces Theatrical Roadblock in India Following Reported CBFC Refusal"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3661,19 +3638,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:21:54Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Irandu Vaanam Crosses Rs 100 Crore Worldwide on Day Eight",
+      "Prabhas And Director Sandeep Reddy Vanga Unveil Spirit Pre-Teaser For Diwali 2027",
+      "All Seventeen Episodes Of Winning Time: The Rise of the Lakers Dynasty Now Available On Prime Video",
+      "Hasan Minhaj Breaks Ronny Chieng's Arm With Wooden Stool During Netflix Special"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3943,19 +3933,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4276,31 +4266,65 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-31T05:52:12Z",
-    "run_id": "52911371788",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T06:52:19Z",
+    "run_id": "53102999659",
     "status": "success",
     "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 240 still unprocessed; today by category: movies 2/6, tv_dramas 5/4, episodes 0/2, box_office 4/6, celebrities_events 6/5, upcoming_releases 1/4, ott_streaming 4/4, trailers 1/3, awards 1/2, music_ost 0/2, viral 0/2"
+     "candidates": 510,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 37,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 36,
+      "pk_movies": 17
+     },
+     "picked": 20,
+     "skipped": 0,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "King Box Office Collection Day 7: Shah Rukh Khan Actioner Remains Strong After Crossing Rs 200 Crore Mark",
-      "Why Odyssey 5 Remains a Masterclass in Time-Travel Storytelling",
-      "Irandu Vaanam Hits Record High on First Wednesday as Global Milestone Looms",
-      "Bridgerton Changes Release Format for Season 5 and Adapts Francesca's Romance"
+      "NO MERCY (1837082)",
+      "Cafe Firaaq (346563)",
+      "The Day (339650)",
+      "The Fledgling Demon Lord's Starter Shop (337733)",
+      "Baawri (1888603)",
+      "Beyond the Wind (1893255)",
+      "Rewind: Encore (1829321)",
+      "We Live in Nanjing (290897)",
+      "One Last Shot (1607127)",
+      "Alesky (1893054)",
+      "Rocky Wake (1505506)",
+      "Hun Ane Anand (1887429)",
+      "天使的守望 (1891874)",
+      "Hasan vs Ronny (1893765)",
+      "诛恶 (1891870)",
+      "3xHelô (1443069)",
+      "COAL (1891179)",
+      "Sigo Aquí (1470906)",
+      "Kamen Rider Gavv -Stomach Sweet Home- (1889723)",
+      "イルカがせめてきたぞっ (1887140)"
      ],
      "updated": [],
-     "count": 4
+     "count": 20
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4806,26 +4830,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-01T06:53:28Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 245 still unprocessed; today by category: movies 3/6, tv_dramas 3/4, episodes 0/2, box_office 4/6, celebrities_events 4/5, upcoming_releases 3/4, ott_streaming 3/4, trailers 1/3, awards 1/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Irandu Vaanam Crosses Rs 100 Crore Worldwide on Day Eight",
+      "Prabhas And Director Sandeep Reddy Vanga Unveil Spirit Pre-Teaser For Diwali 2027",
+      "All Seventeen Episodes Of Winning Time: The Rise of the Lakers Dynasty Now Available On Prime Video",
+      "Hasan Minhaj Breaks Ronny Chieng's Arm With Wooden Stool During Netflix Special"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-31T05:53:35Z",
-    "run_id": "52911371788",
-    "status": "success",
-    "checked": {
-     "candidates": 88,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5133,24 +5162,34 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-01T06:55:59Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": {
+     "candidates": 89,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
+    "changed": {
+     "added": [
+      "Ramayana: Rise of a Legend (656908)",
+      "Pehla Pyaar Doosri Baar (1772549)",
+      "Tu Hai Meri Kiran (1785611)",
+      "Udta Teer (1375156)",
+      "Vrushakarma (1395627)",
+      "Maatrubhumi:  May War Rest in Peace (1475768)",
+      "Scene (1402181)"
+     ],
+     "updated": [],
+     "count": 7
+    },
+    "reason": null
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5495,24 +5534,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 16,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5772,19 +5811,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 39,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6034,19 +6078,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 70,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6281,19 +6330,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6578,19 +6632,79 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T06:52:57Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": {
+     "candidates": 50,
+     "valid": 50,
+     "failed": 0,
+     "detail": "published titles in the 90-day window, newest first; counts are valid detail responses and failed detail requests"
+    },
+    "changed": {
+     "added": [],
+     "updated": [
+      "Mysaa (1504630)",
+      "Lex Julia (1450457)",
+      "The Angry Birds Movie 3 (1300926)",
+      "Asareeri (1544033)",
+      "Navoria (1827631)",
+      "Manikanda (1771335)",
+      "Arjunan Per Paththu (1607621)",
+      "Vedaat Marathe Veer Daudale Saat (1079927)",
+      "VISA - Vintara Saradaga (1403738)",
+      "UK Holiday (1424261)",
+      "Premaku Namaskaram (1873541)",
+      "Vidiyum Kaathiru (1767020)",
+      "Life of Nitin (1887213)",
+      "Dear Astronaut (1887457)",
+      "Jhimma 3 (1888647)",
+      "Via Dolorosa (1889065)",
+      "和爷的麻将 (1888987)",
+      "Döngü (1888697)",
+      "Pasó Por Aquí (1887260)",
+      "Disturber (1887221)",
+      "映画 ノーマン・ザ・スノーマン ～こどもたちのひとつ星～ (1887136)",
+      "あぶない刑事ドキュメンタリー 共犯 (1887135)",
+      "Jag är Ulla Winblad (1886182)",
+      "Christelle Chollet - Reconditionnée (1890048)",
+      "Una bufetada a temps (1890017)",
+      "Miljoenenjacht nieuwjaarsspecial 2027 (1886097)",
+      "Sunglasses at Night (1885954)",
+      "Last Generation | The Four Horsemen of the Apocalypse (1885855)",
+      "Luca di Mert's Wielandstreifen Berserk (1881416)",
+      "Abductor Machine (1881050)",
+      "AEW Dynamite : New Year's Smash 2026 (1879458)",
+      "WE BELONG (1873295)",
+      "Rites Today for R. Harlan (1872816)",
+      "The Blue Zones Evolution (1870786)",
+      "The Rick Pack (1866378)",
+      "My Oranges have gone Bad (1861823)",
+      "Human Hand Says Hi (1861086)",
+      "Passed Life (1860884)",
+      "TAPE END (1859795)",
+      "Serpent's Den (1858721)",
+      "If I May (1889922)",
+      "Marriage Story (1692461)",
+      "The Old Dominion Anatomy (1889795)",
+      "Wally Meeds Dick Tracy (1890962)",
+      "Madanika (1890787)",
+      "Srotas (1891884)",
+      "Eastkids (1892071)",
+      "I Got The Power (1892707)",
+      "The Salem's Night 2027 (1892692)",
+      "RCB – Route Clear Bro (949057)"
+     ],
+     "count": 50
+    },
+    "reason": null
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6831,19 +6945,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7073,19 +7187,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7338,31 +7452,19 @@
      "count": 15
     },
     "reason": null
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-30T03:53:09Z",
-    "run_id": "52674172771",
-    "status": "success",
-    "checked": {
-     "candidates": 730,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 20; attempt cooldown deferred: 710"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7870,19 +7972,30 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2027-01-01T06:54:24Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": {
+     "candidates": 724,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 671"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)"
+     ],
+     "updated": [],
+     "count": 10
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8122,19 +8235,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 244,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-31T06:01:26Z",
-    "run_id": "52911371788",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8374,8 +8492,23 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-01T07:22:19Z",
+    "run_id": "53102999659",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 7797,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ]
  },
- "updated_at": "2027-01-01T05:56:59Z"
+ "updated_at": "2027-01-01T07:22:19Z"
 }

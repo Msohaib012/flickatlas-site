@@ -1,6 +1,6 @@
 {
  "bucket": "79",
- "count": 87,
+ "count": 88,
  "titles": {
   "movie:1000879": {
    "d": "The Site (2026): Thriller/Fantasy film. Story: Vincent works the night shift on the construction… See cast and TMDB rating 5.3/10.",
@@ -2278,6 +2278,51 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Caroline Vigneaux - In Vigneaux Veritas (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 30 December 2026</li><li>Genres: Comedy</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li></ul>\n<h2>Top cast</h2>\n<ul><li>Caroline Vigneaux as Self</li></ul>\n</article>",
    "t": "Caroline Vigneaux - In Vigneaux Veritas (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1891179": {
+   "d": "COAL (2027) is a film. Story: 2 Brothers. 24 Hours. Told Backwards. Billy Jack &… See cast and release date 8 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/gva1lCl1Ypso5XoJDWPsaVu9GEY.jpg",
+   "industry": "world",
+   "k": "COAL, COAL movie, COAL cast, COAL story, COAL box office collection, COAL budget, COAL review, COAL rating, COAL release date, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Chad J. Willet"
+     },
+     {
+      "@type": "Person",
+      "name": "Scott Douglas Wilson"
+     },
+     {
+      "@type": "Person",
+      "name": "Jim Cummins"
+     }
+    ],
+    "description": "COAL (2027) is a film. Story: 2 Brothers. 24 Hours. Told Backwards. Billy Jack &… See cast and release date 8 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Buckley, Willet & Wilson"
+     }
+    ],
+    "duration": "PT20M",
+    "image": "https://image.tmdb.org/t/p/w500/gva1lCl1Ypso5XoJDWPsaVu9GEY.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1891179",
+    "name": "COAL",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1891179"
+   },
+   "modified": "",
+   "published": "2027-01-01",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>COAL (2027)</h1>\n<p class=\"ssr-lead\">2 Brothers. 24 Hours. Told Backwards. Billy Jack &amp; Joe Don Jennings bleed Black Coal, West Virginia—chasin&#x27; freedom &amp; having nothing to lose... until they lose it all. COAL is a four-part short film about brotherhood, freedom and the unbreakable spirit of coal country.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 January 2027</li><li>Runtime: 20 minutes</li><li>Director: Buckley, Willet &amp; Wilson</li><li>Tagline: 2 Brothers. 24 Hours. Told Backwards.</li><li>Original language: English</li><li>Spoken languages: English</li><li>Production countries: United States</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Chad J. Willet as Billy Jack</li><li>Scott Douglas Wilson as Joe Don</li><li>Jim Cummins as Big Jim</li></ul>\n</article>",
+   "t": "COAL (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:1892379": {
    "d": "À vos marcs, prêts... cafés ! (2027): Documentary film. See cast and release date 5 January 2027.",

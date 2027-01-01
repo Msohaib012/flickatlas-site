@@ -1,10 +1,10 @@
 {
  "steps": {
   "trending_worldwide": {
-   "last_attempt_at": "2027-01-01T00:51:58Z",
-   "last_run": "2027-01-01T00:51:58Z",
+   "last_attempt_at": "2027-01-01T06:52:18Z",
+   "last_run": "2027-01-01T06:52:18Z",
    "last_status": "success",
-   "last_success": "2027-01-01T00:51:58Z",
+   "last_success": "2027-01-01T06:52:18Z",
    "consecutive_failures": 0,
    "detail": "valid top 20 snapshot"
   },
@@ -73,5 +73,5 @@
    "detail": "reader timed out; last-good staging retained"
   }
  },
- "updated_at": "2027-01-01T05:56:42Z"
+ "updated_at": "2027-01-01T06:52:18Z"
 }

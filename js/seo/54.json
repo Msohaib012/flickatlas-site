@@ -1,6 +1,6 @@
 {
  "bucket": "54",
- "count": 110,
+ "count": 111,
  "titles": {
   "movie:1015154": {
    "d": "Fireflies at El Mozote (2025): Action/Drama film. Story: A boy seeks revenge after surviving El Mozote… See cast and TMDB rating 8.7/10.",
@@ -2419,8 +2419,65 @@
    "modified": "",
    "published": "2026-12-25",
    "robots": "noindex,follow",
-   "ssr": "<article class=\"ssr-facts\">\n<h1>Sunglasses at Night (2027)</h1>\n<p class=\"ssr-lead\">A man wears sunglasses out on a date at night. Yes, sunglasses at night--this is some degenerate company. A new comedy.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Runtime: 12 minutes</li><li>Director: Liam Walker</li><li>Tagline: Don&#x27;t mess around with a guy in shades</li><li>Original language: English</li><li>Spoken languages: English</li><li>Status: In Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Liam Walker as Sunglasses</li><li>AJ Bedard as The Date</li></ul>\n</article>",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Sunglasses at Night (2027)</h1>\n<p class=\"ssr-lead\">A man wears sunglasses out on a date at night. Yes, sunglasses at night--this is some degenerate company. A new comedy.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Runtime: 12 minutes</li><li>Director: Liam Walker</li><li>Tagline: Don&#x27;t mess around with a guy in shades</li><li>Original language: English</li><li>Spoken languages: English</li></ul>\n<h2>Top cast</h2>\n<ul><li>Liam Walker as Sunglasses</li><li>AJ Bedard as The Date</li></ul>\n</article>",
    "t": "Sunglasses at Night (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
+  },
+  "movie:1893054": {
+   "d": "Alesky (2027): Thriller/Mystery film. See cast, budget $2.1k, and release date 8 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/aQYjWbdtV0jrISuHd6T5JWVZuk6.jpg",
+   "industry": "world",
+   "k": "Alesky, Alesky movie, Alesky cast, Alesky story, Alesky box office collection, Alesky budget, Alesky review, Alesky rating, Alesky release date, Alesky Thriller, Alesky Mystery, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Marco Poggioni"
+     },
+     {
+      "@type": "Person",
+      "name": "Alessandro Vergoni"
+     },
+     {
+      "@type": "Person",
+      "name": "Giulio Venuti"
+     },
+     {
+      "@type": "Person",
+      "name": "Lucio Zucchetti"
+     },
+     {
+      "@type": "Person",
+      "name": "Domenico Madera"
+     }
+    ],
+    "description": "Alesky (2027): Thriller/Mystery film. See cast, budget $2.1k, and release date 8 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Lucio Zucchetti"
+     }
+    ],
+    "genre": [
+     "Thriller",
+     "Mystery"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/aQYjWbdtV0jrISuHd6T5JWVZuk6.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1893054",
+    "name": "Alesky",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1893054"
+   },
+   "modified": "",
+   "published": "2027-01-01",
+   "robots": "noindex,follow",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Alesky (2027)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 January 2027</li><li>Director: Lucio Zucchetti</li><li>Genres: Thriller, Mystery</li><li>Certification: 14+</li><li>Original language: IT</li><li>Spoken languages: IT</li><li>Production countries: Italy</li><li>Budget: $2.1k</li></ul>\n<h2>Top cast</h2>\n<ul><li>Marco Poggioni as Ludwig/Ludovico</li><li>Alessandro Vergoni as Ragazzo/ Pasticcere</li><li>Giulio Venuti as Pierino</li><li>Lucio Zucchetti as August</li><li>Domenico Madera as Cane Rognoso</li><li>Gemma Fiedler as Ginny/Principessa Alesky</li></ul>\n</article>",
+   "t": "Alesky (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2027"
   },
   "movie:1954": {

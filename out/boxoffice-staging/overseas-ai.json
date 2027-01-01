@@ -148,10 +148,8 @@
     {
       "date": "2026-10-23",
       "day": 1,
-      "overseas_inr_cr": 1.25,
-      "shows": 6265,
-      "source": "overseas-ai",
-      "tickets": 188000
+      "overseas_inr_cr": 1.5,
+      "source": "overseas-ai"
     },
     {
       "date": "2026-10-24",
@@ -180,8 +178,7 @@
     {
       "date": "2026-10-28",
       "day": 6,
-      "occupancy_pct": 12.0,
-      "shows": 5781,
+      "overseas_inr_cr": 0.75,
       "source": "overseas-ai"
     },
     {
@@ -295,6 +292,26 @@
       "source": "overseas-ai"
     }
   ],
+  "1395627": [
+    {
+      "date": "2026-12-05",
+      "day": 1,
+      "overseas_inr_cr": 8.0,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-12-06",
+      "day": 3,
+      "overseas_inr_cr": 3.5,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-12-07",
+      "day": 4,
+      "overseas_inr_cr": 0.75,
+      "source": "overseas-ai"
+    }
+  ],
   "1402181": [
     {
       "date": "2026-11-06",
@@ -317,14 +334,51 @@
     {
       "date": "2026-11-09",
       "day": 4,
-      "overseas_inr_cr": 5.0,
-      "shows": 5801,
+      "overseas_inr_cr": 8.75,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-11-10",
+      "day": 5,
+      "overseas_inr_cr": 6.0,
       "source": "overseas-ai"
     },
     {
       "date": "2026-11-11",
       "day": 6,
       "overseas_inr_cr": 4.0,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-11-22",
+      "day": 17,
+      "overseas_inr_cr": 0.38,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-11-24",
+      "day": 18,
+      "overseas_inr_cr": 0.15,
+      "source": "overseas-ai"
+    }
+  ],
+  "1475768": [
+    {
+      "date": "2026-12-07",
+      "day": 3,
+      "overseas_inr_cr": 1.79,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-12-09",
+      "day": 6,
+      "overseas_inr_cr": 0.5,
+      "source": "overseas-ai"
+    },
+    {
+      "date": "2026-12-10",
+      "day": 7,
+      "overseas_inr_cr": 0.31,
       "source": "overseas-ai"
     }
   ],
@@ -505,8 +559,17 @@
     {
       "date": "2026-10-23",
       "day": 1,
-      "overseas_inr_cr": 0.09,
+      "overseas_inr_cr": 0.0,
       "source": "overseas-ai"
+    },
+    {
+      "date": "2026-10-24",
+      "day": 2,
+      "occupancy_pct": 10.0,
+      "overseas_inr_cr": 0.0,
+      "shows": 509,
+      "source": "overseas-ai",
+      "tickets": 8474
     },
     {
       "date": "2026-10-25",
@@ -540,6 +603,21 @@
       "date": "2026-10-31",
       "day": 2,
       "overseas_inr_cr": 0.11,
+      "source": "overseas-ai"
+    }
+  ],
+  "656908": [
+    {
+      "date": "2026-11-05",
+      "day": 1,
+      "shows": 26234,
+      "source": "overseas-ai",
+      "tickets": 3540000
+    },
+    {
+      "date": "2026-11-06",
+      "day": 2,
+      "overseas_inr_cr": 35.0,
       "source": "overseas-ai"
     }
   ],

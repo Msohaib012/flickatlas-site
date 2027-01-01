@@ -1,6 +1,6 @@
 {
  "bucket": "03",
- "count": 98,
+ "count": 99,
  "titles": {
   "movie:1021803": {
    "d": "Adagio (2023): Crime/Thriller film. Story: Tangled up with blackmail and crooked cops, the son… See cast, TMDB rating 6.6/10, and release date 14 December 2023.",
@@ -2431,6 +2431,66 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Sur la trace des Indiens des Caraïbes (2026)</h1>\n<h2>Key facts</h2>\n<ul><li>Release date: 17 December 2026</li><li>Director: Marie Linton</li><li>Genres: Documentary</li><li>Certification: TP</li><li>Original language: French</li><li>Spoken languages: French</li><li>Production countries: France</li></ul>\n</article>",
    "t": "Sur la trace des Indiens des Caraïbes (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1888603": {
+   "d": "Baawri (2027): Crime/Thriller film. Story: Set in rural Rajasthan, an unlikely pair of police… See cast and release date 8 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w500/2fvC6tXWr7kQptVMJusK4ZvUiw3.jpg",
+   "industry": "bollywood",
+   "k": "Baawri, Baawri movie, Baawri cast, Baawri story, Baawri box office collection, Baawri budget, Baawri review, Baawri rating, Baawri release date, Baawri Crime, Baawri Thriller, Indian movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Taapsee Pannu"
+     },
+     {
+      "@type": "Person",
+      "name": "Sakshi Tanwar"
+     },
+     {
+      "@type": "Person",
+      "name": "Saurabh Shukla"
+     },
+     {
+      "@type": "Person",
+      "name": "Jatin Goswami"
+     },
+     {
+      "@type": "Person",
+      "name": "Kumud Mishra"
+     }
+    ],
+    "description": "Baawri (2027): Crime/Thriller film. Story: Set in rural Rajasthan, an unlikely pair of police… See cast and release date 8 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Anupam Sinha"
+     },
+     {
+      "@type": "Person",
+      "name": "Maqbool Khan"
+     }
+    ],
+    "genre": [
+     "Crime",
+     "Thriller"
+    ],
+    "image": "https://image.tmdb.org/t/p/w500/2fvC6tXWr7kQptVMJusK4ZvUiw3.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1888603",
+    "name": "Baawri",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-08"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1888603"
+   },
+   "modified": "",
+   "published": "2027-01-01",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Baawri (2027)</h1>\n<p class=\"ssr-lead\">Set in rural Rajasthan, an unlikely pair of police officers come together to investigate a series of suspicious deaths. As their contrasting personalities lead to witty exchanges and unexpected twists, each secret they uncover takes them deeper into a web of mystery.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 8 January 2027</li><li>Director: Anupam Sinha, Maqbool Khan</li><li>Genres: Crime, Thriller</li><li>Original language: Hindi</li><li>Spoken languages: Hindi</li><li>Production countries: India</li><li>Status: Post Production</li></ul>\n<h2>Top cast</h2>\n<ul><li>Taapsee Pannu as Durga Prajapat</li><li>Sakshi Tanwar as Binda Ramki</li><li>Saurabh Shukla as Bhoop Singh</li><li>Jatin Goswami</li><li>Kumud Mishra</li><li>Udaybir Sandhu</li><li>Natasha Bharadwaj</li><li>Rajendra Sethi</li><li>Abhishek Goswami</li><li>Hansika Jangid</li></ul>\n</article>",
+   "t": "Baawri (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:19403": {
    "d": "The Mechanic (1972): Action/Crime film. Story: Arthur Bishop is a veteran hit man who, owing to his… See cast, budget $3M, and TMDB rating 6.7/10.",

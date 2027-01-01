@@ -1,27 +1,27 @@
 {
   "connected": true,
-  "generated": "2027-01-01T05:56:58Z",
+  "generated": "2027-01-01T07:22:16Z",
   "realtime": {
-    "active_users": 3
+    "active_users": 0
   },
   "today": {
-    "users": 21,
-    "pageviews": 29,
-    "sessions": 21,
-    "avg_session_seconds": 17.0
+    "users": 29,
+    "pageviews": 50,
+    "sessions": 30,
+    "avg_session_seconds": 19.1
   },
   "last7": {
-    "users": 265,
-    "pageviews": 439,
-    "sessions": 281,
-    "avg_session_seconds": 29.4
+    "users": 273,
+    "pageviews": 460,
+    "sessions": 290,
+    "avg_session_seconds": 29.2
   },
   "top_pages": [
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 32,
-      "avg_time_seconds": 110.2
+      "views": 34,
+      "avg_time_seconds": 108.4
     },
     {
       "path": "/news/",
@@ -38,8 +38,14 @@
     {
       "path": "/most-awaited",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 12,
-      "avg_time_seconds": 21.3
+      "views": 13,
+      "avg_time_seconds": 20.4
+    },
+    {
+      "path": "/person",
+      "title": "Actor & Filmmaker Profiles | FlickAtlas",
+      "views": 13,
+      "avg_time_seconds": 3.8
     },
     {
       "path": "/movies/",
@@ -52,12 +58,6 @@
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
       "views": 11,
       "avg_time_seconds": 10.6
-    },
-    {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 11,
-      "avg_time_seconds": 4.1
     },
     {
       "path": "/tv/",
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 263,
-      "users": 247
+      "sessions": 271,
+      "users": 254
     },
     {
       "source": "(not set)",
@@ -98,6 +98,12 @@
       "users": 4
     },
     {
+      "source": "google",
+      "medium": "organic",
+      "sessions": 3,
+      "users": 3
+    },
+    {
       "source": "m.facebook.com",
       "medium": "referral",
       "sessions": 3,
@@ -108,18 +114,12 @@
       "medium": "referral",
       "sessions": 2,
       "users": 2
-    },
-    {
-      "source": "google",
-      "medium": "organic",
-      "sessions": 2,
-      "users": 2
     }
   ],
   "countries": [
     {
       "country": "United States",
-      "users": 99
+      "users": 104
     },
     {
       "country": "China",
@@ -127,30 +127,30 @@
     },
     {
       "country": "Brazil",
-      "users": 23
+      "users": 24
+    },
+    {
+      "country": "Pakistan",
+      "users": 20
     },
     {
       "country": "Indonesia",
       "users": 18
     },
     {
-      "country": "Pakistan",
-      "users": 18
-    },
-    {
       "country": "United Kingdom",
-      "users": 14
+      "users": 15
     },
     {
       "country": "Argentina",
       "users": 10
     },
     {
-      "country": "Bangladesh",
-      "users": 7
+      "country": "Colombia",
+      "users": 8
     },
     {
-      "country": "Colombia",
+      "country": "Bangladesh",
       "users": 7
     },
     {
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 225
+      "users": 232
     },
     {
       "device": "mobile",
-      "users": 41
+      "users": 42
     }
   ],
   "per_post": {}

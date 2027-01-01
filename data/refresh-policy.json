@@ -135,8 +135,8 @@
     23
    ],
    "interval_hours": 12,
-   "last_success": "2026-12-31T19:10:54Z",
-   "last_attempt": "2026-12-31T19:10:54Z",
+   "last_success": "2027-01-01T07:22:19Z",
+   "last_attempt": "2027-01-01T07:22:19Z",
    "status": "success"
   },
   "trending_worldwide": {
@@ -153,8 +153,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2027-01-01T00:51:58Z",
-   "last_attempt": "2027-01-01T00:51:58Z",
+   "last_success": "2027-01-01T06:52:18Z",
+   "last_attempt": "2027-01-01T06:52:18Z",
    "status": "success"
   },
   "sacnilk_boxoffice": {
@@ -344,7 +344,7 @@
    ],
    "interval_hours": 1,
    "last_success": "2027-01-01T02:07:38Z",
-   "last_attempt": "2027-01-01T05:21:42Z",
+   "last_attempt": "2027-01-01T07:22:19Z",
    "status": "failure"
   },
   "home_boxoffice_worldwide": {
@@ -369,8 +369,8 @@
     2
    ],
    "interval_hours": 3,
-   "last_success": "2027-01-01T05:21:42Z",
-   "last_attempt": "2027-01-01T05:21:42Z",
+   "last_success": "2027-01-01T07:22:19Z",
+   "last_attempt": "2027-01-01T07:22:19Z",
    "status": "success"
   },
   "gemini_reviews": {
@@ -439,8 +439,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2027-01-01T05:21:33Z",
-   "last_attempt": "2027-01-01T05:21:33Z",
+   "last_success": "2027-01-01T07:21:53Z",
+   "last_attempt": "2027-01-01T07:21:53Z",
    "status": "success"
   },
   "overseas_ai": {
@@ -497,8 +497,8 @@
     4
    ],
    "interval_hours": 1,
-   "last_success": "2027-01-01T05:21:42Z",
-   "last_attempt": "2027-01-01T05:21:42Z",
+   "last_success": "2027-01-01T07:22:19Z",
+   "last_attempt": "2027-01-01T07:22:19Z",
    "status": "success"
   },
   "advance_booking": {
@@ -511,8 +511,8 @@
     23
    ],
    "interval_hours": 12,
-   "last_success": "2026-12-31T19:10:54Z",
-   "last_attempt": "2026-12-31T19:10:54Z",
+   "last_success": "2027-01-01T07:22:19Z",
+   "last_attempt": "2027-01-01T07:22:19Z",
    "status": "success"
   },
   "stats_pipeline": {
@@ -529,8 +529,8 @@
     23
    ],
    "interval_hours": 6,
-   "last_success": "2027-01-01T00:56:16Z",
-   "last_attempt": "2027-01-01T00:56:16Z",
+   "last_success": "2027-01-01T07:22:19Z",
+   "last_attempt": "2027-01-01T07:22:19Z",
    "status": "success"
   },
   "stats_health": {
@@ -541,8 +541,8 @@
     11
    ],
    "interval_hours": 24,
-   "last_success": "2026-12-31T06:54:35Z",
-   "last_attempt": "2026-12-31T06:54:35Z",
+   "last_success": "2027-01-01T07:22:19Z",
+   "last_attempt": "2027-01-01T07:22:19Z",
    "status": "success"
   },
   "metadata_refresh": {
@@ -553,8 +553,8 @@
     11
    ],
    "interval_hours": 24,
-   "last_success": "2026-12-31T06:54:35Z",
-   "last_attempt": "2026-12-31T06:54:35Z",
+   "last_success": "2027-01-01T07:22:19Z",
+   "last_attempt": "2027-01-01T07:22:19Z",
    "status": "success"
   },
   "providers_backfill": {

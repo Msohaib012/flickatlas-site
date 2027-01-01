@@ -55611,17 +55611,21 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Mysaa",
     "poster_path": "/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
-    "backdrop_path": "/eomkOPUAGgNoTXhgvcgkrBtTBGF.jpg",
+    "backdrop_path": "/9izlbZYeFAciUgUFRY1hrXPEDc2.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Unafraid of war and unwilling to stop until she finds that one answer. She carries no doubts. Only the ache of an answer she's searched her whole life.",
+    "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
     "industry": "bollywood",
-    "popularity": 2.2996,
+    "popularity": 3.6209,
     "original_language": "te",
     "origin_country": [
       "IN"
     ],
-    "trailer": null,
+    "trailer": {
+      "key": "NacYvYkzUs0",
+      "name": "MYSAA Trailer (Telugu)",
+      "site": "YouTube"
+    },
     "categories": [
       "movies"
     ],
@@ -55635,17 +55639,17 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
     "spoken_languages": [
       "te"
     ],
-    "certification": "NR",
+    "certification": "U/A 16+",
     "release_date": "2027-01-01",
     "date_kind": "release",
-    "runtime": 157,
+    "runtime": 149,
     "providers": [],
     "providers_wtw": []
   },
@@ -87947,13 +87951,13 @@ window.FA_PUBLISHED = {
     "id": 1450457,
     "type": "movie",
     "title": "Lex Julia",
-    "poster_path": "/lqd7WfdWtPgLlXyG3mPcBdXlvQd.jpg",
+    "poster_path": "/zIkF7TguyE8XfmbAPeWRxEmN5sf.jpg",
     "backdrop_path": "/fK1ow66IZRzONspS1zICvGwBSMR.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
     "industry": "world",
-    "popularity": 0.5015,
+    "popularity": 1.859,
     "original_language": "fi",
     "origin_country": [
       "FI"
@@ -97100,14 +97104,13 @@ window.FA_PUBLISHED = {
     "title": "The Angry Birds Movie 3",
     "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
     "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "vote_average": 0.0,
-    "vote_count": 0,
+    "vote_average": 6.775,
+    "vote_count": 20,
     "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "industry": "world",
-    "popularity": 20.2538,
+    "popularity": 52.2797,
     "original_language": "en",
     "origin_country": [
-      "FI",
       "US"
     ],
     "trailer": {
@@ -97120,13 +97123,14 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-13",
     "source": "tmdb",
-    "budget": 0,
-    "revenue": 0,
+    "budget": 63000000,
+    "revenue": 26000000,
     "genres": [
-      "Adventure",
       "Animation",
+      "Adventure",
       "Comedy",
-      "Family"
+      "Family",
+      "Science Fiction"
     ],
     "tagline": "One big angry family.",
     "status": "Released",
@@ -97142,9 +97146,9 @@ window.FA_PUBLISHED = {
       "en"
     ],
     "certification": "PG",
-    "release_date": "2027-01-01",
+    "release_date": "2027-01-08",
     "date_kind": "release",
-    "runtime": 96,
+    "runtime": 98,
     "providers": [],
     "providers_wtw": []
   },
@@ -107932,12 +107936,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Asareeri",
     "poster_path": "/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
-    "backdrop_path": "/hWJ3zmKTxewsyyNXTBS7mSq3Stm.jpg",
+    "backdrop_path": "/c4fzKxps8Xy3mlGdxCBGWcXdoNU.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "Raja Manickyam, a man with violent tendencies, experiences a severe mental breakdown that leads him to undergo shock treatment as he struggles with his eccentric behavior.",
+    "overview": "As Raja approaches fifty, an eerie phone call sets off a dark unraveling where his violent impulses and erratic acts escalate.",
     "industry": "bollywood",
-    "popularity": 3.1936,
+    "popularity": 3.2695,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -107966,7 +107970,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2027-01-01",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 156,
     "providers": [],
     "providers_wtw": []
   },
@@ -107974,13 +107978,13 @@ window.FA_PUBLISHED = {
     "id": 1827631,
     "type": "movie",
     "title": "Navoria",
-    "poster_path": "/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
-    "backdrop_path": null,
+    "poster_path": "/zaVVxC1i3chs8ZX0GN38Bhdy91o.jpg",
+    "backdrop_path": "/yPYox9qokh0W9haw6Q74Dh0BV5R.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Adhi and his friends travel to their native place and enter a mountainous cave, where they discover mystical elements and a Yogi who tells them they've been chosen for a mission by a force called Navoria.",
     "industry": "bollywood",
-    "popularity": 2.3126,
+    "popularity": 2.3781,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -109009,7 +109013,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 1.8384,
+    "popularity": 1.6094,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -109027,7 +109031,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -109045,13 +109049,13 @@ window.FA_PUBLISHED = {
     "id": 1607621,
     "type": "movie",
     "title": "Arjunan Per Paththu",
-    "poster_path": "/pZiRQ7hVuDzFkCVmzw9slhjSLhO.jpg",
+    "poster_path": "/bhTfgftrdyo8doIfEPHlnkfZ9pB.jpg",
     "backdrop_path": "/bI9hY9LOpegpsDCXq4B4UFf5ukr.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Arjunan, who witnessed his parents being killed by lightning in front of his eyes, cannot bear the shock and arrives in Chennai from his hometown Madurai. Arjunan, who joined a kayalang shop in Chennai, starts to love a woman. Before marrying that woman, he was a worker and wanted to become an entrepreneur. He gave away all the money he had saved up until then and bought an old Tata Ace and married the woman he loved. Arjuna happily starts driving the vehicle, thinking that his life has become as happy as he thought it would be. Arjuna, who has been facing constant problems with that old vehicle, realizes that he has been completely cheated in buying the vehicle. He brings together all those who have been affected like him and exposes all the frauds in buying and selling old vehicles, seeking justice for himself and all those who have been cheated like him.",
     "industry": "bollywood",
-    "popularity": 0.7182,
+    "popularity": 2.5931,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -109069,8 +109073,10 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
-    "production_countries": [],
+    "status": "Released",
+    "production_countries": [
+      "IN"
+    ],
     "spoken_languages": [
       "ta"
     ],
@@ -109091,7 +109097,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "It shows the inspirational story of the extraordinary bravery of seven Maratha warriors of Maratha Empire to achieve dream of Swaraj in 1674.",
     "industry": "bollywood",
-    "popularity": 0.7338,
+    "popularity": 1.2843,
     "original_language": "mr",
     "origin_country": [
       "IN"
@@ -109111,7 +109117,7 @@ window.FA_PUBLISHED = {
       "War"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -109779,7 +109785,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 0.557,
+    "popularity": 1.7233,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -109797,7 +109803,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -109821,7 +109827,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A UK Holiday is not just a journey; it’s an adventure filled with love, laughter, and unforgettable memories. The story revolves around Aakash, a kind-hearted and adventurous young man, who invites his sister Rekha from the USA to visit the UK for a long-awaited family reunion. Rekha, excited to escape her routine, is thrilled to meet their mother, Subhadra, and sisters Priyanka and Deepika, who already reside in the UK. Aakash ensures this holiday becomes a truly special experience. Together, they explore London’s iconic landmarks like the London Eye and Tower Bridge. The journey takes them to the natural wonder of Durdle Door in Dorset and the charming town of Aldershot. Along the way, they share stories, laughter, and moments of deep connection. This feature film captures the essence of holidays—taking a break, reconnecting with loved ones, and creating memories that last a lifetime. UK Holiday is a celebration of family, adventure, and the joy of togetherness.",
     "industry": "world",
-    "popularity": 0.5538,
+    "popularity": 0.533,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -109836,7 +109842,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -109851,12 +109857,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Premaku Namaskaram",
     "poster_path": "/3v0rbwZbXzzONpgK8ZUFej3S8vK.jpg",
-    "backdrop_path": "/zlmfSverKvsKLOsBHEE6YM4tGXF.jpg",
+    "backdrop_path": "/3lMFLRDipNFLZBZXcTm7lbciFQf.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 0.3795,
+    "popularity": 1.2551,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -109874,7 +109880,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -110300,12 +110306,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Vidiyum Kaathiru",
     "poster_path": "/sAsPblpgHLMbTonTfOjGPIT7yaJ.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/e0e6Lc1cstDgIiQFndbo3omgBYh.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "Two police officers, sent to protect the bodies of a doctor and his family at their home, are confronted by a series of chilling, unexplained occurrences.",
     "industry": "bollywood",
-    "popularity": 0.1858,
+    "popularity": 0.793,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -110323,7 +110329,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -110347,14 +110353,14 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Nitin, a young man from a middle-class family, sees a supermarket for rent as his last chance after a string of business failures. He borrows 15 lakh and pays the owner, only to find himself caught in a trap that threatens to destroy his dream. Suspecting Smruthi is behind his troubles, Nitin sets out to fight back and turn his fortunes around.",
     "industry": "bollywood",
-    "popularity": 0.1553,
+    "popularity": 0.7788,
     "original_language": "kn",
     "origin_country": [
       "IN"
     ],
     "trailer": {
-      "key": "ng33ufOtY8I",
-      "name": "Official Trailer | Life of Nitin | Arjun | Harshitha | Dhani | Vineesh Vattamkulath",
+      "key": "HzJepT5_-Ho",
+      "name": "Official Trailer 2 | Life of Nitin | Arjun | Harshitha | Dhani | Vineesh Vattamkulath",
       "site": "YouTube"
     },
     "categories": [
@@ -110369,7 +110375,7 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "In Production",
     "production_countries": [
       "IN"
     ],
@@ -110377,7 +110383,7 @@ window.FA_PUBLISHED = {
       "kn"
     ],
     "certification": "",
-    "release_date": "2027-01-01",
+    "release_date": "2027-01-08",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],
@@ -112692,12 +112698,12 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "Dear Astronaut",
     "poster_path": "/vXG8WVb7UU2xu9QqOf9sbApKbNd.jpg",
-    "backdrop_path": null,
+    "backdrop_path": "/vDGTcQj6gHnfHYEPtMXfioWQOKN.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 0.2857,
+    "popularity": 2.7903,
     "original_language": "te",
     "origin_country": [
       "IN"
@@ -112715,7 +112721,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -112739,7 +112745,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The third installment of the superhit Jhimma franchise, Jhimma 3, celebrates friendship, self-discovery, and the beautiful surprises life brings along the way",
     "industry": "bollywood",
-    "popularity": 0.0582,
+    "popularity": 1.7633,
     "original_language": "mr",
     "origin_country": [
       "IN"
@@ -112758,7 +112764,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -112766,7 +112772,7 @@ window.FA_PUBLISHED = {
       "mr"
     ],
     "certification": "U/A 16+",
-    "release_date": "2027-01-01",
+    "release_date": "2026-12-31",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],
@@ -114812,7 +114818,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "When Clara fights back against her abusive boyfriend for the first time, she knocks him unconscious, then calls her two best friends for help. One begs for an ambulance; the other wants him left to die. As he bleeds on the floor, Clara struggles to separate the man she loves from the man who hits her.",
     "industry": "world",
-    "popularity": 0.332,
+    "popularity": 2.6941,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -114830,7 +114836,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "it"
@@ -114894,7 +114900,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.1887,
+    "popularity": 0.8677,
     "original_language": "zh",
     "origin_country": [
       "CN"
@@ -114912,7 +114918,7 @@ window.FA_PUBLISHED = {
       "Action"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "zh"
@@ -114987,7 +114993,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.124,
+    "popularity": 0.1382,
     "original_language": "tr",
     "origin_country": [
       "TR"
@@ -115002,7 +115008,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "tr"
@@ -115067,7 +115073,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The survey photographs of Timothy O'Sullivan reappear seventy years later in Alfred Green's western Four Faces West. Eighty years after Green's film, a solitary scholar reassembles this lost archive.",
     "industry": "world",
-    "popularity": 0.1251,
+    "popularity": 0.316,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -115085,7 +115091,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -115146,7 +115152,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The man was reading a book when something started bothering him. However, he wasn't about to confront it.",
     "industry": "world",
-    "popularity": 0.1371,
+    "popularity": 0.2404,
     "original_language": "en",
     "origin_country": [
       "PL"
@@ -115164,7 +115170,7 @@ window.FA_PUBLISHED = {
       "Mystery"
     ],
     "tagline": "Who's the bad guy?",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "PL"
     ],
@@ -115225,14 +115231,14 @@ window.FA_PUBLISHED = {
   "1887136": {
     "id": 1887136,
     "type": "movie",
-    "title": "映画 ノーマン・ザ・スノーマン ～こどもたちのひとつ星～",
+    "title": "Norman the Snowman: The Children's Star",
     "poster_path": "/pdknIPL8dBbe9RaEDWcxOeC4ulr.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "Norman the Snowman, the stop-motion series loved by planetarium audiences, comes to cinemas. A young man who knew Norman as a boy returns to his hometown and is reunited with his snowman friend. Joined by a mysterious child searching for a \"snow flower,\" they venture deep into the snow-covered forest. The new chapter is presented with condensed versions of the first two shorts: a train journey in search of the aurora, and a meteor-shower night when a strange young man arrives by balloon.",
     "industry": "world",
-    "popularity": 0.3685,
+    "popularity": 1.4302,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -115250,13 +115256,15 @@ window.FA_PUBLISHED = {
       "Family"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
-    "spoken_languages": [],
-    "certification": "",
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "G",
     "release_date": "2027-01-01",
     "date_kind": "release",
-    "runtime": 0,
+    "runtime": 61,
     "providers": [],
     "providers_wtw": []
   },
@@ -115311,7 +115319,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.2073,
+    "popularity": 1.9595,
     "original_language": "ja",
     "origin_country": [
       "JP"
@@ -115328,7 +115336,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -115391,7 +115399,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Ulla Winblad was the 18th century muse of legendary Swedish troubadour Carl Michael Bellman, but behind those songs were a real woman. This opera takes a closer look at her life from the ancient gossip to finally settling the myth of Ulla Winblad.",
     "industry": "world",
-    "popularity": 0.3752,
+    "popularity": 0.5135,
     "original_language": "sv",
     "origin_country": [
       "SE"
@@ -115410,7 +115418,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "SE"
     ],
@@ -115475,7 +115483,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 1.3619,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -115492,7 +115500,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -115500,7 +115508,7 @@ window.FA_PUBLISHED = {
       "fr"
     ],
     "certification": "TP",
-    "release_date": "2027-01-01",
+    "release_date": "2026-12-30",
     "date_kind": "release",
     "runtime": 0,
     "providers": [],
@@ -115555,7 +115563,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.0582,
+    "popularity": 0.6538,
     "original_language": "ca",
     "origin_country": [
       "ES"
@@ -115573,7 +115581,7 @@ window.FA_PUBLISHED = {
       "TV Movie"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "ES"
     ],
@@ -115597,7 +115605,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.3885,
+    "popularity": 0.4323,
     "original_language": "nl",
     "origin_country": [
       "NL"
@@ -115612,7 +115620,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -115632,7 +115640,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A man wears sunglasses out on a date at night. Yes, sunglasses at night--this is some degenerate company. A new comedy.",
     "industry": "world",
-    "popularity": 0.1406,
+    "popularity": 1.1317,
     "original_language": "en",
     "origin_country": [
       "CA"
@@ -115647,7 +115655,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "Don't mess around with a guy in shades",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -115669,7 +115677,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An existential microfilm exploring humanity's final days inspired by the Four Horsemen of the Apocalypse.",
     "industry": "world",
-    "popularity": 0.1752,
+    "popularity": 0.1423,
     "original_language": "en",
     "origin_country": [
       "GB"
@@ -115686,7 +115694,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "Too late has long since arrived. When will they see?",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "GB"
     ],
@@ -115710,7 +115718,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Beneath the surface of an ordinary world lies a hidden underworld shaped by violence, secrets, and forgotten truths.  When a brutal massacre at Café Le Emily à la Wieland shakes the underground, attention turns to a mysterious figure known only as ADAM, also feared as the Berserker. Surrounded by rumours and unanswered questions, his name becomes central to an investigation that uncovers something far more disturbing than an isolated act of violence.  As the search for answers deepens, the line between truth, madness, and myth begins to disappear.  Who is the Berserker, and what really happened at Café Le Emily?",
     "industry": "world",
-    "popularity": 0.3416,
+    "popularity": 0.613,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -115729,7 +115737,7 @@ window.FA_PUBLISHED = {
       "Thriller"
     ],
     "tagline": "\"Some legends are written in blood.\"",
-    "status": "Planned",
+    "status": "Released",
     "production_countries": [
       "DE"
     ],
@@ -115751,7 +115759,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 1.2774,
+    "popularity": 1.8227,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -115766,7 +115774,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -115786,7 +115794,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "AEW New Year's Smash is an annual professional wrestling television special produced by the American promotion All Elite Wrestling (AEW). Established in 2021, the event is held around New Year's.",
     "industry": "world",
-    "popularity": 0.2168,
+    "popularity": 0.2839,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -115801,7 +115809,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -115821,7 +115829,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Astana. Stadium janitor Sultan, weighing 207 kilograms, comes to a help centre to change his life, then runs a marathon wearing someone else's number 261 — for himself and for the man who never made it to the start. General producer: Aitym Zhakupov. Director: Rasul Sharafeddinov. Showrunner: Sergey Bondarev. In cinemas in 2027.",
     "industry": "world",
-    "popularity": 1.9181,
+    "popularity": 2.4043,
     "original_language": "ru",
     "origin_country": [
       "KZ"
@@ -115864,7 +115872,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "\"Harlan is considered one of the foremost cinematographers of western stories. As a former cowboy in Arizona and Texas, Harlan acquired a substantial western background and a natural love for wild, western scenery which he so aptly translates to his cinematic compositions.\" -- American Cinematographer, 1949",
     "industry": "world",
-    "popularity": 0.1643,
+    "popularity": 0.2672,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -115882,7 +115890,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -115904,7 +115912,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Twenty years after introducing the world to communities known for extraordinary healthy life spans, Dan Buettner returns with a new global journey to explore longevity hotspots. As traditional blue-zone regions face growing health challenges, he investigates the everyday habits, cultural traditions and environmental factors that may help people live not just longer, but healthier, more vibrant lives.",
     "industry": "world",
-    "popularity": 0.3233,
+    "popularity": 0.5536,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -115921,9 +115929,11 @@ window.FA_PUBLISHED = {
     "source": "tmdb",
     "budget": 0,
     "revenue": 0,
-    "genres": [],
+    "genres": [
+      "Documentary"
+    ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -115986,7 +115996,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Richard scrounges up some cash to fund his addiction.",
     "industry": "world",
-    "popularity": 1.3103,
+    "popularity": 1.439,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -116003,7 +116013,7 @@ window.FA_PUBLISHED = {
       "Comedy"
     ],
     "tagline": "Rick Pack got me right",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -116025,7 +116035,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An expermental exploration of the body and its impending decay each pasing day",
     "industry": "world",
-    "popularity": 0.739,
+    "popularity": 1.4597,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -116043,7 +116053,7 @@ window.FA_PUBLISHED = {
       "Fantasy"
     ],
     "tagline": "The oranges have gone bad.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "U",
@@ -116063,7 +116073,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "A person's hand feels a profound need to talk to other people, but gets completely unnoticed. So, in a desperate attempt to be included, the hand starts to copy their owner's facial expressions to appear more human.",
     "industry": "world",
-    "popularity": 0.0926,
+    "popularity": 0.1477,
     "original_language": "pt",
     "origin_country": [
       "BR"
@@ -116082,7 +116092,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "12",
@@ -116102,7 +116112,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "An aspiring filmmaker reviews his past and present, focusing on the loss of his father, mental health struggles and how the arts have saved his life.",
     "industry": "world",
-    "popularity": 0.0328,
+    "popularity": 0.3247,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -116119,7 +116129,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -116139,7 +116149,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0.4465,
+    "popularity": 0.5383,
     "original_language": "fr",
     "origin_country": [
       "FR"
@@ -116156,7 +116166,7 @@ window.FA_PUBLISHED = {
       "Horror"
     ],
     "tagline": "",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "FR"
     ],
@@ -116180,7 +116190,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "Jake Langmore, a terminally ill man with nothing left to lose, walks into the Serpent's Den, a forgotten underground pool hall, seeking revenge against Silas, the ruthless crime boss who murdered his father decades earlier. Armed with a homemade bomb and a dead man's switch, Jake traps Silas and his crew inside, forcing them into a deadly game of eight-ball where the stakes are life and death. As each shot is played, buried secrets, betrayals, and desperate motives emerge, exposing a botched multi-million-dollar cryptocurrency heist and turning allies against one another. With the clock ticking, tempers exploding, and survival hanging on every shot, the final game becomes a brutal psychological battle where only one person can leave the Serpent's Den alive.",
     "industry": "world",
-    "popularity": 0.4277,
+    "popularity": 0.8092,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -116195,7 +116205,7 @@ window.FA_PUBLISHED = {
     "revenue": 0,
     "genres": [],
     "tagline": "One Night. One Ball. No Way Out.",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
@@ -116208,13 +116218,13 @@ window.FA_PUBLISHED = {
     "providers_wtw": [
       {
         "name": "Amazon Video",
-        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
         "region": "US",
         "kind": "rent"
       },
       {
         "name": "Amazon Video",
-        "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+        "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
         "region": "US",
         "kind": "buy"
       }
@@ -117004,9 +117014,9 @@ window.FA_PUBLISHED = {
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "On New Years Eve, May and Leo finally talk about their pent up \"will they, won't they\" feelings.",
+    "overview": "On New Year's Eve, May and Leo finally talk about their pent up \"will they, won't they\" feelings.",
     "industry": "world",
-    "popularity": 0.2589,
+    "popularity": 0.4691,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -117023,8 +117033,8 @@ window.FA_PUBLISHED = {
       "Drama",
       "Romance"
     ],
-    "tagline": "What better time to share your feelings than on New Years?",
-    "status": "In Production",
+    "tagline": "What better time to share your feelings than on New Year's?",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [],
     "certification": "",
@@ -117038,13 +117048,13 @@ window.FA_PUBLISHED = {
     "id": 1692461,
     "type": "movie",
     "title": "Marriage Story",
-    "poster_path": "/mm9oKhCR58y3NiKYach1lP1o5MI.jpg",
-    "backdrop_path": null,
+    "poster_path": "/dHm0rBFVjzP88lbkrH5AQuQ85Td.jpg",
+    "backdrop_path": "/67j6kFwjJeBgjRaBHBqx8OzAcxq.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "The film delves into the depths of friendship, love, relationships, and the journey of marriage.",
+    "overview": "Set in 2015, the story follows Darshan and Kavi, long-time lovers who met in college. When Kavi's family arranges her marriage, the couple decides to elope. With the help of his friends, Darshan plans to take Kavi away from Chennai, but betrayal and deception threaten their relationship. Even Kavi's closest friend, Rinisha, becomes caught in the conflict. The story culminates in an emotional climax that reveals whether Darshan and Kavi are able to get married.",
     "industry": "bollywood",
-    "popularity": 2.0515,
+    "popularity": 2.0408,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -117125,9 +117135,9 @@ window.FA_PUBLISHED = {
     "backdrop_path": "/vuFDOZXCYjOaTJlF33K29Wqw54V.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "On a December night, three friends embark on a quest through campus in the middle of finals season. One of them starts recording.",
+    "overview": "On a December night, three friends embark on a quest through campus in the middle of finals season. One of them starts recording, unraveling a night of stories, incantations, and cultural reckonings.",
     "industry": "world",
-    "popularity": 0.0454,
+    "popularity": 0.491,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -117144,8 +117154,10 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "WHEN DO YOU REALLY KNOW SOMEONE?",
-    "status": "Post Production",
-    "production_countries": [],
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
     "spoken_languages": [
       "en"
     ],
@@ -117751,14 +117763,14 @@ window.FA_PUBLISHED = {
   "1890962": {
     "id": 1890962,
     "type": "movie",
-    "title": "Wally Meeds Dick Tracy",
+    "title": "Wally Meets Dick Tracy",
     "poster_path": "/l3R4YtVUPgoluAvxcs6umP5CaGt.jpg",
     "backdrop_path": "/pMrfu2qw4QSwqVgN45hccEyT09D.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "When a robbery gone wrong ends in the death of Emil Trueheart, crime boss Big Boy flees to New York City to evade Dick Tracy. Dick Tracy follows Big Boy to the city where he'll have to work together with the cartoonish Wally Griswold and his partner, Rick Baker, to finally bring down Big Boy's criminal empire for good.",
     "industry": "world",
-    "popularity": 0.0388,
+    "popularity": 0.7219,
     "original_language": "en",
     "origin_country": [
       "US"
@@ -117776,14 +117788,14 @@ window.FA_PUBLISHED = {
       "Crime"
     ],
     "tagline": "The bell cannot be unrung...",
-    "status": "In Production",
+    "status": "Released",
     "production_countries": [
       "US"
     ],
     "spoken_languages": [],
-    "certification": "",
+    "certification": "NR",
     "release_date": "2027-01-01",
-    "date_kind": "release",
+    "date_kind": "festival",
     "runtime": 60,
     "providers": [],
     "providers_wtw": []
@@ -117798,7 +117810,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 0.1553,
+    "popularity": 0.5981,
     "original_language": "kn",
     "origin_country": [
       "IN"
@@ -117815,7 +117827,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -119542,13 +119554,13 @@ window.FA_PUBLISHED = {
     "id": 1891884,
     "type": "movie",
     "title": "Srotas",
-    "poster_path": "/m3FKNOcCCqTyv4wyFvdSjHaEml8.jpg",
-    "backdrop_path": "/uh9al1zyZOUivqPb39wGuXquS9p.jpg",
+    "poster_path": "/kGup8FjvUZ3NzT03f9B2QB9vF7l.jpg",
+    "backdrop_path": "/cDSSyanwinK9fLoC62HdEBh0XRO.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "A man struck by the gods' wrath wanders into another country with unknown people, trying to find his way home.",
+    "overview": "A man, struck by the gods' wrath, wanders into a foreign land among unfamiliar people, trying to find his way home.",
     "industry": "bollywood",
-    "popularity": 0,
+    "popularity": 0.7921,
     "original_language": "en",
     "origin_country": [
       "IN"
@@ -119566,7 +119578,7 @@ window.FA_PUBLISHED = {
       "Drama"
     ],
     "tagline": "A Flow of Life",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [
       "IN"
     ],
@@ -119577,7 +119589,7 @@ window.FA_PUBLISHED = {
     "certification": "",
     "release_date": "2027-01-01",
     "date_kind": "release",
-    "runtime": 23,
+    "runtime": 26,
     "providers": [],
     "providers_wtw": []
   },
@@ -120419,7 +120431,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "The younger generation in the East German city of Chemnitz is finding its way into adulthood differently today than their parents did under socialism. How does the former industrial metropolis manage to take them by the hand as they grow up?",
     "industry": "world",
-    "popularity": 0.0582,
+    "popularity": 0.2476,
     "original_language": "de",
     "origin_country": [
       "DE"
@@ -120497,7 +120509,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "2025. Houston, a Democratic stronghold in Republican Texas, stands at the twilight of a new era. David, the heir to a dynasty of oil magnates, is determined to restore order to the city that allowed a human trafficking cartel to abduct his only daughter. Meanwhile, in the shadows of the oil refineries, resistance is taking shape as best it can. A young woman joins the ranks of outcasts and misfits, gathered around a rapper with mystical overtones.",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 0.1897,
     "original_language": "en",
     "origin_country": [
       "FR"
@@ -120514,7 +120526,7 @@ window.FA_PUBLISHED = {
       "Documentary"
     ],
     "tagline": "",
-    "status": "Post Production",
+    "status": "Released",
     "production_countries": [],
     "spoken_languages": [
       "en"
@@ -120579,7 +120591,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "world",
-    "popularity": 0,
+    "popularity": 0.1488,
     "original_language": "ar",
     "origin_country": [
       "OM"
@@ -121888,7 +121900,7 @@ window.FA_PUBLISHED = {
     "vote_count": 0,
     "overview": "",
     "industry": "bollywood",
-    "popularity": 1.0402,
+    "popularity": 1.2992,
     "original_language": "ta",
     "origin_country": [
       "IN"
@@ -124017,5 +124029,928 @@ window.FA_PUBLISHED = {
         "kind": "buy"
       }
     ]
+  },
+  "1837082": {
+    "id": 1837082,
+    "type": "movie",
+    "title": "NO MERCY",
+    "poster_path": "/1XJYaGbnIva89sJmw1K8cMdT3ia.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "After his brother’s death, Mannu sets out to uncover the truth and find those responsible. But as he gets closer to the truth, betrayal and revenge threaten to change everything.",
+    "industry": "bollywood",
+    "popularity": 0.941,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action"
+    ],
+    "tagline": "“Don’t get in my way”",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "346563": {
+    "id": 346563,
+    "type": "tv",
+    "title": "Cafe Firaaq",
+    "poster_path": "/yfaCTqy2112jIEL7KLh0Hjfl2Uz.jpg",
+    "backdrop_path": "/3CUWdPE2q9nRYAulAYkzq2ABe9Y.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "During a train journey to Quetta, two strangers meet by chance. Their encounter sets an unexpected romance in motion, drawing them into a story of connection, longing, and the possibilities that emerge when life takes an unplanned turn.",
+    "industry": "pakistani",
+    "popularity": 0.3479,
+    "original_language": "ur",
+    "origin_country": [
+      "PK"
+    ],
+    "trailer": {
+      "key": "_8lid-iWGDE",
+      "name": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Family"
+    ],
+    "tagline": "Before the year comes to an end, step into a story where love, longing and fate collide.",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "ur"
+    ],
+    "certification": "",
+    "first_air_date": "2027-01-08",
+    "networks": [],
+    "number_of_seasons": 1,
+    "number_of_episodes": 1,
+    "channel": "",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 4,
+        "air_date": "2027-01-08",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [
+      "Ali Hassan"
+    ],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "339650": {
+    "id": 339650,
+    "type": "tv",
+    "title": "The Day",
+    "poster_path": "/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+    "backdrop_path": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+    "vote_average": 5.7,
+    "vote_count": 3,
+    "overview": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
+    "industry": "world",
+    "popularity": 31.0791,
+    "original_language": "en",
+    "origin_country": [
+      "US",
+      "GB"
+    ],
+    "trailer": {
+      "key": "HejGqY39nds",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "GB",
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "TV-MA",
+    "first_air_date": "2026-12-31",
+    "networks": [
+      "Paramount+",
+      "Paramount+"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 8,
+    "channel": "Paramount+",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 8,
+        "air_date": "2026-12-31",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "337733": {
+    "id": 337733,
+    "type": "tv",
+    "title": "The Fledgling Demon Lord's Starter Shop",
+    "poster_path": "/AoP1cwERjCibz1QFfQdAkBksNag.jpg",
+    "backdrop_path": "/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
+    "industry": "world",
+    "popularity": 9.6962,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "JP"
+    ],
+    "spoken_languages": [
+      "ja"
+    ],
+    "certification": "14",
+    "first_air_date": "2027-01-04",
+    "networks": [
+      "MBS",
+      "TOKYO MX",
+      "BS11"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 12,
+    "channel": "MBS",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 12,
+        "air_date": "2027-01-04",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1888603": {
+    "id": 1888603,
+    "type": "movie",
+    "title": "Baawri",
+    "poster_path": "/2fvC6tXWr7kQptVMJusK4ZvUiw3.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Set in rural Rajasthan, an unlikely pair of police officers come together to investigate a series of suspicious deaths. As their contrasting personalities lead to witty exchanges and unexpected twists, each secret they uncover takes them deeper into a web of mystery.",
+    "industry": "bollywood",
+    "popularity": 2.0648,
+    "original_language": "hi",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "tagline": "",
+    "status": "Post Production",
+    "production_countries": [
+      "IN"
+    ],
+    "spoken_languages": [
+      "hi"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1893255": {
+    "id": 1893255,
+    "type": "movie",
+    "title": "Beyond the Wind",
+    "poster_path": "/exStnyJ3yKfG0rlhUoFtrgrxzi9.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The film tells the story of short track speed skating youth Lin Nian, who, after a race accident, falls into guilt. After entering university, he joins a cross-country skiing team, and with the support of friends and coaches, he faces his past and regains his courage. The film uses ice and snow sports as a medium to showcase the values of youth growth, responsibility, cherishing partners, respecting rules, and moving forward bravely.",
+    "industry": "world",
+    "popularity": 0.1747,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Animation"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1829321": {
+    "id": 1829321,
+    "type": "movie",
+    "title": "Rewind: Encore",
+    "poster_path": "/uIcacleKNuiyplY5eSJzaKjPWud.jpg",
+    "backdrop_path": "/zjKCQoN8hfwaEdZhnH1vgug1z9e.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A once stable group of friends are set on a deadly collision once an existential threat begins to take control of one of their own.",
+    "industry": "world",
+    "popularity": 2.5119,
+    "original_language": "en",
+    "origin_country": [
+      "US",
+      "CA"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 100,
+    "revenue": 150,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "tagline": "It's Rewind Time! For the last time!",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "PG",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 69,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "290897": {
+    "id": 290897,
+    "type": "tv",
+    "title": "We Live in Nanjing",
+    "poster_path": "/iE38sP4dLeWktFfdaKtKZ2KUyBP.jpg",
+    "backdrop_path": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+    "vote_average": 8.7,
+    "vote_count": 3,
+    "overview": "In 2045, Nanjing is a post-apocalyptic city reclaimed by the wilderness. Banxia uses a 725 shortwave radio to search for other survivors. In 2024, high school student Bai Yang unexpectedly picks up her signal and discovers that she is from the future. Communicating across time, they face the challenges of surviving the apocalypse.",
+    "industry": "world",
+    "popularity": 23.7978,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "tv"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Sci-Fi & Fantasy"
+    ],
+    "tagline": "",
+    "status": "Returning Series",
+    "production_countries": [
+      "CN"
+    ],
+    "spoken_languages": [
+      "zh"
+    ],
+    "certification": "PG13",
+    "first_air_date": "2026-12-31",
+    "networks": [
+      "Youku"
+    ],
+    "number_of_seasons": 1,
+    "number_of_episodes": 12,
+    "channel": "Youku",
+    "episode_run_time": [],
+    "seasons": [
+      {
+        "season_number": 1,
+        "episode_count": 12,
+        "air_date": "2026-12-31",
+        "name": "Season 1"
+      }
+    ],
+    "created_by": [],
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1607127": {
+    "id": 1607127,
+    "type": "movie",
+    "title": "One Last Shot",
+    "poster_path": "/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
+    "backdrop_path": "/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg",
+    "vote_average": 7.208,
+    "vote_count": 192,
+    "overview": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+    "industry": "world",
+    "popularity": 16.0016,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "8PAy3i9uU0A",
+      "name": "Official Trailer",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "tagline": "One last traitor. One last mission. One last fight.",
+    "status": "Released",
+    "production_countries": [
+      "GB"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "A",
+    "release_date": "2026-09-22",
+    "date_kind": "release",
+    "runtime": 98,
+    "providers": [
+      {
+        "name": "Netflix",
+        "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "region": "US",
+        "type": "flatrate"
+      },
+      {
+        "name": "Netflix Standard with Ads",
+        "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
+        "region": "US",
+        "type": "flatrate"
+      }
+    ],
+    "providers_wtw": [
+      {
+        "name": "Apple TV Store",
+        "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+        "region": "IN",
+        "kind": "rent"
+      },
+      {
+        "name": "Zee5",
+        "logo_path": "/pfeITyrBqroo4i1L9yuyHOuF8qJ.png",
+        "region": "IN",
+        "kind": "rent"
+      },
+      {
+        "name": "Amazon Video",
+        "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+        "region": "IN",
+        "kind": "rent"
+      },
+      {
+        "name": "Apple TV Store",
+        "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+        "region": "IN",
+        "kind": "buy"
+      }
+    ]
+  },
+  "1893054": {
+    "id": 1893054,
+    "type": "movie",
+    "title": "Alesky",
+    "poster_path": "/aQYjWbdtV0jrISuHd6T5JWVZuk6.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2351,
+    "original_language": "it",
+    "origin_country": [
+      "IT"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 2125,
+    "revenue": 0,
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "IT"
+    ],
+    "spoken_languages": [
+      "it"
+    ],
+    "certification": "14+",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1505506": {
+    "id": 1505506,
+    "type": "movie",
+    "title": "Rocky Wake",
+    "poster_path": "/pGv6LSJKgu1gs5oXJN5u7QwQvix.jpg",
+    "backdrop_path": "/6ddPeTjd8f8PTTBBIi4qhgdjrIL.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Elise, long estranged from her mother Megan, visits her as she lies on her deathbed. Her mother recounts a life-changing moment from the early 80s, her father’s devastating diagnosis and a serial killer stalking the town. Elise reconstructs her mother’s memories, drawing them closer as the night unfolds.",
+    "industry": "world",
+    "popularity": 2.1963,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Family",
+      "Horror",
+      "Crime",
+      "Drama"
+    ],
+    "tagline": "Family. Trauma. Terror.",
+    "status": "Released",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "NR",
+    "release_date": "2027-01-01",
+    "date_kind": "release",
+    "runtime": 126,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1887429": {
+    "id": 1887429,
+    "type": "movie",
+    "title": "Hun Ane Anand",
+    "poster_path": "/A98ByyHabTrN6bWvYzlZeNO9qG0.jpg",
+    "backdrop_path": "/uCRjHT8EUGXdxsmHeDmvMOf59Nn.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "bollywood",
+    "popularity": 1.2825,
+    "original_language": "gu",
+    "origin_country": [
+      "IN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "gu"
+    ],
+    "certification": "",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1891874": {
+    "id": 1891874,
+    "type": "movie",
+    "title": "天使的守望",
+    "poster_path": "/81m00YQwOWOqhbIj3B9ziHZQ6eq.jpg",
+    "backdrop_path": "/hzf0N2fBmXzhTMjQFZJfpgDgeXw.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.3113,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1893765": {
+    "id": 1893765,
+    "type": "movie",
+    "title": "Hasan vs Ronny",
+    "poster_path": "/nlcgfw2vR7dsyFuJywUnnvgCNiO.jpg",
+    "backdrop_path": "/liR9RnShU61RI4eqe4CUYsY4TxA.jpg",
+    "vote_average": 7.0,
+    "vote_count": 1,
+    "overview": "Comedians Hasan Minhaj and Ronny Chieng go head-to-head in a no-holds-barred, roast-style debate fueled by cultural grievances and personal grudges.",
+    "industry": "world",
+    "popularity": 2.5622,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": {
+      "key": "3Cr3102NSyI",
+      "name": "HASAN VS RONNY | Official Trailer | Netflix",
+      "site": "YouTube"
+    },
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "M18",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1891870": {
+    "id": 1891870,
+    "type": "movie",
+    "title": "诛恶",
+    "poster_path": "/UQnQuat9DA2zkOex6XIXYP2tBF.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 0.2512,
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Crime",
+      "Action"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1443069": {
+    "id": 1443069,
+    "type": "movie",
+    "title": "3xHelô",
+    "poster_path": "/uD8ScsbQgz6EsXU2GyvdyTbQEMe.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A girl just broke up with her boyfriend and needs to talk.",
+    "industry": "world",
+    "popularity": 2.3311,
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 512,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "Relationships are complicated. Even when you're no longer in one.",
+    "status": "Released",
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "certification": "L",
+    "release_date": "2026-12-31",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1891179": {
+    "id": 1891179,
+    "type": "movie",
+    "title": "COAL",
+    "poster_path": "/gva1lCl1Ypso5XoJDWPsaVu9GEY.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "2 Brothers. 24 Hours. Told Backwards.  Billy Jack & Joe Don Jennings bleed Black Coal, West Virginia—chasin' freedom & having nothing to lose... until they lose it all.  COAL is a four-part short film about brotherhood, freedom and the unbreakable spirit of coal country.",
+    "industry": "world",
+    "popularity": 0.2311,
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [],
+    "tagline": "2 Brothers. 24 Hours. Told Backwards.",
+    "status": "In Production",
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 20,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1470906": {
+    "id": 1470906,
+    "type": "movie",
+    "title": "Sigo Aquí",
+    "poster_path": "/9TNhFAmpXIpbM7bI1HN65V6b9Kr.jpg",
+    "backdrop_path": "/y0dbyhjHv4x7tgpqN5VRsMNJXpq.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Regina is a 17-year-old girl who has just lost her best friend, Natalia. Now, she only has the support of her friend, Eder. As she tries to cope with her loss, Regina will have to face her problems with her mother and decide what to do with her future.",
+    "industry": "world",
+    "popularity": 2.8612,
+    "original_language": "es",
+    "origin_country": [
+      "MX"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "Released",
+    "production_countries": [
+      "MX"
+    ],
+    "spoken_languages": [
+      "es"
+    ],
+    "certification": "B-15",
+    "release_date": "2026-12-25",
+    "date_kind": "release",
+    "runtime": 29,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1889723": {
+    "id": 1889723,
+    "type": "movie",
+    "title": "Kamen Rider Gavv -Stomach Sweet Home-",
+    "poster_path": "/7k17vzw4ndRce7cpIHRFqOXdu5p.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Stomach Inc. is a company that manufactures and sells confectionery in the Granute World. Bouche, the son of the company's founder Zonb, hoped that one day he could make his family happy with the sweets he made himself. Then, Potio Gorge, a lovely woman who loves sweets, comes to marry Bouche. Despite their awkwardness, the two are drawn to each other and build a warm and loving family together. They were blessed with children, and it seemed like happy days would continue.",
+    "industry": "world",
+    "popularity": 1.3874,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Music",
+      "Drama"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
+  },
+  "1887140": {
+    "id": 1887140,
+    "type": "movie",
+    "title": "イルカがせめてきたぞっ",
+    "poster_path": "/8BFCJjCQ9OMwi0h211oiCbEGZ7c.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "popularity": 2.3339,
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "trailer": null,
+    "categories": [
+      "movies"
+    ],
+    "published_at": "2027-01-01",
+    "source": "tmdb",
+    "budget": 0,
+    "revenue": 0,
+    "genres": [
+      "Comedy",
+      "Science Fiction"
+    ],
+    "tagline": "",
+    "status": "In Production",
+    "production_countries": [],
+    "spoken_languages": [],
+    "certification": "",
+    "release_date": "2027-01-08",
+    "date_kind": "release",
+    "runtime": 0,
+    "providers": [],
+    "providers_wtw": []
   }
 };
