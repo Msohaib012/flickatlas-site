@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T13:52:28Z",
-    "run_id": "52976299016",
-    "status": "success",
-    "checked": {
-     "candidates": 312,
-     "detail": "RSS/Atom items across 136 sources; 6 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Bombay High Court grants interim relief to Excel Entertainment in Half distribution dispute with Fragrant Nature Film Creations",
-      "Trouble In Paradise Again? Yuvika & Prince Unfollow Each Other On Social Media; Spark Divorce Rumours",
-      "Prince-Yuvika's Instagram Follow-Unfollow Drama Leaves Fans Frustrated; Netizens Call It 'A Pattern Now'",
-      "King Week 1 Worldwide Box Office: SRK's Film Beats Happy New Year Lifetime Collection But Fails To Touch 425Cr",
-      "King Worldwide Box Office: Needs 18 Crore On New Year’s Eve To Beat Hanuman Ansh & Become 6th Highest Grosser Of 2026!",
-      "Box Office: Amid Margot Robbie’s Pirates Of The Caribbean Lead Role Buzz, Here’s How Barbie Fared Against The Biggest POTC Hit Ft. Johnny Depp!",
-      "Werwulf Worldwide Box Office: Surpasses Robert Pattinson & Robert Eggers’ The Lighthouse In Just 5 Days!",
-      "Brad Pitt Box Office Report Card 2026: 0% Success Ratio After His Only Wide Release Falls Short Of Break-Even",
-      "Harry Potter: Janet McTeer’s McGonagall Could Finally Showcase These 5 Magical Abilities That The Movies Skipped!",
-      "With Ramayana, Ranbir Kapoor Repeats An Exciting Box Office Feat From 2018 In 2026!",
-      "2026 Box Office: Which Billion-Dollar Movie Delivered The Highest Returns Against Its Budget?",
-      "Box Office: Shah Rukh Khan Enters Koimoi Star Ranking’s Top 3, Overtaking Ranbir Kapoor!",
-      "Golmaal 5 Gets U/A Certificate With No Cuts, Runs 2 Hours 40 Minutes",
-      "Archana's 40 acre childhood holiday home in Mussoorie is now a heritage museum",
-      "Big B's Jalsa named in FRESH BOMB THREAT email ahead of New Year, Mumbai Police launch probe",
-      "Sanjay Dutt, Vivek Oberoi, Madhur Bhandarkar and others also attended Dubai qawwali night",
-      "Throwback: When Mammootty’s car hit a schoolboy during Ooty shoot",
-      "'Really unkind': Chinmayi Sripaada slams Kusha Kapila, Swati Sachdeva over jokes on serving staff",
-      "Is Tu Aa Bhi Ja the title of Ahaan and Aneet's next?",
-      "Hina Khan slams ‘Kashmiri curse’ tag as she speaks about row over Qazi Touqeer losing Bigg Boss 20 title, calls out hypocrisy of people"
-     ],
-     "updated": [],
-     "count": 293,
-     "detail": "296 stories, 2 duplicates removed, 16 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-31T14:51:18Z",
     "run_id": "52985061515",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "293 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T14:51:47Z",
-    "run_id": "52985061515",
+    "run_at": "2027-01-01T14:52:08Z",
+    "run_id": "53154392726",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 351,
+     "detail": "RSS/Atom items across 136 sources; 7 source(s) errored"
     },
     "changed": {
      "added": [
-      "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
-      "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
-      "Henry Cavill's R-Rated Thriller Night Hunter Becomes a Massive Streaming Hit",
-      "Mahira Khan Opens Up About Rejecting Bollywood Offers After Raees and Uncertainty Over Future Projects"
+      "Sunny Deol’s Suryaa gets CBFC clearance after legal disputes over teaser: Report",
+      "Aryan Khan The Bads Of Bollywood 2 Exit Reason: Why Did Aryan Step Down As The Director Of The Netflix Sequel?",
+      "Frankenstein Original vs. Extended Cut: 4 Major Changes That Make Guillermo del Toro’s Movie Different!",
+      "Mayan- Beyond The Shadows: Chapter 1 Movie Review: After Lokah, Jayasurya Starrer Builds A Mystical World That You Can’t Afford To Watch Distracted!",
+      "Avengers: Secret Wars Could Bring Doctor Doom’s Wildest Marvel Comics Kingdom to the MCU!",
+      "Tom Holland & Zendaya Dominate 2026 Worldwide Box Office, But Who Takes The No. 1 Spot?",
+      "Jumanji: Open World North America Box Office: Set To Surpass The Marvels’ Entire Run In Just 7 Days",
+      "Dada India Box Office Day 8: Nandamuri Balakrishna’s Film Earns Only 35% Of Akhanda 2’s Opening Week Collection",
+      "Dune 3 Korea Box Office: Surpasses Dune’s Lifetime Gross, Now Closing In On Dune 2",
+      "Obsession Box Office: Made For Less Than $1M, It Ends 2026 As The Year’s Highest-Grossing Horror & Original Film Worldwide!",
+      "The Rescue North America Box Office: Can Brandon Sklenar’s Man-And-Dog Adventure Match Brad Pitt’s Heart Of The Beast?",
+      "Shah Rukh Khan and Nelson's Potential Film – How South Directors Rewrote Bollywood's Box Office History From Ghajini to Jawan",
+      "AICWA slams Anup Jalota for defending Bollywood celebs at Dubai gathering with Pak artistes",
+      "Sukesh Chandra Shekar announces biopic 'Enigma' in two parts: 'Fraudster, fixer or toxic lover?'",
+      "‘Have you forgotten Pahalgam so soon?’: Manoj Muntashir calls out Bollywood stars over Dubai bash with Pakistani artistes",
+      "Father review: Darling Krishna's film is a lovely idea, badly looked after",
+      "Big year 2027 for queer love? Heated Rivalry, Red, White & Royal Wedding return",
+      "Unfazed by Dubai event row, Neetu Kapoor parties into 2027 with Riddhima",
+      "With Bob Iger Stepping Away, I Wonder If Disney Will Take His Brutal Honesty About Marvel To Heart",
+      "Alexandra Daddario Kicked Off 2027 In Bikini Weather, And It’s Giving White Lotus"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 318,
+     "detail": "325 stories, 2 duplicates removed, 26 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-01T14:52:48Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Critics Choice Awards 2027 Final Predictions Point to Massive Sweep by The Odyssey",
+      "Aryan Khan Steps Down From Directing Netflix Sequel The Ba***ds Of Bollywood Season 2",
+      "KBS Announces Star-Studded 2027 Drama Lineup Featuring Song Joong Ki and Chae Jong Hyeop",
+      "Sunny Deol-Starrer Suryaa Secures Censor Board Clearance Following Teaser Contests and Legal Battles"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-31T16:52:35Z",
-    "run_id": "53002931169",
-    "status": "success",
-    "checked": {
-     "candidates": 885,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 883, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,32 +1900,27 @@
      "detail": "now 905, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-01T14:52:48Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": {
+     "candidates": 907,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 905, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-31T15:02:07Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "v5i6ub",
-      "13t02gx",
-      "8li98g",
-      "q2ptdc",
-      "cjef7"
-     ],
-     "updated": [],
-     "count": 5
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2452,27 +2429,31 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-01T15:02:44Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "za07kz",
+      "cjd2kv",
+      "1sgj1in",
+      "1q3m7fl"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T13:54:22Z",
-    "run_id": "52976299016",
-    "status": "success",
-    "checked": {
-     "candidates": 932,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2870,19 +2851,27 @@
      "detail": "+0 new rows, 12 updated rows, 869 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T15:02:27Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": {
+     "candidates": 939,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 869 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3119,32 +3108,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-31T15:02:06Z",
-    "run_id": "52985061515",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Nicholas Hoult’s Heist Movie How to Rob A Bank Sets MGM+ Streaming Date",
-      "Golmaal 5 Secures U/A Censor Certificate Without Any Cuts and Records Longest Runtime in Franchise",
-      "Henry Cavill's R-Rated Thriller Night Hunter Becomes a Massive Streaming Hit",
-      "Mahira Khan Opens Up About Rejecting Bollywood Offers After Raees and Uncertainty Over Future Projects"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3677,26 +3653,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-01T15:02:43Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Critics Choice Awards 2027 Final Predictions Point to Massive Sweep by The Odyssey",
+      "Aryan Khan Steps Down From Directing Netflix Sequel The Ba***ds Of Bollywood Season 2",
+      "KBS Announces Star-Studded 2027 Drama Lineup Featuring Song Joong Ki and Chae Jong Hyeop",
+      "Sunny Deol-Starrer Suryaa Secures Censor Board Clearance Following Teaser Contests and Legal Battles"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-31T13:52:31Z",
-    "run_id": "52976299016",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "YouTube episodes on the 4 official PK channels (+ intl 1M+ views); 8 new detected"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3966,19 +3948,19 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4300,31 +4282,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-31T13:53:32Z",
-    "run_id": "52976299016",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 293 still unprocessed; today by category: movies 9/6, tv_dramas 10/4, episodes 0/2, box_office 6/6, celebrities_events 12/5, upcoming_releases 5/4, ott_streaming 5/4, trailers 1/3, awards 2/2, music_ost 2/2, viral 4/2"
-    },
-    "changed": {
-     "added": [
-      "Tiffani Thiessen Jokes Husband Brady Smith Wants to Break the Internet in New TikTok",
-      "Strictly Stars, Sarah Millican, and Steph McGovern Recognized in New Year Honours",
-      "Hina Khan Slams 'Kashmiri Curse' Narrative and Hypocrisy Surrounding Bigg Boss 20",
-      "BTS Concludes 2026 With Historic Tour Attendance and Massive Economic Impact"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4830,19 +4800,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-01T14:52:47Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 318 still unprocessed; today by category: movies 8/6, tv_dramas 10/4, episodes 0/2, box_office 7/6, celebrities_events 9/5, upcoming_releases 7/4, ott_streaming 7/4, trailers 3/3, awards 2/2, music_ost 1/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Critics Choice Awards 2027 Final Predictions Point to Massive Sweep by The Odyssey",
+      "Aryan Khan Steps Down From Directing Netflix Sequel The Ba***ds Of Bollywood Season 2",
+      "KBS Announces Star-Studded 2027 Drama Lineup Featuring Song Joong Ki and Chae Jong Hyeop",
+      "Sunny Deol-Starrer Suryaa Secures Censor Board Clearance Following Teaser Contests and Legal Battles"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5173,24 +5155,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-01T14:54:07Z",
+    "run_id": "53154392726",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 89,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5535,19 +5519,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 3,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_traffic": [
-   {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5842,19 +5831,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6104,19 +6098,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6351,19 +6345,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6653,19 +6647,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6906,19 +6900,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7148,19 +7142,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7413,31 +7407,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-30T11:55:55Z",
-    "run_id": "52743976734",
-    "status": "success",
-    "checked": {
-     "candidates": 730,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 38; attempt cooldown deferred: 692"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7943,19 +7925,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2027-01-01T14:53:08Z",
+    "run_id": "53154392726",
+    "status": "success",
+    "checked": {
+     "candidates": 718,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 14; attempt cooldown deferred: 704"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8195,19 +8189,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-31T13:54:38Z",
-    "run_id": "52976299016",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8457,8 +8451,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2027-01-01T13:57:51Z"
+ "updated_at": "2027-01-01T15:02:55Z"
 }
