@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T02:51:51Z",
-    "run_id": "52889304301",
-    "status": "success",
-    "checked": {
-     "candidates": 277,
-     "detail": "RSS/Atom items across 136 sources; 4 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Irandu Vaanam Box Office Collection Day 6: Vishnu Vishal And Mamitha Baiju's Film Crosses ₹70 Crore Worldwide",
-      "'King' box office collections day 7",
-      "Most anticipated Hollywood movies of 2027",
-      "Rajinikanth's special praise Vishnu Vishal and Dhibu for 'Irandu Vaanam'",
-      "'Dada' BO day 7: Nandamuri Balakrishna starrer hits Rs 37.28 cr",
-      "SRK weighs in on next film; signs director Nelson Dilipkumar",
-      "Deepak Tijori announces second marriage",
-      "'Train' OTT: Vijay Sethupathi's latest thriller eyes Pongal release",
-      "Salman Khan has not paid for Dinesh Shailendra’s treatment",
-      "'Irandu Vaanam' BO day 6: Mamitha Baiju starrer hits Rs 70.10 cr",
-      "How Spielberg, Emily Blunt made up alien language for 'Disclosure Day'",
-      "All India Cine Workers Association slams Neetu Kapoor, other celebs for Dubai bash with Pakistani artistes: ‘Terror and friendship cannot go together’",
-      "John Abraham says many actors do social work and then 'scream about it' to get brownie points: 'Do it quietly, don't tell your publicist'",
-      "Lisa Mishra on multiple director changes in The Royals 2, Bhumi Pednekar's absence and how the series is evolving after major changes | Interview",
-      "Werwulf denied certification in India over Satanism, violence? Here's what we know",
-      "Film body slams Neetu Kapoor, celebs for partying with Pak artistes; seeks apology",
-      "I Appreciate Seth MacFarlane’s Honest (And Hilarious) Response About The Orville’s Status",
-      "Quentin Tarantino’s (Very) R-Rated Sequel Officially Debuts With 21 Million Views on Netflix",
-      "Netflix’s New Crime Movie Sensation Officially Hits 40 Million Views",
-      "HBO’s ‘Harry Potter’ Series Falls Short of the Original Classic in Key Way"
-     ],
-     "updated": [],
-     "count": 256,
-     "detail": "259 stories, 0 duplicates removed, 18 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2026-12-31T03:51:19Z",
     "run_id": "52896776704",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "237 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2026-12-31T03:51:57Z",
-    "run_id": "52896776704",
+    "run_at": "2027-01-01T02:54:00Z",
+    "run_id": "53078322851",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 286,
+     "detail": "RSS/Atom items across 136 sources; 12 source(s) errored"
     },
     "changed": {
      "added": [
-      "Woody Allen Dismisses Claims He Married His Daughter as 'Foolish'",
-      "How Steven Spielberg and Emily Blunt Crafted an Alien Language for 'Disclosure Day'",
-      "Rapper Lil Tony Arrested on Murder Charge for Atlanta Fatal Shooting",
-      "Kate Middleton Substitutes Famous Sapphire Ring with Eternity Band During Christmas Walk"
+      "'King' box office collection day 8: Shah Rukh Khan starrer crosses Rs 220.56 cr net",
+      "Mysaa Movie Review and Release Live Updates",
+      "Nick sends New Year's greetings with pics of Priyanka-Malti",
+      "Screenwriter Caroline Thompson passes away at 70",
+      "Soulja Boy arrested on two felony drug charges",
+      "'Dada' BO day 8: Nandamuri Balakrishna's film earns Rs 75 L",
+      "Kusha Kapila apologizes for viral event remark",
+      "'Irandu Vaanam' BO day 7: Mamitha starrer surpasses Vijay's 'Varisu'",
+      "Allu Arjun and Atlee's 'Raaka' delayed to 2028?",
+      "Bobby Kolli says Daaku Maharaaj helped him meet Hrithik Roshan, Lokesh Kanagaraj, Anurag Kashyap despite low box office numbers",
+      "From SS Rajamouli's epic saga to a carousel of pan-India actioners: The 10 most anticipated Indian films of 2027",
+      "Crafted, not prompted: Monster makers respond to AI claims with BTS video",
+      "Until we meet again: Ahaan Panday's farewell post for 'big brother' Ronit Kanuga",
+      "video delimitation bill news who is justice satish sharma head of panel to redraw electoral map of india 3226243",
+      "video jk news village buried in snow 65 dead horrific visuals emerge after avalanche in kashmir 3226242",
+      "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
+      "Stephen King's Favorite Supernatural Crime Series Still Deserves a Season 5 Revival",
+      "Robert Eggers’ (Very) R-Rated ‘Nosferatu’ Follow-Up Officially Banned in India",
+      "Denis Villeneuve’s Final Dune Movie Defeats James Cameron’s Legendary Sci-Fi Franchise",
+      "‘Harry Potter’ Producer Praises HBO Show’s Anti-Bullying Stance Amid J.K. Rowling Backlash"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 251,
+     "detail": "257 stories, 0 duplicates removed, 29 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1485,45 +1462,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-01T02:54:23Z",
+    "run_id": "53078322851",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
+      "Netflix's Acclaimed Animated Series Arcane Achieves Perfect Rating and Visual Stardom",
+      "Bobby Kolli Reflects on Daaku Maharaaj and Industry Connections",
+      "Robert Eggers' Werwulf Banned in India"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-31T04:52:22Z",
-    "run_id": "52904167612",
-    "status": "success",
-    "checked": {
-     "candidates": 864,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 862, coming 2"
-    },
-    "reason": "no-new-data"
-   },
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2026-12-31T05:52:13Z",
-    "run_id": "52911371788",
-    "status": "success",
-    "checked": {
-     "candidates": 864,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 862, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1919,30 +1883,45 @@
      "detail": "now 883, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2026-12-31T04:07:18Z",
-    "run_id": "52896776704",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-01T03:06:15Z",
+    "run_id": "53078322851",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 906,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
-     "added": [
-      "14sillk",
-      "1bbbzyp",
-      "1uccm8z"
-     ],
+     "added": [],
      "updated": [],
-     "count": 3
+     "count": 0,
+     "detail": "now 904, coming 2"
     },
     "reason": null
    },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-01T03:06:16Z",
+    "run_id": "53078322851",
+    "status": "success",
+    "checked": {
+     "candidates": 906,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 904, coming 2"
+    },
+    "reason": null
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2422,27 +2401,33 @@
      "count": 6
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-01T03:12:34Z",
+    "run_id": "53078322851",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "1wue6ug",
+      "a0s355",
+      "1r8wx00",
+      "7bk58d",
+      "185b3hq",
+      "a40h8x"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2026-12-31T03:05:15Z",
-    "run_id": "52889304301",
-    "status": "success",
-    "checked": {
-     "candidates": 932,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 862 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2856,19 +2841,27 @@
      "detail": "+0 new rows, 14 updated rows, 861 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T03:12:31Z",
+    "run_id": "53078322851",
+    "status": "success",
+    "checked": {
+     "candidates": 933,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 863 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3105,33 +3098,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2026-12-31T04:07:17Z",
-    "run_id": "52896776704",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Woody Allen Dismisses Claims He Married His Daughter as 'Foolish'",
-      "How Steven Spielberg and Emily Blunt Crafted an Alien Language for 'Disclosure Day'",
-      "Rapper Lil Tony Arrested on Murder Charge for Atlanta Fatal Shooting",
-      "Kate Middleton Substitutes Famous Sapphire Ring with Eternity Band During Christmas Walk",
-      "Namit Malhotra’s Ramayana Locks Japan Release Date for January 2027 Alongside New Promotional Video"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3663,19 +3642,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-01T03:12:33Z",
+    "run_id": "53078322851",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
+      "Netflix's Acclaimed Animated Series Arcane Achieves Perfect Rating and Visual Stardom",
+      "Bobby Kolli Reflects on Daaku Maharaaj and Industry Connections",
+      "Robert Eggers' Werwulf Banned in India"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3945,19 +3937,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4278,31 +4270,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2026-12-31T02:52:42Z",
-    "run_id": "52889304301",
-    "status": "success",
-    "checked": {
-     "candidates": 7,
-     "detail": "news queue items drafted this run; 256 still unprocessed; today by category: movies 0/6, tv_dramas 3/4, episodes 0/2, box_office 1/6, celebrities_events 2/5, upcoming_releases 0/4, ott_streaming 4/4, trailers 1/3, awards 1/2, music_ost 0/2, viral 0/2"
-    },
-    "changed": {
-     "added": [
-      "HBO's Harry Potter Series Breaks Records With Massive Premiere Viewership",
-      "Why HBO's The Outsider Remains a Flawless Ten-Episode Masterpiece",
-      "Screen Awards 2026 Reveals Top Nominees for Best Reality or Competition Series",
-      "Lisa Mishra Discusses Production Changes and Artistic Evolution in The Royals Season 2"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4808,19 +4788,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-01T02:54:23Z",
+    "run_id": "53078322851",
+    "status": "success",
+    "checked": {
+     "candidates": 8,
+     "detail": "news queue items drafted this run; 251 still unprocessed; today by category: movies 3/6, tv_dramas 2/4, episodes 0/2, box_office 0/6, celebrities_events 1/5, upcoming_releases 1/4, ott_streaming 1/4, trailers 1/3, awards 1/2, music_ost 1/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
+      "Netflix's Acclaimed Animated Series Arcane Achieves Perfect Rating and Visual Stardom",
+      "Bobby Kolli Reflects on Daaku Maharaaj and Industry Connections",
+      "Robert Eggers' Werwulf Banned in India"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5127,24 +5119,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5489,24 +5476,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 21,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5766,19 +5753,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 28,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6028,19 +6020,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6275,19 +6267,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6572,33 +6564,22 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
-    "run_at": "2026-12-31T03:05:14Z",
-    "run_id": "52889304301",
-    "status": "success",
-    "checked": {
-     "candidates": 2031,
-     "processed": 2031,
-     "succeeded": 2031,
-     "failed": 0,
-     "already_have_providers": 552,
-     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 2031
-    },
-    "reason": null
-   },
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
     "run_at": "2026-12-31T04:07:27Z",
     "run_id": "52896776704",
     "status": "skipped",
@@ -6825,22 +6806,33 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-01T03:05:57Z",
+    "run_id": "53078322851",
+    "status": "success",
+    "checked": {
+     "candidates": 2068,
+     "processed": 2068,
+     "succeeded": 2068,
+     "failed": 0,
+     "already_have_providers": 554,
+     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2068
+    },
+    "reason": null
    }
   ],
   "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
     "run_at": "2026-12-31T04:07:27Z",
     "run_id": "52896776704",
     "status": "success",
@@ -7067,19 +7059,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7328,6 +7320,16 @@
     "category": "Trending News",
     "run_at": "2027-01-01T02:07:38Z",
     "run_id": "53071749040",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7871,16 +7873,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2026-12-31T04:07:27Z",
     "run_id": "52896776704",
     "status": "skipped",
@@ -8117,19 +8109,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2026-12-31T03:05:40Z",
-    "run_id": "52889304301",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8364,8 +8356,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-01T03:12:41Z",
+    "run_id": "53078322851",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2027-01-01T02:07:38Z"
+ "updated_at": "2027-01-01T03:12:41Z"
 }

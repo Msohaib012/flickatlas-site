@@ -1,20 +1,20 @@
 {
   "connected": true,
-  "generated": "2027-01-01T02:07:37Z",
+  "generated": "2027-01-01T03:12:40Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 8
   },
   "today": {
-    "users": 3,
-    "pageviews": 10,
-    "sessions": 3,
-    "avg_session_seconds": 66.7
+    "users": 10,
+    "pageviews": 20,
+    "sessions": 10,
+    "avg_session_seconds": 32.0
   },
   "last7": {
-    "users": 247,
-    "pageviews": 420,
-    "sessions": 263,
-    "avg_session_seconds": 30.8
+    "users": 254,
+    "pageviews": 430,
+    "sessions": 270,
+    "avg_session_seconds": 30.4
   },
   "top_pages": [
     {
@@ -38,8 +38,8 @@
     {
       "path": "/most-awaited",
       "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 11,
-      "avg_time_seconds": 22.9
+      "views": 12,
+      "avg_time_seconds": 21.3
     },
     {
       "path": "/movies/",
@@ -54,6 +54,12 @@
       "avg_time_seconds": 10.6
     },
     {
+      "path": "/person",
+      "title": "Actor & Filmmaker Profiles | FlickAtlas",
+      "views": 11,
+      "avg_time_seconds": 4.1
+    },
+    {
       "path": "/tv/",
       "title": "TV Shows & Series: Cast, Seasons & Episodes | FlickAtlas",
       "views": 11,
@@ -66,12 +72,6 @@
       "avg_time_seconds": 21.8
     },
     {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 10,
-      "avg_time_seconds": 4.0
-    },
-    {
       "path": "/news-item",
       "title": "Dar-E-Nijaat Episode 41 — Watch Online on ARY Digital",
       "views": 9,
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 247,
-      "users": 231
+      "sessions": 254,
+      "users": 238
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 8,
-      "users": 8
+      "sessions": 9,
+      "users": 9
     },
     {
       "source": "instagram.com",
@@ -119,7 +119,7 @@
   "countries": [
     {
       "country": "United States",
-      "users": 94
+      "users": 98
     },
     {
       "country": "China",
@@ -127,15 +127,15 @@
     },
     {
       "country": "Brazil",
-      "users": 20
+      "users": 23
     },
     {
       "country": "Indonesia",
-      "users": 17
+      "users": 18
     },
     {
       "country": "Pakistan",
-      "users": 17
+      "users": 18
     },
     {
       "country": "United Kingdom",
@@ -161,11 +161,11 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 208
+      "users": 214
     },
     {
       "device": "mobile",
-      "users": 40
+      "users": 41
     }
   ],
   "per_post": {}

@@ -25,6 +25,99 @@ window.FA_OTT = {
   ],
   "now": [
     {
+      "country": "IN",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1831050,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1866378,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1858721,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "SE",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1886182,
+      "providers": [
+        {
+          "logo_path": "/vvCRf8niqxDfUInLhnldWuKGLgh.png",
+          "name": "SVT Play"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1870786,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1889922,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CA",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1885954,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "PL",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1887221,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1889795,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1860884,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "IN",
+      "date": "2027-01-01",
+      "date_kind": "digital",
+      "id": 1891884,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-31",
       "date_kind": "digital",
@@ -78,10 +171,26 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "DE",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1881416,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "MX",
       "date": "2026-12-31",
       "date_kind": "digital",
       "id": 1886802,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-31",
+      "date_kind": "digital",
+      "id": 1624314,
       "providers": [],
       "type": "movie"
     },
@@ -182,6 +291,38 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "country": "CN",
+      "date": "2026-12-29",
+      "date_kind": "digital",
+      "id": 1892035,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "SE",
+      "date": "2026-12-29",
+      "date_kind": "digital",
+      "id": 1705787,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "CN",
+      "date": "2026-12-28",
+      "date_kind": "digital",
+      "id": 1891830,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "US",
+      "date": "2026-12-28",
+      "date_kind": "digital",
+      "id": 1892333,
+      "providers": [],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-12-28",
       "date_kind": "digital",
@@ -202,6 +343,14 @@ window.FA_OTT = {
       "date": "2026-12-28",
       "date_kind": "digital",
       "id": 1849682,
+      "providers": [],
+      "type": "movie"
+    },
+    {
+      "country": "BE",
+      "date": "2026-12-28",
+      "date_kind": "digital",
+      "id": 1870361,
       "providers": [],
       "type": "movie"
     },
@@ -937,19 +1086,19 @@ window.FA_OTT = {
       "id": 1656137,
       "providers": [
         {
-          "logo_path": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+          "logo_path": "/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
           "name": "MUBI"
         },
         {
-          "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+          "logo_path": "/xiiodRUXebLtKOGKhoseLST1V74.png",
           "name": "MUBI Amazon Channel"
         },
         {
-          "logo_path": "/c8H4Jp8qInInqkPSryR80rb7jYO.png",
+          "logo_path": "/uyhxCRVXmPvXNgPIqYcVaziwz29.png",
           "name": "Film Movement Plus"
         },
         {
-          "logo_path": "/zy8e5KYnkpB8qbLJUvzMnaynBSZ.png",
+          "logo_path": "/cipoGouvDiZyrIJj4ALpBJXCfuf.png",
           "name": "Film Movement Plus Amazon Channel"
         }
       ],
@@ -1906,19 +2055,23 @@ window.FA_OTT = {
       "id": 1733866,
       "providers": [
         {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
+          "name": "fuboTV"
+        },
+        {
+          "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
           "name": "Philo"
         },
         {
-          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "logo_path": "/8iBCQ2pvKfy0LE9VkPIeRvX5jxb.png",
           "name": "Hallmark+ Amazon Channel"
         },
         {
-          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "logo_path": "/6Dgdrrx9mOqF8J05EN5e5sX8BHu.png",
           "name": "Hallmark+ Apple TV channel"
         },
         {
-          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "logo_path": "/mofQ6z1ifFRedZEHU4Dhp89vdfd.png",
           "name": "Hallmark TV Amazon Channel"
         }
       ],
@@ -2522,6 +2675,22 @@ window.FA_OTT = {
         {
           "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
           "name": "JioHotstar"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-04",
+      "date_kind": "release",
+      "id": 1713050,
+      "providers": [
+        {
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+          "name": "Netflix"
+        },
+        {
+          "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
+          "name": "Netflix Standard with Ads"
         }
       ],
       "type": "movie"
@@ -3331,6 +3500,30 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-11-28",
+      "date_kind": "release",
+      "id": 1741641,
+      "providers": [
+        {
+          "logo_path": "/x8RGb2hRAkd7AD3MhRKm6LhrZXh.png",
+          "name": "Lifetime"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-28",
+      "date_kind": "release",
+      "id": 1799512,
+      "providers": [
+        {
+          "logo_path": "/x8RGb2hRAkd7AD3MhRKm6LhrZXh.png",
+          "name": "Lifetime"
+        }
+      ],
+      "type": "movie"
+    },
+    {
       "country": "US",
       "date": "2026-11-28",
       "date_kind": "digital",
@@ -3441,7 +3634,7 @@ window.FA_OTT = {
       "id": 1480665,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -3617,7 +3810,7 @@ window.FA_OTT = {
       "id": 1506401,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -3726,15 +3919,15 @@ window.FA_OTT = {
       "id": 1723884,
       "providers": [
         {
-          "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "logo_path": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
           "name": "Paramount Plus Premium"
         },
         {
-          "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "logo_path": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png",
           "name": "Paramount Plus Essential"
         },
         {
-          "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "logo_path": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png",
           "name": "Paramount+ Amazon Channel"
         }
       ],
@@ -3746,7 +3939,7 @@ window.FA_OTT = {
       "id": 1715686,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -4949,11 +5142,11 @@ window.FA_OTT = {
       "id": 1665375,
       "providers": [
         {
-          "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+          "logo_path": "/1HB3SsK1am0dAiGv3cISCbiuEiP.png",
           "name": "Pure Flix"
         },
         {
-          "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "logo_path": "/vhTkfi6eJvfchNiZhcFZN6c7xyA.png",
           "name": "Great American Pure Flix Amazon Channel"
         }
       ],
@@ -8229,7 +8422,7 @@ window.FA_OTT = {
       "id": 1727033,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -8241,11 +8434,11 @@ window.FA_OTT = {
       "id": 1624274,
       "providers": [
         {
-          "logo_path": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png",
+          "logo_path": "/tacvnnbP2lFnnHE20DfwefuVqZe.png",
           "name": "Sony Liv"
         },
         {
-          "logo_path": "/944iNBWJZwKT1lfO3y2oEqquQjG.png",
+          "logo_path": "/c6L9W1xiKwFtLToqF1ZaslfUK2u.png",
           "name": "Sonyliv Amazon Channel"
         }
       ],
@@ -8939,11 +9132,11 @@ window.FA_OTT = {
       "id": 454639,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -9260,11 +9453,11 @@ window.FA_OTT = {
       "id": 687163,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -9441,7 +9634,7 @@ window.FA_OTT = {
       "id": 1213898,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -9493,7 +9686,7 @@ window.FA_OTT = {
       "id": 83533,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -9797,7 +9990,7 @@ window.FA_OTT = {
       "id": 803796,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -9861,11 +10054,11 @@ window.FA_OTT = {
       "id": 755898,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -9877,7 +10070,7 @@ window.FA_OTT = {
       "id": 617126,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -10177,7 +10370,7 @@ window.FA_OTT = {
       "id": 447273,
       "providers": [
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -10201,11 +10394,11 @@ window.FA_OTT = {
       "id": 607141,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -10241,11 +10434,11 @@ window.FA_OTT = {
       "id": 1226572,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -10657,7 +10850,7 @@ window.FA_OTT = {
       "id": 131488,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -10709,11 +10902,11 @@ window.FA_OTT = {
       "id": 120911,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -10741,15 +10934,15 @@ window.FA_OTT = {
       "id": 124364,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         },
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -10921,11 +11114,11 @@ window.FA_OTT = {
       "id": 84105,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -10937,7 +11130,7 @@ window.FA_OTT = {
       "id": 79352,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
