@@ -80,6 +80,33 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "2027-01-02T13:52:34Z"
   },
+  "e8e5mk": {
+    "id": "e8e5mk",
+    "type": "news",
+    "headline": "Donald Trump Deploys Massive Ordnance Air Blast Bomb Against Iran Amid Escalating Conflict",
+    "dek": "The United States military deploys the Massive Ordnance Air Blast bomb for the first time since 2017, targeting an Iranian island while retaliatory missile strikes unfold over Tel Aviv.",
+    "entities": {
+      "people": [
+        "Donald Trump",
+        "Mojtaba Khamenei"
+      ],
+      "titles": []
+    },
+    "keywords": [
+      "Donald Trump Mother of All Bombs",
+      "MOAB bomb Iran island",
+      "Operation Epic Fury US military",
+      "Mojtaba Khamenei Mashhad strike"
+    ],
+    "images": [
+      {
+        "url": "https://imagez.tmz.com/image/a5/16by9/2027/01/02/a5cea4220d5b4b39af18623cb3850c8f_xl.png",
+        "caption": "Donald Trump Deploys Massive Ordnance Air Blast Bomb Against Iran Amid Escalating Conflict",
+        "source": "TMZ"
+      }
+    ],
+    "published": "2027-01-02T05:38:07-08:00"
+  },
   "1j2xqpu": {
     "id": "1j2xqpu",
     "type": "news",
@@ -238,6 +265,146 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 02 Jan 2027 13:03:18 GMT"
+  },
+  "pwa3hz": {
+    "id": "pwa3hz",
+    "type": "news",
+    "headline": "Akarsh Khurana Believes Gen Z Can Revitalize Live Theatre by Connecting Through Modern Relatable Content",
+    "dek": "Director and actor Akarsh Khurana recently shared his thoughts on how the younger generation is embracing stage plays, provided creators communicate in their language and offer engaging, relevant narratives.",
+    "entities": {
+      "people": [
+        "Akarsh Khurana",
+        "Prajakta Koli",
+        "Taruk Raina",
+        "Shweta Tripathi",
+        "Mona Singh",
+        "Deep Saxena"
+      ],
+      "titles": [
+        "Karwaan",
+        "Rashmi Rocket",
+        "Mismatched",
+        "Jugaadistan",
+        "External Affair",
+        "Yeh Meri Family: Summer of 88",
+        "Lukkhe"
+      ]
+    },
+    "keywords": [
+      "Akarsh Khurana theatre",
+      "Karwaan director",
+      "Mismatched director",
+      "Rashmi Rocket director",
+      "Repertwahr Festival Lucknow"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2027/01/02/1600x900/logo/DSC_6738_1798894555445_DIVU_1798894568627_Mvtm_32ffeb62-f714-47e8-8ba2-1feb42965ada_hLPn.JPG",
+        "caption": "Akarsh Khurana Believes Gen Z Can Revitalize Live Theatre by Connecting Through Modern Relatable Content",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 18:32:56 +0530"
+  },
+  "1a17913": {
+    "id": "1a17913",
+    "type": "news",
+    "headline": "Prime Video's Dystopian Hit Fallout Prepares for Its Summer 2027 Return",
+    "dek": "As Prime Video's critically acclaimed retrofuturistic adaptation gears up for Season 3, we look at its incredible journey, massive budget increases, and what lies ahead for New Vegas.",
+    "entities": {
+      "people": [
+        "Jake Dee",
+        "Lisa Joy",
+        "Jonathan Nolan",
+        "Lucy MacLean",
+        "Hank",
+        "Kyle MacLachlan",
+        "Cooper Howard",
+        "Walton Goggins",
+        "Norm",
+        "Moises Arias",
+        "Aaron Paul",
+        "Emily Mortimer",
+        "Manny Jacinto",
+        "Thomasin McKenzie",
+        "Frederick E. O. Toye",
+        "Aaron Moten",
+        "Wayne Che Yip",
+        "Stephen Williams",
+        "Liz Friedlander",
+        "Daniel Gray Longino",
+        "Clare Kilner",
+        "Geneva Robertson-Dworet",
+        "Graham Wagner"
+      ],
+      "titles": [
+        "Widow's Bay",
+        "The Testaments",
+        "East of Eden",
+        "The Pitt",
+        "House of the Dragon",
+        "Fallout",
+        "Westworld"
+      ]
+    },
+    "keywords": [
+      "Fallout Prime Video",
+      "Fallout Season 3",
+      "Fallout release date",
+      "Ella Purnell Fallout"
+    ],
+    "images": [
+      {
+        "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/fallout-season-3-liberty-prime.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's Dystopian Hit Fallout Prepares for Its Summer 2027 Return",
+        "source": "MovieWeb"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 13:00:21 GMT"
+  },
+  "c6f6sv": {
+    "id": "c6f6sv",
+    "type": "news",
+    "headline": "Shah Rukh Khan and Makers of King Face FIR Complaint Over Burqa Scene",
+    "dek": "A legal complaint filed before a Nashik Magistrate Court seeks an FIR against Shah Rukh Khan, Gauri Khan, and the filmmakers of King over a controversial scene.",
+    "entities": {
+      "people": [
+        "Shah Rukh Khan",
+        "Gauri Khan",
+        "Arif Ali Mahmood",
+        "Ali Kaashif Khan Deshmukh",
+        "Siddharth Anand",
+        "Amreen Bhui",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jaideep Ahlawat",
+        "Jackie Shroff",
+        "Arshad Warsi",
+        "Raghav Juyal",
+        "Abhay Verma",
+        "Akshay Oberoi"
+      ],
+      "titles": [
+        "King"
+      ]
+    },
+    "keywords": [
+      "King film",
+      "Shah Rukh Khan King",
+      "King burqa scene controversy",
+      "King movie Nashik court"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/complaint-filed-against-shah-rukh-khan-and-makers-of-king-image-credit-movie-still-02430692-16x9_0.jpg?VersionId=icTO.kdGIgYSwmUsjK2gvGO_csF_taez",
+        "caption": "Shah Rukh Khan and Makers of King Face FIR Complaint Over Burqa Scene",
+        "source": "India Today — Movies"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 18:28:11 +0530"
   },
   "15frb96": {
     "id": "15frb96",
@@ -5218,181 +5385,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 01 Jan 2027 09:00:00 GMT"
-  },
-  "4qqzrh": {
-    "id": "4qqzrh",
-    "type": "news",
-    "headline": "Kiefer Sutherland Faces Misdemeanor Charges Over Uber Incident",
-    "dek": "The actor has been formally charged with three misdemeanor counts following an altercation with an Uber driver in Los Angeles nearly a year after his initial arrest.",
-    "entities": {
-      "people": [
-        "Nancy Dillon",
-        "Kiefer Sutherland",
-        "Jack Bauer",
-        "Taylor Swift",
-        "Adéla",
-        "Beyoncé",
-        "Macaulay Culkin",
-        "Catherine O’Hara",
-        "Clint Eastwood",
-        "Dina Ruiz",
-        "Oscar Hartzog",
-        "Alexis Mikulski Ruiz",
-        "Jonathan Zavaleta",
-        "Anderson Cooper",
-        "Andy Cohen",
-        "Ella Langley",
-        "Miranda Lambert",
-        "Tim Chan",
-        "Alicia Keys",
-        "Morgan Eastwood",
-        "Francesca Eastwood",
-        "Doctor Doom",
-        "Kylie Jenner",
-        "Alix Earle",
-        "Mark Heyman",
-        "Ryan Seacrest",
-        "Jack McCollough"
-      ],
-      "titles": [
-        "24",
-        "Dick Clark’s New Year’s Rockin Eve",
-        "New Year’s Eve Live: Nashville’s Big Bash",
-        "NHL Winter Classic 2027",
-        "Grammys",
-        "Avengers: Doomsday",
-        "Fantastic Four"
-      ]
-    },
-    "keywords": [
-      "Kiefer Sutherland",
-      "Kiefer Sutherland Uber",
-      "Kiefer Sutherland misdemeanor",
-      "Kiefer Sutherland assault charges"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/kiefer-sutherland-charges.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Kiefer Sutherland Faces Misdemeanor Charges Over Uber Incident",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2027-01-01T08:52:37Z"
-  },
-  "18c4o32": {
-    "id": "18c4o32",
-    "type": "news",
-    "headline": "Yoon Kye Sang Shifts from Law Enforcement to Deception in Upcoming SBS Drama Pyramid",
-    "dek": "Actor Yoon Kye Sang transforms into a massive con man in the newly released special teaser for the upcoming SBS Friday-Saturday series Pyramid.",
-    "entities": {
-      "people": [
-        "Yoon Kye Sang",
-        "Choi Dae Hoon",
-        "Kang Han Na",
-        "Choo Ja Hyun",
-        "Park Young Kyu"
-      ],
-      "titles": [
-        "Pyramid"
-      ]
-    },
-    "keywords": [
-      "Pyramid teaser",
-      "Yoon Kye Sang Pyramid",
-      "SBS Pyramid drama",
-      "Kang Han Na Pyramid"
-    ],
-    "images": [
-      {
-        "url": "https://i.mydramalist.com/nKA8wL_2d.jpg",
-        "caption": "Yoon Kye Sang Shifts from Law Enforcement to Deception in Upcoming SBS Drama Pyramid",
-        "source": "MyDramaList"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 08:34:50 +0000"
-  },
-  "ffegk2": {
-    "id": "ffegk2",
-    "type": "news",
-    "headline": "Ram Gopal Varma Praises Sandeep Reddy Vanga's Spirit Pre-teaser",
-    "dek": "Filmmaker Ram Gopal Varma lauded Sandeep Reddy Vanga for focusing on human emotion rather than visual spectacle in the pre-teaser for Spirit.",
-    "entities": {
-      "people": [
-        "Ram Gopal Varma",
-        "Sandeep Reddy Vanga",
-        "Prabhas",
-        "Triptii Dimri",
-        "Vivek Oberoi",
-        "Kanchana",
-        "Bhushan Kumar",
-        "Krishan Kumar",
-        "Pranay Reddy Vanga",
-        "Prabhakar Reddy Vanga",
-        "Vishal Mishra",
-        "Raj Shekhar",
-        "Riya Sharma"
-      ],
-      "titles": [
-        "Spirit",
-        "Arjun Reddy",
-        "Kabir Singh",
-        "Animal",
-        "Dhadkan Teri"
-      ]
-    },
-    "keywords": [
-      "Spirit pre teaser",
-      "Ram Gopal Varma Spirit",
-      "Prabhas Spirit film",
-      "Sandeep Reddy Vanga Spirit"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/RGV_PRABHASS_1798787836460_ECve_1798787843937_ocyl_18344982-ac5d-41c2-a6bc-b66b4c3146a0_vO7F.jpg",
-        "caption": "Ram Gopal Varma Praises Sandeep Reddy Vanga's Spirit Pre-teaser",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 13:49:58 +0530"
-  },
-  "l8s6n": {
-    "id": "l8s6n",
-    "type": "news",
-    "headline": "King Box Office Collection Day 8: Shah Rukh Khan Starrer Crosses Major Milestones",
-    "dek": "Shah Rukh Khan's action thriller King completes eight days in theatres, registering steady collections and approaching significant worldwide landmarks.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Siddharth Anand",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Anil Kapoor",
-        "Rani Mukerji",
-        "Jaideep Ahlawat",
-        "Arshad Warsi",
-        "Abhishek Bachchan",
-        "Jackie Shroff",
-        "Rohit Jaiswal"
-      ],
-      "titles": [
-        "King",
-        "Dunki"
-      ]
-    },
-    "keywords": [
-      "King box office collection",
-      "Shah Rukh Khan King film",
-      "King Day 8 collection",
-      "Suhana Khan theatrical debut"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2027/01/kingday8feature-58141798790920.jpg",
-        "caption": "King Box Office Collection Day 8: Shah Rukh Khan Starrer Crosses Major Milestones",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 13:40:02 +0530"
   },
   "19lrbaz": {
     "id": "19lrbaz",
