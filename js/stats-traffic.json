@@ -1,27 +1,27 @@
 {
   "connected": true,
-  "generated": "2027-01-02T12:02:28Z",
+  "generated": "2027-01-02T12:55:46Z",
   "realtime": {
     "active_users": 15
   },
   "today": {
-    "users": 114,
-    "pageviews": 119,
-    "sessions": 115,
-    "avg_session_seconds": 6.0
+    "users": 137,
+    "pageviews": 141,
+    "sessions": 138,
+    "avg_session_seconds": 5.6
   },
   "last7": {
-    "users": 356,
-    "pageviews": 540,
-    "sessions": 376,
-    "avg_session_seconds": 23.8
+    "users": 379,
+    "pageviews": 562,
+    "sessions": 399,
+    "avg_session_seconds": 22.6
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 60,
-      "avg_time_seconds": 3.8
+      "views": 70,
+      "avg_time_seconds": 3.7
     },
     {
       "path": "/",
@@ -60,6 +60,12 @@
       "avg_time_seconds": 37.9
     },
     {
+      "path": "/person",
+      "title": "Actor & Filmmaker Profile | FlickAtlas",
+      "views": 10,
+      "avg_time_seconds": 2.7
+    },
+    {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 9,
@@ -70,26 +76,20 @@
       "title": "OTT Releases: Now Available & Coming Soon | FlickAtlas",
       "views": 9,
       "avg_time_seconds": 11.5
-    },
-    {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 9,
-      "avg_time_seconds": 2.3
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 350,
-      "users": 331
+      "sessions": 373,
+      "users": 353
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 16,
-      "users": 16
+      "sessions": 17,
+      "users": 17
     },
     {
       "source": "m.facebook.com",
@@ -119,23 +119,23 @@
   "countries": [
     {
       "country": "United States",
-      "users": 139
+      "users": 150
     },
     {
       "country": "China",
-      "users": 60
+      "users": 65
     },
     {
       "country": "Brazil",
-      "users": 31
+      "users": 33
     },
     {
       "country": "Pakistan",
-      "users": 24
+      "users": 26
     },
     {
       "country": "United Kingdom",
-      "users": 20
+      "users": 23
     },
     {
       "country": "Indonesia",
@@ -150,22 +150,22 @@
       "users": 10
     },
     {
-      "country": "Bangladesh",
-      "users": 8
+      "country": "Germany",
+      "users": 9
     },
     {
-      "country": "Germany",
-      "users": 7
+      "country": "Bangladesh",
+      "users": 8
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 312
+      "users": 334
     },
     {
       "device": "mobile",
-      "users": 44
+      "users": 45
     }
   ],
   "per_post": {}

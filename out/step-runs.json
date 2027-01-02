@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2027-01-01T12:54:20Z",
-    "run_id": "53140910315",
-    "status": "success",
-    "checked": {
-     "candidates": 322,
-     "detail": "RSS/Atom items across 136 sources; 14 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Happy New Year 2027: Sidharth-Kiara, Varun To Neetu Kapoor; B-Town Celebs Welcome 2027 With Warm Wishes",
-      "Pulavar Now Streaming On OTT: Where To Watch Bharathiraja's Crime Drama Film Online",
-      "Mahhi Vij Father Death: BB20 Star Breaks Down In Tears; Ex-Husband Jay Bhanushali Stands By Her Amid Grief",
-      "King Worldwide Box Office: Surpasses Chennai Express To Become 4th Highest Grosser Of Shah Rukh Khan’s Career!",
-      "Eetha Box Office Day 28: Shraddha Kapoor Surpasses Entire Lifetime Collection Of Toxic Hindi, Eyes Thugs Of Hindostan Next!",
-      "Netflix’s Tessa Thompson Thriller Beats Bridgerton and Reacher With A Whopping 25+ Million Viewers!",
-      "Box Office: Shah Rukh Khan Becomes 9th Highest-Grossing Bollywood Actor Of 2026!",
-      "Yash to Join Ranveer Singh in Aditya Dhar's Next Film After Dhurandhar?",
-      "CBFC Refuses To Certify Robert Eggers' 'Werwulf', Film Barred From Indian Screens",
-      "Anirudh Ravichander joins Ram Charan and Sukumar’s ‘RC17’",
-      "'Ramayana' director Nitesh Tiwari thanks Ranbir, Yash: 'Numbers and milestones come and go'",
-      "'In my own city?: Diljit Dosanjh questions petitions against his Ludhiana concert",
-      "Shane Nigam’s next film titled ‘Roopakoottil Light & Sounds’",
-      "PIC: Salman Khan shares warm hug with rumoured GF Iulia Vantur",
-      "Yash and Radhika Pandit share heartwarming family picture on New Year",
-      "Samantha Ruth Prabhu makes first public appearance with husband Raj Nidimoru since welcoming son Dev",
-      "Neetu Kapoor and daughter Riddhima Sahni remain unbothered amid Dubai event backlash, share photos from New Year bash",
-      "Harrdy Sandhu disguises himself as old man, surprises Shimla crowd with street performance on New Year's Eve",
-      "Salman Khan shares cosy photo with rumoured girlfriend Iulia Vantur on New Year’s Day, fans say ‘bhai shocked everyone’",
-      "Bigg Boss 20's Mahhi Vij inconsolable after father's death, ex-husband Jay Bhanushali seen by her side"
-     ],
-     "updated": [],
-     "count": 293,
-     "detail": "299 stories, 3 duplicates removed, 23 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2027-01-01T13:51:09Z",
     "run_id": "53147558283",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "244 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2027-01-01T12:54:47Z",
-    "run_id": "53140910315",
+    "run_at": "2027-01-02T12:51:36Z",
+    "run_id": "53299784023",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 293,
+     "detail": "RSS/Atom items across 136 sources; 5 source(s) errored"
     },
     "changed": {
      "added": [
-      "HBO's Harry Potter Series: Episode 3 Release Date, Time, and Schedule",
-      "The Witcher 4 Lead Developer Praises Single-Player Success Following The Game Awards 2026",
-      "Vishnu Vishal gets emotional as Irandu Vaanam enters Rs 100 crore club: 'Owe it all to you'",
-      "The Simpsons Dominates Disney+ With Over 110 Million Views"
+      "SCOOP: Akshay Kumar's BIG January 8 surprise revealed; 2-minute Mauja Hi Mauja teaser to debut with Rohit Shetty and Ajay Devgn's Golmaal 5",
+      "CONFIRMED! Huma Qureshi-starrer Bayaan to directly release on Zee 5 on January 8, trailer out",
+      "The Rookie North: The Biggest Difference Between Jay Ellis’ Character And Nathan Fillion’s John Nolan",
+      "Irandu Vaanam Box Office Collection Day 8: Emerges As Top Performing Indian Film On New Year’s Day, Becomes Kollywood’s 7th Highest-Grossing Film Of 2026!",
+      "Golmaal 5 Overseas Box Office Day 1 Advance Booking: Even With Limited Slots, Rohit Shetty’s Comedy Riot Earns Almost $25 Per Show!",
+      "King Worldwide Box Office: Shah Rukh Khan’s Triple Global Records On New Year As He Axes Hanuman Ansh, Tiger 3 & 3 More Biggies!",
+      "Allu Arjun and Boyapati Srinu’s movie to revolve around tale of Arjuna? Here’s what we know",
+      "Kamal Haasan jets off to the USA to guide Harry Potter director Alfonso Cuarón for his next project? Find Out",
+      "Jumanji Open World Day 2 Box Office: Dwayne Johnson starrer records 30 per cent spike on New Year, grosses Rs 20 crore in two days",
+      "King Box Office Collection: Shah Rukh Khan and Suhana Khan starrer collects Rs 15 crore on New Year, mints Rs 226 crore in 9 days",
+      "Avengers Doomsday Box Office: Marvel Juggernaut collects Rs 5.75 crore on 3rd Friday, grosses Rs 588 crore in 16 days",
+      "Prabhas' Spirit Pre-Teaser Hits Massive 160+ Million Digital Views, Trends Globally on YouTube",
+      "Suriya's 48th Film With Jai Bhim Director T J Gnanavel Titled 'Government Doctor'",
+      "King Box Office: Shah Rukh Khan's Film Scores Solid Growth on New Year's Day, Eyes 40 Crore Net Second Weekend",
+      "Allu Arjun to play Arjuna in Boyapati Srinu's mythological action film",
+      "Karan says SRK tag often overshadows Suhana's work",
+      "Salman Khan suffers eye and forehead injuries while rehearsing action scenes for 'Monster'",
+      "‘Do You Love Me Like A Dog’ leaves the internet baffled: 'This is so embarrassing to even watch'",
+      "Shraddha Kapoor declares, 'Mera new year 3rd March se shuru hoga'",
+      "Vishal Malhotra stranded in Dubai with his family amid fresh strikes on Iran by US and Israel, calls it ‘useless’ to indulge in war"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 268,
+     "detail": "276 stories, 4 duplicates removed, 17 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-02T12:52:28Z",
+    "run_id": "53299784023",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Akshay Kumar's Big Surprise: Mauja Hi Mauja Teaser Premieres With Golmaal 5",
+      "Prime Video's Espionage Thriller Mr. & Mrs. Smith Is a Modern Masterpiece",
+      "Kanye West Abu Dhabi Concert Cancelled Hours Before Show Amid Regional Tensions",
+      "Jungkook Sets Shazam Record as First Asian Soloist with Six Tracks Exceeding Two Million Searches"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2027-01-01T14:52:48Z",
-    "run_id": "53154392726",
-    "status": "success",
-    "checked": {
-     "candidates": 907,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 905, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,30 +1906,27 @@
      "detail": "now 908, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-02T12:52:28Z",
+    "run_id": "53299784023",
+    "status": "success",
+    "checked": {
+     "candidates": 910,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 908, coming 2"
+    },
+    "reason": "no-new-data"
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2027-01-01T13:09:30Z",
-    "run_id": "53140910315",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "za07kz",
-      "q2ptdc",
-      "1q3m7fl"
-     ],
-     "updated": [],
-     "count": 3
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2436,27 +2415,26 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2027-01-01T13:09:14Z",
-    "run_id": "53140910315",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-02T12:55:37Z",
+    "run_id": "53299784023",
     "status": "success",
     "checked": {
-     "candidates": 939,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 12,
-     "detail": "+0 new rows, 12 updated rows, 869 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2870,19 +2848,27 @@
      "detail": "+0 new rows, 12 updated rows, 873 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-02T12:55:35Z",
+    "run_id": "53299784023",
+    "status": "success",
+    "checked": {
+     "candidates": 943,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 873 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3119,33 +3105,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2027-01-01T13:09:29Z",
-    "run_id": "53140910315",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "HBO's Harry Potter Series: Episode 3 Release Date, Time, and Schedule",
-      "The Witcher 4 Lead Developer Praises Single-Player Success Following The Game Awards 2026",
-      "Vishnu Vishal gets emotional as Irandu Vaanam enters Rs 100 crore club: 'Owe it all to you'",
-      "The Simpsons Dominates Disney+ With Over 110 Million Views",
-      "Salman Khan's Upcoming Action Project SVC63 Gears Up For Title Glimpse And Release Date Announcement"
-     ],
-     "updated": [],
-     "count": 5,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3678,19 +3650,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-02T12:55:36Z",
+    "run_id": "53299784023",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Akshay Kumar's Big Surprise: Mauja Hi Mauja Teaser Premieres With Golmaal 5",
+      "Prime Video's Espionage Thriller Mr. & Mrs. Smith Is a Modern Masterpiece",
+      "Kanye West Abu Dhabi Concert Cancelled Hours Before Show Amid Regional Tensions",
+      "Jungkook Sets Shazam Record as First Asian Soloist with Six Tracks Exceeding Two Million Searches"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3958,19 +3943,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4291,31 +4276,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2027-01-01T12:54:46Z",
-    "run_id": "53140910315",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 293 still unprocessed; today by category: movies 7/6, tv_dramas 7/4, episodes 0/2, box_office 7/6, celebrities_events 8/5, upcoming_releases 6/4, ott_streaming 6/4, trailers 3/3, awards 1/2, music_ost 1/2, viral 2/2"
-    },
-    "changed": {
-     "added": [
-      "HBO's Harry Potter Series: Episode 3 Release Date, Time, and Schedule",
-      "The Witcher 4 Lead Developer Praises Single-Player Success Following The Game Awards 2026",
-      "Vishnu Vishal gets emotional as Irandu Vaanam enters Rs 100 crore club: 'Owe it all to you'",
-      "The Simpsons Dominates Disney+ With Over 110 Million Views"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4821,26 +4794,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-02T12:52:27Z",
+    "run_id": "53299784023",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 268 still unprocessed; today by category: movies 4/6, tv_dramas 9/4, episodes 1/2, box_office 6/6, celebrities_events 10/5, upcoming_releases 4/4, ott_streaming 9/4, trailers 3/3, awards 2/2, music_ost 2/2, viral 2/2"
+    },
+    "changed": {
+     "added": [
+      "Akshay Kumar's Big Surprise: Mauja Hi Mauja Teaser Premieres With Golmaal 5",
+      "Prime Video's Espionage Thriller Mr. & Mrs. Smith Is a Modern Masterpiece",
+      "Kanye West Abu Dhabi Concert Cancelled Hours Before Show Amid Regional Tensions",
+      "Jungkook Sets Shazam Record as First Asian Soloist with Six Tracks Exceeding Two Million Searches"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2027-01-01T12:56:15Z",
-    "run_id": "53140910315",
-    "status": "success",
-    "checked": {
-     "candidates": 89,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5161,24 +5139,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 3,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5523,24 +5496,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 14,
+     "count": 4,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5880,24 +5853,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 78,
+     "count": 32,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6142,19 +6115,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_pipeline",
+    "category": "Stats / Health",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 81,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_health": [
-   {
-    "step": "stats_health",
-    "category": "Stats / Health",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6389,19 +6367,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6688,19 +6666,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6941,19 +6919,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7183,19 +7161,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
-   }
-  ],
-  "keywords_refresh": [
+   },
    {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "keywords_refresh": [
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7444,6 +7422,16 @@
     "category": "Trending News",
     "run_at": "2027-01-02T12:02:30Z",
     "run_id": "53293302986",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -7986,16 +7974,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2027-01-01T13:57:51Z",
     "run_id": "53147558283",
     "status": "skipped",
@@ -8232,19 +8210,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8479,8 +8457,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-02T12:55:48Z",
+    "run_id": "53299784023",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2027-01-02T12:02:30Z"
+ "updated_at": "2027-01-02T12:55:48Z"
 }
