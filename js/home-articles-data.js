@@ -47,6 +47,43 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 02 Jan 2027 11:08:24 +0200"
   },
+  "14bwb1u": {
+    "id": "14bwb1u",
+    "type": "news",
+    "headline": "Spider-Man, Odyssey and Avengers Drive U.K. and Ireland Box Office to $1.78 Billion in 2026",
+    "dek": "Major blockbusters lifted the theatrical market across the U.K. and Ireland to its strongest annual performance since 2019, reflecting a 24 percent jump from the prior year.",
+    "entities": {
+      "people": [
+        "Naman Ramachandran",
+        "Phil Clapp",
+        "Andy Leyshon"
+      ],
+      "titles": [
+        "Spider-Man: Brand New Day",
+        "The Odyssey",
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Jumanji: Open World",
+        "Ebenezer",
+        "Hamnet",
+        "The Magic Faraway Tree"
+      ]
+    },
+    "keywords": [
+      "Spider-Man: Brand New Day",
+      "The Odyssey box office",
+      "Avengers: Doomsday U.K.",
+      "2026 box office U.K. Ireland"
+    ],
+    "images": [
+      {
+        "url": "https://variety.com/wp-content/uploads/2026/12/08-Spider-Man-Brand-New-Day.jpg?w=1000&#038;h=563&#038;crop=1",
+        "caption": "Spider-Man, Odyssey and Avengers Drive U.K. and Ireland Box Office to $1.78 Billion in 2026",
+        "source": "Variety"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 08:08:08 +0000"
+  },
   "1l511x3": {
     "id": "1l511x3",
     "type": "news",
@@ -83,6 +120,135 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Sat, 02 Jan 2027 09:58:14 +0200"
+  },
+  "1xy9142": {
+    "id": "1xy9142",
+    "type": "news",
+    "headline": "Rashmika Mandanna's Mysaa Opens Strong with Rs 3.9 Crore on Day 1",
+    "dek": "The action drama Mysaa kicked off 2027 with a strong opening day at the box office, outperforming Rashmika Mandanna's previous solo-led release.",
+    "entities": {
+      "people": [
+        "Rashmika Mandanna",
+        "Rawindra Pulle",
+        "Easwari Rao",
+        "Rahul Ravindran",
+        "Samuthirakani",
+        "Rao Ramesh",
+        "Ramesh Bala"
+      ],
+      "titles": [
+        "Mysaa",
+        "The Girlfriend"
+      ]
+    },
+    "keywords": [
+      "Mysaa box office",
+      "Rashmika Mandanna Mysaa",
+      "Mysaa day 1 collection",
+      "The Girlfriend collection",
+      "Rawindra Pulle Mysaa"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2027/01/mysaaday1feature-38411798874051.jpg",
+        "caption": "Rashmika Mandanna's Mysaa Opens Strong with Rs 3.9 Crore on Day 1",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 12:48:26 +0530"
+  },
+  "15y5x4v": {
+    "id": "15y5x4v",
+    "type": "news",
+    "headline": "So Ji-sub Triumphs at the 2026 SBS Drama Awards With Grand Prize Win",
+    "dek": "The year-end ceremony honored the network's biggest television stars on December 31, with Agent Kim Reactivated taking home top honors including the night's coveted Daesang.",
+    "entities": {
+      "people": [
+        "So Ji-sub",
+        "Shin Dong-yup",
+        "Jeon So-young",
+        "Pyo Ji-hoon",
+        "Kim Ji-won",
+        "Ahn Bo-hyun",
+        "Jung Eun-chae",
+        "Yoo Yeon-seok",
+        "Jang Nara",
+        "Heo Nam-joon",
+        "Im Ji-yeon",
+        "Choi Dae-hoon",
+        "Yoon Kyung-ho",
+        "Sohn Na-eun",
+        "Sohn Hyun-joo",
+        "Kim Hye-yoon",
+        "Jang Seung-jo",
+        "Chae Won-bin",
+        "Joo Sang-wook",
+        "Lee Jung-eun",
+        "Kim Young-min",
+        "Won Hyun-joon",
+        "Kim Hye-eun",
+        "Lee Jin-hee",
+        "Jo Bok-rae",
+        "Lee Se-hee",
+        "Kim Woo-seok",
+        "Seo Soo-min"
+      ],
+      "titles": [
+        "Agent Kim Reactivated",
+        "Doctor X – Mafia in White",
+        "Flex x Cop 2",
+        "Phantom Lawyer",
+        "Good Partner 2",
+        "My Royal Nemesis",
+        "Sold Out on You",
+        "Nine to Six",
+        "Model"
+      ]
+    },
+    "keywords": [
+      "2026 SBS Drama Awards",
+      "So Ji-sub Agent Kim Reactivated",
+      "Shin Dong-yup SBS awards",
+      "Flex x Cop 2 winners"
+    ],
+    "images": [
+      {
+        "url": "https://dramabeans.com/wp-content/uploads/2027/01/2026sbsawards-sojisub.jpg",
+        "caption": "So Ji-sub Triumphs at the 2026 SBS Drama Awards With Grand Prize Win",
+        "source": "Dramabeans"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 07:00:50 +0000"
+  },
+  "np03yx": {
+    "id": "np03yx",
+    "type": "news",
+    "headline": "BBC Legal Drama Captivates Audiences With Shocking Twists and Standout Performances",
+    "dek": "Viewers are raving about the gripping BBC legal anthology series Showtrial, praising its intricate plotting, stellar cast, and unpredictable conclusions available to stream on iPlayer.",
+    "entities": {
+      "people": [
+        "Ben Richards",
+        "Céline Buckens",
+        "Tracy Ifeachor",
+        "Michael Socha",
+        "Talitha Campbell",
+        "Cleo Roberts",
+        "Hannah Ellis",
+        "Justin Mitchell"
+      ],
+      "titles": [
+        "Showtrial"
+      ]
+    },
+    "keywords": [
+      "Showtrial",
+      "Ben Richards",
+      "Céline Buckens",
+      "Tracy Ifeachor",
+      "Justin Mitchell"
+    ],
+    "images": [],
+    "published": "Sat, 2 Jan 2027 07:00:00 +0000"
   },
   "1jipbf": {
     "id": "1jipbf",
@@ -5232,163 +5398,59 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 01 Jan 2027 02:30:18 GMT"
   },
-  "fvthv9": {
-    "id": "fvthv9",
+  "1ujwpu7": {
+    "id": "1ujwpu7",
     "type": "news",
-    "headline": "Netflix's Acclaimed Animated Series Arcane Achieves Perfect Rating and Visual Stardom",
-    "dek": "Explore how the 18-episode sci-fi adaptation of League of Legends captivated audiences with its stunning art style, complex characters, and flawless Rotten Tomatoes score.",
+    "headline": "How the BBC Crime Epic Peaky Blinders Mastered Both Style and Substance",
+    "dek": "While many crime shows lean entirely into unglamorous realism or superficial flash, the six-season BBC saga Peaky Blinders struck a rare and unforgettable balance.",
     "entities": {
       "people": [
-        "Christian Linke",
-        "Alex Yee",
-        "Vi",
-        "Jinx",
-        "Silco",
-        "Dhruv Sharma"
+        "Cathal Gunning",
+        "Michael K. Williams",
+        "Barry Keoghan",
+        "Steven Knight",
+        "Cillian Murphy",
+        "Oswald Mosley",
+        "Anthony Byrne",
+        "Colm McCarthy",
+        "David Caffrey",
+        "Otto Bathurst",
+        "Tim Mielants",
+        "Tom Harper",
+        "Stephen Russell",
+        "Toby Finlay",
+        "Paul Anderson"
       ],
       "titles": [
-        "Arcane",
-        "League of Legends"
+        "Boardwalk Empire",
+        "The Wire",
+        "Love/Hate",
+        "This City Is Ours",
+        "The Sopranos",
+        "Peaky Blinders",
+        "Amazing Grace",
+        "Taboo",
+        "A Thousand Blows",
+        "House of Guinness",
+        "Bosch",
+        "Power",
+        "Power Book"
       ]
     },
     "keywords": [
-      "Arcane Netflix series",
-      "League of Legends adaptation",
-      "Arcane Rotten Tomatoes score",
-      "Vi and Jinx Arcane",
-      "Christian Linke Alex Yee"
+      "Peaky Blinders BBC series",
+      "Steven Knight Peaky Blinders",
+      "Cillian Murphy Tommy Shelby",
+      "Peaky Blinders visual style"
     ],
     "images": [
       {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/338a9c4f-904f-4694-b211-1023355477ba-c52c45960d776198a38e4b0ae729a164.jpeg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Netflix's Acclaimed Animated Series Arcane Achieves Perfect Rating and Visual Stardom",
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/cillian-murphy-s-tommy-in-peaky-blinders-8e3d75abda50bcae0fff88dcb8356e9f.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "How the BBC Crime Epic Peaky Blinders Mastered Both Style and Substance",
         "source": "Screen Rant"
       }
     ],
-    "published": "Fri, 01 Jan 2027 02:00:22 GMT"
-  },
-  "chz03c": {
-    "id": "chz03c",
-    "type": "news",
-    "headline": "Ruth Jones Vowed Never to Speak to James Corden Again After Insensitive NTAs Joke",
-    "dek": "Actress Ruth Jones opened up about a major fallout with her Gavin and Stacey co-star James Corden over an awards show joke, while also discussing their enduring friendship and recent creative collaborations.",
-    "entities": {
-      "people": [
-        "Ruth Jones",
-        "James Corden",
-        "Gwyneth Paltrow",
-        "Brad Pitt",
-        "Keith McNally",
-        "Julia Carey"
-      ],
-      "titles": [
-        "Fat Friends",
-        "Gavin and Stacey",
-        "When Gavin Met Stacey and Everything in Between",
-        "The Choir",
-        "Emma"
-      ]
-    },
-    "keywords": [
-      "Ruth Jones James Corden",
-      "Ruth Jones Gavin and Stacey",
-      "Ruth Jones National Television Awards",
-      "James Corden Ruth Jones fallout"
-    ],
-    "images": [],
-    "published": "2027-01-01T01:51:44Z"
-  },
-  "vw1rng": {
-    "id": "vw1rng",
-    "type": "news",
-    "headline": "Bobby Kolli Reflects on Daaku Maharaaj and Industry Connections",
-    "dek": "Director Bobby Kolli shares how his Nandamuri Balakrishna-starrer Daaku Maharaaj opened doors to meet prominent filmmakers and actors despite its modest box office run, while also discussing his upcoming project Kaaka.",
-    "entities": {
-      "people": [
-        "Bobby Kolli",
-        "Nandamuri Balakrishna",
-        "Urvashi Rautela",
-        "Hrithik Roshan",
-        "Lokesh Kanagaraj",
-        "Anurag Kashyap",
-        "Chiranjeevi",
-        "Anaswara Rajan",
-        "Faria Abdullah",
-        "Venkat K Narayana"
-      ],
-      "titles": [
-        "Daaku Maharaaj",
-        "Kaaka",
-        "Game Changer",
-        "Sankranthiki Vasthunam",
-        "Dabidi Dibidi",
-        "Vikram",
-        "Jailer",
-        "Bangaaru Ravanamma",
-        "Vidudala",
-        "Pocket Rockkets"
-      ]
-    },
-    "keywords": [
-      "Daaku Maharaaj film",
-      "Bobby Kolli director",
-      "Nandamuri Balakrishna",
-      "Kaaka movie Chiranjeevi"
-    ],
-    "images": [
-      {
-        "url": "https://www.hindustantimes.com/ht-img/img/2026/12/31/1600x900/logo/Daaku_Maharaaj_2_1798718439744_BCsx_1798718446607_QKmD_8148690f-251d-47da-aa09-c9967877b2cb_FlsZ.jpg",
-        "caption": "Bobby Kolli Reflects on Daaku Maharaaj and Industry Connections",
-        "source": "Hindustan Times — Entertainment"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 07:12:52 +0530"
-  },
-  "8ccus2": {
-    "id": "8ccus2",
-    "type": "news",
-    "headline": "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
-    "dek": "Discover where to stream the sci-fi survival classic The Martian for free, alongside a look at its stellar cast, literary origins, and other notable Matt Damon space films.",
-    "entities": {
-      "people": [
-        "Matt Damon",
-        "Andy Weir",
-        "Ridley Scott",
-        "Drew Goddard",
-        "Jessica Chastain",
-        "Chiwetel Ejiofor",
-        "Kristen Wiig",
-        "Jeff Daniels",
-        "Michael Peña",
-        "Sebastian Stan",
-        "Kate Mara",
-        "Mackenzie Davis"
-      ],
-      "titles": [
-        "The Martian",
-        "Project Hail Mary",
-        "Good Will Hunting",
-        "The Departed",
-        "Saving Private Ryan",
-        "The Odyssey",
-        "Interstellar"
-      ]
-    },
-    "keywords": [
-      "The Martian",
-      "Matt Damon The Martian",
-      "The Martian streaming free",
-      "Andy Weir The Martian",
-      "Tubi streaming movies"
-    ],
-    "images": [
-      {
-        "url": "https://cdn.mos.cms.futurecdn.net/eTeyRR7fSbFXGYEK8vry7o-2000-80.jpg",
-        "caption": "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
-        "source": "CinemaBlend"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 01:01:00 +0000"
+    "published": "Thu, 31 Dec 2026 23:00:22 GMT"
   },
   "19lrbaz": {
     "id": "19lrbaz",
@@ -5847,63 +5909,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-27T15:00:27Z"
-  },
-  "1o42rak": {
-    "id": "1o42rak",
-    "type": "news",
-    "headline": "Sa Re Ga Ma Pa 2026 Special Brings Seven Regional Editions Together for Mahamilan",
-    "dek": "Zee TV's popular singing reality show unites judges, regional experts, and former contestants from seven linguistic traditions for a grand two-part Mahamilan event airing on December 26 and 27.",
-    "entities": {
-      "people": [
-        "Neeti Mohan",
-        "Javed Ali",
-        "Kumar Sanu",
-        "Shankar Mahadevan",
-        "Sreenivasan Doraiswamy",
-        "Vijay Prakash",
-        "Shweta Mohan",
-        "Arjun Janya",
-        "Binni Krishnakumar",
-        "Sujatha Mohan",
-        "Mano",
-        "SP Shailaja",
-        "Vaishali Samant",
-        "Shantanu Moitra",
-        "Rohit Raut",
-        "Sreejish",
-        "Yasaswi",
-        "Jaskaran",
-        "Sreenidhi",
-        "Albert Kabo",
-        "Aneek Dhar",
-        "Debojit Saha",
-        "Shivani",
-        "Asha Bhosle",
-        "Geet Bagde",
-        "Atul Rao",
-        "Kishore Kumar",
-        "R.D. Burman"
-      ],
-      "titles": [
-        "Sa Re Ga Ma Pa",
-        "Muqabala",
-        "Hila Pori Hila"
-      ]
-    },
-    "keywords": [
-      "Sa Re Ga Ma Pa 2026",
-      "Neeti Mohan Javed Ali",
-      "Sa Re Ga Ma Pa Mahamilan",
-      "Sa Re Ga Ma Pa Zee TV"
-    ],
-    "images": [
-      {
-        "url": "https://images.filmibeat.com/img/2026/12/saregamapa2026special-48631798380588.jpg",
-        "caption": "Sa Re Ga Ma Pa 2026 Special Brings Seven Regional Editions Together for Mahamilan",
-        "source": "FilmiBeat"
-      }
-    ],
-    "published": "Sun, 27 Dec 2026 20:09:30 +0530"
   },
   "17p6qp5": {
     "id": "17p6qp5",

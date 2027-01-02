@@ -1,14 +1,146 @@
 {
  "source": "google-rss",
- "checked_at": "2027-01-02T07:05:34.225784Z",
+ "checked_at": "2027-01-02T08:36:00.947415Z",
  "status": "ok",
  "items": [
   {
-   "q": "joseph baena",
+   "q": "floyd mayweather",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T08:10:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+     "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight"
+    },
+    {
+     "title": "Floyd Mayweather vs. Matty Floyd Start Time and Ring Walks",
+     "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-fights-saturday-morning-but-when-should-you-tune-in/"
+    },
+    {
+     "title": "Why Floyd Mayweather Jr. can't win with boxing exhibition Saturday",
+     "url": "https://www.usatoday.com/story/sports/boxing/2027/01/01/floyd-mayweather-matty-floyd-fight-boxing-legacy/93420393007/"
+    }
+   ]
+  },
+  {
+   "q": "tobacco",
+   "traffic": "5000+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T08:00:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+     "url": "https://www.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl"
+    },
+    {
+     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/"
+    },
+    {
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "url": "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3"
+    }
+   ]
+  },
+  {
+   "q": "gofundme",
    "traffic": "100+",
    "geo": "US",
+   "trending_started_at": "2027-01-02T07:40:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "A GoFundMe to go to Disney World, Venmo requests for wedding guests: We're in the GOTPit (get other people to pay for it) era",
+     "url": "https://www.yahoo.com/lifestyle/article/a-gofundme-to-go-to-disney-world-venmo-requests-for-wedding-guests-were-in-the-gotpit-get-other-people-to-pay-for-it-era-221506201.html"
+    },
+    {
+     "title": "Fund the next trip plea sparks outrage over $500k debt",
+     "url": "https://latination.com/fund-the-next-trip-happiest-place-on-earth-debt"
+    },
+    {
+     "title": "3-year-old killed in collision involving semi-truck near Lamont",
+     "url": "https://www.kget.com/news/local-news/3-year-old-killed-in-collision-involving-semi-truck-near-lamont/"
+    }
+   ]
+  },
+  {
+   "q": "lil durk",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T07:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Lil Durk Moves Closer to Potential Release as He Submits Bond Proposal",
+     "url": "https://www.xxlmag.com/lil-durk-jail-release-bond-package/"
+    },
+    {
+     "title": "Lil Durk Now One Step Closer To Being Released On Bond",
+     "url": "https://www.hotnewhiphop.com/1019217-lil-durk-bond-update"
+    },
+    {
+     "title": "Lil Durk Submits Bond Proposal in Latest Bid for Release From Jail",
+     "url": "https://www.dancehallmag.com/2027/01/01/news/lil-durk-submits-bond-proposal-in-latest-bid-for-release-from-jail.html"
+    }
+   ]
+  },
+  {
+   "q": "cairns taipans",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T07:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
+     "url": "https://www.bbc.com/sport/basketball/articles/cm7006wplwjyo"
+    },
+    {
+     "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+     "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official"
+    },
+    {
+     "title": "Cairns Taipans stand down head coach Adam Forde after verbal assault on ref",
+     "url": "https://www.espn.com.au/nbl/story/_/id/50933920/cairns-taipans-stand-coach-adam-forde"
+    }
+   ]
+  },
+  {
+   "q": "maria timofeeva",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T07:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "January 2, 2027: Caroline Dolehide vs Oksana Selekhmeteva Tennis Prediction Market",
+     "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/5c08389f-92f4-4ae4-bddd-f8c651e6e730/"
+    },
+    {
+     "title": "January 2, 2027: Alex De Minaur vs Thiago Agustin Tirante Prediction Market",
+     "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/2e476716-5902-46f3-9a84-84fed6e12c5e/"
+    },
+    {
+     "title": "January 1, 2027: Casey Hoole vs Ethan Quinn Prediction Market",
+     "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/018e5f2e-7642-4d67-8742-41a20111ad36/"
+    }
+   ]
+  },
+  {
+   "q": "joseph baena",
+   "traffic": "200+",
+   "geo": "US",
    "trending_started_at": "2027-01-02T06:40:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
    "feed_url": "https://trends.google.com/trending/rss?geo=US",
    "news": [
     {
@@ -26,33 +158,11 @@
    ]
   },
   {
-   "q": "cuban drones",
+   "q": "mortgage loan rates today",
    "traffic": "5000+",
    "geo": "US",
    "trending_started_at": "2027-01-02T06:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Inside the Cuban military drone facility hit by US airstrikes",
-     "url": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam"
-    },
-    {
-     "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
-     "url": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes"
-    },
-    {
-     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-     "url": "https://www.bbc.com/news/articles/c94ggked2rzjo"
-    }
-   ]
-  },
-  {
-   "q": "mortgage loan rates today",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T06:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
    "feed_url": "https://trends.google.com/trending/rss?geo=US",
    "news": [
     {
@@ -70,11 +180,33 @@
    ]
   },
   {
+   "q": "cuban drones",
+   "traffic": "5000+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T06:30:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Inside the Cuban military drone facility hit by US airstrikes",
+     "url": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam"
+    },
+    {
+     "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
+     "url": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes"
+    },
+    {
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "url": "https://www.bbc.com/news/articles/c94ggked2rzjo"
+    }
+   ]
+  },
+  {
    "q": "how many episodes in season 3 of p valley",
    "traffic": "10000+",
    "geo": "US",
    "trending_started_at": "2027-01-02T06:20:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
    "feed_url": "https://trends.google.com/trending/rss?geo=US",
    "news": [
     {
@@ -88,6 +220,645 @@
     {
      "title": "P-Valley Releases Final Season With Nine Episodes on Starz",
      "url": "https://cwibc.co.id/en/p-valley-final-season-release"
+    }
+   ]
+  },
+  {
+   "q": "mahli beardman",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T08:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "url": "https://www.cricbuzz.com/player-match-performance/match/167550/player/51665/bowling?inningsId=1"
+    },
+    {
+     "title": "Cricket match player highlights | PRS vs SYT, 17th Match, Big Bash League 2026-27",
+     "url": "https://www.cricbuzz.com/player-match-highlights/167550/1/13162/batting"
+    }
+   ]
+  },
+  {
+   "q": "david warner",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T08:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "David Warner defends his PSL deal, says it is not possible to please everyone",
+     "url": "https://www.ap7am.com/en/142299/david-warner-defends-his-psl-deal-says-it-is-not-possible-to-please-everyone"
+    },
+    {
+     "title": "Warner joins Rawalpindiz as third direct overseas signing; Kings retain Hasan Ali",
+     "url": "https://www.dawn.com/news/2053483"
+    },
+    {
+     "title": "After Mitchell Marsh And Steve Smith, Another Australian Batter Signs For PSL 2027",
+     "url": "https://www.news18.com/cricket/after-mitchell-marsh-and-steve-smith-another-australian-batter-signs-for-psl-2027-ws-lt-10481660.html"
+    }
+   ]
+  },
+  {
+   "q": "आशिया चषक",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T08:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Will India Play 2027 Asia Cup In Bangladesh? ACC Chief Mohsin Naqvi Has Massive Concerns",
+     "url": "https://www.news18.com/cricket/will-india-play-2027-asia-cup-in-bangladesh-acc-chief-mohsin-naqvi-has-massive-concerns-10491864.html"
+    },
+    {
+     "title": "'2027 A Major Year For Asian Cricket': Asian Cricket Council Chief Mohsin Naqvi",
+     "url": "https://sports.ndtv.com/cricket/2027-a-major-year-for-asian-cricket-asian-cricket-council-chief-mohsin-naqvi-12538493"
+    },
+    {
+     "title": "ACC holds nine tournaments, 179 matches across 25 countries in 2026",
+     "url": "https://www.24newshd.tv/01-Jan-2027/acc-holds-nine-tournaments-179-matches-across-25-countries-2026"
+    }
+   ]
+  },
+  {
+   "q": "અકસ્માત",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T08:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "ઝાંઝરડા ચોકડી નજીક અકસ્માત: પૂરપાટ ઝડપે આવતા ટ્રકની અડફેટે 28 વર્ષીય યુવકનું મોત",
+     "url": "https://www.divyabhaskar.co.in/local/gujarat/junagadh/news/jhanjarda-chokdi-junagadh-accident-truck-death-140173431.html"
+    },
+    {
+     "title": "ભાવનગર નજીક ભડભીડ ટોલનાકા પાસે ગમખ્વાર અકસ્માત: મહુવાથી વડોદરા જતાં બાઈકસવારનું ટ્રકની ટક્કરે ઘટનાસ્થળે જ મોત",
+     "url": "https://www.divyabhaskar.co.in/local/gujarat/bhavnagar/news/bhavnagar-bhadbhid-toll-naka-accident-truck-bike-collision-140162890.html"
+    },
+    {
+     "title": "Morbi News: Hakabha Gadhvi Sets Rs 60,000 Show Fee, Hints at 2030 Stage Exit",
+     "url": "https://sandesh.com/gujarat/maru-saher-maru-gaam/news/entertainment/morbi/hakabha-gadhvi-new-year-fee-60000-retire-2030"
+    }
+   ]
+  },
+  {
+   "q": "21वें रोजगार मेले में 16.6 लाख युवाओं को 3,900 करोड़ रुपये की प्रोत्साहन राशि भी मिली",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T08:00:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": []
+  },
+  {
+   "q": "nba warriors",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T08:00:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Watch Golden State Warriors vs Brooklyn Nets NBA game: Live streams and TV channels",
+     "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-golden-state-warriors-v-brooklyn-nets/bltc755bdcc522cdd35"
+    },
+    {
+     "title": "January 3, 2027: Charlotte vs Milwaukee Prediction Market",
+     "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/charlotte-vs-milwaukee-jan-03-2027-51516ca3/"
+    },
+    {
+     "title": "Golden State and Brooklyn square off for non-conference showdown",
+     "url": "https://www.foxsports.com/articles/nba/golden-state-and-brooklyn-square-off-for-nonconference-showdown"
+    }
+   ]
+  },
+  {
+   "q": "thu vs sco",
+   "traffic": "2000+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Thunder's squad confirmed for Welcome Match",
+     "url": "https://www.sydneythunder.com.au/news/4629908/thunders-squad-confirmed-for-welcome-match"
+    },
+    {
+     "title": "Big Bash Tips Matches 21 and 22: Big runs at Showground and keep on with Short",
+     "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html"
+    },
+    {
+     "title": "Big Bash League 2026-27: BBL Match 21 - Sydney Thunder vs Perth Scorchers - January 2nd",
+     "url": "https://www.cricketworld.com/big-bash-league-2026-27-bbl-match-21-sydney-thunder-vs-perth-scorchers-january-2nd/115042.htm"
+    }
+   ]
+  },
+  {
+   "q": "अशोक डिंडा",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "'सॉरी नेताजी...' बंगाल सरकार में मंत्री अशोक डिंडा के साथ ईशान किशन की मस्ती, दिल छू लेगा VIDEO",
+     "url": "https://www.aajtak.in/sports/cricket/story/ishan-kishan-meets-ashok-dinda-eden-gardens-kolkata-says-sorry-netaji-viral-video-ind-vs-zim-1st-odi-tspoa-dskc-2736705-2027-01-02"
+    },
+    {
+     "title": "Watch: ईशान किशन ने किसे कहा नेताजी? ईडन गार्डन्स से मजेदार वीडियो आया सामने देखें",
+     "url": "https://www.abplive.com/sports/cricket/ishan-kishan-calls-ashok-dinda-netaji-funny-interaction-video-gone-viral-kolkata-eden-gardens-3234720"
+    },
+    {
+     "title": "अशोक डिंडा की टांग खिंचाई कर रहे थे ईशान किशन, फिर 'सॉरी नेताजी' कहकर लगाई दौड़- Video",
+     "url": "https://www.jagran.com/cricket/headlines-ashok-dinda-and-ishan-kishan-interaction-video-viral-ind-vs-zim-eden-gardens-stadium-40488983.html"
+    }
+   ]
+  },
+  {
+   "q": "സല്മാന് ഖാന്",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "പുതുവത്സരദിനത്തിൽ ആ നടിയുമായുള്ള ബന്ധം ഔദ്യോഗികമാക്കി സൽമാൻ? ആരാധകരെ ആശങ്കയിലാക്കി രണ്ടാമത്തെ ചിത്രം",
+     "url": "https://www.manoramaonline.com/movies/movie-news/2027/01/02/salman-khan-iulia-vantur-new-year-photo-injured-eye.html"
+    },
+    {
+     "title": "സല്‍മാന്‍ ഖാന്‍റെ കണ്ണിന് താഴെ ചതവ്, കരിനീലിച്ച പാടുകള്‍; ഹാപ്പി ന്യൂ ഇയറെന്ന് താരം! ആശങ്കയില്‍ ആരാധകര്‍",
+     "url": "https://www.manoramanews.com/entertainment/latest/2027/01/02/salman-khan-shares-photo-with-facial-bruises-and-bandages-fans-worried.html"
+    },
+    {
+     "title": "'ഇക്കൊല്ലമെങ്കിലും സൽമാൻ ഖാന്റെ വിവാഹമുണ്ടാവുമോ?'; ചോദ്യവുമായി ആരാധകർ, ചർച്ചയായി പുതുവർഷ ചിത്രം | Salman Khan Iulia Vantur Photo Buzz",
+     "url": "https://www.mathrubhumi.com/movies-music/news/salman-khan-iulia-vantur-photo-buzz-qhs4oniz"
+    }
+   ]
+  },
+  {
+   "q": "cricket australia",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Head reluctant on Australia captaincy, open to lucrative PSL opportunity",
+     "url": "https://www.cricbuzz.com/cricket-news/141497/head-reluctant-on-australia-captaincy-open-to-lucrative-psl-opportunity"
+    },
+    {
+     "title": "Head has no ambition to be Australia's next Test captain",
+     "url": "https://www.cricinfo.com/story/aus-vs-nz-4th-test-travis-head-has-no-ambition-to-be-australia-s-next-test-captain-1570054"
+    },
+    {
+     "title": "‘Big numbers’: Head weighs up PSL but lukewarm on Test captaincy",
+     "url": "https://www.cricket.com.au/news/4630174/travis-head-captaincy-amibiton-psl-t20-circuit-money-australia-test-series-india-new-zealand-scg-sydney"
+    }
+   ]
+  },
+  {
+   "q": "heating oil prices",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T08:10:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "SM Web Solutions LLC Issues Winter Energy Bill Assistance Advisory",
+     "url": "https://www.detroitnews.com/press-release/story/214246/sm-web-solutions-llc-issues-winter-energy-bill-assistance-advisory/"
+    },
+    {
+     "title": "7 Winter Heating Costs by Fuel Type, According to EIA",
+     "url": "https://www.newsbreak.com/easy-everyday-recipes-380399510/5099726146119-7-winter-heating-costs-by-fuel-type-according-to-eia"
+    }
+   ]
+  },
+  {
+   "q": "bbc world news",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T08:10:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Britain will struggle to cope when the next energy crisis hits homes and businesses",
+     "url": "https://www.telegraph.co.uk/opinion/2027/01/01/letters-next-energy-crisis-homes-business/"
+    },
+    {
+     "title": "Mass power cuts could destroy Andy Burnham’s 10-year plan – union leaders",
+     "url": "https://www.independent.co.uk/bulletin/news/burnham-power-cuts-black-wednesday-unison-b3110620.html"
+    },
+    {
+     "title": "Winter energy blackouts ‘could be Andy Burnham’s Black Wednesday moment’",
+     "url": "https://www.thetimes.com/uk/politics/article/andy-burnham-risk-winter-energy-blackouts-chqmh9hjg"
+    }
+   ]
+  },
+  {
+   "q": "bbc news uk",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T08:00:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "BBC launches BBC Thrive - your new home for fitness, nutrition and wellbeing content",
+     "url": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo"
+    },
+    {
+     "title": "BBC Launches Free Thrive Fitness and Wellbeing Platform",
+     "url": "https://bsinews.id/en/bbc-launches-thrive-wellbeing-platform"
+    },
+    {
+     "title": "BBC Launches Free Thrive Platform for Health and Fitness",
+     "url": "https://www.limapagi.id/en/bbc-launches-thrive-health-fitness"
+    }
+   ]
+  },
+  {
+   "q": "cyprus",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Aerial threat to Cyprus ends after CY-Alert warning in Limassol",
+     "url": "https://en.philenews.com/local/cyprus-aerial-threat-cy-alert-limassol-security-incident/"
+    },
+    {
+     "title": "Letymbiotis: ‘All necessary measures’ being taken after Limassol ‘threats’",
+     "url": "https://cyprus-mail.com/2027/01/02/letymbiotis-all-necessary-measures-being-taken-after-limassol-security-threat"
+    },
+    {
+     "title": "Iranian missiles ‘fired towards Cyprus spark emergency alerts near RAF base’ months after military site hit by drones",
+     "url": "https://www.thesun.co.uk/news/41592775/iran-missiles-cyprus-raf-base/"
+    }
+   ]
+  },
+  {
+   "q": "bbc bews",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Can stalled station plan get back on track in 2027?",
+     "url": "https://www.bbc.co.uk/news/articles/ck8ddjem48neo"
+    },
+    {
+     "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks around region",
+     "url": "https://www.bbc.co.uk/news/live/cm9wwgg2vnk9t"
+    },
+    {
+     "title": "US drops ‘mother of all bombs’ on Iranian island",
+     "url": "https://www.thetimes.com/world/middle-east/article/us-moab-farsi-island-mother-of-all-bombs-59dsc2l6q"
+    }
+   ]
+  },
+  {
+   "q": "liverpool lamine camara transfer agreement",
+   "traffic": "2000+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Liverpool hopes of Lamine Camara deal revealed as Monaco confirm transfer latest",
+     "url": "https://www.liverpoolfc.com/news/liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-confirm-transfer-latest"
+    },
+    {
+     "title": "Liverpool duo the casualties of winter deal at Anfield",
+     "url": "https://www.goal.com/en/news/liverpool-duo-the-casualties-of-winter-deal-at-anfield/blt9f76b48b556b7f7f"
+    },
+    {
+     "title": "Liverpool win Camara battle with Chelsea as ace tells Monaco he wants £47m move",
+     "url": "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea/"
+    }
+   ]
+  },
+  {
+   "q": "ns&i",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T07:40:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Premium Bonds prize checker: When is January’s NS&I draw and have I won?",
+     "url": "https://www.independent.co.uk/news/uk/home-news/premium-bonds-checker-ns-and-i-january-2027-b3110996.html"
+    },
+    {
+     "title": "Lucky saver wins £25,000 on Premium Bonds",
+     "url": "https://www.lincsonline.co.uk/spalding/news/lucky-saver-wins-25-000-on-premium-bonds-9497621/"
+    },
+    {
+     "title": "Lucky Devon resident wins £50,000 on Premium Bonds with just £100 saved",
+     "url": "https://www.devonlive.com/news/devon-news/lucky-devon-resident-wins-50000-11298114"
+    }
+   ]
+  },
+  {
+   "q": "nigella lawson turns down honour",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T07:40:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "‘It felt fake’: All the celebrities who rejected New Year Honours",
+     "url": "https://www.standard.co.uk/showbiz/new-year-honours-celebrities-rejected-b1310669.html"
+    },
+    {
+     "title": "Huge star turned down OBE in New Year's Honours list with brutal snub",
+     "url": "https://www.express.co.uk/news/royal/2278424/obe-new-years-honours-king-celebrity"
+    },
+    {
+     "title": "King Charles makes heartbreaking admission after soaring rejections",
+     "url": "https://www.geo.tv/latest/697295-king-charles-makes-heartbreaking-admission-after-soaring-rejections"
+    }
+   ]
+  },
+  {
+   "q": "fcdo",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T07:30:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Britain advises against travel to Middle Eastern countries",
+     "url": "https://www.reuters.com/business/aerospace-defense/britain-advises-against-travel-middle-eastern-countries-2027-01-02/"
+    },
+    {
+     "title": "British Airways cancels Heathrow flights to Middle East as Trump attacks Iran",
+     "url": "https://www.standard.co.uk/news/london/heathrow-flights-cancelled-british-airways-iran-dubai-trump-b1310898.html"
+    },
+    {
+     "title": "Middle East travel warnings: US advises against all travel to UAE, Saudi Arabia and Qatar as UK tightens Gulf travel advice",
+     "url": "https://www.cntravellerme.com/story/middle-east-travel-warnings-us-advises-against-all-travel-to-uae-saudi-arabia-and-qatar-as-uk-tightens-gulf-travel-advice"
+    }
+   ]
+  },
+  {
+   "q": "brent crude oil price",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T07:30:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+    },
+    {
+     "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+     "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
+    },
+    {
+     "title": "Iran latest: US and Israel launch major strikes - as Trump warns they're not finished 'by a long shot'",
+     "url": "https://news.sky.com/story/iran-latest-explosions-reported-in-two-cities-including-tehran-13625558"
+    }
+   ]
+  },
+  {
+   "q": "lotto",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T08:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "As mystery surrounds who won the Powerball Division One prize, what would you do with $22 million?",
+     "url": "https://thewest.com.au/lifestyle/as-mystery-surrounds-who-won-the-powerball-division-one-prize-what-would-you-do-with-22-million-c-23357372"
+    },
+    {
+     "title": "One state celebrates as winners wake up $22m richer after New Year’s Eve jackpot",
+     "url": "https://www.news24.com.au/news/australia/western-australia-celebrates-as-two-winners-wake-up-22m-richer-after-new-years-eve-jackpot/news-story/3bcca66df4cb78e50bdf13f4d0c9aed2"
+    },
+    {
+     "title": "‘Exciting’: Powerball’s 2 NYE millionaires",
+     "url": "https://www.news.com.au/finance/money/wealth/aussies-eye-80m-across-powerball-and-megadraw-after-couples-30m-win/news-story/21542476b5726d66040e050eeb6e0632"
+    }
+   ]
+  },
+  {
+   "q": "qatar airways news",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T08:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "1 Week To Qatar Airways A321LR Debut: Doored Suites On 3 Routes (With A Catch)",
+     "url": "https://simpleflying.com/1-week-to-qatar-airways-a321lr-debut-doored-suites-on-3-routes-with-a-catch/"
+    },
+    {
+     "title": "Qatar Airways retires A380 A7-APC to French storage site",
+     "url": "https://www.airtraveler.club/news/qatar-airways-a380-a7-apc-french-storage-superjumbo-fleet-seven/"
+    },
+    {
+     "title": "Qatar Airways Retires Its Oldest Airbus A380",
+     "url": "https://djsaviation.net/qatar-airways-retires-its-oldest-airbus-a380/"
+    }
+   ]
+  },
+  {
+   "q": "kayo sports",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T08:20:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Real Betis v Alavés",
+     "url": "https://kayosports.com.au/en-AU/competitor/Competitor:4dtdjgnpdq9uw4sdutti0vaar/dwytvao2lmsj0cv8h96vimrio0"
+    },
+    {
+     "title": "Betis have not won their opening home game of the year in ten years",
+     "url": "https://www.tufutbolero.com/en/news/betis-have-not-won-their-opening-home-game-of-the-year-in-502d55"
+    },
+    {
+     "title": "Real Betis vs Alaves Preview: Team News & Prediction",
+     "url": "https://www.thestatszone.com/real-betis-vs-alaves-preview-team-news-prediction-258254"
+    }
+   ]
+  },
+  {
+   "q": "tsitsipas",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T08:00:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "United Cup 2027 Sydney Media Day 1 | United Cup | Tennis",
+     "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-sydney-media-day-1"
+    },
+    {
+     "title": "Tsitsipas and Sakkari banking on vibrant Greek support ahead of United Cup opener against Czechia",
+     "url": "https://www.news.com.au/sport/tsitsipas-and-sakkari-banking-on-vibrant-greek-support-ahead-of-united-cup-opener-against-czechia/video/572b73492dcc7c10c157b5afc3ead0af"
+    },
+    {
+     "title": "Team Greece Raises the Greek Flag at Sydney Harbour Ahead of United Cup",
+     "url": "https://greekreporter.com/2026/12/31/greek-flag-united-cup-team-greece/"
+    }
+   ]
+  },
+  {
+   "q": "van gogh starry night",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T08:00:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Vincent Van Gogh masterpiece vandalized at MoMA: police",
+     "url": "https://pix11.com/news/local-news/vincent-van-gogh-masterpiece-vandalized-at-moma-police/"
+    },
+    {
+     "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+     "url": "https://www.artnews.com/art-news/news/van-gogh-starry-night-moma-splashed-paint-protest-1234812442/"
+    },
+    {
+     "title": "Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre anti-Israel stunt at MoMA",
+     "url": "https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/"
+    }
+   ]
+  },
+  {
+   "q": "sydney fc vs brisbane roar",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Sydney FC vs Brisbane Roar Prediction, Betting Tips, Lineups & Odds | 02 Jan 2027",
+     "url": "https://www.sportsgambler.com/betting-tips/football/sydney-fc-vs-brisbane-roar-prediction-lineups-odds-2027-01-02/"
+    },
+    {
+     "title": "Ins and Outs: Price Returns and Whyman in Contention for Double Header",
+     "url": "https://sydneyfc.com/news/ins-and-outs-price-returns-and-whyman-in-contention-for-double-header/"
+    },
+    {
+     "title": "Sky Blues goalkeeper on track for ALW return",
+     "url": "https://www.canberratimes.com.au/story/9415258/sky-blues-goalkeeper-on-track-for-alw-return/"
+    }
+   ]
+  },
+  {
+   "q": "big bash tonight",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T07:50:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Hardy, Little Big Town ring in 2027 at Nashville's Bash",
+     "url": "https://www.tennessean.com/story/entertainment/music/2027/01/01/nashvilles-big-bash-2027-new-year/93424297007/"
+    },
+    {
+     "title": "Haley Baylee and Carly Pearce preview \"New Year's Eve Live: Nashville's Big Bash\"",
+     "url": "https://www.cbsnews.com/video/haley-baylee-and-carly-pearce-preview-new-years-eve-live-nashvilles-big-bash/"
+    },
+    {
+     "title": "3, 2, 1 ... Nashville rings in 2027 at the Big Bash",
+     "url": "https://www.wsmv.com/2027/01/01/live-watch-nashville-ring-2027-big-bash/"
+    }
+   ]
+  },
+  {
+   "q": "thu vs sco",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T07:40:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Sydney Thunder v Perth Scorchers: match preview",
+     "url": "https://www.cricket.com.au/news/4629844/big-bash-league-bbl16-match-preview-sydney-thunder-v-perth-scorchers-engie-stadium-team-news-how-to-watch-broadcast-get-tickets-final-xi-morris-sams-beardman-warner"
+    },
+    {
+     "title": "Big Bash Tips Matches 21 and 22: Big runs at Showground and keep on with Short",
+     "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html"
+    },
+    {
+     "title": "BBL 2026-27: Match 21, THU vs SCO Match Prediction – Who will win today’s BBL match between Sydney Thunder vs Perth Scorchers?",
+     "url": "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-21-thu-vs-sco-match-prediction-who-will-win-todays-bbl-match-between-sydney-thunder-vs-perth-scorchers-7154/"
+    }
+   ]
+  },
+  {
+   "q": "glenn mcgrath",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T07:40:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "‘Imagine the meltdown’: How Nine broke Australian cricket’s biggest retirement scoop",
+     "url": "https://www.smh.com.au/sport/cricket/imagine-the-meltdown-how-nine-broke-australian-cricket-s-biggest-retirement-scoop-20270101-p61p0k.html"
+    },
+    {
+     "title": "Nine Reveals How Warne and McGrath Retirement Scoop Broke",
+     "url": "https://www.suaralandak.co.id/en/nine-warne-mcgrath-retirement-scoop"
+    },
+    {
+     "title": "Watch 9News Latest Stories - Season 2027 - Aussie side ready to take on New Zealand for 2027 Pink Test",
+     "url": "https://www.9now.com.au/9news-latest-news/season-2027/clip-cmye3g3cm003m0gqs4xcdas44"
+    }
+   ]
+  },
+  {
+   "q": "hewitt tennis australian open",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T07:30:00Z",
+   "observed_at": "2027-01-02T08:36:00.947415Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Hewitt suffers blow ahead of first Australian Open campaign",
+     "url": "https://www.foxsports.com.au/en-AU/news/tennis/tennis-cruz-hewitt-fails-to-qualify-brisbane-international-australian-open-lleyton-hewitt/13s1k437i2fhpzxtl7pwvbwrs"
+    },
+    {
+     "title": "Son of Lleyton Hewitt gets wildcard for Aussie Open",
+     "url": "https://www.dailymirror.lk/sports/Son-of-Lleyton-Hewitt-gets-wildcard-for-Aussie-Open/244-358223"
+    },
+    {
+     "title": "Alex de Minaur begins 2027 against Argentine in Brisbane International",
+     "url": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"
     }
    ]
   },
@@ -1383,773 +2154,6 @@
     {
      "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
-    }
-   ]
-  },
-  {
-   "q": "سعید جلیلی",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T02:00:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "دکتر سعید جلیلی به شهادت رسید",
-     "url": "https://www.tasnimnews.ir/fa/news/1405/10/12/3786724/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%B3%D8%B9%DB%8C%D8%AF-%D8%AC%D9%84%DB%8C%D9%84%DB%8C-%D8%A8%D9%87-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B1%D8%B3%DB%8C%D8%AF"
-    },
-    {
-     "title": "دور جدید حملات آمریکا و اسرائیل به ایران؛ خبر کشته شدن سعید جلیلی",
-     "url": "https://www.dw.com/fa-ir/%D8%AF%D9%88%D8%B1-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D8%A8%D8%B1-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%D8%B3%D8%B9%DB%8C%D8%AF-%D8%AC%D9%84%DB%8C%D9%84%DB%8C/live-80333188"
-    },
-    {
-     "title": "آغاز سومین جنگ آمریکا و اسرائیل علیه ایران/ سعید جلیلی به شهادت رسید/ رجانیوز: علی باقری کنی به شهادت رسید",
-     "url": "https://www.khabaronline.ir/live/2321578/%D9%81%D9%88%D8%B1%DB%8C-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%AC%D9%86%DA%AF-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%87%DB%8C%D8%A8-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%85%D8%B4%D9%87%D8%AF-%D9%88-%DA%86%D9%86%D8%AF%DB%8C%D9%86-%D8%B4%D9%87%D8%B1-%DA%A9%D8%B4%D9%88%D8%B1"
-    }
-   ]
-  },
-  {
-   "q": "crunchyroll",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T01:50:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Major Crunchyroll Fantasy Wraps Up Season 1 With No Hope for Anime’s Future",
-     "url": "https://comicbook.com/anime/feature/major-crunchyroll-fantasy-wraps-up-season-1-with-no-hope-for-animes-future/"
-    },
-    {
-     "title": "10 Greatest Isekai Anime of All Time, Ranked Once and For All",
-     "url": "https://www.cbr.com/greatest-isekai-anime-all-time-ranked-once-for-all/"
-    },
-    {
-     "title": "40 Best Isekai Anime Of All Time, Ranked",
-     "url": "https://www.yahoo.com/entertainment/articles/40-best-isekai-anime-time-111514344.html"
-    }
-   ]
-  },
-  {
-   "q": "rockets vs mavericks",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T01:40:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Santi Aldama scores game-high 23 points vs. HOU",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/santi-aldama-scores-game-high-23-points-vs-hou"
-    },
-    {
-     "title": "Mavericks Without Cooper Flagg, Seven Others Against Rockets",
-     "url": "https://dallassportsjournal.com/mavericks-rockets-final-injury-report-cooper-flagg-marcus-smart/"
-    },
-    {
-     "title": "The Dallas Mavericks held off a late Houston surge with bench depth",
-     "url": "https://www.nba.com/inside-the-game/blueprint/0022600490/postgame"
-    }
-   ]
-  },
-  {
-   "q": "inheritance",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:50:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Italian court clarifies inheritance liability",
-     "url": "https://alloranews.com/italy/italian-court-clarifies-inheritance-liability/"
-    },
-    {
-     "title": "Are we too wealthy to dodge super’s ‘death tax’?",
-     "url": "https://www.afr.com/wealth/personal-finance/are-we-too-wealthy-to-dodge-super-s-death-tax-20270102-p61m97"
-    }
-   ]
-  },
-  {
-   "q": "holger rune",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:40:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Exclusive: Holger Rune Is the Face of Fila’s Tennis Comeback",
-     "url": "https://www.hard-court.com/p/holger-rune-fila"
-    },
-    {
-     "title": "Former No. 1-Ranked Tennis Star Leaves Nike for Reported $35 Million FILA Deal",
-     "url": "https://athlonsports.com/tennis/holger-rune-leaves-nike-fila-deal-achilles-injury"
-    },
-    {
-     "title": "Holger Rune leaves Nike to lead Fila comeback in massive 5-year partnership",
-     "url": "https://tennistonic.com/tennis-news/1092423/holger-rune-leaves-nike-to-lead-fila-comeback-in-massive-5-year-partnership/"
-    }
-   ]
-  },
-  {
-   "q": "qatar",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:40:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Saudi Arabia Calls For De-Escalation Between the U.S. and Iran",
-     "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/saudi-arabia-calls-for-de-escalation-between-the-u-s-and-iran-OuGEFvWS6np5TcSD85E8"
-    },
-    {
-     "title": "Saudi Arabia’s Mohammed bin Salman was alerted ahead of joint US-Israel strikes on Iran",
-     "url": "https://www.foxnews.com/video/6410391442112"
-    },
-    {
-     "title": "Saudi Crown Prince Made Last-Ditch Effort To Convince Trump Not To Bomb Iran Again: Report",
-     "url": "https://www.yahoo.com/news/world/articles/saudi-crown-prince-made-last-012133724.html"
-    }
-   ]
-  },
-  {
-   "q": "qatar airways",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:30:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "1 Week To Qatar Airways A321LR Debut: Doored Suites On 3 Routes (With A Catch)",
-     "url": "https://simpleflying.com/1-week-to-qatar-airways-a321lr-debut-doored-suites-on-3-routes-with-a-catch/"
-    },
-    {
-     "title": "Qatar Airways retires A380 A7-APC to French storage site",
-     "url": "https://www.airtraveler.club/news/qatar-airways-a380-a7-apc-french-storage-superjumbo-fleet-seven/"
-    },
-    {
-     "title": "Qatar Airways Retires Its Oldest Airbus A380",
-     "url": "https://djsaviation.net/qatar-airways-retires-its-oldest-airbus-a380/"
-    }
-   ]
-  },
-  {
-   "q": "paul george",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:20:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Paul George drops 33 points, but leaves with injury, as Celtics win 14th straight",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/paul-george-drops-33-points-but-leaves-with-injury-as-celtics-win-14th-straight-045443009.html"
-    },
-    {
-     "title": "What happened to Paul George? Live injury updates for Celtics vs. Jazz on Friday, 1/1/27",
-     "url": "https://dknetwork.draftkings.com/2027/01/01/what-happened-to-paul-george-live-injury-updates-for-celtics-vs-jazz-on-friday-1-1-27/"
-    },
-    {
-     "title": "Imperfect effort enough for perfect December as Celtics take down Bulls for 13th straight win",
-     "url": "https://www.bostonglobe.com/2026/12/30/sports/celtics-bulls-payton-pritchard/"
-    }
-   ]
-  },
-  {
-   "q": "dubai news",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:10:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-     "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices"
-    },
-    {
-     "title": "The UK Civil Aviation Authority has issued guidance for those searching for January holiday deals ✈️",
-     "url": "https://www.facebook.com/ManchesterEveningNews/posts/the-uk-civil-aviation-authority-has-issued-guidance-for-those-searching-for-janu/1716543480508010/"
-    },
-    {
-     "title": "Sunshine Saturday set to be a busy day for bookings as UK holidaymakers plan their 2027 getaway",
-     "url": "https://sandbach.nub.news/news/local-news/sunshine-saturday-set-to-be-a-busy-day-for-bookings-as-uk-holidaymakers-plan-their-2027-getaway-319803"
-    }
-   ]
-  },
-  {
-   "q": "jessica alba",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:10:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Jessica Alba’s ex-husband secures lifelong payments as part of divorce proceedings",
-     "url": "https://www.nine.com.au/entertainment/celebrity/jessica-alba-ex-husband-cash-warren-lifelong-payments-in-divorce-20270102-p61pqo.html"
-    },
-    {
-     "title": "Cash Warren to Receive Jessica Alba Pension Share",
-     "url": "https://karlobag.eu/en/entertainment/cash-warren-secures-lifetime-share-of-jessica-alba-s-acting-pension-after-3-mill-jxvm0/"
-    },
-    {
-     "title": "Jessica Alba’s Ex Cash Warren to Get Part of Her Acting Pension for Life in Divorce Settlement",
-     "url": "https://www.imdb.com/news/ni66174366/?ref_=nwc_art_perm"
-    }
-   ]
-  },
-  {
-   "q": "grand theft auto",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:10:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Players are discussing rumors about a Grand Theft Auto IV remaster from Rockstar Games.",
-     "url": "https://en.gamegpu.com/news/igry/igroki-obsuzhdayut-slukhi-o-remastere-grand-theft-auto-iv-ot-rockstar-games"
-    },
-    {
-     "title": "The GTA 6 Easter egg that brought back GTA 4 remaster rumours",
-     "url": "https://www.gamingbible.com/news/gta-4-remaster-guide-425424-20261224"
-    },
-    {
-     "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
-     "url": "https://www.forbes.com/sites/paultassi/2026/12/31/gta-6-is-about-to-patch-a-widespread-player-complaint/"
-    }
-   ]
-  },
-  {
-   "q": "tauson",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:10:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Watch United Cup - Season 2027 - Croatia v Kazakhstan: Donna Vekić v Yulia Putintseva | Match Highlights",
-     "url": "https://www.9now.com.au/united-cup-tennis/season-2027/clip-cmycn2fv1003h0hn5iwrn9tkb"
-    },
-    {
-     "title": "United Cup Highlights: Donna Vekić (CRO) v Yulia Putintseva (KAZ)",
-     "url": "https://www.smh.com.au/sport/tennis/united-cup-highlights-donna-vekic-cro-v-yulia-putintseva-kaz-20270101-p61pof.html"
-    },
-    {
-     "title": "Kazakhstan's Putintseva wins fifth straight over Vekic; Croatia takes tie in mixed doubles",
-     "url": "https://www.wtatennis.com/videos/4629943/kazakhstans-putinsteva-breaks-croatias-vekic-eight-times-to-send-united-cup-tie-to-mixed-doubles"
-    }
-   ]
-  },
-  {
-   "q": "cocciaretto",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T04:00:00Z",
-   "observed_at": "2027-01-02T05:12:05.192566Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Elisabetta Cocciaretto vs Clara Tauson H2H Prediction: A hard-court rematch balancing past edge against current form",
-     "url": "https://www.stevegtennis.com/h2h-predictions/2027/01/01/elisabetta-cocciaretto-vs-clara-tauson-prediction-united-cup-australia-2027-01-02"
-    },
-    {
-     "title": "LIVE RANKINGS. Tauson’s rankings ahead of facing Cocciaretto in Australia",
-     "url": "https://tennistonic.com/tennis-news/1092258/live-rankings-tausons-rankings-ahead-of-facing-cocciaretto-in-australia/"
-    },
-    {
-     "title": "Licensable picture: United Cup 2027 - Elisabetta Cocciaretto",
-     "url": "https://www.reutersconnect.com/item/united-cup-2027-elisabetta-cocciaretto/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVpVTUEwMDBTOEk3VFY"
-    }
-   ]
-  },
-  {
-   "q": "keyonte george",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T03:00:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Knicks coach Mike Brown ejected, felt 'disrespected' after ref turned his back",
-     "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz"
-    },
-    {
-     "title": "Utah Jazz Fall Short in Final Seconds Against Knicks: Key Takeaways",
-     "url": "https://utahjazz.com/news/utah-jazz-fall-short-in-final-seconds-against-knicks-key-takeaways"
-    },
-    {
-     "title": "Knicks head coach Mike Brown ejected, held back after blown 20-point lead in win over Jazz",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-head-coach-mike-brown-ejected-held-back-after-blown-20-point-lead-in-win-over-jazz-045819365.html"
-    }
-   ]
-  },
-  {
-   "q": "bahrain",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T03:00:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Bahrain Warns of Potential Incoming Threat",
-     "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/bahrain-warns-of-potential-incoming-threat-pQYjvIR8ICJyd0c0n0HU"
-    },
-    {
-     "title": "Loud blasts reported in Bahrain",
-     "url": "https://breakingthenews.net/Article/Loud-blasts-reported-in-Bahrain/67862270"
-    },
-    {
-     "title": "Security Alert: Bahrain",
-     "url": "https://bh.usembassy.gov/security-alert-bahrain/"
-    }
-   ]
-  },
-  {
-   "q": "charlotte flair",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T02:50:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "SmackDown preview, Jan. 1, 2027: Cody Rhodes goes one-on-one with Baron Corbin on the first SmackDown of 2027",
-     "url": "https://www.wwe.com/shows/smackdown/2027-01-01"
-    },
-    {
-     "title": "Damian Priest Retains WWE US Title In New Year's Day Defense",
-     "url": "https://sports.yahoo.com/wrestling/articles/damian-priest-retains-wwe-us-013625752.html"
-    },
-    {
-     "title": "WWE SmackDown Winners, Live Grades, Reaction and Highlights From 2027 Debut",
-     "url": "https://bleacherreport.com/articles/25551814-wwe-smackdown-winners-live-grades-reaction-and-highlights-2027-debut"
-    }
-   ]
-  },
-  {
-   "q": "wall street journal cuba",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T02:50:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands",
-     "url": "https://www.wsj.com/politics/national-security/u-s-prepares-for-possible-second-round-of-cuba-strikes-renews-sweeping-demands-2532e965"
-    },
-    {
-     "title": "Unique Navy warship’s presence around Cuba highlights its value to the fleet",
-     "url": "https://www.militarytimes.com/news/2026/12/29/unique-navy-warships-presence-around-cuba-highlights-its-value-to-the-fleet/"
-    },
-    {
-     "title": "Commercial Flights Were Near Havana When U.S. Attacked Cuba, Data Shows",
-     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html"
-    }
-   ]
-  },
-  {
-   "q": "lauri markkanen",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T02:50:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Jazz F Lauri Markkanen Has Entered the Top 5 in Made 3-Pointers in Franchise History",
-     "url": "https://sports.yahoo.com/nba/articles/jazz-f-lauri-markkanen-entered-130032264.html"
-    },
-    {
-     "title": "Lauri Markkanen leads offense in Wednesday's loss to Knicks",
-     "url": "https://www.fantasypros.com/nba/news/630289/lauri-markkanen-leads-offense-wednesdays-loss-to-knicks.php"
-    },
-    {
-     "title": "Highlights: Lauri Markkanen 24 pts | 8 reb | 1 ast | 2 stl",
-     "url": "https://www.nba.com/jazz/videos/highlights-lauri-markkanen-24-pts-8-reb-1-ast-2-stl"
-    }
-   ]
-  },
-  {
-   "q": "seven movie",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T02:50:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Brad Pitt's 1995 Thriller, Ranked Among the Greatest Movies Ever, Is Now Streaming on Netflix",
-     "url": "https://www.mensjournal.com/entertainment/seven-brad-pitt-morgan-freeman-netflix-january-1"
-    },
-    {
-     "title": "Leonardo DiCaprio’s ‘Se7en’ Rival Leaves Apple TV as a Streaming Hit",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/leonardo-dicaprio-se7en-rival-leaves-120019893.html"
-    },
-    {
-     "title": "Leonardo DiCaprio's $295M Sixth Sense Meets Seven Thriller Is a Streaming Hit 16 Years Later",
-     "url": "https://www.cbr.com/shutter-island-apple-tv-streaming-success-december-2026/"
-    }
-   ]
-  },
-  {
-   "q": "punisher",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T02:40:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Jon Bernthal Returns to His Alma Mater as the Middle School Football Coach",
-     "url": "https://people.com/jon-bernthal-coaching-middle-school-football-12436768"
-    },
-    {
-     "title": "Jon Bernthal Reveals Side Hustle as Elite Middle School Football Coach",
-     "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/jon-bernthal-sidwell-friends-middle-school-football-coach-1236787864/"
-    },
-    {
-     "title": "Jon Bernthal picks up unusual side gig following ‘Odyssey,’ ‘Spiderman’ success: ‘Let’s keep it going’",
-     "url": "https://pagesix.com/2026/12/31/entertainment/jon-bernthal-picks-up-unusual-side-gig-following-odyssey-spiderman-success/"
-    }
-   ]
-  },
-  {
-   "q": "santi aldama",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T02:40:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Aldama's rise has 'been brewing' and bubbled over in past two games",
-     "url": "https://www.nba.com/mavs/news/aldamas-rise-has-been-brewing-and-bubbled-over-in-past-two-games"
-    },
-    {
-     "title": "Mavericks are unlocking a lethal Cooper Flagg-Santi Aldama duo",
-     "url": "https://thesmokingcuban.com/mavericks-unlocking-lethal-cooper-flagg-santi-aldama-duo"
-    },
-    {
-     "title": "Santi Aldama has found his place in Dallas. “We want to be the best second unit in the league”",
-     "url": "https://www.mavsmoneyball.com/mavericks-features-profiles/65086/santi-aldama-has-found-his-place-in-dallas-we-want-to-be-the-best-second-unit-in-the-league"
-    }
-   ]
-  },
-  {
-   "q": "mark ruffalo",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T02:40:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Mark Ruffalo spotted at Austin diner: ‘Even superheroes need a good diner’",
-     "url": "https://www.statesman.com/entertainment/article/mark-ruffalo-austin-diner-hulk-marvel-22602895.php"
-    },
-    {
-     "title": "'Avengers' superhero star spotted at beloved Texas diner",
-     "url": "https://www.mysanantonio.com/entertainment/article/mark-ruffalo-24-diner-austin-texas-22599573.php"
-    },
-    {
-     "title": "'Avengers' Superhero Star Spotted at Beloved Texas Diner",
-     "url": "https://www.yahoo.com/news/videos/avengers-superhero-star-spotted-beloved-042209794.html"
-    }
-   ]
-  },
-  {
-   "q": "marcus sasser",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T02:30:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Marcus Sasser Gets Mavericks Opening With Cooper Flagg Out",
-     "url": "https://dallassportsjournal.com/marcus-sasser-dusty-may-real-opportunity-mavericks-rockets/"
-    },
-    {
-     "title": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak"
-    },
-    {
-     "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
-     "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
-    }
-   ]
-  },
-  {
-   "q": "ईरान",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T03:00:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "ईरान पर हमले के बाद राष्ट्रपति ट्रंप पर कांग्रेस में महाभियोग चलाने की तैयारी",
-     "url": "https://www.bbc.com/hindi/live/cm200xv7qg72t"
-    },
-    {
-     "title": "अमेरिका-इजरायल के हमले में तबाह हुआ खामेनेई का बंकर! ईरान के कई अन्य बड़े नेता भी निशाने पर",
-     "url": "https://www.indiatv.in/world/asia/us-israel-strike-iran-mojtaba-khamenei-bunker-and-irgc-chief-targeted-tehran-threatens-retaliation-2027-01-02-1262774"
-    },
-    {
-     "title": "ईरान पर अमेरिका-इजराइल का फिर हमला: तेहरान समेत कई शहरों में धमाके; दावा- मुजतबा खामेनेई की हत्या की कोशिश की",
-     "url": "https://www.bhaskar.com/international/news/tehran-blasts-iran-us-israel-attack-donald-trump-warning-economy-140171230.html"
-    }
-   ]
-  },
-  {
-   "q": "jazz vs celtics",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T03:00:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Boston Celtics vs Utah Jazz Prediction, Picks & Odds | NBA Friday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/boston-celtics-vs-utah-jazz-prediction-odds-6020084/"
-    },
-    {
-     "title": "Best bets today for all sports: New Year's Day picks include Celtics vs. Jazz NBA play [1/1/2027]",
-     "url": "https://www.dimers.com/news/best-bets-01-01-2027-ac"
-    },
-    {
-     "title": "Celtics Announce Final Jayson Tatum Decision With 14th Straight Win at Stake",
-     "url": "https://sports.yahoo.com/nba/articles/celtics-announce-final-jayson-tatum-222427285.html"
-    }
-   ]
-  },
-  {
-   "q": "மதுரை மத்திய சிறைச்சாலை",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T03:00:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "காணொளி: மதுரை சிறையில் மீண்டும் மோதல்",
-     "url": "https://www.bbc.com/tamil/watch/cr899gqgv051o"
-    },
-    {
-     "title": "‘சிறைத் துறை மட்டுமல்ல; எந்தத் துறையும் நிர்வகிக்க வக்கில்லாதவர்கள்’ - எடப்பாடி பழனிசாமி விமர்சனம்!",
-     "url": "https://www.dinamani.com/tamilnadu/2026/Dec/31/edappadi-palaniswami-slams-they-are-incapable-of-managing-any-departmentnot-just-the-prison-department"
-    },
-    {
-     "title": "“இது காவல்துறையின் அப்பட்டமான தோல்வி” - கார்த்தி சிதம்பரம் காட்டம்!",
-     "url": "https://www.nakkheeran.in/24-by-7-news/karti-chidambaram-lashes-out-madurai-prison-incident-blatant-failure-of-the-police-12977989"
-    }
-   ]
-  },
-  {
-   "q": "పోలీసులు",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T02:50:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Hyderabad: న్యూ ఇయర్ వేళ మందుబాబులపై పోలీసుల కొరడా.. 3,486 మందిపై కేసులు",
-     "url": "https://www.eenadu.net/telugu-news/districts/hyderabad-cases-registered-against-3-486-individuals-for-driving-under-the-influence-of-alcohol/529/127000523"
-    },
-    {
-     "title": "నూతన సంవత్సర వేడుకల వేళ ప్రత్యేక తనిఖీలు",
-     "url": "https://www.andhrajyothy.com/2027/telangana/mahbubnagar/special-checks-during-new-year-celebrations-1591404.html"
-    },
-    {
-     "title": "హైదరాబాద్‌ నగరంలో ఒకేరోజు 1495 డ్రంక్ అండ్ డ్రైవ్ కేసులు",
-     "url": "https://www.ntnews.com/news/1-495-drunk-and-drive-cases-in-hyderabad-city-in-a-single-day-2599242"
-    }
-   ]
-  },
-  {
-   "q": "मौनी रॉय",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T02:50:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "2026 थोड़ा बेरहम था, इसके तूफान के बीच भी...मौनी रॉय ने कविता लिखकर इस साल को किया गुड बाय",
-     "url": "https://www.indiatv.in/entertainment/bollywood/2026-was-somewhat-unforgiving-even-amidst-its-storms-mouni-roy-bids-farewell-to-the-year-by-penning-a-poem-2026-12-30-1262228"
-    },
-    {
-     "title": "मौनी रॉय ने डांस और स्टारडस्ट के साथ किया 2027 का स्वागत, फैंस के प्रति जताई कृतज्ञता",
-     "url": "https://www.lokmatnews.in/bollywood/mouni-roy-rings-in-2027-with-dance-and-stardust-shares-heartfelt-gratitude-with-fans-a001-w02/"
-    },
-    {
-     "title": "क्या गम है, जिसको छिपा रही हो..?",
-     "url": "https://www.hindisaamana.com/what-is-the-sorrow-you-are-hiding/"
-    }
-   ]
-  },
-  {
-   "q": "बांग्लादेश अवामी लीग",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T02:50:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": []
-  },
-  {
-   "q": "bhuvneshwar kumar",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T02:40:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "MUM vs UP, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27 - Commentary",
-     "url": "https://m.cricbuzz.com/live-cricket-scores/166447/up-vs-mum-2nd-quarter-final-b1-v-d2-vijay-hazare-trophy-elite-2026-27"
-    },
-    {
-     "title": "Mumbai vs UP: Mumbai vs Uttar Pradesh, Quarter-Final, 2 Jan 2027 | Vijay Hazare Trophy Elite 2026/27 | Match Centre",
-     "url": "https://www.bcci.tv/matches/7ccef913-e2c6-401f-98b0-6270d2fed33e/mumbai-vs-uttar-pradesh"
-    },
-    {
-     "title": "Powerhouses run into giant-killers in last eight",
-     "url": "https://www.thehindu.com/sport/powerhouses-run-into-giant-killers-in-last-eight/article71881320.ece"
-    }
-   ]
-  },
-  {
-   "q": "raptors vs clippers",
-   "traffic": "100+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T02:40:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Clippers vs. Raptors (2 Jan, 2027) Pregame",
-     "url": "https://www.espn.in/nba/preview/_/gameId/401910237"
-    },
-    {
-     "title": "Raptors miss returning Ingram, Dick as much off court as on",
-     "url": "https://torontosun.com/sports/basketball/toronto-raptors/raptors-miss-returning-ingram-dick/"
-    },
-    {
-     "title": "Darius Garland injury update ahead of Raptors",
-     "url": "https://www.talkbasket.net/237731-darius-garland-injury-update-ahead-of-raptors"
-    }
-   ]
-  },
-  {
-   "q": "narendra modi",
-   "traffic": "1000+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T02:40:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Prime Minister thanks Bangladesh PM Tarique Rahman for New Year greetings, reiterates commitment to strengthening bilateral ties",
-     "url": "https://www.narendramodi.in/prime-minister-narendra-modi-thanks-bangladesh-pm-tarique-rahman-for-new-year-greetings-reiterates-commitment-to-strengthening-bilateral-ties"
-    },
-    {
-     "title": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
-     "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece"
-    },
-    {
-     "title": "From Dhaka, a Jamdani kurta and a message: Past Hasina row, Rahman reaches out, calls for ties reset",
-     "url": "https://indianexpress.com/article/world/bangladesh-pm-tarique-rahman-new-year-greetings-narendra-modi-2027-india-ties-reset-sheikh-hasina-11029608/"
-    }
-   ]
-  },
-  {
-   "q": "pradhan mantri viksit bharat rozgar yojana",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T02:40:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Under 21st Rozgar Mela, PM to distribute over 71,000 appointment letters to the newly appointed youth on 2nd January",
-     "url": "https://www.pmindia.gov.in/en/news_updates/under-21st-rozgar-mela-pm-to-distribute-over-71000-appointment-letters-to-the-newly-appointed-youth-on-2nd-january/"
-    },
-    {
-     "title": "Prime Minister to distribute more than 71,000 appointment letters to newly-recruited candidates at 21st Rozgar Mela on 2nd January 2027",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48"
-    },
-    {
-     "title": "PM-VBRY programme to be held at three locations in Hubballi region",
-     "url": "https://www.thehindu.com/news/national/karnataka/pm-vbry-programme-to-be-held-at-three-locations-in-hubballi-region/article71880363.ece"
-    }
-   ]
-  },
-  {
-   "q": "saeed jalili",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T02:00:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Top hardliner Jalili killed with family in strike on Tehran, Iranian media says",
-     "url": "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
-    },
-    {
-     "title": "Iran confirms former chief nuclear negotiator Saeed Jalili killed in US-Israeli strikes",
-     "url": "https://www.ynetnews.com/article/bkzxoarm7e"
-    },
-    {
-     "title": "US-Iran war LIVE: Senior adviser to Mojtaba killed in US-Israeli strikes; missile threats reported in UAE, Saudi, Kuwait | Hindustan Times",
-     "url": "https://www.hindustantimes.com/world-news/us-iran-israel-war-live-updates-uae-jordan-dubai-news-jordan-saudi-trump-eisenkot-mojtaba-khamenei-strikes-attack-alert-101798850952853.html"
-    }
-   ]
-  },
-  {
-   "q": "emirates",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T02:00:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Why The Same Emirates Airbus A380 Business Class Seat Can Cost $2,500 Or $10,000 Depending On When You Book",
-     "url": "https://simpleflying.com/why-same-emirates-airbus-a380-business-class-seat-cost-2500-10000-depending-book/"
-    }
-   ]
-  },
-  {
-   "q": "gold price",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T01:40:00Z",
-   "observed_at": "2027-01-02T03:16:42.422091Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Gold and Silver Suffer Worst Years on Record",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/gold-and-silver-suffer-worst-years-on-record-oPjOkU9Dqhe1KTux2PSl"
-    },
-    {
-     "title": "World Gold Council Expects Gold Prices to Hold Steady in 2027. Here's How Investors Can Own Gold in an IRA",
-     "url": "https://fortune.com/article/gold-forecast-and-gold-iras/"
-    },
-    {
-     "title": "Top bank resets gold price target for 2027",
-     "url": "https://www.thestreet.com/investing/top-bank-resets-gold-price-target-2027"
     }
    ]
   }

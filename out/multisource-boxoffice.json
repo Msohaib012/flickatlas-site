@@ -8192,6 +8192,35 @@
           }
         },
         "india": false
+      },
+      "8": {
+        "date": "2027-01-01",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 71.4
+            },
+            "value": 71.4
+          },
+          "overseas": {
+            "crore": 16.5,
+            "currency": "USD",
+            "date": "2027-01-01",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 16.5
+            },
+            "value": 1743265
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 5573
+            },
+            "value": 5573
+          }
+        },
+        "india": false
       }
     },
     "1322273": {
@@ -17489,6 +17518,26 @@
         "sources": {
           "sacnilk": 0.03
         }
+      }
+    },
+    "1504630": {
+      "1": {
+        "date": "2027-01-01",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 29.6
+            },
+            "value": 29.6
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 2889
+            },
+            "value": 2889
+          }
+        },
+        "india": false
       }
     },
     "1504729": {

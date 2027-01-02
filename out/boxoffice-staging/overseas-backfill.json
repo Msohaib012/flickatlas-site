@@ -778,6 +778,14 @@
       "overseas_inr_cr": 3.0,
       "shows": 4794,
       "source": "overseas-backfill"
+    },
+    {
+      "date": "2027-01-01",
+      "day": 8,
+      "occupancy_pct": 71.4,
+      "overseas_inr_cr": 16.5,
+      "shows": 5573,
+      "source": "overseas-backfill"
     }
   ],
   "1322273": [
@@ -1627,6 +1635,15 @@
       "occupancy_pct": 18.0,
       "overseas_inr_cr": 6.5,
       "shows": 1690,
+      "source": "overseas-backfill"
+    }
+  ],
+  "1504630": [
+    {
+      "date": "2027-01-01",
+      "day": 1,
+      "occupancy_pct": 29.6,
+      "shows": 2889,
       "source": "overseas-backfill"
     }
   ],
