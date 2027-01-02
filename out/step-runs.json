@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2027-01-01T05:51:15Z",
-    "run_id": "53096799293",
-    "status": "success",
-    "checked": {
-     "candidates": 240,
-     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Spirit Pre-Teaser X Review: What Audiences Are Saying About Prabhas And Triptii Dimri's Film Glimpse",
-      "3 Body Problem Season 2 Release Date and Six-Episode Guide",
-      "Doomsday Crosses $700 Million on Day 13 by Just $636,133",
-      "Sandra Bullock pens heartfelt note for son Louis’s 17th birthday",
-      "South Indian stars ring in 2027 in style",
-      "Nick Cannon served with a USD 6 million tax lien by the IRS",
-      "Aryan Khan not directing 'TBOB' Season 2?",
-      "Malayalam cinema suffers Rs 620 crore loss in 2026",
-      "Actor Kiefer Sutherland charged with battery 1 year after alleged assault of driver",
-      "Shruti Sharma: With three films, I have high hope with 2027",
-      "You've added years to her life: Anupam Kher thanks PM Modi as he meets his mother",
-      "Rugged Mammootty is unrecognisable in Mattancherry Mafia poster, leaves fans stunned",
-      "Star Wars Meets Godzilla in This 131-Minute Sci-Fi Epic Masterpiece",
-      "HBO Max’s Longest-Charting Show of 2026 Was This Overlooked 3-Season Spin-Off",
-      "You Can Officially Watch the Best Western Shows of All Time for Free",
-      "Steven Spielberg's 3-Part Action-Adventure Epic Officially Lands on HBO Max",
-      "The 10 Best Pop-Punk Albums of All Time, Ranked",
-      "Stephen Amell’s Reboot of a 38-Year-Old Classic Officially Arrives 3 Days Early",
-      "30 Years Later, One Sailor Moon Quote Remains Absolutely Undefeated",
-      "Netflix's 7-Episode Mystery Miniseries From A Horror Legend Is A 10/10 Weekend Binge"
-     ],
-     "updated": [],
-     "count": 227,
-     "detail": "240 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2027-01-01T06:51:51Z",
     "run_id": "53102999659",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "207 stories, 0 duplicates removed, 30 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2027-01-01T05:51:42Z",
-    "run_id": "53096799293",
+    "run_at": "2027-01-02T05:51:11Z",
+    "run_id": "53256406642",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 206,
+     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
     },
     "changed": {
      "added": [
-      "Avengers: Doomsday Crosses $700 Million Domestic Milestone on Day 13",
-      "Louis Pérez, Co-Founder and Songwriter of Los Lobos, Passes Away at 73",
-      "Prabhas And Triptii Dimri's Spirit Pre-Teaser Sparks Online Buzz",
-      "Why Netflix's Seven-Episode Horror Miniseries Is The Ultimate Weekend Binge"
+      "Jumanji Open World Box Office Day 2: Dwayne Johnson's Film Sees 31% Hike Amid King Wave; Crosses 15Cr",
+      "Bollywood remembers Nana Patekar on 76th birth anniversary",
+      "Prakash Belawadi reviews 'Dhurandhar' and 'Dhurandhar 2'",
+      "National Award-winning director Chitrarth passes away",
+      "'Avengers: Doomsday' OTT release update",
+      "'I couldn't eat for two days': Kunchacko meeting Endosulfan survivors",
+      "Bigg Boss 20's ScoutOP confirms breakup with fiancée Kaashvi Hiranandani, takes responsibility for it after Love Gill fiasco",
+      "Mysaa day 1 box office: Rashmika’s film opens better than The Girlfriend, earns Rs 4.5 cr",
+      "Archana Puran Singh’s 150-year-old village home; plot for the next home where she plans to retire",
+      "Dar-e-Nijaat: Beyond Abu Bakar’s green flags lies the story of two women and their redemption",
+      "Wedding bells for Salman Khan? Iulia Vantur's friend's post has fans talking",
+      "video news year 2027 pm modi s new year message to tarique rahman peace progress reset 3226273",
+      "Harlan Coben Meets ‘Rear Window’ in Netflix’s New 6-Episode Psychological Thriller",
+      "We Officially Ranked the 8 Best Thrillers of the 2000s",
+      "‘The Simpsons’ Delivered a Perfect Parody of M. Night Shyamalan’s 2024 Thriller",
+      "18 Years Later, This Is Still Anne Hathaway’s Greatest Movie",
+      "The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years",
+      "HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish",
+      "Tommy Lee Jones’ 130-Minute Masterpiece Thriller 'The Fugitive' Is Officially a Streaming Hit Again",
+      "Cameron Diaz Is Turning a ‘Bad Day’ Into a Major Streaming Win for Netflix"
      ],
      "updated": [],
-     "count": 5,
-     "detail": "+4 articles, +0 box-office rows, 1 rows updated"
+     "count": 196,
+     "detail": "206 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +0 box-office rows, 4 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-02T05:52:08Z",
+    "run_id": "53256406642",
+    "status": "success",
+    "checked": {
+     "candidates": 15,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Jumanji Open World Box Office Day 2: Dwayne Johnson's Film Crosses 15Cr Amid 31% Hike",
+      "Mammootty Unveils Striking Makeover in First Look Poster for Upcoming Film Mattancherry Mafia",
+      "Netflix Explores Trauma and Revenge in New Psychological Thriller Series",
+      "Qazi Touqeer Breaks Down On Stage During First Concert After Bigg Boss 20"
+     ],
+     "updated": [],
+     "count": 8,
+     "detail": "+4 articles, +1 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2027-01-01T08:52:38Z",
-    "run_id": "53115440101",
-    "status": "success",
-    "checked": {
-     "candidates": 907,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 905, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,26 +1906,27 @@
      "detail": "now 908, coming 2"
     },
     "reason": "no-new-data"
-   }
-  ],
-  "trending_weekly": [
+   },
    {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2027-01-01T05:56:50Z",
-    "run_id": "53096799293",
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-02T05:52:08Z",
+    "run_id": "53256406642",
     "status": "success",
     "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
+     "candidates": 910,
+     "detail": "OTT now/coming titles from the published catalogue"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 0
+     "count": 0,
+     "detail": "now 908, coming 2"
     },
     "reason": "no-new-data"
-   },
+   }
+  ],
+  "trending_weekly": [
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2455,27 +2438,26 @@
      "count": 6
     },
     "reason": null
-   }
-  ],
-  "multisource_boxoffice": [
+   },
    {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2027-01-01T05:56:43Z",
-    "run_id": "53096799293",
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-02T05:52:11Z",
+    "run_id": "53256406642",
     "status": "success",
     "checked": {
-     "candidates": 936,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
     },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 28,
-     "detail": "+0 new rows, 28 updated rows, 850 unchanged"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "multisource_boxoffice": [
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2881,19 +2863,27 @@
      "detail": "+0 new rows, 12 updated rows, 871 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-02T05:52:09Z",
+    "run_id": "53256406642",
+    "status": "success",
+    "checked": {
+     "candidates": 941,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 871 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3130,32 +3120,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2027-01-01T05:56:49Z",
-    "run_id": "53096799293",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Why Netflix's Seven-Episode Horror Miniseries Is The Ultimate Weekend Binge",
-      "Avengers: Doomsday Crosses $700 Million Domestic Milestone on Day 13",
-      "Louis Pérez, Co-Founder and Songwriter of Los Lobos, Passes Away at 73",
-      "Prabhas And Triptii Dimri's Spirit Pre-Teaser Sparks Online Buzz"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3690,19 +3667,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-02T05:52:10Z",
+    "run_id": "53256406642",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Explores Trauma and Revenge in New Psychological Thriller Series",
+      "Qazi Touqeer Breaks Down On Stage During First Concert After Bigg Boss 20",
+      "Jumanji Open World Box Office Day 2: Dwayne Johnson's Film Crosses 15Cr Amid 31% Hike",
+      "Mammootty Unveils Striking Makeover in First Look Poster for Upcoming Film Mattancherry Mafia"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3970,19 +3960,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4303,31 +4293,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2027-01-01T05:51:41Z",
-    "run_id": "53096799293",
-    "status": "success",
-    "checked": {
-     "candidates": 4,
-     "detail": "news queue items drafted this run; 227 still unprocessed; today by category: movies 3/6, tv_dramas 3/4, episodes 0/2, box_office 3/6, celebrities_events 3/5, upcoming_releases 2/4, ott_streaming 2/4, trailers 1/3, awards 1/2, music_ost 1/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Avengers: Doomsday Crosses $700 Million Domestic Milestone on Day 13",
-      "Louis Pérez, Co-Founder and Songwriter of Los Lobos, Passes Away at 73",
-      "Prabhas And Triptii Dimri's Spirit Pre-Teaser Sparks Online Buzz",
-      "Why Netflix's Seven-Episode Horror Miniseries Is The Ultimate Weekend Binge"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4833,19 +4811,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-02T05:52:07Z",
+    "run_id": "53256406642",
+    "status": "success",
+    "checked": {
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 196 still unprocessed; today by category: movies 3/6, tv_dramas 5/4, episodes 0/2, box_office 2/6, celebrities_events 5/5, upcoming_releases 2/4, ott_streaming 5/4, trailers 1/3, awards 0/2, music_ost 0/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Jumanji Open World Box Office Day 2: Dwayne Johnson's Film Crosses 15Cr Amid 31% Hike",
+      "Mammootty Unveils Striking Makeover in First Look Poster for Upcoming Film Mattancherry Mafia",
+      "Netflix Explores Trauma and Revenge in New Psychological Thriller Series",
+      "Qazi Touqeer Breaks Down On Stage During First Concert After Bigg Boss 20"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5182,24 +5172,19 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "publish": [
-   {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 8,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "publish",
     "category": "Trending News",
@@ -5544,24 +5529,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 13,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5896,19 +5881,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 13,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6158,19 +6148,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6405,19 +6395,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6707,19 +6697,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6960,19 +6950,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "tavily_boxoffice": [
+   },
    {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "tavily_boxoffice": [
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7202,42 +7192,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2027-01-01T05:56:48Z",
-    "run_id": "53096799293",
-    "status": "success",
-    "checked": {
-     "candidates": 15,
-     "detail": "keyword refresh: 15 articles, sources {'gemini': 15}"
-    },
-    "changed": {
-     "added": [],
-     "updated": [
-      "Coronation Street Delivers Haunting POV Episode on Debbie Webster's Dementia Bat",
-      "Anna Cathcart Responds to the Cancellation of Netflix's 'XO, Kitty'",
-      "King Box Office Collection Day 5: Shah Rukh Khan Starrer Earns Rs 15.35 Crore On",
-      "King trailer vanishes from YouTube and social media amid multiple controversies",
-      "Baawri Trailer Unveiled: Taapsee Pannu and Sakshi Tanwar Star as Unconventional ",
-      "Sienna Miller Celebrates 45th Birthday With Rare Tribute From Fiancé Oli Green",
-      "Salman Khan Celebrates 61st Birthday With Balcony Appearance And Monster Glimpse",
-      "Shah Rukh Khan Starrer King Shatters Christmas Box Office Records",
-      "Netflix Series Star Seolhyun Captivates Internet Users With Unedited Photos",
-      "Shah Rukh Khan’s King Trailer Quietly Pulled From Red Chillies Entertainment Ami",
-      "Bae Jin Young Releases First Single '26' to Capture the Essence of Youth",
-      "Olivia Rodrigo Makes Chart History as \"Take Me Home (4 Christmas)\" Reaches No. 1",
-      "Netflix Announces Live-Action Prequel Series Other Worlds Set in the 1950s",
-      "Shah Rukh Khan Starrer King Generates Viral Letterboxd Reviews Amid Strong Box O",
-      "Brad Pitt's F1 Sequel Revs Up With New Target Window"
-     ],
-     "count": 15
-    },
-    "reason": null
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7486,6 +7453,16 @@
     "category": "Trending News",
     "run_at": "2027-01-02T05:12:18Z",
     "run_id": "53250440114",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
     "status": "skipped",
     "checked": null,
     "changed": null,
@@ -8027,16 +8004,6 @@
    {
     "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
     "run_at": "2027-01-01T07:22:19Z",
     "run_id": "53102999659",
     "status": "success",
@@ -8273,19 +8240,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2027-01-01T05:56:59Z",
-    "run_id": "53096799293",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8530,8 +8497,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ]
  },
- "updated_at": "2027-01-02T05:12:18Z"
+ "updated_at": "2027-01-02T05:52:20Z"
 }

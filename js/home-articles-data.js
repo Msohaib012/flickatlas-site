@@ -37,6 +37,186 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 02 Jan 2027 09:58:14 +0200"
   },
+  "3de8y5": {
+    "id": "3de8y5",
+    "type": "news",
+    "headline": "Qazi Touqeer Breaks Down On Stage During First Concert After Bigg Boss 20",
+    "dek": "Singer Qazi Touqeer turned emotional and wept while singing during his first live concert in Hyderabad after finishing as runner-up on Bigg Boss 20.",
+    "entities": {
+      "people": [
+        "Qazi Touqeer",
+        "Yung DSA",
+        "Amitabh Bachchan",
+        "Saif Ali Khan",
+        "Katrina Kaif",
+        "Shah Rukh Khan",
+        "Kajol",
+        "Ruprekha Banerjee",
+        "Arijit Singh"
+      ],
+      "titles": [
+        "Bigg Boss 20",
+        "Muqaddar Ka Sikandar",
+        "Phantom",
+        "Dilwale Dulhania Le Jayenge",
+        "Fame Gurukul"
+      ]
+    },
+    "keywords": [
+      "Qazi Touqeer",
+      "Bigg Boss 20",
+      "Yung DSA",
+      "Qazi Touqeer concert Hyderabad"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202701/6b378932eb171-qazi-touqeer-hyderabad-concert-emotional-010833852-16x9.jpg",
+        "caption": "Qazi Touqeer Breaks Down On Stage During First Concert After Bigg Boss 20",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2027-01-02T05:52:07Z"
+  },
+  "b2zfwn": {
+    "id": "b2zfwn",
+    "type": "news",
+    "headline": "Mammootty Unveils Striking Makeover in First Look Poster for Upcoming Film Mattancherry Mafia",
+    "dek": "The veteran star sports a rugged, aged appearance with white hair and a drink in hand for Khalid Rahman's upcoming gangster action-comedy, setting social media abuzz on New Year's Day.",
+    "entities": {
+      "people": [
+        "Mammootty",
+        "Khalid Rahman",
+        "Asif Ali",
+        "Naslen",
+        "Babu Antony",
+        "Chemban Vinod Jose",
+        "Nadirshah",
+        "Prashanth Alexander",
+        "Meghna Manoj",
+        "Sreenath",
+        "Sajan Palluruthy",
+        "Thesmy Khan",
+        "Jithin Shaan",
+        "Sharfu-Suhas",
+        "Thasreek Abdul Salam",
+        "Robbie Varghese Raj",
+        "Noufal Abdullah",
+        "Santhosh Narayanan",
+        "B. Rakesh",
+        "Dhanush",
+        "Sai Pallavi",
+        "Adoor Gopalakrishnan",
+        "Nithish Sahadevan"
+      ],
+      "titles": [
+        "Mattancherry Mafia",
+        "Unda",
+        "OM: Operation Moll",
+        "Padayatra",
+        "Mela"
+      ]
+    },
+    "keywords": [
+      "Mattancherry Mafia film",
+      "Mammootty Mattancherry Mafia poster",
+      "Khalid Rahman Mattancherry Mafia",
+      "Mammootty new movie 2027"
+    ],
+    "images": [
+      {
+        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202701/6b3763986151e-mammootty-mattancherry-mafia-012807189-16x9.jpg",
+        "caption": "Mammootty Unveils Striking Makeover in First Look Poster for Upcoming Film Mattancherry Mafia",
+        "source": "Aaj Tak — Entertainment"
+      }
+    ],
+    "published": "2027-01-02T05:52:07Z"
+  },
+  "1bi06wy": {
+    "id": "1bi06wy",
+    "type": "news",
+    "headline": "Netflix Explores Trauma and Revenge in New Psychological Thriller Series",
+    "dek": "A new six-episode psychological thriller miniseries on Netflix blends classic mystery tropes with deep character exploration following a tragic family murder.",
+    "entities": {
+      "people": [
+        "Dyah Ayu Larasati",
+        "Friederike Becht",
+        "Josephine Thiesen",
+        "Malaya Takeda",
+        "Ursula Strauss",
+        "Hans Löw",
+        "Remus Noronha",
+        "Alfred Hitchcock",
+        "Harlan Coben"
+      ],
+      "titles": [
+        "The Trap",
+        "Rear Window",
+        "Clue",
+        "Se7en",
+        "Memento"
+      ]
+    },
+    "keywords": [
+      "The Trap Netflix",
+      "Lisa Konrad The Trap",
+      "Harlan Coben style Netflix series",
+      "The Trap cast characters"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/friederike-becht-the-trap-a74b27b3300fc2646d07fb55790f0061.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Netflix Explores Trauma and Revenge in New Psychological Thriller Series",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 04:48:18 GMT"
+  },
+  "1us7a01": {
+    "id": "1us7a01",
+    "type": "news",
+    "headline": "Jumanji Open World Box Office Day 2: Dwayne Johnson's Film Crosses 15Cr Amid 31% Hike",
+    "dek": "Dwayne Johnson's action adventure film Jumanji Open World witnessed a notable 31% surge in collections on its second day in India, crossing the 15 crore mark.",
+    "entities": {
+      "people": [
+        "Dwayne Johnson",
+        "Jack Black",
+        "Kevin Hart",
+        "Karen Gillan",
+        "Jake Kasdan",
+        "Alex Wolff",
+        "Morgan Turner",
+        "Ser'Darius Blain",
+        "Madison Iseman",
+        "Marin Hinkle",
+        "Rhys Darby",
+        "Lamorne Morris",
+        "Bebe Neuwirth",
+        "Nick Jonas",
+        "Danny DeVito",
+        "Ramesh Bala",
+        "Shah Rukh Khan"
+      ],
+      "titles": [
+        "Jumanji Open World",
+        "Welcome to the Jungle",
+        "King"
+      ]
+    },
+    "keywords": [
+      "Jumanji Open World box office",
+      "Dwayne Johnson Jumanji Open World",
+      "Jumanji Open World day 2 collection",
+      "Jumanji Open World Hindi collection"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2027/01/jumanjiopenworldday2feature-90021798864276.jpg",
+        "caption": "Jumanji Open World Box Office Day 2: Dwayne Johnson's Film Crosses 15Cr Amid 31% Hike",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 10:05:05 +0530"
+  },
   "ygvwop": {
     "id": "ygvwop",
     "type": "news",
@@ -5238,153 +5418,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Thu, 31 Dec 2026 19:00:00 EST"
-  },
-  "v27v21": {
-    "id": "v27v21",
-    "type": "news",
-    "headline": "The Best Serum Foundations of 2026 to Shop in 2027",
-    "dek": "Discover the lightweight serum foundations that took over 2026, featuring hydrating ingredients and breathable coverage for every skin type.",
-    "entities": {
-      "people": [
-        "Mary Phillips",
-        "Jacqueline Weiss"
-      ],
-      "titles": [
-        "m.ph by Mary Phillips Le Skin Weightless Serum Foundation",
-        "Outside-In Silk Serum Foundation",
-        "Fenty Beauty Pro Filt'r Fluid Flex Natural Matte Longwear Foundation",
-        "Yves Saint Laurent Skin Affair Soft Glow Cushion Foundation",
-        "Armani Beauty Luminous Silk Natural Glow Blurring Liquid Foundation",
-        "Clarins Double Serum Luminous Skincare Foundation",
-        "Tower 28 Beauty Swipe Serum Non-Acnegenic Foundation",
-        "CHANEL SUBLIMAGE L’ESSENCE DE TEINT Ultimate Serum Foundation"
-      ]
-    },
-    "keywords": [
-      "m.ph Le Skin Weightless Serum Foundation",
-      "Fenty Beauty Pro Filt'r Fluid Flex Foundation",
-      "Yves Saint Laurent Skin Affair Cushion Foundation",
-      "Armani Beauty Luminous Silk Foundation",
-      "Tower 28 Swipe Serum Non-Acnegenic Foundation"
-    ],
-    "images": [
-      {
-        "url": "https://akns-images.eonline.com/eol_images/Entire_Site/20261231/902ea1b9-8ba5-4054-b9db-2d1fac946342_1798745702.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-        "caption": "The Best Serum Foundations of 2026 to Shop in 2027",
-        "source": "E! News"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 00:00:00 GMT"
-  },
-  "1xu159i": {
-    "id": "1xu159i",
-    "type": "news",
-    "headline": "Amitabh Bachchan's Juhu Bungalow Jalsa Receives Fresh Bomb Threat Ahead of New Year",
-    "dek": "Bollywood megastar Amitabh Bachchan's iconic Mumbai residence, Jalsa, has been targeted in another threatening email warning of an attack by December 31, prompting a police investigation.",
-    "entities": {
-      "people": [
-        "Amitabh Bachchan",
-        "Ramola Bachchan",
-        "Hitendranath N Ghotkar",
-        "Jaya Bachchan"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "Amitabh Bachchan Jalsa bomb threat",
-      "Jalsa Juhu residence security scare",
-      "Amitabh Bachchan bungalow threats",
-      "Ramola Bachchan Jalsa property dispute"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156745313,thumbsize-719783,width-1280,height-720,resizemode-75/156745313.jpg",
-        "caption": "Amitabh Bachchan's Juhu Bungalow Jalsa Receives Fresh Bomb Threat Ahead of New Year",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2026-12-31T23:52:30Z"
-  },
-  "d6wf1e": {
-    "id": "d6wf1e",
-    "type": "news",
-    "headline": "Dar-e-Nijaat Character Looks Spark Political Comparisons Ahead of Finale",
-    "dek": "As the Pakistani drama Dar-e-Nijaat prepares to air its final episode, actor Sheheryar Munawar has addressed the political figures and public icons that inspired the styling of characters Abu Bakar and Aman Gujjar.",
-    "entities": {
-      "people": [
-        "Sheheryar Munawar",
-        "Saqib Khan",
-        "Imran Khan",
-        "Asif Ali Zardari"
-      ],
-      "titles": [
-        "Dar-e-Nijaat"
-      ]
-    },
-    "keywords": [
-      "Dar-e-Nijaat",
-      "Sheheryar Munawar",
-      "Abu Bakar",
-      "Aman Gujjar",
-      "Something Haute"
-    ],
-    "images": [
-      {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b35fef415afa-abu-bakar-political-connection-310627186-16x9.jpg",
-        "caption": "Dar-e-Nijaat Character Looks Spark Political Comparisons Ahead of Finale",
-        "source": "Aaj Tak — Entertainment"
-      }
-    ],
-    "published": "2026-12-31T23:52:30Z"
-  },
-  "1gik2yb": {
-    "id": "1gik2yb",
-    "type": "news",
-    "headline": "HBO's Harry Potter Series Drops Subtly Brilliant Easter Eggs in First Two Episodes",
-    "dek": "By leveraging the complete picture of the finished book series and a longer TV format, HBO's new adaptation is already planting seeds and hidden details for future seasons.",
-    "entities": {
-      "people": [
-        "Angel Shaw",
-        "Francesca Gardiner",
-        "Lord Voldemort",
-        "Albus Dumbledore",
-        "Petunia Dursley",
-        "Mrs. Figg",
-        "Hermione Granger",
-        "Peter Pettigrew",
-        "James Potter",
-        "Lily Potter",
-        "Severus Snape",
-        "Hagrid",
-        "Mr. Weasley"
-      ],
-      "titles": [
-        "Harry Potter",
-        "Harry Potter and the Philosopher's Stone",
-        "Harry Potter and the Deathly Hallows",
-        "Harry Potter and the Half-Blood Prince",
-        "Harry Potter and the Order of the Phoenix",
-        "Harry Potter and the Prisoner of Azkaban",
-        "The Lord of the Rings",
-        "Shakespeare",
-        "Friends",
-        "Game of Thrones"
-      ]
-    },
-    "keywords": [
-      "HBO Harry Potter TV show",
-      "Harry Potter hidden details episodes 1 2",
-      "Francesca Gardiner Harry Potter series",
-      "Wizarding World HBO adaptation"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/dominic-mclaughlin_3-1-47ae75848f5d1b81debaca1125bfaa74.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "HBO's Harry Potter Series Drops Subtly Brilliant Easter Eggs in First Two Episodes",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Thu, 31 Dec 2026 23:30:21 GMT"
   },
   "19lrbaz": {
     "id": "19lrbaz",
