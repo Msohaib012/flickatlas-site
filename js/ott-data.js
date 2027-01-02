@@ -118,6 +118,34 @@ window.FA_OTT = {
       "type": "movie"
     },
     {
+      "date": "2026-12-31",
+      "date_kind": "release",
+      "id": 339650,
+      "providers": [
+        {
+          "logo_path": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
+          "name": "Paramount Plus Premium"
+        },
+        {
+          "logo_path": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png",
+          "name": "Paramount Plus Essential"
+        },
+        {
+          "logo_path": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png",
+          "name": "Paramount Plus Apple TV channel"
+        },
+        {
+          "logo_path": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png",
+          "name": "Paramount+ Amazon Channel"
+        },
+        {
+          "logo_path": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png",
+          "name": "Paramount+ Roku Premium Channel"
+        }
+      ],
+      "type": "tv"
+    },
+    {
       "country": "US",
       "date": "2026-12-31",
       "date_kind": "digital",
@@ -2184,12 +2212,8 @@ window.FA_OTT = {
       "id": 1829507,
       "providers": [
         {
-          "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
-          "name": "Peacock Premium"
-        },
-        {
-          "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
-          "name": "Peacock Premium Plus"
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
+          "name": "JioHotstar"
         }
       ],
       "type": "movie"
@@ -2691,6 +2715,18 @@ window.FA_OTT = {
         {
           "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
           "name": "Netflix Standard with Ads"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-12-04",
+      "date_kind": "release",
+      "id": 1596658,
+      "providers": [
+        {
+          "logo_path": "/pfeITyrBqroo4i1L9yuyHOuF8qJ.png",
+          "name": "Zee5"
         }
       ],
       "type": "movie"
@@ -3481,11 +3517,11 @@ window.FA_OTT = {
       "id": 1774011,
       "providers": [
         {
-          "logo_path": "/qAccuffS0YOegynkbRchQeBrw7W.png",
+          "logo_path": "/1HB3SsK1am0dAiGv3cISCbiuEiP.png",
           "name": "Pure Flix"
         },
         {
-          "logo_path": "/jQJseCPOtpMj1f5WWhXSSMOEdwG.png",
+          "logo_path": "/vhTkfi6eJvfchNiZhcFZN6c7xyA.png",
           "name": "Great American Pure Flix Amazon Channel"
         }
       ],
@@ -3598,7 +3634,7 @@ window.FA_OTT = {
       "id": 1811599,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -3646,19 +3682,19 @@ window.FA_OTT = {
       "id": 1828828,
       "providers": [
         {
-          "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "logo_path": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
           "name": "Paramount Plus Premium"
         },
         {
-          "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "logo_path": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png",
           "name": "Paramount Plus Essential"
         },
         {
-          "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "logo_path": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png",
           "name": "Paramount+ Amazon Channel"
         },
         {
-          "logo_path": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "logo_path": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png",
           "name": "Paramount+ Roku Premium Channel"
         }
       ],
@@ -3895,19 +3931,19 @@ window.FA_OTT = {
       "id": 1773727,
       "providers": [
         {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "name": "fuboTV"
         },
         {
-          "logo_path": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "logo_path": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
           "name": "Paramount Plus Premium"
         },
         {
-          "logo_path": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "logo_path": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png",
           "name": "Paramount Plus Essential"
         },
         {
-          "logo_path": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "logo_path": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png",
           "name": "Paramount+ Amazon Channel"
         }
       ],
@@ -3963,23 +3999,23 @@ window.FA_OTT = {
       "id": 1773322,
       "providers": [
         {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "name": "fuboTV"
         },
         {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
           "name": "Philo"
         },
         {
-          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "logo_path": "/8iBCQ2pvKfy0LE9VkPIeRvX5jxb.png",
           "name": "Hallmark+ Amazon Channel"
         },
         {
-          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "logo_path": "/6Dgdrrx9mOqF8J05EN5e5sX8BHu.png",
           "name": "Hallmark+ Apple TV channel"
         },
         {
-          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "logo_path": "/mofQ6z1ifFRedZEHU4Dhp89vdfd.png",
           "name": "Hallmark TV Amazon Channel"
         }
       ],
@@ -5166,7 +5202,7 @@ window.FA_OTT = {
       "id": 301354,
       "providers": [
         {
-          "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
+          "logo_path": "/86wZT2RCNTAXEIjAUbQNui0Zt9s.png",
           "name": "Kocowa Amazon Channel"
         }
       ],
@@ -5202,19 +5238,19 @@ window.FA_OTT = {
       "id": 1773345,
       "providers": [
         {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "name": "fuboTV"
         },
         {
-          "logo_path": "/yG1Q3YBp5xF2Xj6Meux51Dkg4jP.png",
+          "logo_path": "/8iBCQ2pvKfy0LE9VkPIeRvX5jxb.png",
           "name": "Hallmark+ Amazon Channel"
         },
         {
-          "logo_path": "/fAUJbIgaArLzpf6eK2FMJV8zOQT.png",
+          "logo_path": "/6Dgdrrx9mOqF8J05EN5e5sX8BHu.png",
           "name": "Hallmark+ Apple TV channel"
         },
         {
-          "logo_path": "/rfXfa1Cq2cxiO76jN3kflGeqJuT.png",
+          "logo_path": "/mofQ6z1ifFRedZEHU4Dhp89vdfd.png",
           "name": "Hallmark TV Amazon Channel"
         }
       ],
@@ -5451,6 +5487,18 @@ window.FA_OTT = {
     {
       "date": "2026-11-13",
       "date_kind": "release",
+      "id": 1531050,
+      "providers": [
+        {
+          "logo_path": "/aOdc0phvarGQPIWe9qTZgKMbuJ1.png",
+          "name": "Sun Nxt"
+        }
+      ],
+      "type": "movie"
+    },
+    {
+      "date": "2026-11-13",
+      "date_kind": "release",
       "id": 1434462,
       "providers": [
         {
@@ -5579,11 +5627,11 @@ window.FA_OTT = {
       "id": 249565,
       "providers": [
         {
-          "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "logo_path": "/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
           "name": "Peacock Premium"
         },
         {
-          "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "logo_path": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png",
           "name": "Peacock Premium Plus"
         }
       ],
@@ -6560,11 +6608,11 @@ window.FA_OTT = {
       "id": 1480158,
       "providers": [
         {
-          "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "name": "Amazon Prime Video"
         },
         {
-          "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
           "name": "Amazon Prime Video with Ads"
         }
       ],
@@ -7137,7 +7185,7 @@ window.FA_OTT = {
       "id": 1290035,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -7381,15 +7429,19 @@ window.FA_OTT = {
       "id": 1290418,
       "providers": [
         {
-          "logo_path": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png",
+          "logo_path": "/8H46gJcDHVxOuomEtcuRNeW4xcM.png",
           "name": "AMC Plus Apple TV channel"
         },
         {
-          "logo_path": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+          "logo_path": "/eDAFdmOuhx8gjW6NUcmoZqDsv3H.png",
           "name": "AMC+ Amazon Channel"
         },
         {
-          "logo_path": "/58O6yqUFM6qoOiBNAddJs7xNKc.png",
+          "logo_path": "/1ptgGXMmHcywlZqw23YcUXbz8NH.png",
+          "name": "AMC+"
+        },
+        {
+          "logo_path": "/utSkEJ65ZskJt5EzNNZjSIPXjvr.png",
           "name": "Shudder"
         }
       ],
@@ -7982,15 +8034,15 @@ window.FA_OTT = {
       "id": 312359,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         },
         {
-          "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+          "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
           "name": "Crunchyroll"
         },
         {
-          "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+          "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
           "name": "Crunchyroll Amazon Channel"
         }
       ],
@@ -8002,23 +8054,23 @@ window.FA_OTT = {
       "id": 333101,
       "providers": [
         {
-          "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
           "name": "fuboTV"
         },
         {
-          "logo_path": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+          "logo_path": "/8QQtE9qpTIBxTYdvKRcwHOYfklo.png",
           "name": "MGM+ Amazon Channel"
         },
         {
-          "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
           "name": "Philo"
         },
         {
-          "logo_path": "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+          "logo_path": "/74KcHWKZFq8wjycghHG3DWCJowu.png",
           "name": "MGM Plus Roku Premium Channel"
         },
         {
-          "logo_path": "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
+          "logo_path": "/8JAY4r4aYkdQ7RipeB4eyGve4aH.png",
           "name": "MGM Plus"
         }
       ],
@@ -8504,10 +8556,6 @@ window.FA_OTT = {
         {
           "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
-        },
-        {
-          "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
-          "name": "Netflix Standard with Ads"
         }
       ],
       "type": "movie"
@@ -8815,7 +8863,7 @@ window.FA_OTT = {
       "id": 1235877,
       "providers": [
         {
-          "logo_path": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png",
+          "logo_path": "/pfeITyrBqroo4i1L9yuyHOuF8qJ.png",
           "name": "Zee5"
         }
       ],
@@ -9389,7 +9437,7 @@ window.FA_OTT = {
       "id": 1239134,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -9622,7 +9670,7 @@ window.FA_OTT = {
       "id": 1339876,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -9714,11 +9762,11 @@ window.FA_OTT = {
       "id": 1291608,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         },
         {
-          "logo_path": "/ledoS6EgdjTNq8F1e6wubUQer18.png",
+          "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
           "name": "JioHotstar"
         }
       ],
@@ -10122,7 +10170,7 @@ window.FA_OTT = {
       "id": 1241634,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -10222,7 +10270,7 @@ window.FA_OTT = {
       "id": 1234821,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -10326,7 +10374,7 @@ window.FA_OTT = {
       "id": 1233413,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -10374,7 +10422,7 @@ window.FA_OTT = {
       "id": 1257960,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -10654,7 +10702,7 @@ window.FA_OTT = {
       "id": 1245700,
       "providers": [
         {
-          "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "name": "Netflix"
         }
       ],
@@ -10698,11 +10746,7 @@ window.FA_OTT = {
       "id": 226102,
       "providers": [
         {
-          "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "name": "Disney Plus"
-        },
-        {
-          "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
           "name": "Hulu"
         }
       ],

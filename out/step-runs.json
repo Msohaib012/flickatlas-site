@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2027-01-01T01:51:18Z",
-    "run_id": "53071749040",
-    "status": "success",
-    "checked": {
-     "candidates": 237,
-     "detail": "RSS/Atom items across 136 sources; 0 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "'Athimanoharam' BO day 8: Mohanlal's film earns Rs 1.50 cr on Thursday",
-      "Spirit pre-teaser: Prabhas, Triptii Dimri's quiet chemistry takes centre stage",
-      "Legally Blonde Had To Use CGI To Undo An Elle Woods Prank",
-      "I Was Upset Season 5 Of Bridgerton Wasn’t Eloise’s, But Now I Get It After The Boss’s Explanation",
-      "The 10 Most Defining Movies of the 2020s So Far",
-      "9 Sitcom Pilot Episodes That Are 10/10, No Notes",
-      "Netflix’s Very R-Rated Crime Thriller Officially Adds 2 Lord of the Rings Stars",
-      "6 Elite Musical Movies That Defined the 1970s, Ranked",
-      "The 10 Best Crime Thriller Series of All Time, Ranked From Great to Perfect",
-      "The Fantastic Four Officially Return Ahead of ‘Avengers: Secret Wars’",
-      "HBO's 4-Season Crime Thriller Is So Good, Its Best Season Got a Rare 100% on Rotten Tomatoes",
-      "Goodbye 'Star Trek,' This Near-Perfect 62-Episode Hard Sci-Fi Epic Is a No.1 Streaming Hit",
-      "Marvel's Next Big Hulk Era Begins In 5 Months, And It Threatens To Change Bruce Banner Forever",
-      "3 Best New HBO Max Series To Binge-Watch This Weekend (January 1–3, 2027)",
-      "All 10 Marvel Villains In Spider-Man: Brand New Day, Ranked By Threat Level",
-      "Every Slough House Book, Ranked According To Goodreads",
-      "Crunchyroll's Big Berserk Meets Naruto Anime Premieres In 1 Week",
-      "January 2027 Video Game Releases: Full List & Highlights",
-      "51 Years Later, Henry Winkler Deserves Credit For The Decision That Saved Happy Days",
-      "Los Lobos Cofounder Louis Pérez Dies at 73"
-     ],
-     "updated": [],
-     "count": 220,
-     "detail": "237 stories, 0 duplicates removed, 0 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2027-01-01T02:54:00Z",
     "run_id": "53078322851",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "209 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2027-01-01T02:54:23Z",
-    "run_id": "53078322851",
+    "run_at": "2027-01-02T02:51:47Z",
+    "run_id": "53238174771",
     "status": "success",
     "checked": {
-     "candidates": 14,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 213,
+     "detail": "RSS/Atom items across 136 sources; 7 source(s) errored"
     },
     "changed": {
      "added": [
-      "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
-      "Netflix's Acclaimed Animated Series Arcane Achieves Perfect Rating and Visual Stardom",
-      "Bobby Kolli Reflects on Daaku Maharaaj and Industry Connections",
-      "Robert Eggers' Werwulf Banned in India"
+      "Neetu Kapoor Celebrates New Year 2027 With Daughter Riddhima Kapoor Amid Dubai Party Row",
+      "Dubai Party Row: AICWA Slams Anup Jalota For Defending Neetu Kapoor Over Partying With Pak Actors",
+      "'Doomsday' becomes first Hollywood film to cross Rs 600 cr mark",
+      "'Mother's gold. Proud of You.': Mamitha Baiju wins mom's praise",
+      "Inside Neetu Kapoor’s luxury properties; look inside her Rs. 250 cr Krishna Raj mansion",
+      "'Irandu Vaanam' BO day 8: Mamitha Baiju film trails 'BKU'",
+      "RDJ says MCU return helped with 'seven-year depression'",
+      "Shah Rukh Khan advocates for love over anything else in New Year's post amid King controversy; Anthony Hopkins says cheers",
+      "Suzy, Kim Seon Ho, Kim Hae Ae, and Jung Kyung Ho headline exciting lineup of new K-dramas in January 2027",
+      "Nitesh Tiwari thanks Ramayana’s ‘extraordinary’ cast and crew in emotional New Year’s Day post, says film’s place in fans’ hearts is permanent",
+      "Globe-nominated Kate O'Flynn is trying 'to take it all in' after banner year",
+      "Pierce Brosnan’s Pre-‘MobLand’ Crime Thriller Officially Returns Ahead of Remake",
+      "Sylvester Stallone Biopic Officially Removed From 2,460 Theaters After Digital Debut",
+      "Netflix’s ‘Bosch’ Rival Gets a Season 2 Order, With a Catch",
+      "5 John Wayne Western Movies That Are Genuine Masterpieces",
+      "Marvel's Biggest 10-Episode Supernatural Swing on Hulu Still Deserves a Second Look",
+      "Marvel’s Highest-Grossing Movie Ever Is Officially a Streaming Hit in 2027",
+      "The Most Underrated WWII Movie of 2026 Officially Crowned No. 1 on Streaming",
+      "Dwayne Johnson’s Action Fantasy Finds a Second Life on Prime Video",
+      "David Harbour’s (Very) R-Rated Sequel Officially Removed From 2,830 Theaters"
      ],
      "updated": [],
-     "count": 7,
-     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+     "count": 204,
+     "detail": "208 stories, 0 duplicates removed, 5 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1484,27 +1461,32 @@
      "detail": "+4 articles, +0 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-02T02:52:17Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Director Nitesh Tiwari Shares Emotional New Year Message Following Blockbuster Success of Ramayana",
+      "Avengers: Endgame Dominates Streaming Charts Ahead of Secret Wars",
+      "Major OTT Releases and Series Lineup Announced for 2027 Across Leading Platforms",
+      "Why Marvel's Supernatural Series Helstrom Deserves Another Look"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2027-01-01T05:51:42Z",
-    "run_id": "53096799293",
-    "status": "success",
-    "checked": {
-     "candidates": 906,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 904, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1918,33 +1900,27 @@
      "detail": "now 905, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-02T03:06:20Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": {
+     "candidates": 910,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 908, coming 2"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2027-01-01T03:12:34Z",
-    "run_id": "53078322851",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1wue6ug",
-      "a0s355",
-      "1r8wx00",
-      "7bk58d",
-      "185b3hq",
-      "a40h8x"
-     ],
-     "updated": [],
-     "count": 6
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2457,27 +2433,33 @@
      "count": 8
     },
     "reason": null
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-02T03:16:44Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "z50qn3",
+      "9stowa",
+      "4m1bj5",
+      "1xk79v4",
+      "1o42rak",
+      "gbziln"
+     ],
+     "updated": [],
+     "count": 6
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2027-01-01T02:07:10Z",
-    "run_id": "53071749040",
-    "status": "success",
-    "checked": {
-     "candidates": 933,
-     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 14,
-     "detail": "+0 new rows, 14 updated rows, 861 unchanged"
-    },
-    "reason": null
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2875,19 +2857,27 @@
      "detail": "+0 new rows, 14 updated rows, 869 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-02T03:16:27Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": {
+     "candidates": 941,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 871 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3124,32 +3114,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2027-01-01T03:12:33Z",
-    "run_id": "53078322851",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
-      "Netflix's Acclaimed Animated Series Arcane Achieves Perfect Rating and Visual Stardom",
-      "Bobby Kolli Reflects on Daaku Maharaaj and Industry Connections",
-      "Robert Eggers' Werwulf Banned in India"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3681,19 +3658,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-02T03:16:43Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Director Nitesh Tiwari Shares Emotional New Year Message Following Blockbuster Success of Ramayana",
+      "Avengers: Endgame Dominates Streaming Charts Ahead of Secret Wars",
+      "Major OTT Releases and Series Lineup Announced for 2027 Across Leading Platforms",
+      "Why Marvel's Supernatural Series Helstrom Deserves Another Look"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3961,19 +3951,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "title_seed": [
+   },
    {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "title_seed": [
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4294,31 +4284,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "gemini_batch": [
-   {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2027-01-01T01:51:44Z",
-    "run_id": "53071749040",
-    "status": "success",
-    "checked": {
-     "candidates": 6,
-     "detail": "news queue items drafted this run; 220 still unprocessed; today by category: movies 1/6, tv_dramas 1/4, episodes 0/2, box_office 0/6, celebrities_events 1/5, upcoming_releases 1/4, ott_streaming 0/4, trailers 1/3, awards 1/2, music_ost 1/2, viral 1/2"
-    },
-    "changed": {
-     "added": [
-      "Ruth Jones Vowed Never to Speak to James Corden Again After Insensitive NTAs Joke",
-      "Prabhas and Triptii Dimri Unveil Romance in Spirit Pre-Teaser",
-      "Shin Hye Sun Stars in Suspenseful First Teaser for Upcoming K-Drama Dash",
-      "The Best Serum Foundations of 2026 to Shop in 2027"
-     ],
-     "updated": [],
-     "count": 4
-    },
-    "reason": null
-   },
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4824,26 +4802,31 @@
      "count": 4
     },
     "reason": null
+   },
+   {
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-02T02:52:16Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": {
+     "candidates": 6,
+     "detail": "news queue items drafted this run; 204 still unprocessed; today by category: movies 2/6, tv_dramas 2/4, episodes 0/2, box_office 0/6, celebrities_events 2/5, upcoming_releases 0/4, ott_streaming 4/4, trailers 1/3, awards 0/2, music_ost 0/2, viral 1/2"
+    },
+    "changed": {
+     "added": [
+      "Director Nitesh Tiwari Shares Emotional New Year Message Following Blockbuster Success of Ramayana",
+      "Avengers: Endgame Dominates Streaming Charts Ahead of Secret Wars",
+      "Major OTT Releases and Series Lineup Announced for 2027 Across Leading Platforms",
+      "Why Marvel's Supernatural Series Helstrom Deserves Another Look"
+     ],
+     "updated": [],
+     "count": 4
+    },
+    "reason": null
    }
   ],
   "overseas_ai": [
-   {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2027-01-01T01:53:10Z",
-    "run_id": "53071749040",
-    "status": "success",
-    "checked": {
-     "candidates": 88,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5181,24 +5164,26 @@
      "count": 0
     },
     "reason": "no-new-data"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-02T03:07:49Z",
+    "run_id": "53238174771",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 89,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5543,24 +5528,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 20,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5895,19 +5880,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
+   },
+   {
+    "step": "stats_traffic",
+    "category": "Stats / Health",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 17,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "stats_pipeline": [
-   {
-    "step": "stats_pipeline",
-    "category": "Stats / Health",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6157,19 +6147,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6404,19 +6394,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "metadata_refresh": [
+   },
    {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -6706,19 +6696,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "providers_backfill": [
+   },
    {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
     "status": "skipped",
     "checked": null,
     "changed": null,
     "reason": "gate"
-   },
+   }
+  ],
+  "providers_backfill": [
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6959,19 +6949,30 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-02T03:06:20Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": {
+     "candidates": 2103,
+     "processed": 2103,
+     "succeeded": 2103,
+     "failed": 0,
+     "already_have_providers": 558,
+     "detail": "missing-provider titles fetched first, then the --rotate stalest provider-carrying titles; processed counts only upstream requests; zero processed means unchanged check, not a new upstream fetch"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2103
+    },
+    "reason": null
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
-    "status": "success",
-    "checked": null,
-    "changed": null,
-    "reason": "no-new-data"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7201,19 +7202,19 @@
     "checked": null,
     "changed": null,
     "reason": "no-new-data"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7466,31 +7467,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-31T01:53:28Z",
-    "run_id": "52881682169",
-    "status": "success",
-    "checked": {
-     "candidates": 732,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 44; attempt cooldown deferred: 688"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7997,19 +7986,31 @@
      "count": 16
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2027-01-02T03:06:50Z",
+    "run_id": "53238174771",
+    "status": "success",
+    "checked": {
+     "candidates": 718,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 24; attempt cooldown deferred: 694"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8249,19 +8250,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "advance_booking",
+    "category": "Box Office",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "home_boxoffice_worldwide": [
-   {
-    "step": "home_boxoffice_worldwide",
-    "category": "Box Office",
-    "run_at": "2027-01-01T02:07:38Z",
-    "run_id": "53071749040",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8511,8 +8512,18 @@
     "checked": null,
     "changed": null,
     "reason": "error"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2027-01-02T01:47:27Z"
+ "updated_at": "2027-01-02T03:16:52Z"
 }

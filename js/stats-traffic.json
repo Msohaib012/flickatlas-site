@@ -1,33 +1,33 @@
 {
   "connected": true,
-  "generated": "2027-01-02T01:47:26Z",
+  "generated": "2027-01-02T03:16:50Z",
   "realtime": {
-    "active_users": 0
+    "active_users": 1
   },
   "today": {
-    "users": 12,
-    "pageviews": 12,
-    "sessions": 12,
-    "avg_session_seconds": 3.2
+    "users": 14,
+    "pageviews": 13,
+    "sessions": 14,
+    "avg_session_seconds": 3.3
   },
   "last7": {
-    "users": 255,
-    "pageviews": 433,
-    "sessions": 272,
-    "avg_session_seconds": 30.7
+    "users": 257,
+    "pageviews": 434,
+    "sessions": 274,
+    "avg_session_seconds": 30.3
   },
   "top_pages": [
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
       "views": 27,
-      "avg_time_seconds": 152.7
+      "avg_time_seconds": 155.9
     },
     {
       "path": "/news/",
       "title": "Bollywood & Entertainment News | FlickAtlas",
       "views": 15,
-      "avg_time_seconds": 34.9
+      "avg_time_seconds": 29.7
     },
     {
       "path": "/person",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 251,
-      "users": 234
+      "sessions": 252,
+      "users": 235
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 13,
-      "users": 13
+      "sessions": 11,
+      "users": 11
     },
     {
       "source": "m.facebook.com",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 211
+      "users": 213
     },
     {
       "device": "mobile",
