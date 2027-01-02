@@ -1,6 +1,6 @@
 {
  "bucket": "19",
- "count": 68,
+ "count": 69,
  "titles": {
   "movie:10019": {
    "backdrop_path": "/rbYlmgMV96GcvTe700peiTH5JcS.jpg",
@@ -5283,6 +5283,111 @@
    "type": "movie",
    "vote_average": 7.286,
    "vote_count": 468
+  },
+  "movie:473019": {
+   "backdrop_path": "/kIu6aYaUxBUUfJ0l0sLNW1qh45u.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Julie",
+     "n": "Honor Swinton Byrne"
+    },
+    {
+     "c": "Anthony",
+     "n": "Tom Burke"
+    },
+    {
+     "c": "Rosalind",
+     "n": "Tilda Swinton"
+    },
+    {
+     "c": "Patrick",
+     "n": "Richard Ayoade"
+    },
+    {
+     "c": "Garance",
+     "n": "Ariane Labed"
+    },
+    {
+     "c": "Marland",
+     "n": "Jaygann Ayeh"
+    },
+    {
+     "c": "Jack",
+     "n": "Jack McMullen"
+    },
+    {
+     "c": "Tamara",
+     "n": "Chyna Terrelonge Vaughan"
+    },
+    {
+     "c": "Phil",
+     "n": "Tosin Cole"
+    },
+    {
+     "c": "Tracey",
+     "n": "Hannah Ashby Ward"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Joanna Hogg"
+   ],
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "id": 473019,
+   "industry": "world",
+   "origin_country": [
+    "GB"
+   ],
+   "original_language": "en",
+   "overview": "A shy but ambitious film student falls into an intense, emotionally fraught relationship with a charismatic but untrustworthy older man.",
+   "popularity": 5.3527,
+   "poster_path": "/2Nj04HsZ0lNkv07JnfBZ0bAIECn.jpg",
+   "production_countries": [
+    "GB",
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Curzon Amazon Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2027-01-02",
+   "release_date": "2019-08-30",
+   "revenue": 2087678,
+   "runtime": 120,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "The past never stays in focus.",
+   "title": "The Souvenir",
+   "trailer": {
+    "key": "t9Al2nC0vzY",
+    "name": "Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.095,
+   "vote_count": 300
   },
   "movie:492719": {
    "backdrop_path": "/yv7jikZJrSa6MbogIns6m1sYwUC.jpg",

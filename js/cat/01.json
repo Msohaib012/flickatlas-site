@@ -1,6 +1,6 @@
 {
  "bucket": "01",
- "count": 70,
+ "count": 71,
  "titles": {
   "movie:101": {
    "backdrop_path": "/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
@@ -4348,6 +4348,217 @@
    "type": "movie",
    "vote_average": 7.415,
    "vote_count": 490
+  },
+  "movie:432301": {
+   "backdrop_path": "/9ZwsGUTiODh5IR3vbgThe4qZ7O5.jpg",
+   "budget": 34000000,
+   "cast": [
+    {
+     "c": "Ted Kennedy",
+     "n": "Jason Clarke"
+    },
+    {
+     "c": "Mary Jo Kopechne",
+     "n": "Kate Mara"
+    },
+    {
+     "c": "Joseph Gargan",
+     "n": "Ed Helms"
+    },
+    {
+     "c": "Joseph Kennedy",
+     "n": "Bruce Dern"
+    },
+    {
+     "c": "Paul Markham",
+     "n": "Jim Gaffigan"
+    },
+    {
+     "c": "Rachel Schiff",
+     "n": "Olivia Thirlby"
+    },
+    {
+     "c": "Robert McNamara",
+     "n": "Clancy Brown"
+    },
+    {
+     "c": "Ted Sorensen",
+     "n": "Taylor Nichols"
+    },
+    {
+     "c": "Chief Arena",
+     "n": "John Fiore"
+    },
+    {
+     "c": "Cricket",
+     "n": "Gillian Mariner Gordon"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "PG-13",
+   "date_kind": "release",
+   "director": [
+    "John Curran"
+   ],
+   "genres": [
+    "History",
+    "Drama",
+    "Thriller"
+   ],
+   "id": 432301,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "Ted Kennedy's life and political career become derailed in the aftermath of a fatal car accident in 1969 that claims the life of a young campaign strategist, Mary Jo Kopechne.",
+   "popularity": 2.3278,
+   "poster_path": "/kkTD7ufZd7AqAnZP5IMnrQXKRpM.jpg",
+   "production_countries": [
+    "SE",
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "Philo"
+    },
+    {
+     "name": "Starz Amazon Channel"
+    },
+    {
+     "name": "Darkroom"
+    },
+    {
+     "name": "Starz"
+    },
+    {
+     "name": "Starz Apple TV channel"
+    },
+    {
+     "name": "Starz Roku Premium Channel"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
+     "name": "Philo",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/sEgjFBdkzVeOkt9rwwuHsloMwxq.png",
+     "name": "Starz Amazon Channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/5xMSwtgON8LE017cwGgYALZzIla.png",
+     "name": "Darkroom",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/zkkd3PT46wNOzXRXm2ECvqrIFam.png",
+     "name": "Starz",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/zAjOzl4gvqUsOsA6CbhihLb3HwM.png",
+     "name": "Starz Apple TV channel",
+     "region": "US"
+    },
+    {
+     "kind": "flatrate",
+     "logo_path": "/tGkT44AxZILDARd39HpHsj2kbDh.png",
+     "name": "Starz Roku Premium Channel",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "rent",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+     "name": "Amazon Video",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+     "name": "Apple TV Store",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+     "name": "Google Play Movies",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+     "name": "YouTube",
+     "region": "US"
+    },
+    {
+     "kind": "buy",
+     "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+     "name": "Fandango At Home",
+     "region": "US"
+    }
+   ],
+   "published_at": "2027-01-02",
+   "release_date": "2018-04-06",
+   "revenue": 17904202,
+   "runtime": 107,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "The Untold True Story",
+   "title": "Chappaquiddick",
+   "trailer": {
+    "key": "jTzPXc2DW2k",
+    "name": "Chappaquiddick - Official Trailer",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.11,
+   "vote_count": 301
   },
   "movie:446101": {
    "backdrop_path": "/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",

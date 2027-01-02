@@ -1,6 +1,6 @@
 {
  "bucket": "34",
- "count": 65,
+ "count": 66,
  "titles": {
   "movie:10134": {
    "backdrop_path": "/lUHhwf9VRcdnP5gQjnqa337L33M.jpg",
@@ -5025,6 +5025,120 @@
    "type": "movie",
    "vote_average": 6.3,
    "vote_count": 380
+  },
+  "movie:65034": {
+   "backdrop_path": "/qZO2Fy1CKUJeIdxvI1FcTAKvEeC.jpg",
+   "budget": 0,
+   "cast": [
+    {
+     "c": "Dick Fuld",
+     "n": "James Woods"
+    },
+    {
+     "c": "Joe Gregory",
+     "n": "John Heard"
+    },
+    {
+     "c": "Henry Paulson",
+     "n": "William Hurt"
+    },
+    {
+     "c": "Ben Bernanke",
+     "n": "Paul Giamatti"
+    },
+    {
+     "c": "Timothy Geithner",
+     "n": "Billy Crudup"
+    },
+    {
+     "c": "Jim Wilkinson",
+     "n": "Topher Grace"
+    },
+    {
+     "c": "John Thain",
+     "n": "Matthew Modine"
+    },
+    {
+     "c": "John Mack",
+     "n": "Tony Shalhoub"
+    },
+    {
+     "c": "Jamie Dimon",
+     "n": "Bill Pullman"
+    },
+    {
+     "c": "Warren Buffett",
+     "n": "Ed Asner"
+    }
+   ],
+   "catalogue": true,
+   "catalogue_stage": 1,
+   "categories": [
+    "catalogue"
+   ],
+   "certification": "R",
+   "date_kind": "release",
+   "director": [
+    "Curtis Hanson"
+   ],
+   "genres": [
+    "Drama",
+    "TV Movie",
+    "History"
+   ],
+   "id": 65034,
+   "industry": "world",
+   "origin_country": [
+    "US"
+   ],
+   "original_language": "en",
+   "overview": "An intimate look at the epochal financial crisis of 2008 and the powerful men and women who decided the fate of the world's economy in a matter of a few weeks.",
+   "popularity": 2.5168,
+   "poster_path": "/pcrCKELIeNFfFrAoVFpMTpzTqVx.jpg",
+   "production_countries": [
+    "US"
+   ],
+   "providers": [
+    {
+     "name": "JioHotstar"
+    },
+    {
+     "name": "HBO Max Amazon Channel"
+    },
+    {
+     "name": "HBO Max"
+    },
+    {
+     "name": "Now TV Cinema"
+    }
+   ],
+   "providers_wtw": [
+    {
+     "kind": "flatrate",
+     "logo_path": "/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png",
+     "name": "JioHotstar",
+     "region": "IN"
+    }
+   ],
+   "published_at": "2027-01-02",
+   "release_date": "2011-11-25",
+   "revenue": 0,
+   "runtime": 97,
+   "source": "catalogue",
+   "spoken_languages": [
+    "en"
+   ],
+   "status": "Released",
+   "tagline": "Main Street took the fall. Wall Street got the check.",
+   "title": "Too Big to Fail",
+   "trailer": {
+    "key": "fXQ5VfBTNpg",
+    "name": "Too Big To Fail: Trailer # 4 (HBO Films)",
+    "site": "YouTube"
+   },
+   "type": "movie",
+   "vote_average": 6.922,
+   "vote_count": 300
   },
   "movie:68734": {
    "backdrop_path": "/iVk4mVKwNE66JbBcoDwcYFvuUXM.jpg",
