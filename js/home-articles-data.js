@@ -38,6 +38,217 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 02 Jan 2027 18:05:35 +0200"
   },
+  "1rg6qos": {
+    "id": "1rg6qos",
+    "type": "news",
+    "headline": "Bad Monkey Season 2 Episode 5 Unveils Bash's Killer Alongside Personal Tragedy",
+    "dek": "Andrew Yancy finally uncovers the truth behind Bash Donovan's murder in Episode 5 of Bad Monkey Season 2, but the victory is immediately overshadowed by a heartbreaking family loss.",
+    "entities": {
+      "people": [
+        "Andrew Yancy",
+        "Bash Donovan",
+        "Ya-Ya",
+        "Neville Stafford",
+        "Driggs",
+        "Vince Vaughn",
+        "Ari",
+        "Harley",
+        "Sofia Boutella",
+        "Wheels",
+        "Nate Jackson",
+        "Spencer Donovan",
+        "Jim Yancy",
+        "Scott Glenn",
+        "Rosa",
+        "Natalie Martinez",
+        "Scott",
+        "Sam Jaeger",
+        "Jackson Charles",
+        "Terry Schmidt",
+        "Delaney",
+        "Caitlin",
+        "Charlotte Lawrence",
+        "Eddie",
+        "Zavior Phillips",
+        "Ronnie Boone",
+        "Rick Ahmed",
+        "Delaney West",
+        "Yvonne Strahovski",
+        "Sonny Summers",
+        "Devin",
+        "Chris Downey",
+        "John Brawley",
+        "Saikat Nandy"
+      ],
+      "titles": [
+        "Bad Monkey",
+        "Get Yancy",
+        "Wolves Are Pack Animals"
+      ]
+    },
+    "keywords": [
+      "Bad Monkey Season 2 Episode 5",
+      "Andrew Yancy Bash killer",
+      "Get Yancy Bad Monkey",
+      "Bad Monkey Apple TV"
+    ],
+    "images": [
+      {
+        "url": "https://vviptimes.com/wp-content/uploads/2026/12/image-2026-12-02T205615.893.webp",
+        "caption": "Bad Monkey Season 2 Episode 5 Unveils Bash's Killer Alongside Personal Tragedy",
+        "source": "VVIP Times"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 15:30:39 +0000"
+  },
+  "1lkyowr": {
+    "id": "1lkyowr",
+    "type": "news",
+    "headline": "Veteran Actor and Wife of Asrani, Manju Bansal, Passes Away",
+    "dek": "Actor Manju Bansal, known for her supporting roles in 1970s Bollywood films and wife of the late Asrani, has died following age-related health complications.",
+    "entities": {
+      "people": [
+        "Manju Bansal",
+        "Asrani",
+        "Babubhai Thiba",
+        "Kulbhushan Kharbanda",
+        "Rita Bhaduri",
+        "Himani Shivpuri"
+      ],
+      "titles": [
+        "Nalayak",
+        "Jurmana",
+        "Chandi Sona",
+        "Kabeela",
+        "Udhar Ka Sindur",
+        "Deewangee",
+        "Namak Haraam",
+        "Maa Ki Mamta",
+        "Sholay",
+        "Guddi",
+        "Bawarchi",
+        "Golmaal",
+        "Hera Pheri",
+        "Chup Chup Ke",
+        "Hulchul",
+        "Deewane Huye Pagal",
+        "Welcome"
+      ]
+    },
+    "keywords": [
+      "Manju Bansal",
+      "Asrani wife Manju Bansal",
+      "Manju Bansal actor",
+      "Asrani actor"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2027/01/02/1600x900/logo/manju_asrani_1798902083780_C3sE_1798902083941_mYdW_1544fc20-d1d4-42ee-b45a-6dc833298eee_Xpz7.jpg",
+        "caption": "Veteran Actor and Wife of Asrani, Manju Bansal, Passes Away",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 20:39:01 +0530"
+  },
+  "1grrwy5": {
+    "id": "1grrwy5",
+    "type": "news",
+    "headline": "Mera Ghar Episode 47 — Watch Online on ARY Digital",
+    "dek": "Mera Ghar episode 47 aired on 2027-01-02 — watch the full episode on ARY Digital.",
+    "entities": {
+      "titles": [
+        "Mera Ghar"
+      ],
+      "people": [
+        "Zubab Rana",
+        "Shehroz Sabzwari",
+        "Behroze Sabzwari",
+        "Uzma Hassan",
+        "Diya Mughal"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/DqXwtwkgUWM/hqdefault.jpg",
+        "caption": "Mera Ghar Episode 47",
+        "source": "ARY Digital"
+      }
+    ],
+    "published": "2027-01-02T15:00:03Z"
+  },
+  "14fv82b": {
+    "id": "14fv82b",
+    "type": "news",
+    "headline": "Marvel Outlines Cinematic Universe Plans Beyond The Multiverse Saga",
+    "dek": "Kevin Feige shares details on future output, scheduling strategies, and universe simplification following the conclusion of the multiverse era.",
+    "entities": {
+      "people": [
+        "Kevin Feige",
+        "Cleo Abram",
+        "Ryan Gosling"
+      ],
+      "titles": [
+        "Iron Man",
+        "Deadpool Wolverine",
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Avengers: Secret Wars",
+        "Daredevil: Born Again",
+        "Backrooms",
+        "Obsession",
+        "The Land of Nod",
+        "Ghost Rider",
+        "Black Panther 3",
+        "X-Men"
+      ]
+    },
+    "keywords": [
+      "Avengers: Secret Wars",
+      "Kevin Feige",
+      "Deadpool Wolverine",
+      "Spider-Man: Brand New Day",
+      "Avengers: Doomsday"
+    ],
+    "images": [
+      {
+        "url": "https://www.slashfilm.com/img/gallery/marvel-officially-confirms-its-plans-for-mcu-output-after-avengers-secret-wars/l-intro-1798563516.jpg",
+        "caption": "Marvel Outlines Cinematic Universe Plans Beyond The Multiverse Saga",
+        "source": "SlashFilm"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 15:00:00 +0000"
+  },
+  "1mj7e4u": {
+    "id": "1mj7e4u",
+    "type": "news",
+    "headline": "Sana Khan Breaks Silence on Divorce Rumors Involving Husband Mufti Anas Sayed",
+    "dek": "Former Bollywood actress Sana Khan has firmly addressed and dismissed speculative reports regarding a split from her husband Mufti Anas Sayed, calling out unverified claims and reassuring her followers of their marital happiness.",
+    "entities": {
+      "people": [
+        "Sana Khan",
+        "Mufti Anas Sayed",
+        "Saiyad Tariq Jamil",
+        "Saiyad Hasan Jamil"
+      ],
+      "titles": [
+        "Jai Ho"
+      ]
+    },
+    "keywords": [
+      "Sana Khan divorce rumors",
+      "Mufti Anas Sayed",
+      "Sana Khan husband",
+      "Sana Khan Instagram video"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2027/01/feature-2027-01-02t202904-251-32731798901950.jpg",
+        "caption": "Sana Khan Breaks Silence on Divorce Rumors Involving Husband Mufti Anas Sayed",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 20:29:27 +0530"
+  },
   "le9f39": {
     "id": "le9f39",
     "type": "news",
@@ -5134,257 +5345,45 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Fri, 01 Jan 2027 10:00:00 +0000"
   },
-  "1x1herm": {
-    "id": "1x1herm",
+  "32ubv2": {
+    "id": "32ubv2",
     "type": "news",
-    "headline": "2027 Upcoming Movies: A Look at Major Bollywood and South Indian Releases Scheduled for the Year",
-    "dek": "Cinematic lineups for the year 2027 promise an extensive array of genres featuring major stars from both Bollywood and South Indian industries.",
+    "headline": "Prime Video's 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
+    "dek": "An 8-part adaptation of Harlan Coben's young adult bestseller offers a gripping mystery and high school drama that makes for an ideal weekend watch.",
     "entities": {
       "people": [
-        "Akshaye Khanna",
-        "Rohit Saraf",
-        "Pooja Kolluru",
-        "Manoj Muntashir",
-        "Anil Kapoor",
-        "Arjun Kapoor",
-        "Malaika Arora",
-        "Kangana Ranaut",
-        "Karan Johar",
-        "Anup Jalota",
-        "Alia Bhatt",
-        "Ranbir Kapoor",
-        "Vicky Kaushal",
-        "Sanjay Leela Bhansali",
-        "Sandeep Reddy Vanga",
-        "Prabhas",
-        "Triptii Dimri",
-        "Tinu Suresh Desai",
-        "Ahan Shetty",
-        "S.S. Rajamouli",
-        "Mahesh Babu",
-        "Priyanka Chopra Jonas",
-        "Prithviraj Sukumaran",
-        "Aneet Padda",
-        "Sohum Shah",
-        "Aadesh Prasad",
-        "Rohit Shetty",
-        "Akshay Kumar",
-        "Jay Mehta",
-        "Ranveer Singh",
-        "Kalyani Priyadarshan",
-        "Vidya Balan",
-        "Raashii Khanna",
-        "Anees Bazmee",
-        "Hanu Raghavapudi",
-        "Imanvi",
-        "Anupam Kher",
-        "Mithun Chakraborty",
-        "Jaya Prada",
-        "Salman Khan",
-        "Dil Raju",
-        "Nayanthara",
-        "Junior NTR",
-        "Prashanth Neel",
-        "Rukmini Vasanth",
-        "Biju Menon",
-        "Khushbu Sundar",
-        "Ravi Basrur",
-        "Atlee",
-        "Allu Arjun",
-        "Deepika Padukone",
-        "Sai Abhyankar",
-        "Rajinikanth",
-        "Ashwath Marimuthu",
-        "Kamal Haasan",
-        "R. Mahendran",
-        "Simran",
-        "Sreeleela",
-        "Ram Pothineni",
-        "Yogi Babu",
-        "Anirudh Ravichander",
-        "Emmanuel Macron"
+        "Greg MacArthur",
+        "Harlan Coben",
+        "Charlotte Coben",
+        "Jaden Michael",
+        "Constance Zimmer",
+        "Adrian Greensmith",
+        "Sage Linder",
+        "Samantha Bugliaro",
+        "Abby Corrigan",
+        "Steve Carell"
       ],
       "titles": [
-        "Mahakali",
-        "Love War",
-        "Spirit",
-        "Sanki",
-        "Varanasi",
-        "Shakti Shalini",
-        "Tumbbad 2",
-        "Golmaal 5",
-        "Pralay",
-        "Animal Park",
-        "Samuk",
-        "Fauzi",
-        "Monster",
-        "Dragon",
-        "Raaka",
-        "Dharman",
-        "Animal",
-        "Sita Ramam",
-        "KGF"
+        "Shelter",
+        "Entourage",
+        "3 Body Problem",
+        "Crew Girl"
       ]
     },
     "keywords": [
-      "Love War movie 2027",
-      "Varanasi movie Mahesh Babu",
-      "Spirit Prabhas release date",
-      "2027 upcoming Bollywood movies",
-      "Fauzi movie Prabhas"
+      "Harlan Coben Shelter Prime Video",
+      "Jaden Michael Shelter series",
+      "Shelter TV show cast",
+      "Harlan Coben Shelter adaptation"
     ],
     "images": [
       {
-        "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202701/6b36cedc60a02-2027-upcoming-movies-31533161-16x9.jpg",
-        "caption": "2027 Upcoming Movies: A Look at Major Bollywood and South Indian Releases Scheduled for the Year",
-        "source": "Aaj Tak — Entertainment"
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/samantha-bugliaro-ashley-in-harlan-coben-s-shelter-18e62729aed77a00bea36e9176399d60.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Prime Video's 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
+        "source": "Screen Rant"
       }
     ],
-    "published": "2027-01-01T09:52:14Z"
-  },
-  "1xojj1j": {
-    "id": "1xojj1j",
-    "type": "news",
-    "headline": "Meet the Cast of The Traitors Series 5: From a Bus Driver to a Former Parliamentary Aide",
-    "dek": "The BBC reality competition returns for its fifth series with 23 contestants entering the castle for a brand new season of deception, secret identities, and intense psychological games.",
-    "entities": {
-      "people": [
-        "Claudia Winkleman",
-        "Amiel Bakshi",
-        "Shabana Mahmood",
-        "Kevin Brennan",
-        "Esther Xiang",
-        "Jack Holland",
-        "Pippa Streatfeild",
-        "Ellen Streatfeild",
-        "George Streatfeild",
-        "Amanda Streatfeild",
-        "Taylor",
-        "Foyzer",
-        "Amiyna Lee"
-      ],
-      "titles": [
-        "The Traitors",
-        "Love Island"
-      ]
-    },
-    "keywords": [
-      "The Traitors series 5",
-      "Amiel Bakshi Traitors",
-      "Jack Holland Traitors",
-      "The Traitors cast 2027",
-      "Claudia Winkleman The Traitors"
-    ],
-    "images": [],
-    "published": "2027-01-01T09:52:14Z"
-  },
-  "rd6z3v": {
-    "id": "rd6z3v",
-    "type": "news",
-    "headline": "Strictly Come Dancing Head Judge Shirley Ballas Awarded MBE in New Year Honours",
-    "dek": "The Queen of Latin expressed profound gratitude after receiving an MBE for her extensive services to dance and charitable causes.",
-    "entities": {
-      "people": [
-        "Shirley Ballas",
-        "Corky Ballas",
-        "Mark Ballas",
-        "Len Goodman",
-        "David",
-        "Nick Park",
-        "Sarah Millican",
-        "Steph McGovern",
-        "Lando Norris"
-      ],
-      "titles": [
-        "Strictly Come Dancing",
-        "The Wrong Trousers",
-        "A Close Shave",
-        "The Curse of the Were-Rabbit"
-      ]
-    },
-    "keywords": [
-      "Shirley Ballas MBE",
-      "Shirley Ballas New Year Honours",
-      "Strictly Come Dancing Shirley Ballas",
-      "Shirley Ballas Queen of Latin"
-    ],
-    "images": [],
-    "published": "2027-01-01T09:52:14Z"
-  },
-  "n2q8qf": {
-    "id": "n2q8qf",
-    "type": "news",
-    "headline": "Elon Musk Misses Self-Imposed Deadline for AI-Generated 'The Odyssey' Movie",
-    "dek": "The tech mogul failed to deliver his promised full-length artificial intelligence adaptation of the epic poem by the end of the year.",
-    "entities": {
-      "people": [
-        "Elon Musk",
-        "Christopher Nolan",
-        "Matt Damon",
-        "Anne Hathaway",
-        "Dev Walker"
-      ],
-      "titles": [
-        "The Odyssey",
-        "Grok Imagine"
-      ]
-    },
-    "keywords": [
-      "Elon Musk The Odyssey movie",
-      "Grok Imagine Odyssey AI",
-      "Elon Musk AI movie deadline",
-      "Wonder Studios Dev Walker Odyssey"
-    ],
-    "images": [
-      {
-        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/AI-Odyessyy.png?crop=0px%2C0px%2C3445px%2C1928px&#038;resize=1440%2C810",
-        "caption": "Elon Musk Misses Self-Imposed Deadline for AI-Generated 'The Odyssey' Movie",
-        "source": "The Hollywood Reporter"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 09:00:07 +0000"
-  },
-  "10t41ie": {
-    "id": "10t41ie",
-    "type": "news",
-    "headline": "Behind the Scenes of The Traitors: Are the Close Calls Real or Just Editing Tricks?",
-    "dek": "Host Claudia Winkleman and executive producer Mike Cotton reveal the genuine anxiety behind the reality show's high-stakes castle encounters.",
-    "entities": {
-      "people": [
-        "Claudia Winkleman",
-        "Mike Cotton",
-        "Josh",
-        "Curtis",
-        "Jack",
-        "Alan",
-        "Paloma",
-        "Emmy Griffiths",
-        "Roxy Wilson"
-      ],
-      "titles": [
-        "The Traitors",
-        "The Celebrity Traitors",
-        "Doctor Foster",
-        "FroFrom",
-        "The Other Bennet Sister",
-        "Strike: The Running Grave"
-      ]
-    },
-    "keywords": [
-      "The Traitors",
-      "Claudia Winkleman",
-      "Mike Cotton",
-      "The Traitors series five",
-      "The Traitors castle"
-    ],
-    "images": [
-      {
-        "url": "https://images.hellomagazine.com/horizon/landscape/1200/aef35e42656f-claudia-winkleman-leather-jacket.jpg",
-        "caption": "Behind the Scenes of The Traitors: Are the Close Calls Real or Just Editing Tricks?",
-        "source": "HELLO! Magazine"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 09:00:00 GMT"
+    "published": "Fri, 01 Jan 2027 07:45:21 GMT"
   },
   "19lrbaz": {
     "id": "19lrbaz",
@@ -5737,6 +5736,39 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-28T15:00:00Z"
+  },
+  "7sdlxw": {
+    "id": "7sdlxw",
+    "type": "news",
+    "headline": "When is EastEnders returning to BBC One and iPlayer after the Christmas break?",
+    "dek": "Fans face a brief pause in the schedule before the popular BBC soap returns to screens following a dramatic festive run.",
+    "entities": {
+      "people": [
+        "Danny Dyer",
+        "Linda",
+        "Kellie Bright",
+        "Lauren Klee",
+        "Ben Wadey"
+      ],
+      "titles": [
+        "EastEnders",
+        "The Secret Diary of Adrian Mole, Aged 13¾"
+      ]
+    },
+    "keywords": [
+      "EastEnders BBC One",
+      "Danny Dyer Mick Carter",
+      "Kellie Bright Linda Carter",
+      "EastEnders Christmas episodes"
+    ],
+    "images": [
+      {
+        "url": "https://hips.hearstapps.com/hmg-prod/images/72a1dd09-1bf1-4db0-9e1c-11b6c3aa88f4.jpg?crop=0.505xw:0.379xh;0,0.108xh&amp;resize=1200:*",
+        "caption": "When is EastEnders returning to BBC One and iPlayer after the Christmas break?",
+        "source": "Digital Spy"
+      }
+    ],
+    "published": "Mon, 28 Dec 2026 10:56:00 +0000"
   },
   "ax15dl": {
     "id": "ax15dl",
@@ -6332,25 +6364,5 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2026-12-22T15:00:18Z"
-  },
-  "c9222i": {
-    "id": "c9222i",
-    "type": "news",
-    "headline": "Tere Mere Darmiyan Episode 15 — Watch Online on HUM TV",
-    "dek": "Tere Mere Darmiyan episode 15 aired on 2026-12-21 — watch the full episode on HUM TV.",
-    "entities": {
-      "titles": [
-        "Tere Mere Darmiyan"
-      ],
-      "people": []
-    },
-    "images": [
-      {
-        "url": "https://i.ytimg.com/vi/s0DxUL8RzTc/hqdefault.jpg",
-        "caption": "Tere Mere Darmiyan Episode 15",
-        "source": "HUM TV"
-      }
-    ],
-    "published": "2026-12-21T17:00:35Z"
   }
 };
