@@ -38,6 +38,207 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 02 Jan 2027 18:05:35 +0200"
   },
+  "le9f39": {
+    "id": "le9f39",
+    "type": "news",
+    "headline": "Kartik Aaryan's Naagzilla Postponed to Avoid Box Office Clash",
+    "dek": "The fantasy comedy Naagzilla, backed by Karan Johar and starring Kartik Aaryan, has delayed its theatrical release due to extensive post-production requirements.",
+    "entities": {
+      "people": [
+        "Kartik Aaryan",
+        "Karan Johar",
+        "Ravi Kishan",
+        "Preity Mukhundhan",
+        "Mrighdeep Singh Lamba",
+        "Mahaveer Jain",
+        "Murlikant Petkar",
+        "Mammootty",
+        "Droupadi Murmu",
+        "Vedang Raina"
+      ],
+      "titles": [
+        "Naagzilla",
+        "Khosla Ka Ghosla 2",
+        "Jaan Hai Tu Meri",
+        "Fukrey",
+        "Chandu Champion",
+        "Bramayugam"
+      ]
+    },
+    "keywords": [
+      "Naagzilla postponed",
+      "Kartik Aaryan Naagzilla",
+      "Khosla Ka Ghosla 2",
+      "Mrighdeep Singh Lamba Naagzilla"
+    ],
+    "images": [
+      {
+        "url": "https://images.timesnownews.com/thumb/msid-156749781,thumbsize-237555,width-1280,height-720,resizemode-75/156749781.jpg",
+        "caption": "Kartik Aaryan's Naagzilla Postponed to Avoid Box Office Clash",
+        "source": "Times Now — Entertainment"
+      }
+    ],
+    "published": "2027-01-02T13:52:34Z"
+  },
+  "1j2xqpu": {
+    "id": "1j2xqpu",
+    "type": "news",
+    "headline": "Why Columbo Remains the Ultimate Blueprint for Television Detectives Decades After Its Premiere",
+    "dek": "Decades after the iconic lieutenant hung up his raincoat, classic episodes of Columbo continue to outshine modern crime procedurals through clever writing, inverted mysteries, and unforgettable guest stars.",
+    "entities": {
+      "people": [
+        "Shealyn Scott",
+        "Richard Levinson",
+        "William Link",
+        "Frank Columbo",
+        "Peter Falk",
+        "Abigail Mitchell",
+        "Ruth Gordon",
+        "William Shatner",
+        "Ward Fowler",
+        "Grace Wheeler",
+        "Janet Leigh",
+        "Hayden Danziger",
+        "Robert Vaughn",
+        "Rosanna Wells",
+        "Poupée Bocar",
+        "Dick Van Dyke",
+        "Paul Galesko",
+        "Mark Halperin",
+        "Richard Kiley",
+        "Johnny Cash",
+        "Tommy Brown",
+        "Maryann",
+        "Adrian Carsini",
+        "Donald Pleasence",
+        "Dale Kingston",
+        "Ross Martin"
+      ],
+      "titles": [
+        "The Chevy Mystery Show",
+        "Prescription: Murder",
+        "Columbo",
+        "Try Catch Me",
+        "Fade In to Murder",
+        "Forgotten Lady",
+        "Troubled Waters",
+        "Negative Reaction",
+        "A Friend In Deed",
+        "Swan Song",
+        "Any Old Port in a Storm",
+        "Suitable for Framing",
+        "Murder by the Book"
+      ]
+    },
+    "keywords": [
+      "Columbo episodes",
+      "Peter Falk Columbo",
+      "classic detective shows",
+      "Columbo best episodes"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/columbo-peter-falk-msdb.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Why Columbo Remains the Ultimate Blueprint for Television Detectives Decades After Its Premiere",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 13:30:21 GMT"
+  },
+  "jju6q7": {
+    "id": "jju6q7",
+    "type": "news",
+    "headline": "Anurag Kashyap Delays Directing Plans For Two To Three Years To Find The Right Atmosphere",
+    "dek": "Filmmaker and actor Anurag Kashyap has announced that he is pausing his career behind the camera for a couple of years while he focuses on acting roles and waits for a suitable filmmaking environment.",
+    "entities": {
+      "people": [
+        "Anurag Kashyap",
+        "Bobby Deol",
+        "Suma",
+        "Bobby Kolli",
+        "Chiranjveevi",
+        "Anaswara Rajan",
+        "Venkat K Narayana",
+        "Thaman S",
+        "Vijay Kartik Kannan",
+        "Avinash Kolla",
+        "Antony L Ruben",
+        "Kona Venkat",
+        "K Chakravarthy Reddy",
+        "Santanu Das"
+      ],
+      "titles": [
+        "Bandar",
+        "Dacoit",
+        "Maharaja",
+        "Rifle Club",
+        "Kaaka",
+        "Nomoshkar Kaaka",
+        "Waltair Veerayya"
+      ]
+    },
+    "keywords": [
+      "Anurag Kashyap",
+      "Kaaka",
+      "Chiranjeevi",
+      "Bobby Kolli",
+      "Anwar Malik"
+    ],
+    "images": [
+      {
+        "url": "https://www.hindustantimes.com/ht-img/img/2027/01/02/1600x900/logo/Anurag_Kashyap_1798894891602_vbdq_1798894891752_KAUv_bf206b96-d068-47fc-a1b9-f7420f6cf394_4JTo.JPEG",
+        "caption": "Anurag Kashyap Delays Directing Plans For Two To Three Years To Find The Right Atmosphere",
+        "source": "Hindustan Times — Entertainment"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 18:46:26 +0530"
+  },
+  "zzxp2i": {
+    "id": "zzxp2i",
+    "type": "news",
+    "headline": "Will Trent Season 4 Recap: Everything to Remember Before Season 5",
+    "dek": "A comprehensive look back at the shocking twists, personal tragedies, and major character developments from Season 4 ahead of the ABC crime procedural's return.",
+    "entities": {
+      "people": [
+        "Jennie Richardson",
+        "Greg Germann",
+        "Raiany Silva",
+        "Ramón Rodríguez",
+        "Erika Christensen",
+        "Scott Foley",
+        "Yul Vazquez",
+        "Michaela Watkins",
+        "Mark-Paul Gosselaar",
+        "Julia Chan",
+        "John Ortiz",
+        "Mallory Jansen",
+        "Sonja Sohn",
+        "Iantha Richardson",
+        "DeVaughn Nixon",
+        "Ilfenesh Hadera",
+        "Jake McLaughlin",
+        "Kevin Daniels",
+        "Alexandra Metz"
+      ],
+      "titles": [
+        "Will Trent"
+      ]
+    },
+    "keywords": [
+      "Will Trent Season 4",
+      "Will Trent Season 5",
+      "Amanda Wagner Will Trent",
+      "Will Trent cast recap"
+    ],
+    "images": [
+      {
+        "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/180587_0064.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Will Trent Season 4 Recap: Everything to Remember Before Season 5",
+        "source": "Collider"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 13:03:18 GMT"
+  },
   "15frb96": {
     "id": "15frb96",
     "type": "news",
@@ -5192,150 +5393,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 01 Jan 2027 13:40:02 +0530"
-  },
-  "tldu4n": {
-    "id": "tldu4n",
-    "type": "news",
-    "headline": "PENTAGON Member Kino Shocks Supporters With Sudden Break Announcement",
-    "dek": "K-Pop star Kino startled followers globally with a message about halting his entertainment schedule, though the post turned out to be a clever New Year's Eve prank.",
-    "entities": {
-      "people": [
-        "Kino"
-      ],
-      "titles": [
-        "PENTAGON",
-        "Shine",
-        "Naughty Boy",
-        "Daisy",
-        "Coward",
-        "PENTAGON 10th Anniversary Tour 101010"
-      ]
-    },
-    "keywords": [
-      "PENTAGON Kino",
-      "Kino K-Pop idol",
-      "Kino entertainment activities",
-      "PENTAGON anniversary tour"
-    ],
-    "images": [
-      {
-        "url": "https://image.koreaboo.com/2026/12/PENTAGON-Kino-1-1.jpg",
-        "caption": "PENTAGON Member Kino Shocks Supporters With Sudden Break Announcement",
-        "source": "Koreaboo"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 08:03:33 +0000"
-  },
-  "1lu6gn1": {
-    "id": "1lu6gn1",
-    "type": "news",
-    "headline": "Pedro Pascal Fires Back at Online Trolls Over Box Office Performance of Drama Behemoth!",
-    "dek": "The actor took to social media to respond directly to users mocking the earnings of his recent feature film Behemoth!, directed by Tony Gilroy.",
-    "entities": {
-      "people": [
-        "Pedro Pascal",
-        "Tony Gilroy",
-        "Alex Serian",
-        "David Fear"
-      ],
-      "titles": [
-        "Behemoth!"
-      ]
-    },
-    "keywords": [
-      "Pedro Pascal Behemoth",
-      "Tony Gilroy drama film",
-      "Behemoth box office",
-      "Pedro Pascal Golden Globe nomination"
-    ],
-    "images": [
-      {
-        "url": "https://www.rollingstone.com/wp-content/uploads/2026/12/pedro-pascal-behemoth-haters.jpg?w=1600&#038;h=900&#038;crop=1",
-        "caption": "Pedro Pascal Fires Back at Online Trolls Over Box Office Performance of Drama Behemoth!",
-        "source": "Rolling Stone"
-      }
-    ],
-    "published": "2027-01-01T07:52:24Z"
-  },
-  "32ubv2": {
-    "id": "32ubv2",
-    "type": "news",
-    "headline": "Prime Video's 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
-    "dek": "An 8-part adaptation of Harlan Coben's young adult bestseller offers a gripping mystery and high school drama that makes for an ideal weekend watch.",
-    "entities": {
-      "people": [
-        "Greg MacArthur",
-        "Harlan Coben",
-        "Charlotte Coben",
-        "Jaden Michael",
-        "Constance Zimmer",
-        "Adrian Greensmith",
-        "Sage Linder",
-        "Samantha Bugliaro",
-        "Abby Corrigan",
-        "Steve Carell"
-      ],
-      "titles": [
-        "Shelter",
-        "Entourage",
-        "3 Body Problem",
-        "Crew Girl"
-      ]
-    },
-    "keywords": [
-      "Harlan Coben Shelter Prime Video",
-      "Jaden Michael Shelter series",
-      "Shelter TV show cast",
-      "Harlan Coben Shelter adaptation"
-    ],
-    "images": [
-      {
-        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/samantha-bugliaro-ashley-in-harlan-coben-s-shelter-18e62729aed77a00bea36e9176399d60.jpg?w=1600&amp;h=900&amp;fit=crop",
-        "caption": "Prime Video's 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
-        "source": "Screen Rant"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 07:45:21 GMT"
-  },
-  "ccwb4j": {
-    "id": "ccwb4j",
-    "type": "news",
-    "headline": "King Box Office Collections: Shah Rukh Khan starrer totals Rs 210 crore across its first eight days",
-    "dek": "The action-packed thriller starring Shah Rukh Khan and directed by Siddharth Anand reaches a notable milestone at the Indian box office.",
-    "entities": {
-      "people": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Siddharth Anand",
-        "Deepika Padukone",
-        "Anil Kapoor",
-        "Abhishek Bachchan",
-        "Jaideep Ahlawat",
-        "Raghav Juyal",
-        "Jackie Shroff",
-        "Arshad Warsi",
-        "Abhay Verma",
-        "Rani Mukerji",
-        "Kareena Kapoor Khan"
-      ],
-      "titles": [
-        "King"
-      ]
-    },
-    "keywords": [
-      "King film box office",
-      "Shah Rukh Khan King collection",
-      "King Rs 210 crore",
-      "Siddharth Anand King movie"
-    ],
-    "images": [
-      {
-        "url": "https://www.pinkvilla.com/images/2027-01/944490565_king-_3_-1.webp",
-        "caption": "King Box Office Collections: Shah Rukh Khan starrer totals Rs 210 crore across its first eight days",
-        "source": "Pinkvilla"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 12:41:00 +0530"
   },
   "19lrbaz": {
     "id": "19lrbaz",

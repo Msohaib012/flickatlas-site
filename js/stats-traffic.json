@@ -1,27 +1,27 @@
 {
   "connected": true,
-  "generated": "2027-01-02T12:55:46Z",
+  "generated": "2027-01-02T14:03:31Z",
   "realtime": {
-    "active_users": 15
+    "active_users": 12
   },
   "today": {
-    "users": 137,
-    "pageviews": 141,
-    "sessions": 138,
-    "avg_session_seconds": 5.6
+    "users": 158,
+    "pageviews": 161,
+    "sessions": 159,
+    "avg_session_seconds": 5.5
   },
   "last7": {
-    "users": 379,
-    "pageviews": 562,
-    "sessions": 399,
-    "avg_session_seconds": 22.6
+    "users": 400,
+    "pageviews": 582,
+    "sessions": 420,
+    "avg_session_seconds": 21.7
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 70,
-      "avg_time_seconds": 3.7
+      "views": 77,
+      "avg_time_seconds": 3.6
     },
     {
       "path": "/",
@@ -48,6 +48,12 @@
       "avg_time_seconds": 33.3
     },
     {
+      "path": "/person",
+      "title": "Actor & Filmmaker Profile | FlickAtlas",
+      "views": 12,
+      "avg_time_seconds": 2.9
+    },
+    {
       "path": "/episode-guides",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
       "views": 10,
@@ -58,12 +64,6 @@
       "title": "Dar-E-Nijaat Episode 41 — Watch Online on ARY Digital",
       "views": 10,
       "avg_time_seconds": 37.9
-    },
-    {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profile | FlickAtlas",
-      "views": 10,
-      "avg_time_seconds": 2.7
     },
     {
       "path": "/movies/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 373,
-      "users": 353
+      "sessions": 394,
+      "users": 374
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 17,
-      "users": 17
+      "sessions": 18,
+      "users": 18
     },
     {
       "source": "m.facebook.com",
@@ -119,23 +119,23 @@
   "countries": [
     {
       "country": "United States",
-      "users": 150
+      "users": 163
     },
     {
       "country": "China",
-      "users": 65
+      "users": 67
     },
     {
       "country": "Brazil",
-      "users": 33
+      "users": 37
+    },
+    {
+      "country": "United Kingdom",
+      "users": 28
     },
     {
       "country": "Pakistan",
       "users": 26
-    },
-    {
-      "country": "United Kingdom",
-      "users": 23
     },
     {
       "country": "Indonesia",
@@ -143,7 +143,7 @@
     },
     {
       "country": "Colombia",
-      "users": 11
+      "users": 12
     },
     {
       "country": "Argentina",
@@ -154,18 +154,18 @@
       "users": 9
     },
     {
-      "country": "Bangladesh",
-      "users": 8
+      "country": "Morocco",
+      "users": 9
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 334
+      "users": 355
     },
     {
       "device": "mobile",
-      "users": 45
+      "users": 46
     }
   ],
   "per_post": {}
