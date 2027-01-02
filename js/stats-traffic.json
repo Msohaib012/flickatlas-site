@@ -1,27 +1,27 @@
 {
   "connected": true,
-  "generated": "2027-01-02T08:36:11Z",
+  "generated": "2027-01-02T10:02:18Z",
   "realtime": {
-    "active_users": 7
+    "active_users": 12
   },
   "today": {
-    "users": 69,
-    "pageviews": 77,
-    "sessions": 70,
-    "avg_session_seconds": 7.8
+    "users": 86,
+    "pageviews": 93,
+    "sessions": 87,
+    "avg_session_seconds": 6.8
   },
   "last7": {
-    "users": 311,
-    "pageviews": 498,
-    "sessions": 330,
-    "avg_session_seconds": 26.7
+    "users": 328,
+    "pageviews": 514,
+    "sessions": 347,
+    "avg_session_seconds": 25.5
   },
   "top_pages": [
     {
       "path": "/person",
       "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 42,
-      "avg_time_seconds": 4.3
+      "views": 50,
+      "avg_time_seconds": 3.9
     },
     {
       "path": "/",
@@ -75,21 +75,21 @@
       "path": "/person",
       "title": "Actor & Filmmaker Profile | FlickAtlas",
       "views": 9,
-      "avg_time_seconds": 2.1
+      "avg_time_seconds": 2.3
     }
   ],
   "sources": [
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 308,
-      "users": 289
+      "sessions": 324,
+      "users": 305
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 12,
-      "users": 12
+      "sessions": 13,
+      "users": 13
     },
     {
       "source": "m.facebook.com",
@@ -119,15 +119,15 @@
   "countries": [
     {
       "country": "United States",
-      "users": 115
+      "users": 124
     },
     {
       "country": "China",
-      "users": 51
+      "users": 55
     },
     {
       "country": "Brazil",
-      "users": 29
+      "users": 30
     },
     {
       "country": "Pakistan",
@@ -139,7 +139,7 @@
     },
     {
       "country": "Indonesia",
-      "users": 16
+      "users": 19
     },
     {
       "country": "Colombia",
@@ -151,7 +151,7 @@
     },
     {
       "country": "Bangladesh",
-      "users": 7
+      "users": 8
     },
     {
       "country": "Morocco",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 267
+      "users": 284
     },
     {
       "device": "mobile",
