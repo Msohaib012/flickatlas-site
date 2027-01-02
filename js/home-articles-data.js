@@ -168,6 +168,46 @@ window.FA_HOME_ARTICLES = {
     ],
     "published": "Sat, 02 Jan 2027 06:15:20 GMT"
   },
+  "mzsxym": {
+    "id": "mzsxym",
+    "type": "news",
+    "headline": "Irandu Vaanam Shatters Records With Highest Second Friday Collection in Tamil Cinema History",
+    "dek": "Vishnu Vishal and Mamitha Baiju's romantic fantasy drama Irandu Vaanam sets a new benchmark in Kollywood by outperforming major blockbusters on its second Friday.",
+    "entities": {
+      "people": [
+        "Vishnu Vishal",
+        "Mamitha Baiju",
+        "Ram Kumar",
+        "Rajinikanth"
+      ],
+      "titles": [
+        "Irandu Vaanam",
+        "Jailer 2",
+        "2.0",
+        "Jailer",
+        "Ponniyin Selvan - Part 1",
+        "Vikram",
+        "Karuppu",
+        "Leo",
+        "Amaran",
+        "Darbar"
+      ]
+    },
+    "keywords": [
+      "Irandu Vaanam box office",
+      "Vishnu Vishal Mamitha Baiju film",
+      "Irandu Vaanam second Friday",
+      "Tamil cinema records"
+    ],
+    "images": [
+      {
+        "url": "https://cdn.sacnilk.com/image/news300/1000029447.jpg",
+        "caption": "Irandu Vaanam Shatters Records With Highest Second Friday Collection in Tamil Cinema History",
+        "source": "Sacnilk"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 06:14:29 +0000"
+  },
   "1yk6zn2": {
     "id": "1yk6zn2",
     "type": "news",
@@ -300,6 +340,111 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "2027-01-02T05:52:07Z"
+  },
+  "109ve3b": {
+    "id": "109ve3b",
+    "type": "news",
+    "headline": "The Grim Lover Episode 6 Delayed: Why Fans Have to Wait for the Next Installment",
+    "dek": "Fans of the Thai BL series The Grim Lover will have to wait a little longer for episode 6 as the makers announce a schedule shift over the holiday period.",
+    "entities": {
+      "people": [
+        "Pooh Krittin",
+        "Pavel Naret",
+        "Rafah",
+        "Reaper 14",
+        "Sibsi",
+        "Dr. Won",
+        "Chada",
+        "Oscar",
+        "Meggy",
+        "Alittlebixth",
+        "Pooh",
+        "Pavel"
+      ],
+      "titles": [
+        "The Grim Lover"
+      ]
+    },
+    "keywords": [
+      "The Grim Lover Episode 6",
+      "Pooh Pavel Thai BL",
+      "The Grim Lover Netflix release date",
+      "The Grim Lover ep 6 delayed"
+    ],
+    "images": [
+      {
+        "url": "https://images.filmibeat.com/img/2027/01/feature-2027-01-01t181837-928-90931798807734.jpg",
+        "caption": "The Grim Lover Episode 6 Delayed: Why Fans Have to Wait for the Next Installment",
+        "source": "FilmiBeat"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 11:15:14 +0530"
+  },
+  "6lsk5e": {
+    "id": "6lsk5e",
+    "type": "news",
+    "headline": "Steam Offers Free Cozy Train Simulator The Holiday Express for Limited Time",
+    "dek": "Valve's gaming platform is currently giving away Dovetail Games' holiday-themed title completely free of charge until January 4, 2027.",
+    "entities": {
+      "people": [
+        "Nicholas Becher"
+      ],
+      "titles": [
+        "The Holiday Express",
+        "Train Simulator",
+        "Train Simulator Classic"
+      ]
+    },
+    "keywords": [
+      "The Holiday Express Steam",
+      "Dovetail Games free train game",
+      "The Holiday Express free January 2027",
+      "Steam free cozy game"
+    ],
+    "images": [
+      {
+        "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-generic-blue-and-pink-background.jpg?w=1600&amp;h=900&amp;fit=crop",
+        "caption": "Steam Offers Free Cozy Train Simulator The Holiday Express for Limited Time",
+        "source": "Screen Rant"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 05:30:20 GMT"
+  },
+  "kk16fq": {
+    "id": "kk16fq",
+    "type": "news",
+    "headline": "EXID's Hani Wins Two Trophies at the 2026 KBS Drama Awards",
+    "dek": "Ahn Hee Yeon celebrated a major career milestone as her first starring role in a weekend serial earned her dual honors at the year-end ceremony.",
+    "entities": {
+      "people": [
+        "Hani",
+        "Ahn Hee Yeon",
+        "Ha Seok Jin",
+        "Park Yoo Na",
+        "Lee Kyung Hee",
+        "Han Gyu Rim",
+        "Han Gyeol",
+        "Kim Moo Jin"
+      ],
+      "titles": [
+        "Love On The Menu",
+        "EXID"
+      ]
+    },
+    "keywords": [
+      "Hani KBS Drama Awards",
+      "Love On The Menu drama",
+      "EXID Hani acting awards",
+      "Ahn Hee Yeon Love On The Menu"
+    ],
+    "images": [
+      {
+        "url": "https://www.allkpop.com/upload/2027/01/content/010914/web_data/_1798812903_hn-hdr.jpg",
+        "caption": "EXID's Hani Wins Two Trophies at the 2026 KBS Drama Awards",
+        "source": "allkpop"
+      }
+    ],
+    "published": "Sat, 02 Jan 2027 00:00:00 EST"
   },
   "1bi06wy": {
     "id": "1bi06wy",
@@ -5244,178 +5389,6 @@ window.FA_HOME_ARTICLES = {
       }
     ],
     "published": "Fri, 01 Jan 2027 01:01:00 +0000"
-  },
-  "9vm7de": {
-    "id": "9vm7de",
-    "type": "news",
-    "headline": "Crude Markets Experience Sharp Surge Following Renewed War Apprehensions",
-    "dek": "Global oil benchmarks climb significantly as security officials confer on upcoming actions regarding the Iran conflict, compounding pressures from regional shipping disruptions.",
-    "entities": {
-      "people": [
-        "Donald Trump",
-        "Ole Hansen",
-        "Priyanka Sachdeva"
-      ],
-      "titles": []
-    },
-    "keywords": [
-      "oil prices surge 2027",
-      "Brent crude January 2027",
-      "oil prices Iran war",
-      "oil prices Stait of Hormuz"
-    ],
-    "images": [
-      {
-        "url": "https://i.dawn.com/large/2026/07/13120010d68cece.webp",
-        "caption": "Crude Markets Experience Sharp Surge Following Renewed War Apprehensions",
-        "source": "Dawn — Images/ICON"
-      }
-    ],
-    "published": "Fri, 01 Jan 2027 05:57:41 +0500"
-  },
-  "1a5v4iy": {
-    "id": "1a5v4iy",
-    "type": "news",
-    "headline": "Pirates Of The Caribbean 6: Johnny Depp In Talks To Return As Jack Sparrow Alongside Margot Robbie",
-    "dek": "Disney is reportedly developing Pirates Of The Caribbean 6, with Margot Robbie slated to headline the film while Johnny Depp is in talks to return as Captain Jack Sparrow in a supporting capacity.",
-    "entities": {
-      "people": [
-        "Johnny Depp",
-        "Margot Robbie",
-        "Jerry Bruckheimer",
-        "Christina Hodson",
-        "Amber Heard",
-        "Orlando Bloom",
-        "Keira Knightley"
-      ],
-      "titles": [
-        "Pirates of the Caribbean 6",
-        "Pirates of the Caribbean: Dead Men Tell No Tales",
-        "The Curse of the Black Pearl",
-        "Birds of Prey",
-        "Ebenezer"
-      ]
-    },
-    "keywords": [
-      "Pirates Of The Caribbean 6",
-      "Johnny Depp Jack Sparrow",
-      "Margot Robbie Pirates movie",
-      "Jerry Bruckheimer"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156744314,thumbsize-753169,width-1280,height-720,resizemode-75/156744314.jpg",
-        "caption": "Pirates Of The Caribbean 6: Johnny Depp In Talks To Return As Jack Sparrow Alongside Margot Robbie",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2027-01-01T00:52:45Z"
-  },
-  "1ezw692": {
-    "id": "1ezw692",
-    "type": "news",
-    "headline": "2026 MBC Drama Awards Winners: Ji Sung Secures Daesang and Perfect Crown Named Drama of the Year",
-    "dek": "The 2026 MBC Drama Awards recognized the finest talents in Korean television during a star-studded ceremony in Seoul, with major victories for Ji Sung, IU, and Byeon Woo-Seok.",
-    "entities": {
-      "people": [
-        "Ji Sung",
-        "IU",
-        "Byeon Woo-Seok",
-        "Kim Sung Joo",
-        "Lee Se Young",
-        "Kong Hyo Jin",
-        "Seo Hyun Jin",
-        "Yoo Yeon Seok",
-        "Park Se Young",
-        "Hahm Eun Jung",
-        "Yoon Sun Woo",
-        "Park Hee Soon",
-        "Choi Bool Am",
-        "Oh Se Young",
-        "Jung Jun Won",
-        "Chae Jong Hyeop",
-        "Han Go Eun",
-        "Park Gun Il",
-        "Lee Hak Joo",
-        "Baek Jin Hee",
-        "Choi Woo Sung",
-        "Kim Tae Young",
-        "Oh Ye Ju",
-        "Shin Ha Kyun",
-        "Oh Jung Se",
-        "Heo Sung Tae",
-        "Son Tae Jin",
-        "Lee Bo Young",
-        "Jiyu",
-        "Woosung"
-      ],
-      "titles": [
-        "The Judge Returns",
-        "Perfect Crown",
-        "A Bona Fide Killer",
-        "The Perfect Lie",
-        "Family Register",
-        "First Man",
-        "In Your Radiant Season",
-        "Fifties Professionals"
-      ]
-    },
-    "keywords": [
-      "2026 MBC Drama Awards",
-      "Ji Sung Daesang",
-      "The Judge Returns",
-      "Perfect Crown Drama of the Year"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156743693,thumbsize-229482,width-1280,height-720,resizemode-75/156743693.jpg",
-        "caption": "2026 MBC Drama Awards Winners: Ji Sung Secures Daesang and Perfect Crown Named Drama of the Year",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2027-01-01T00:52:45Z"
-  },
-  "1wrse4b": {
-    "id": "1wrse4b",
-    "type": "news",
-    "headline": "Allu Arjun and Atlee Sci-Fi Feature Raaka Reportedly Pushed to 2028 Amid Production and VFX Delays",
-    "dek": "The high-profile collaboration between actor Allu Arjun and director Atlee is facing a schedule adjustment, with industry reports indicating a shift to 2028 due to expansive visual effects requirements and remaining principal photography.",
-    "entities": {
-      "people": [
-        "Allu Arjun",
-        "Atlee",
-        "Deepika Padukone",
-        "Janhvi Kapoor",
-        "Mrunal Thakur",
-        "Mimansa Shekhar"
-      ],
-      "titles": [
-        "Raaka",
-        "Spirit",
-        "Pursuit Of Jade",
-        "The Early Spring",
-        "Sunshine Through The Rain",
-        "Teach You A Lesson",
-        "100 Days Of Deception",
-        "Perfect Crown",
-        "Bloodhounds 2",
-        "Dhadkan Teri"
-      ]
-    },
-    "keywords": [
-      "Raaka film",
-      "Allu Arjun Atlee Raaka",
-      "Raaka release date 2028",
-      "Raaka budget VFX delay"
-    ],
-    "images": [
-      {
-        "url": "https://images.timesnownews.com/thumb/msid-156744491,thumbsize-815251,width-1280,height-720,resizemode-75/156744491.jpg",
-        "caption": "Allu Arjun and Atlee Sci-Fi Feature Raaka Reportedly Pushed to 2028 Amid Production and VFX Delays",
-        "source": "Times Now — Entertainment"
-      }
-    ],
-    "published": "2027-01-01T00:52:45Z"
   },
   "19lrbaz": {
     "id": "19lrbaz",

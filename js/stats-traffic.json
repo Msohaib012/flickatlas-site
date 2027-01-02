@@ -1,33 +1,33 @@
 {
   "connected": true,
-  "generated": "2027-01-02T07:05:43Z",
+  "generated": "2027-01-02T07:57:01Z",
   "realtime": {
-    "active_users": 4
+    "active_users": 9
   },
   "today": {
-    "users": 33,
-    "pageviews": 41,
-    "sessions": 34,
-    "avg_session_seconds": 10.5
+    "users": 56,
+    "pageviews": 64,
+    "sessions": 57,
+    "avg_session_seconds": 8.6
   },
   "last7": {
-    "users": 275,
-    "pageviews": 462,
-    "sessions": 294,
-    "avg_session_seconds": 29.3
+    "users": 298,
+    "pageviews": 485,
+    "sessions": 317,
+    "avg_session_seconds": 27.6
   },
   "top_pages": [
+    {
+      "path": "/person",
+      "title": "Actor & Filmmaker Profiles | FlickAtlas",
+      "views": 34,
+      "avg_time_seconds": 4.5
+    },
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
       "views": 28,
       "avg_time_seconds": 146.7
-    },
-    {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 21,
-      "avg_time_seconds": 4.3
     },
     {
       "path": "/news/",
@@ -82,14 +82,14 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 272,
-      "users": 253
+      "sessions": 295,
+      "users": 276
     },
     {
       "source": "(not set)",
       "medium": "(not set)",
-      "sessions": 11,
-      "users": 11
+      "sessions": 12,
+      "users": 12
     },
     {
       "source": "m.facebook.com",
@@ -119,23 +119,23 @@
   "countries": [
     {
       "country": "United States",
-      "users": 101
+      "users": 112
     },
     {
       "country": "China",
-      "users": 44
+      "users": 47
     },
     {
       "country": "Brazil",
-      "users": 27
+      "users": 29
     },
     {
       "country": "Pakistan",
-      "users": 20
+      "users": 22
     },
     {
       "country": "United Kingdom",
-      "users": 18
+      "users": 20
     },
     {
       "country": "Indonesia",
@@ -143,25 +143,25 @@
     },
     {
       "country": "Colombia",
-      "users": 9
+      "users": 10
     },
     {
       "country": "Argentina",
-      "users": 7
+      "users": 8
     },
     {
       "country": "Bangladesh",
       "users": 7
     },
     {
-      "country": "India",
-      "users": 6
+      "country": "Morocco",
+      "users": 7
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "users": 231
+      "users": 254
     },
     {
       "device": "mobile",
