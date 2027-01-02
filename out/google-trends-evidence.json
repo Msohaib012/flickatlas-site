@@ -1,8 +1,859 @@
 {
  "source": "google-rss",
- "checked_at": "2027-01-02T10:02:06.324431Z",
+ "checked_at": "2027-01-02T12:02:19.019705Z",
  "status": "ok",
  "items": [
+  {
+   "q": "brow",
+   "traffic": "10000+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
+     "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
+    },
+    {
+     "title": "Warriors GM Dunleavy rips Kristaps Porziņģis for ‘lowbrow move,’ Porziņģis fires back",
+     "url": "https://www.nbcsports.com/nba/news/warriors-gm-dunleavy-rips-kristaps-porzingis-for-lowbrow-move-porzingis-fires-back"
+    },
+    {
+     "title": "Warriors' Dunleavy Slams Kristaps Porzingis for 'Low-Brow Move,' NBA Vet Responds to Viral Video",
+     "url": "https://bleacherreport.com/articles/25551863-warriors-dunleavy-slams-kristaps-porzingis-low-brow-move-nba-vet-responds-viral-video"
+    }
+   ]
+  },
+  {
+   "q": "brighton vs man utd",
+   "traffic": "2000+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+    },
+    {
+     "title": "Brighton vs Man Utd LIVE! Premier League score updates, news, prediction and line-ups",
+     "url": "https://www.skysports.com/football/live-blog/13610875/brighton-vs-man-utd-live-premier-league-score-updates-news-prediction-and-line-ups"
+    },
+    {
+     "title": "Brighton vs. Man Utd—Preview, Predictions: Red Devils Resurgence Tested by High-Flying Seagulls",
+     "url": "https://www.si.com/soccer/brighton-vs-man-utd-preview-predictions-1-2-27"
+    }
+   ]
+  },
+  {
+   "q": "cagliari - genoa",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Cagliari-Genoa, le formazioni ufficiali: Pisacane con Sugamele, De Rossi lancia Lucca",
+     "url": "https://www.gazzetta.it/calcio/fantanews/02-01-2027/cagliari-genoa-le-formazioni-ufficiali-tutti-i-titolari.shtml"
+    },
+    {
+     "title": "Serie A: Cagliari-Genoa, out Mina, Nzola e Kevin Carlos: i convocati",
+     "url": "https://m.dongqiudi.com/it/article/100114956"
+    },
+    {
+     "title": "Dove vedere Cagliari-Genoa in tv? Dazn o Sky, orario",
+     "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2027/01/02-153622228/dove_vedere_cagliari-genoa_in_tv_dazn_o_sky_orario"
+    }
+   ]
+  },
+  {
+   "q": "cagliari vs genoa",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Preview: Cagliari vs Genoa - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html"
+    },
+    {
+     "title": "Cagliari vs Genoa: Italian Serie A stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c6vgg10w5wnwt"
+    },
+    {
+     "title": "Watch Cagliari vs Genoa live today: TV channel and streaming details",
+     "url": "https://www.goal.com/en-us/news/watch-cagliari-vs-genoa-live-today-tv-channel-and-streaming-details/blt1fed0d8c034c6703"
+    }
+   ]
+  },
+  {
+   "q": "pittsburgh",
+   "traffic": "500+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "Seven people, including juvenile, shot during New Year's party in Pittsburgh",
+     "url": "https://www.wtae.com/article/five-people-shot-in-marshall-shadeland-pittsburgh-police-investigating/74826153"
+    },
+    {
+     "title": "7 people shot outside of hookah lounge in Marshall-Shadeland",
+     "url": "https://triblive.com/local/7-people-shot-outside-of-hookah-lounge-in-marshall-shadeland/"
+    },
+    {
+     "title": "7 people injured in shooting outside Pittsburgh hookah lounge on New Year's Day: Police",
+     "url": "https://abcnews.com/US/7-people-injured-shooting-pittsburgh-hookah-lounge-new/story?id=139298945"
+    }
+   ]
+  },
+  {
+   "q": "ap",
+   "traffic": "100+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "The new faces of American populism",
+     "url": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1"
+    },
+    {
+     "title": "‘Antsy’ Democrats hit unexpected roadblock before new Congress is sworn in",
+     "url": "https://www.the-independent.com/news/world/americas/us-politics/new-congress-2027-sworn-in-when-democrats-apartments-b3111095.html"
+    },
+    {
+     "title": "Democratic ‘blue tsunami’ sends ‘unvetted’ lawmakers to Congress next week — including one who had to Google his salary",
+     "url": "https://nypost.com/2026/12/27/us-news/democratic-blue-tsunami-sends-unvetted-lawmakers-to-congress-next-week-including-one-who-had-to-google-his-salary/"
+    }
+   ]
+  },
+  {
+   "q": "bbc news",
+   "traffic": "1000+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "David Miliband: 2027 'shaping up to be year of living dangerously'",
+     "url": "https://www.bbc.com/news/articles/cr8661pglw9go"
+    },
+    {
+     "title": "Benitez appointed new Ipswich boss",
+     "url": "https://www.bbc.com/sport/football/articles/c9m22yp3gm28o"
+    },
+    {
+     "title": "Rafa Benitez appointed Ipswich manager on contract until 2029 following Gary O'Neil sacking",
+     "url": "https://www.skysports.com/football/news/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking"
+    }
+   ]
+  },
+  {
+   "q": "xbox games",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "20 Xbox Game Pass Titles To Get Excited About In 2027",
+     "url": "https://www.purexbox.com/features/20-xbox-game-pass-titles-to-get-excited-about-in-2027"
+    },
+    {
+     "title": "Xbox Reveals Eight Games Coming in January 2027",
+     "url": "https://cwibc.co.id/en/xbox-january-2027-game-releases"
+    },
+    {
+     "title": "Xbox Game Pass January 2027: Witchbrook and Tropico 7 Require Ultimate or PC Game Pass for Day-One Access",
+     "url": "https://windowsforum.com/news/xbox-game-pass-january-2027-witchbrook-and-tropico-7-require-ultimate-or-pc-game-pass-for-day-one-access.459396/"
+    }
+   ]
+  },
+  {
+   "q": "reuters",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
+     "url": "https://apnews.com/article/netherlands-fireworks-ban-new-year-2c926c1f5ce75e47b445e3892659d885"
+    },
+    {
+     "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban"
+    },
+    {
+     "title": "One dead, hundreds arrested in first New Year of fireworks ban",
+     "url": "https://www.dutchnews.nl/2027/01/one-dead-dozens-arrested-in-first-new-year-under-fireworks-ban/"
+    }
+   ]
+  },
+  {
+   "q": "ben shelton",
+   "traffic": "200+",
+   "geo": "US",
+   "trending_started_at": "2027-01-02T11:00:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=US",
+   "news": [
+    {
+     "title": "United Cup 2027 Aussie Summer Activities | United Cup | Tennis",
+     "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-aussie-summer-activities"
+    },
+    {
+     "title": "Coco Gauff And Ben Shelton Lead Team USA’s Bid For Third United Cup",
+     "url": "https://www.forbes.com/sites/merlisalawrencecorbett/2026/12/31/coco-gauff-and-ben-shelton-lead-team-usas-bid-for-third-united-cup/"
+    },
+    {
+     "title": "Coco Gauff confident off-season tweaks to game ‘will pay off’",
+     "url": "https://sports.inquirer.net/713464/coco-gauff-confident-off-season-tweaks-to-game-will-pay-off"
+    }
+   ]
+  },
+  {
+   "q": "love and war",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "‘Do You Love Me Like A Dog’: Alia Bhatt sets the stage ablaze in ‘Love & War’ song",
+     "url": "https://www.telegraphindia.com/entertainment/do-you-love-me-like-a-dog-alia-bhatt-sets-the-stage-ablaze-in-love-war-song/cid/2197232"
+    },
+    {
+     "title": "Alia Bhatt dons retro cabaret look in first song ‘Do You Love Me Like A Dog’ from ‘Love & War’",
+     "url": "https://www.aninews.in/news/entertainment/bollywood/alia-bhatt-dons-retro-cabaret-look-in-first-song-8216do-you-love-me-like-a-dog8217-from-8216love-amp-war821720270102142100/"
+    },
+    {
+     "title": "\"Cringe\": Internet Divided Over Do You Love Me Like A Dog From Love & War",
+     "url": "https://www.ndtv.com/entertainment/love-war-song-do-you-love-me-like-a-dog-sparks-mixed-reaction-internet-calls-it-cringe-12541626"
+    }
+   ]
+  },
+  {
+   "q": "oman",
+   "traffic": "2000+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Prime Minister expresses deep concern over recent developments in West Asia; urges restraint, dialogue and diplomacy",
+     "url": "https://www.narendramodi.in/prime-minister-expresses-deep-concern-over-recent-developments-in-west-asia-urges-restraint-dialogue-and-diplomacy-2nd-january-2027-611667"
+    },
+    {
+     "title": "PM Modi expresses concern over renewed West Asia attacks, to chair CCS meeting",
+     "url": "https://government.economictimes.indiatimes.com/news/governance/pm-modi-expresses-concern-over-renewed-west-asia-attacks-to-chair-ccs-meeting/137242036"
+    },
+    {
+     "title": "India reviews West Asia situation after U.S.-Israel strikes; PM says ready to contribute to peace efforts",
+     "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece"
+    }
+   ]
+  },
+  {
+   "q": "വിജയ് ഹസാരെ ട്രോഫി",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "സിലക്ടർമാരെ കാണൂ... അഞ്ചാം സെഞ്ചറിയുമായി 6 ഏകദിനങ്ങൾ മാത്രം കളിച്ച ഇന്ത്യൻ താരം; റെക്കോർഡ്",
+     "url": "https://www.manoramaonline.com/sports/cricket/2027/01/02/yashasvi-jaiswal-scores-5th-century-in-2026-27-vijay-hazare-trophy-equals-record-of-most-centuries-in-one-edition.html"
+    },
+    {
+     "title": "ലോകകപ്പിൽ അവനില്ലെങ്കിൽ അത് ഇന്ത്യൻ ക്രിക്കറ്റിനോട് ചെയ്യുന്ന അനീതിയാവും: മുൻ ഇന്ത്യൻ നായകൻ",
+     "url": "https://chandrikadaily.com/dilip-vengsarkar-wants-yashasvi-jaiswal-to-be-a-must-have-in-indias-squad-for-the-2027-odi-world-cup.html"
+    },
+    {
+     "title": "വിജയ് ഹസാരെ ട്രോഫി: അഞ്ചാം സെഞ്ചുറിയുമായി ജയ്‌സ്വാൾ റെക്കോഡിനൊപ്പം, സെമി കളിക്കില്ല",
+     "url": "https://www.southlive.in/jaiswal-departs-50-runs-shy-of-a-historic-milestone-after-hitting-his-fifth-century-he-will-miss-the-semi-final/"
+    }
+   ]
+  },
+  {
+   "q": "बुलडोज़र",
+   "traffic": "100+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "भोपाल- बुलडोजर एक्शन पर रो पड़ीं महिलाएं: बोलीं- रहने की जगह नहीं, अब कहां जाएंगे; 24 निर्माण टूटे, 24 और ट...",
+     "url": "https://www.bhaskar.com/g/local/mp/bhopal/news/bhopal-shahpura-encroachment-removal-anti-encroachment-drive-140167678.html"
+    },
+    {
+     "title": "एमपी: कहीं दुकानें टूटीं तो कहीं उजड़े घर, भोपाल में 30 एकड़ सरकारी जमीन खाली कराने पहुंचा प्रशासन",
+     "url": "https://www.amarujala.com/madhya-pradesh/bhopal/bhopal-danapani-encroachment-demolition-48-structures-1500-police-personnel-2027-01-02"
+    },
+    {
+     "title": "भोपाल में 'दानापानी सब्जी फार्म' क्षेत्र में चला बुलडोजर, अतिक्रमण विरोधी अभियान जारी",
+     "url": "https://www.bhaskarhindi.com/other/sarkar-hum-gareebon-ke-saath-kya-kar-rahi-hai-danapani-sabzi-farm-kshetra-chala-bulldozer-1415747"
+    }
+   ]
+  },
+  {
+   "q": "brighton vs man utd",
+   "traffic": "10000+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:30:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Brighton vs Man Utd LIVE! Premier League score updates, news, prediction and line-ups",
+     "url": "https://www.skysports.com/football/live-blog/13610875/brighton-vs-man-utd-live-premier-league-score-updates-news-prediction-and-line-ups"
+    },
+    {
+     "title": "Brighton v Manchester United: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates"
+    },
+    {
+     "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+    }
+   ]
+  },
+  {
+   "q": "പശ്ചിമേഷ്യ",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:30:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "പശ്ചിമേഷ്യൻ സംഘർഷം; നോർക്ക റൂട്ട്‌സ് അടിയന്തര ഹെൽപ് ലൈനുകൾ തുറന്നു | Kerala opens emergency helplines for Gulf region",
+     "url": "https://www.mathrubhumi.com/news/kerala/kerala-opens-emergency-helplines-gulf-region-hsnrlf6m"
+    },
+    {
+     "title": "പശ്ചിമേഷ്യൻ സംഘർഷം; ഗൾഫ് മലയാളികൾക്കായി കേരള ഹൗസിൽ കൺട്രോൾ റൂം തുറന്നു",
+     "url": "https://www.kairalinewsonline.com/ml/news/kerala/kerala-control-room-gulf-malayalis-west-asia-conflict-ayb1/"
+    },
+    {
+     "title": "പശ്ചിമേഷ്യൻ സംഘർഷം: പ്രവാസികൾക്ക് സഹായവുമായി നോർക്ക; അടിയന്തര ഹെൽപ്പ് ലൈൻ നമ്പറുകൾ അറിയാം",
+     "url": "https://www.mediaoneonline.com/kerala/west-asia-conflict-349822"
+    }
+   ]
+  },
+  {
+   "q": "sydney thunder vs perth scorchers standings",
+   "traffic": "20000+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Big Bash Tips Matches 21 and 22: Big runs at Showground and keep on with Short",
+     "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html"
+    },
+    {
+     "title": "Thunder's squad confirmed for Welcome Match",
+     "url": "https://www.sydneythunder.com.au/news/4629908/thunders-squad-confirmed-for-welcome-match"
+    },
+    {
+     "title": "Scorchers eye Thunder Redemption",
+     "url": "https://www.perthscorchers.com.au/news/4629930/scorchers-eye-thunder-redemption"
+    }
+   ]
+  },
+  {
+   "q": "ಕರ್ನಾಟಕ ಸರ್ಕಾರ",
+   "traffic": "200+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "'Centre giving only 12 pc of drought relief sought, injustice to Karnataka farmers': DK Shivakumar slams Centre over lack of sufficient funding for drought relief",
+     "url": "https://english.publictv.in/centre-giving-only-12-pc-of-drought-relief-sought-injustice-to-karnataka-farmers-dk-shivakumar-slams-centre-over-lack-of-sufficient-funding-for-drought-relief/"
+    }
+   ]
+  },
+  {
+   "q": "cagliari vs genoa",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "Watch Cagliari vs Genoa live today: TV channel and streaming details",
+     "url": "https://www.goal.com/en-in/news/watch-cagliari-vs-genoa-live-today-tv-channel-and-streaming-details/blt1fed0d8c034c6703"
+    },
+    {
+     "title": "Preview: Cagliari vs Genoa - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html"
+    },
+    {
+     "title": "Johan Vásquez Kicks Off the Year for Mexicans in Europe Against Cagliari: Can Genoa Snag a Win?",
+     "url": "https://www.soyfutbol.com/en/leagues/johan-vasquez-kicks-off-the-year-for-mexicans-in-europe-against-cagliari-can-genoa-snag-a-win-20270101-0059.html"
+    }
+   ]
+  },
+  {
+   "q": "चोरी",
+   "traffic": "500+",
+   "geo": "IN",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
+   "news": [
+    {
+     "title": "बूंदी में शोरूम की छत से कॉपर वायर चोरी: सीसीटीवी में दिखा चोर; लगातार चोरी से व्यापारियों में नाराजगी",
+     "url": "https://www.bhaskar.com/local/rajasthan/bundi/news/bundi-showroom-copper-wire-theft-cctv-footage-traders-protest-140175126.html"
+    },
+    {
+     "title": "पटना: ट्रकों से डीजल चोरी, लाखों की ठगी",
+     "url": "https://www.prabhatkhabar.com/state/bihar/patna/thieves-steal-thousands-of-liters-of-diesel-from-trucks-in-patna"
+    },
+    {
+     "title": "घर में चोरी का खुलासा नहीं हुआ तो SP ऑफिस पहुंचा युवक, खुद को आग लगाकर दौड़ने लगा",
+     "url": "https://www.aajtak.in/uttar-pradesh/story/hamirpur-youth-sets-himself-on-fire-outside-sp-office-lclcn-strc-2736962-2027-01-02"
+    }
+   ]
+  },
+  {
+   "q": "harrison neal contract terminated",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "A Further Update from Fleetwood Town",
+     "url": "https://www.fleetwoodtownfc.com/a-further-update-from-fleetwood-town/"
+    },
+    {
+     "title": "Fleetwood say Neal sacked for ‘discriminatory behaviour’; Calvert-Lewin on death threats – matchday live",
+     "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live"
+    },
+    {
+     "title": "Harrison Neal: Cheltenham sign midfielder after Fleetwood terminate contract",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6jddznvk0k4o"
+    }
+   ]
+  },
+  {
+   "q": "tom parker bowles",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Queen Camilla’s Ex-DIL Spills on Prince Harry & William’s Wedding Antics",
+     "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/queen-camilla-ex-dil-spills-151215147.html"
+    },
+    {
+     "title": "Princes William and Harry were the last ones partying at Queen Camilla's son's wedding – exclusive",
+     "url": "https://www.hellomagazine.com/royalty/943655/prince-william-harry-sara-parker-bowles-wedding/"
+    },
+    {
+     "title": "Prince William and Prince Harry Convinced Royal Wedding DJ to “Keep Going” After The Bride and Groom Left",
+     "url": "https://www.marieclaire.com/celebrity/royals/prince-william-harry-royal-wedding-dj-after-party/"
+    }
+   ]
+  },
+  {
+   "q": "ayr races inspection",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Saturday blog: latest weather drama sees Ayr face 10am inspection│clerk of course 'hopeful' racing will go ahead",
+     "url": "https://www.racingpost.com/news/jump-racing/saturday-blog-latest-weather-drama-sees-ayr-face-10am-inspectionclerk-of-course-hopeful-racing-will-go-ahead-rpzwp2d2HwRY/"
+    },
+    {
+     "title": "Latest weather news, inspections and abandonments: Ayr and Fakenham inspect",
+     "url": "https://www.sportinglife.com/racing/news/latest-weather-news-inspections-and-abandonments-ayr-and-fakenham-inspect/236371"
+    },
+    {
+     "title": "Major ITV Racing fixture worth £260,000 CANCELLED a day early in Storm Eric chaos",
+     "url": "https://www.thesun.co.uk/sport/41578155/itv-racing-fixture-inspection-storm-eric/"
+    }
+   ]
+  },
+  {
+   "q": "raul cimas",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": []
+  },
+  {
+   "q": "luke shaw",
+   "traffic": "2000+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo"
+    },
+    {
+     "title": "Man United latest: Maguire and Shaw face uncertain futures as Pochettino reveals contract update",
+     "url": "https://www.independent.co.uk/sport/football/brighton-man-utd-live-stream-score-premier-league-b3111089.html"
+    },
+    {
+     "title": "Pochettino: Shaw has amazing quality",
+     "url": "https://www.manutd.com/en/news/pochettino-shaw-has-amazing-quality"
+    }
+   ]
+  },
+  {
+   "q": "cinderford",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Cinderford man, 84, killed in house fire named by family",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyyq8kpexvo"
+    },
+    {
+     "title": "Tribute to 84-year-old man who died after Cinderford house fire",
+     "url": "https://www.itv.com/news/westcountry/2027-01-02/tribute-to-84-year-old-man-who-died-after-cinderford-house-fire"
+    },
+    {
+     "title": "Man dies after Forest of Dean house fire as 'loud bangs' heard",
+     "url": "https://www.gloucestershirelive.co.uk/news/regional-news/man-dies-after-forest-dean-11294557"
+    }
+   ]
+  },
+  {
+   "q": "cagliari vs genoa",
+   "traffic": "200+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Cagliari vs Genoa: Italian Serie A stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/c6vgg10w5wnwt"
+    },
+    {
+     "title": "Preview: Cagliari vs Genoa - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html"
+    },
+    {
+     "title": "Cagliari vs Genoa Prediction, Betting Tips, Lineups & Odds | 02 Jan 2027",
+     "url": "https://www.sportsgambler.com/betting-tips/football/cagliari-vs-genoa-prediction-lineups-odds-2027-01-02/"
+    }
+   ]
+  },
+  {
+   "q": "itfc",
+   "traffic": "500+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "How many signings? What to expect from Ipswich as the January transfer window opens",
+     "url": "https://www.eadt.co.uk/sport/26857632.ipswich-town---expect-january-2027-transfer-window/"
+    },
+    {
+     "title": "\"I don't want to lose anybody,\" says McGrath ahead of January transfer window opening",
+     "url": "https://www.halifaxcourier.co.uk/sport/football/i-dont-want-to-lose-anybody-says-mcgrath-ahead-of-january-transfer-window-opening-9530700"
+    },
+    {
+     "title": "Ipswich Town new signings January 2027: Full list of confirmed transfers in and out, plus net spend",
+     "url": "https://www.sportsmole.co.uk/football/ipswich-town/transfer-talk/feature/ipswich-town-new-signings-january-2027-all-confirmed-ins-and-outs_612250.html"
+    }
+   ]
+  },
+  {
+   "q": "climbing",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "Deafblind mountaineer in race against time to climb Everest",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr15q2gqyo"
+    },
+    {
+     "title": "Climbing legends witness China's ascent",
+     "url": "https://www.chinadaily.com.cn/a/202701/02/WS6b387d05e4b03ebf851a5a3c.html"
+    },
+    {
+     "title": "Climbing Growth in China and Everest Challenge Gain Attention",
+     "url": "https://beritajejaring.co.id/en/climbing-growth-everest-challenge"
+    }
+   ]
+  },
+  {
+   "q": "rupaul's drag race",
+   "traffic": "100+",
+   "geo": "GB",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
+   "news": [
+    {
+     "title": "From Columbus to 'RuPaul's Drag Race': Ohio performer uses new platform for advocacy",
+     "url": "https://abc6onyourside.com/news/local/from-columbus-to-rupauls-drag-race-ohio-performer-uses-new-platform-for-advocacy-the-girl-named-jack-jaevohn-bradley-house-bill-429"
+    },
+    {
+     "title": "Ohio Drag Performer Joins RuPauls Drag Race Season 19",
+     "url": "https://beritajejaring.co.id/en/ohio-drag-performer-season-19"
+    },
+    {
+     "title": "Columbus Performer Joins RuPauls Drag Race Season 19",
+     "url": "https://www.limapagi.id/en/columbus-performer-drag-race-season-19"
+    }
+   ]
+  },
+  {
+   "q": "tanveer sangha",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T11:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Thunder pull off breathtaking catch in massive BBL win over Scorchers",
+     "url": "https://www.abc.net.au/news/2026-12-31/bbl-sydney-thunder-perth-scorcher-tanveer-sangha-catch/107546716"
+    },
+    {
+     "title": "[WATCH] Tanveer Sangha completes stunning relay catch to dismiss Cooper Connolly in BBL 2026-27",
+     "url": "https://www.crictracker.com/social-tracker-cricket/watch-tanveer-sangha-completes-stunning-relay-catch-to-dismiss-cooper-connolly-in-bbl-2026-27-9363/"
+    },
+    {
+     "title": "Forehead, then fingertips: Tanveer Sangha's freak rebound catch sends Cooper Connolly packing",
+     "url": "https://www.wisden.com/series/big-bash-league-2026-27/cricket-news/forehead-then-fingertips-tanveer-sanghas-freak-rebound-catch-sends-cooper-connolly-packing"
+    }
+   ]
+  },
+  {
+   "q": "brighton vs man utd",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T11:30:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Brighton v Manchester United: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates"
+    },
+    {
+     "title": "Brighton vs Man United LIVE: Premier League score, updates and commentary",
+     "url": "https://www.espn.com.au/football/story/_/id/50943851/brighton-hove-albion-manchester-united-live-premier-league-updates"
+    },
+    {
+     "title": "'They don't deserve to be there!' - Fabian Hurzeler defends 15th-placed Man Utd and praises Mauricio Pochettino before Amex clash",
+     "url": "https://www.goal.com/en-au/news/fabian-hurzeler-defends-man-utd-praises-mauricio-pochettino-brighton/bltc4d8b9ce8957a92f"
+    }
+   ]
+  },
+  {
+   "q": "rafa benitez",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T11:20:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Benitez appointed new Ipswich boss",
+     "url": "https://www.bbc.com/sport/football/articles/c9m22yp3gm28o"
+    },
+    {
+     "title": "Rafa Benitez appointed Ipswich manager on contract until 2029 following Gary O'Neil sacking",
+     "url": "https://www.skysports.com/football/news/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking"
+    },
+    {
+     "title": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
+     "url": "https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job"
+    }
+   ]
+  },
+  {
+   "q": "sydney thunder vs perth scorchers standings",
+   "traffic": "10000+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "'Absolute flogging': Defending champs humiliated as Thunder deliver brutal 88-run statement",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/thunder-v-scorchers-live/1t2wcbywpdh161uvggsuouva6x"
+    },
+    {
+     "title": "Scorchers eye Thunder Redemption",
+     "url": "https://www.perthscorchers.com.au/news/4629930/scorchers-eye-thunder-redemption"
+    },
+    {
+     "title": "Sydney Thunder v Perth Scorchers: match preview",
+     "url": "https://www.cricket.com.au/news/4629844/big-bash-league-bbl16-match-preview-sydney-thunder-v-perth-scorchers-engie-stadium-team-news-how-to-watch-broadcast-get-tickets-final-xi-morris-sams-beardman-warner"
+    }
+   ]
+  },
+  {
+   "q": "shevchenko tennis",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T11:10:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Croatia v Kazakhstan: Pavic & Vekic v Shevchenko & Kulambayeva | Match Highlights",
+     "url": "https://www.9now.com.au/united-cup-tennis/season-2027/clip-cmycu6tf0003n0hqlen601tlh"
+    },
+    {
+     "title": "How United Cup brings out the best in tennis superstars",
+     "url": "https://thewest.com.au/sport/tennis/united-cup-ben-shelton-and-flavio-cobolli-among-stars-to-praise-sense-of-patriotism-as-tournament-begins-c-23358311"
+    },
+    {
+     "title": "Prizmic gets Croatia off to strong start in United Cup",
+     "url": "https://www.smh.com.au/sport/tennis/prizmic-gets-croatia-off-to-strong-start-in-united-cup-20270101-p61pnz.html"
+    }
+   ]
+  },
+  {
+   "q": "bbl ladder",
+   "traffic": "2000+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T11:00:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Chaudhary injury adds to Hobart Hurricanes' woes",
+     "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/brisbane-heat-vs-hobart-hurricanes-20th-match-1545517/match-report"
+    },
+    {
+     "title": "Weibgen, Curran star in Brisbane on sour New Year's Day for 'Canes",
+     "url": "https://www.cricket.com.au/news/4629843/match-report-brisbane-heat-v-hobart-hurricanes-bbl16-stats-highlights-latest-news-hope-johnson-bartlett-webster-vidler-labuschagne"
+    },
+    {
+     "title": "'Kick in the guts': Fallen giants dealt ANOTHER injury blow; Aussie 'star of the future' fires",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl-16-brisbane-heat-vs-hobart-hurricanes-live-blog-scorecard-match-report-teams-how-to-stream/mhij3c5kxorw1wnaue0mcpu34"
+    }
+   ]
+  },
+  {
+   "q": "bbl table",
+   "traffic": "200+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T11:00:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Stokes' all-round show takes Adelaide Strikers to the top",
+     "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-melbourne-stars-18th-match-1545515/match-report"
+    },
+    {
+     "title": "Ben Stokes slams 1st BBL half-century in nearly 12 years | Stokes' innings included 5 fours & 1 six | Inshorts",
+     "url": "https://inshorts.com/en/news/ben-stokes-slams-1st-bbl-half-century-in-nearly-12-years-1798716500363"
+    },
+    {
+     "title": "Zimbabwe Tour of India ODIs: India vs Zimbabwe",
+     "url": "https://decrypt.co/predict/zimbabwe-tour-of-india-odis-india-vs-zimbabwe--pz9vv"
+    }
+   ]
+  },
+  {
+   "q": "lotto results today",
+   "traffic": "100+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T11:00:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "STL RESULT Today, January 3, 2027 Visayas, Mindanao",
+     "url": "https://www.thesummitexpress.com/2026/12/stl-result-today-january-3-2027-visayas-mindanao.html"
+    }
+   ]
+  },
+  {
+   "q": "ben shelton",
+   "traffic": "1000+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T10:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "United Cup 2027 Perth Media Day 2 | United Cup | Tennis",
+     "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-2"
+    },
+    {
+     "title": "'Positive energy here': Gauff continues United Cup dominance",
+     "url": "https://www.nine.com.au/sport/tennis/videos/positive-energy-here-gauff-continues-united-cup-dominance/cmyeb0vi5003e0ho48eky8way"
+    },
+    {
+     "title": "Gauff, Shelton & fellow United Cup stars get stuck into Aussie summer!",
+     "url": "https://www.atptour.com/en/news/united-cup-2027-aussie-summer-activities"
+    }
+   ]
+  },
+  {
+   "q": "gerry harvey australia recession warning",
+   "traffic": "500+",
+   "geo": "AU",
+   "trending_started_at": "2027-01-02T10:40:00Z",
+   "observed_at": "2027-01-02T12:02:19.019705Z",
+   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
+   "news": [
+    {
+     "title": "Gerry Harvey warns Australia is heading for a recession",
+     "url": "https://www.dailytelegraph.com.au/news/nsw/recession-coming-gerry-harvey-issues-dire-economic-warning-after-drop-in-retail-sales/news-story/407ecf58fcc489dd2bc660090714a03b"
+    },
+    {
+     "title": "Flat Boxing Day sales an ominous sign, says Gerry Harvey",
+     "url": "https://www.afr.com/companies/retail/flat-boxing-day-sales-an-ominous-sign-says-gerry-harvey-20261229-p61p0t"
+    },
+    {
+     "title": "Christmas and Boxing Day trade delivers a welcome boost",
+     "url": "https://www.nbnnews.com.au/2026/12/28/christmas-and-boxing-day-trade-delivers-a-welcome-boost/"
+    }
+   ]
+  },
   {
    "q": "us embassy",
    "traffic": "200+",
@@ -1299,874 +2150,6 @@
     {
      "title": "‘Big numbers’: Head weighs up PSL but lukewarm on Test captaincy",
      "url": "https://www.cricket.com.au/news/4630174/travis-head-captaincy-amibiton-psl-t20-circuit-money-australia-test-series-india-new-zealand-scg-sydney"
-    }
-   ]
-  },
-  {
-   "q": "heating oil prices",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T08:10:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "SM Web Solutions LLC Issues Winter Energy Bill Assistance Advisory",
-     "url": "https://www.detroitnews.com/press-release/story/214246/sm-web-solutions-llc-issues-winter-energy-bill-assistance-advisory/"
-    },
-    {
-     "title": "7 Winter Heating Costs by Fuel Type, According to EIA",
-     "url": "https://www.newsbreak.com/easy-everyday-recipes-380399510/5099726146119-7-winter-heating-costs-by-fuel-type-according-to-eia"
-    }
-   ]
-  },
-  {
-   "q": "bbc world news",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T08:10:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Britain will struggle to cope when the next energy crisis hits homes and businesses",
-     "url": "https://www.telegraph.co.uk/opinion/2027/01/01/letters-next-energy-crisis-homes-business/"
-    },
-    {
-     "title": "Mass power cuts could destroy Andy Burnham’s 10-year plan – union leaders",
-     "url": "https://www.independent.co.uk/bulletin/news/burnham-power-cuts-black-wednesday-unison-b3110620.html"
-    },
-    {
-     "title": "Winter energy blackouts ‘could be Andy Burnham’s Black Wednesday moment’",
-     "url": "https://www.thetimes.com/uk/politics/article/andy-burnham-risk-winter-energy-blackouts-chqmh9hjg"
-    }
-   ]
-  },
-  {
-   "q": "bbc news uk",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T08:00:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "BBC launches BBC Thrive - your new home for fitness, nutrition and wellbeing content",
-     "url": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo"
-    },
-    {
-     "title": "BBC Launches Free Thrive Fitness and Wellbeing Platform",
-     "url": "https://bsinews.id/en/bbc-launches-thrive-wellbeing-platform"
-    },
-    {
-     "title": "BBC Launches Free Thrive Platform for Health and Fitness",
-     "url": "https://www.limapagi.id/en/bbc-launches-thrive-health-fitness"
-    }
-   ]
-  },
-  {
-   "q": "cyprus",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T07:50:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Aerial threat to Cyprus ends after CY-Alert warning in Limassol",
-     "url": "https://en.philenews.com/local/cyprus-aerial-threat-cy-alert-limassol-security-incident/"
-    },
-    {
-     "title": "Letymbiotis: ‘All necessary measures’ being taken after Limassol ‘threats’",
-     "url": "https://cyprus-mail.com/2027/01/02/letymbiotis-all-necessary-measures-being-taken-after-limassol-security-threat"
-    },
-    {
-     "title": "Iranian missiles ‘fired towards Cyprus spark emergency alerts near RAF base’ months after military site hit by drones",
-     "url": "https://www.thesun.co.uk/news/41592775/iran-missiles-cyprus-raf-base/"
-    }
-   ]
-  },
-  {
-   "q": "bbc bews",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T07:50:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Can stalled station plan get back on track in 2027?",
-     "url": "https://www.bbc.co.uk/news/articles/ck8ddjem48neo"
-    },
-    {
-     "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks around region",
-     "url": "https://www.bbc.co.uk/news/live/cm9wwgg2vnk9t"
-    },
-    {
-     "title": "US drops ‘mother of all bombs’ on Iranian island",
-     "url": "https://www.thetimes.com/world/middle-east/article/us-moab-farsi-island-mother-of-all-bombs-59dsc2l6q"
-    }
-   ]
-  },
-  {
-   "q": "liverpool lamine camara transfer agreement",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T07:50:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Liverpool hopes of Lamine Camara deal revealed as Monaco confirm transfer latest",
-     "url": "https://www.liverpoolfc.com/news/liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-confirm-transfer-latest"
-    },
-    {
-     "title": "Liverpool duo the casualties of winter deal at Anfield",
-     "url": "https://www.goal.com/en/news/liverpool-duo-the-casualties-of-winter-deal-at-anfield/blt9f76b48b556b7f7f"
-    },
-    {
-     "title": "Liverpool win Camara battle with Chelsea as ace tells Monaco he wants £47m move",
-     "url": "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea/"
-    }
-   ]
-  },
-  {
-   "q": "ns&i",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T07:40:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Premium Bonds prize checker: When is January’s NS&I draw and have I won?",
-     "url": "https://www.independent.co.uk/news/uk/home-news/premium-bonds-checker-ns-and-i-january-2027-b3110996.html"
-    },
-    {
-     "title": "Lucky saver wins £25,000 on Premium Bonds",
-     "url": "https://www.lincsonline.co.uk/spalding/news/lucky-saver-wins-25-000-on-premium-bonds-9497621/"
-    },
-    {
-     "title": "Lucky Devon resident wins £50,000 on Premium Bonds with just £100 saved",
-     "url": "https://www.devonlive.com/news/devon-news/lucky-devon-resident-wins-50000-11298114"
-    }
-   ]
-  },
-  {
-   "q": "nigella lawson turns down honour",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T07:40:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "‘It felt fake’: All the celebrities who rejected New Year Honours",
-     "url": "https://www.standard.co.uk/showbiz/new-year-honours-celebrities-rejected-b1310669.html"
-    },
-    {
-     "title": "Huge star turned down OBE in New Year's Honours list with brutal snub",
-     "url": "https://www.express.co.uk/news/royal/2278424/obe-new-years-honours-king-celebrity"
-    },
-    {
-     "title": "King Charles makes heartbreaking admission after soaring rejections",
-     "url": "https://www.geo.tv/latest/697295-king-charles-makes-heartbreaking-admission-after-soaring-rejections"
-    }
-   ]
-  },
-  {
-   "q": "fcdo",
-   "traffic": "500+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T07:30:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Britain advises against travel to Middle Eastern countries",
-     "url": "https://www.reuters.com/business/aerospace-defense/britain-advises-against-travel-middle-eastern-countries-2027-01-02/"
-    },
-    {
-     "title": "British Airways cancels Heathrow flights to Middle East as Trump attacks Iran",
-     "url": "https://www.standard.co.uk/news/london/heathrow-flights-cancelled-british-airways-iran-dubai-trump-b1310898.html"
-    },
-    {
-     "title": "Middle East travel warnings: US advises against all travel to UAE, Saudi Arabia and Qatar as UK tightens Gulf travel advice",
-     "url": "https://www.cntravellerme.com/story/middle-east-travel-warnings-us-advises-against-all-travel-to-uae-saudi-arabia-and-qatar-as-uk-tightens-gulf-travel-advice"
-    }
-   ]
-  },
-  {
-   "q": "brent crude oil price",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T07:30:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
-    },
-    {
-     "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-     "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
-    },
-    {
-     "title": "Iran latest: US and Israel launch major strikes - as Trump warns they're not finished 'by a long shot'",
-     "url": "https://news.sky.com/story/iran-latest-explosions-reported-in-two-cities-including-tehran-13625558"
-    }
-   ]
-  },
-  {
-   "q": "lotto",
-   "traffic": "1000+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T08:20:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "As mystery surrounds who won the Powerball Division One prize, what would you do with $22 million?",
-     "url": "https://thewest.com.au/lifestyle/as-mystery-surrounds-who-won-the-powerball-division-one-prize-what-would-you-do-with-22-million-c-23357372"
-    },
-    {
-     "title": "One state celebrates as winners wake up $22m richer after New Year’s Eve jackpot",
-     "url": "https://www.news24.com.au/news/australia/western-australia-celebrates-as-two-winners-wake-up-22m-richer-after-new-years-eve-jackpot/news-story/3bcca66df4cb78e50bdf13f4d0c9aed2"
-    },
-    {
-     "title": "‘Exciting’: Powerball’s 2 NYE millionaires",
-     "url": "https://www.news.com.au/finance/money/wealth/aussies-eye-80m-across-powerball-and-megadraw-after-couples-30m-win/news-story/21542476b5726d66040e050eeb6e0632"
-    }
-   ]
-  },
-  {
-   "q": "qatar airways news",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T08:20:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "1 Week To Qatar Airways A321LR Debut: Doored Suites On 3 Routes (With A Catch)",
-     "url": "https://simpleflying.com/1-week-to-qatar-airways-a321lr-debut-doored-suites-on-3-routes-with-a-catch/"
-    },
-    {
-     "title": "Qatar Airways retires A380 A7-APC to French storage site",
-     "url": "https://www.airtraveler.club/news/qatar-airways-a380-a7-apc-french-storage-superjumbo-fleet-seven/"
-    },
-    {
-     "title": "Qatar Airways Retires Its Oldest Airbus A380",
-     "url": "https://djsaviation.net/qatar-airways-retires-its-oldest-airbus-a380/"
-    }
-   ]
-  },
-  {
-   "q": "van gogh starry night",
-   "traffic": "200+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T08:00:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Vincent Van Gogh masterpiece vandalized at MoMA: police",
-     "url": "https://pix11.com/news/local-news/vincent-van-gogh-masterpiece-vandalized-at-moma-police/"
-    },
-    {
-     "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
-     "url": "https://www.artnews.com/art-news/news/van-gogh-starry-night-moma-splashed-paint-protest-1234812442/"
-    },
-    {
-     "title": "Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre anti-Israel stunt at MoMA",
-     "url": "https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/"
-    }
-   ]
-  },
-  {
-   "q": "sydney fc vs brisbane roar",
-   "traffic": "1000+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T07:50:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Sydney FC vs Brisbane Roar Prediction, Betting Tips, Lineups & Odds | 02 Jan 2027",
-     "url": "https://www.sportsgambler.com/betting-tips/football/sydney-fc-vs-brisbane-roar-prediction-lineups-odds-2027-01-02/"
-    },
-    {
-     "title": "Ins and Outs: Price Returns and Whyman in Contention for Double Header",
-     "url": "https://sydneyfc.com/news/ins-and-outs-price-returns-and-whyman-in-contention-for-double-header/"
-    },
-    {
-     "title": "Sky Blues goalkeeper on track for ALW return",
-     "url": "https://www.canberratimes.com.au/story/9415258/sky-blues-goalkeeper-on-track-for-alw-return/"
-    }
-   ]
-  },
-  {
-   "q": "big bash tonight",
-   "traffic": "500+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T07:50:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Hardy, Little Big Town ring in 2027 at Nashville's Bash",
-     "url": "https://www.tennessean.com/story/entertainment/music/2027/01/01/nashvilles-big-bash-2027-new-year/93424297007/"
-    },
-    {
-     "title": "Haley Baylee and Carly Pearce preview \"New Year's Eve Live: Nashville's Big Bash\"",
-     "url": "https://www.cbsnews.com/video/haley-baylee-and-carly-pearce-preview-new-years-eve-live-nashvilles-big-bash/"
-    },
-    {
-     "title": "3, 2, 1 ... Nashville rings in 2027 at the Big Bash",
-     "url": "https://www.wsmv.com/2027/01/01/live-watch-nashville-ring-2027-big-bash/"
-    }
-   ]
-  },
-  {
-   "q": "thu vs sco",
-   "traffic": "2000+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T07:40:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Sydney Thunder v Perth Scorchers: match preview",
-     "url": "https://www.cricket.com.au/news/4629844/big-bash-league-bbl16-match-preview-sydney-thunder-v-perth-scorchers-engie-stadium-team-news-how-to-watch-broadcast-get-tickets-final-xi-morris-sams-beardman-warner"
-    },
-    {
-     "title": "Big Bash Tips Matches 21 and 22: Big runs at Showground and keep on with Short",
-     "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html"
-    },
-    {
-     "title": "BBL 2026-27: Match 21, THU vs SCO Match Prediction – Who will win today’s BBL match between Sydney Thunder vs Perth Scorchers?",
-     "url": "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-21-thu-vs-sco-match-prediction-who-will-win-todays-bbl-match-between-sydney-thunder-vs-perth-scorchers-7154/"
-    }
-   ]
-  },
-  {
-   "q": "glenn mcgrath",
-   "traffic": "100+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T07:40:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "‘Imagine the meltdown’: How Nine broke Australian cricket’s biggest retirement scoop",
-     "url": "https://www.smh.com.au/sport/cricket/imagine-the-meltdown-how-nine-broke-australian-cricket-s-biggest-retirement-scoop-20270101-p61p0k.html"
-    },
-    {
-     "title": "Nine Reveals How Warne and McGrath Retirement Scoop Broke",
-     "url": "https://www.suaralandak.co.id/en/nine-warne-mcgrath-retirement-scoop"
-    },
-    {
-     "title": "Watch 9News Latest Stories - Season 2027 - Aussie side ready to take on New Zealand for 2027 Pink Test",
-     "url": "https://www.9now.com.au/9news-latest-news/season-2027/clip-cmye3g3cm003m0gqs4xcdas44"
-    }
-   ]
-  },
-  {
-   "q": "hewitt tennis australian open",
-   "traffic": "2000+",
-   "geo": "AU",
-   "trending_started_at": "2027-01-02T07:30:00Z",
-   "observed_at": "2027-01-02T08:36:00.947415Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=AU",
-   "news": [
-    {
-     "title": "Hewitt suffers blow ahead of first Australian Open campaign",
-     "url": "https://www.foxsports.com.au/en-AU/news/tennis/tennis-cruz-hewitt-fails-to-qualify-brisbane-international-australian-open-lleyton-hewitt/13s1k437i2fhpzxtl7pwvbwrs"
-    },
-    {
-     "title": "Son of Lleyton Hewitt gets wildcard for Aussie Open",
-     "url": "https://www.dailymirror.lk/sports/Son-of-Lleyton-Hewitt-gets-wildcard-for-Aussie-Open/244-358223"
-    },
-    {
-     "title": "Alex de Minaur begins 2027 against Argentine in Brisbane International",
-     "url": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"
-    }
-   ]
-  },
-  {
-   "q": "iphone 20",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T06:10:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "iPhone 20 Pro’s secret revealed: how Apple’s new curved display hides its bezels",
-     "url": "https://www.phonearena.com/news/iphone-20-pro-secret-revealed-how-apples-new-curved-display-hides-its-bezels_id185876"
-    },
-    {
-     "title": "Leak shows off iPhone 20 Pro's revamped MagSafe charging coil",
-     "url": "https://appleinsider.com/articles/26/12/31/leak-shows-off-iphone-20-pros-revamped-magsafe-charging-coil"
-    },
-    {
-     "title": "iPhone 20 Pro Could Use an Optical Trick to Hide Its Bezels",
-     "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-could-use-optical-trick/"
-    }
-   ]
-  },
-  {
-   "q": "hayden christensen",
-   "traffic": "500+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T05:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Hayden Christensen Movies and TV Shows, and What’s on Disney+",
-     "url": "https://adigitalboom.com/culture/hayden-christensen-movies-and-tv-shows/"
-    },
-    {
-     "title": "In Ahsoka Season 2, Hayden Christensen Added Elements of Another Anakin Skywalker Performer’s Work",
-     "url": "https://comicbook.com/tv-shows/news/in-ahsoka-season-2-hayden-christensen-added-elements-of-another-anakin-skywalker-performers-work/"
-    },
-    {
-     "title": "Hayden Christensen Doesn't Think Ahsoka Was Chosen As Anakin Skywalker's Jedi Padawan By Complete Chance: Yoda Saw the Good in Him",
-     "url": "https://thedirect.com/article/hayden-christensen-anakin-skywalker-jedi-padawan-ahsoka-yoda"
-    }
-   ]
-  },
-  {
-   "q": "rosario dawson",
-   "traffic": "2000+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T05:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Star Wars: Ahsoka Season 2 - Final Trailer Revealed",
-     "url": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce"
-    },
-    {
-     "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-     "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
-    },
-    {
-     "title": "We Visited a Galaxy Far, Far, Away: The Set of ‘Ahsoka’ Season 2",
-     "url": "https://gizmodo.com/we-visited-a-galaxy-far-far-away-the-set-of-ahsoka-season-2-2000857296"
-    }
-   ]
-  },
-  {
-   "q": "superbad",
-   "traffic": "200+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T05:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Hilary Duff is joined by none other than McLovin from ‘Superbad’ for New Year’s Eve performance",
-     "url": "https://ew.com/hilary-duff-joined-by-superbad-star-mclovin-for-new-years-performance-12438275"
-    },
-    {
-     "title": "Yes, that was McLovin playing in Hilary Duff’s band on NYE",
-     "url": "https://www.usatoday.com/story/entertainment/music/2027/01/01/mclovin-christopher-mintz-plasse-hilary-duff/93450133007/"
-    },
-    {
-     "title": "Hilary Duff Reveals the Most ‘Emotional’ Part of Her Year Ahead of New Year’s Rockin’ Eve Performance (Exclusive)",
-     "url": "https://people.com/hilary-duff-reveals-most-emotional-part-of-her-year-ahead-of-new-years-rockin-eve-performance-exclusive-12391124"
-    }
-   ]
-  },
-  {
-   "q": "in a world full of zombies i'm the only one who doesn't get attacked",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T05:20:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "The Winter 2027 Anime Preview Guide - I am the only one who is not attacked in the world filled with zombies - 18+",
-     "url": "https://www.animenewsnetwork.com/preview-guide/2027/winter/i-am-the-only-one-who-is-not-attacked-in-the-world-filled-with-zombies-18/.244935"
-    },
-    {
-     "title": "OceanVeil Launches Zombie Survival Anime on January 1",
-     "url": "https://bsinews.id/en/oceanveil-zombie-anime-premiere"
-    },
-    {
-     "title": "OceanVeil Launches Zombie Anime In a World Full of Zombies",
-     "url": "https://www.limapagi.id/en/oceanveil-zombie-anime-premiere"
-    }
-   ]
-  },
-  {
-   "q": "chris evans",
-   "traffic": "1000+",
-   "geo": "US",
-   "trending_started_at": "2027-01-02T05:20:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=US",
-   "news": [
-    {
-     "title": "Chris Evans Shares the Biggest Way the Holidays Have Changed Since Welcoming Daughter Alma (Exclusive)",
-     "url": "https://people.com/chris-evans-holidays-changed-since-welcoming-daughter-alma-exclusive-12427372"
-    },
-    {
-     "title": "Chris Evans Reveals How Christmas Has Changed Since He and Alba Baptista Welcomed Daughter Alma",
-     "url": "https://www.newsbreak.com/wealth-of-geeks-368512803/5102845370043-chris-evans-reveals-how-christmas-has-changed-since-he-and-alba-baptista-welcomed-daughter-alma"
-    },
-    {
-     "title": "Chris Evans opens up about his Christmas traditions",
-     "url": "https://www.thenews.com.pk/latest/1429906-chris-evans-opens-up-about-his-christmas-traditions"
-    }
-   ]
-  },
-  {
-   "q": "కింజరాపు అచ్చెన్నాయుడు",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:50:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "భూములిస్తే మూలపేటలో మరింత అభివృద్ధి",
-     "url": "https://www.eenadu.net/telugu-news/districts/srikakulam-news/10/127000256"
-    },
-    {
-     "title": "ఏపీలో టమాటా, ఉల్లి రైతులకు మంత్రి అచ్చెన్నాయుడు భరోసా..",
-     "url": "https://www.andhrajyothy.com/2027/videos/abn-videos/ap-government-steps-in-to-support-tomato-and-onion-farmers-as-prices-fall-1591291.html"
-    },
-    {
-     "title": "Farmers Struggle: టమాటా పండించిన పాపానికి అప్పులపాలవుతున్న రైతులు.. కష్టపడి పండిస్తే చివరికి కిలో ఎంతంటే..?",
-     "url": "https://telugu.news18.com/news/andhra-pradesh/chittoor-tomato-prices-crash-farmers-heavy-losses-ctr-gvj-local18-ws-l-3291137.html?utm_source=District%20Widget&utm_medium=Mobile&utm_campaign=telugu"
-    }
-   ]
-  },
-  {
-   "q": "वृंदा दिनेश",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:40:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "वृंदा दिनेश ने दोहरे शतक से मचाया तहलका, WPL में RCB के लिए खेलने से पहले रचा इतिहास",
-     "url": "https://www.indiatv.in/sports/cricket/vrinda-dinesh-creates-a-stir-with-a-double-century-makes-history-ahead-of-playing-for-rcb-in-the-wpl-2027-01-01-1262599"
-    },
-    {
-     "title": "7 छक्के और तूफानी दोहरा शतक... RCB की बैटर ने बल्ले से मचाई सनसनी, स्मृति मंधाना-हरमनप्रीत कौर भी नहीं कर सकीं ऐसा",
-     "url": "https://www.aajtak.in/sports/cricket/story/vrinda-dinesh-double-century-201-runs-senior-women-one-day-trophy-karnataka-vs-assam-rcb-wpl-2027-tspoa-dskc-2736064-2027-01-01"
-    },
-    {
-     "title": "प्रदेश में किसी महिला क्रिकेटर का पहला दोहरा शतक: बेटी वृंदा के बल्ले से निकले 201* रन, वीडियो कॉल पर मां क...",
-     "url": "https://www.bhaskar.com/g/local/rajasthan/jaipur/news/first-double-century-by-a-woman-cricketer-in-the-state-dbp-140159204.html"
-    }
-   ]
-  },
-  {
-   "q": "ఇండియన్ అడ్మినిస్ట్రేటివ్ సర్వీస్",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:40:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "IAS సీనియారిటీ రూల్స్ చేంజ్.. వారంతా 2026 బ్యాచ్‌గానే!",
-     "url": "https://telugu.oneindia.com/news/india/centre-amends-ias-seniority-rules-fixing-2026-as-allotment-year-for-officers-under-supreme-court-jud-521625.html"
-    },
-    {
-     "title": "IAS సీనియారిటీ రూల్స్ మార్పు: 2026 బ్యాచ్ కింద అధికారుల ఏకీకరణ",
-     "url": "https://prime9news.com/national-news_slides/ias-seniority-rules-change-all-officers-2026-batch"
-    }
-   ]
-  },
-  {
-   "q": "राशिफल",
-   "traffic": "5000+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:40:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "2 जनवरी 2027 राशिफल: मेष-मिथुन के लिए सुखद रह सकता है दिन, धनु वालों को मिल सकता है भाग्य का साथ",
-     "url": "https://www.indiatv.in/rashifal/2-january-2027-ka-rashifal-shaniwar-today-saturday-horoscope-daily-rashifal-mesh-se-lekar-meen-all-12-zodiac-sign-in-hindi-2027-01-02-1262737"
-    },
-    {
-     "title": "Kark Tarot Rashifal 2 January 2027: प्रयासों में निरंतरता बनाए रखें, सूझबूझ से काम लें",
-     "url": "https://www.aajtak.in/religion/rashiphal/story/cancer-tarot-daily-horoscope-today-02-january-2027-aaj-ka-kark-card-reading-prediction-hindi-saturday-dskc-2736241-2027-01-02"
-    },
-    {
-     "title": "Aaj Ka Panchang 2 Jan 2027: सुकर्मा योग-स्वाति नक्षत्र का संयोग, पढ़ें अभिजीत मुहूर्त-राहुकाल की पूरी डिटेल्स",
-     "url": "https://www.jagran.com/spiritual/religion-aaj-ka-panchang-2-january-2027-saturday-sukarma-yoga-swati-nakshatra-abhijit-muhurat-rahu-kaal-40488093.html"
-    }
-   ]
-  },
-  {
-   "q": "विवाह",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:40:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "इस साल के दोगुने विवाह मुहूर्त: 18 जनवरी से शुरू होगा सीजन, 92 शुद्ध मुहूर्त, मई-जून में सबसे ज्यादा शादियां",
-     "url": "https://www.bhaskar.com/local/mp/bhopal/news/vivah-muhurat-2027-bhopal-shubh-tithi-calendar-list-140166452.html"
-    },
-    {
-     "title": "Marriage Muhurat 2027: साल 2027 में 92 दिन बजेगी शहनाई, मई-जून में सबसे ज्यादा विवाह मुहूर्त, 18 जनवरी",
-     "url": "https://www.abplive.com/lifestyle/religion/marriage-muhurat-2027-shubh-vivah-92-dates-january-to-december-may-june-wedding-3234487"
-    },
-    {
-     "title": "New Year 2027: डेस्टिनेशन वेडिंग का प्लान है? नोट कर लें लॉन्ग वीकेंड के शुभ मुहूर्त, एस्ट्रोलॉजर जय मदान ने बताया",
-     "url": "https://ndtv.in/faith/new-year-2027-destination-wedding-long-weekend-dates-share-astrologer-jaya-madan-12533126"
-    }
-   ]
-  },
-  {
-   "q": "nakhrewaalii",
-   "traffic": "2000+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "Exclusive: \"I Have Tried to Run Away From Acting, But It Keeps Pulling Me Back\" – Pragati Srivastava | Filmfare.com",
-     "url": "https://www.filmfare.com/features/exclusive-i-have-tried-to-run-away-from-acting-but-it-keeps-pulling-me-back-pragati-srivastava-87990.html"
-    },
-    {
-     "title": "Nakhrewaalii begins streaming on Netflix: Ansh Duggal and Pragati Srivastavas romantic comedy arrives on OTT",
-     "url": "https://www.bollywoodhungama.com/news/features/nakhrewaalii-begins-streaming-on-netflix-ansh-duggal-and-pragati-srivastavas-romantic-comedy-arrives-on-ott/"
-    },
-    {
-     "title": "I haven’t fully processed it yet says Pragati Srivastava as ‘Nakhrewaalii’ trends on Netflix",
-     "url": "https://www.tribuneindia.com/news/entertainment/i-havent-fully-processed-it-yet-says-pragati-srivastava-as-nakhrewaalii-trends-on-netflix/"
-    }
-   ]
-  },
-  {
-   "q": "விஜய்",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "முதல்வர் விஜய் நாளை சிவகங்கை வருகை: பாதுகாப்புப் பணியில் 4,800 போலீஸார்!",
-     "url": "https://www.dinamani.com/tamilnadu/2027/Jan/02/chief-minister-vijay-to-visit-sivaganga-tomorrow-4800-police-personnel-deployed-for-security"
-    },
-    {
-     "title": "முதல்-அமைச்சர் விஜய் நாளை சிவகங்கை பயணம்; கீழடி அருங்காட்சியகத்தையும் பார்வையிடுகிறார்",
-     "url": "https://www.dailythanthi.com/news/tamilnadu/chief-minister-vijay-to-visit-sivaganga-tomorrow-will-also-tour-the-keeladi-museum"
-    },
-    {
-     "title": "வீரமங்கை வேலுநாச்சியார் நினைவு தினம் - முதல்வர், தலைவர்கள் புகழ் அஞ்சலி",
-     "url": "https://www.hindutamil.in/news/tamilnadu/death-anniversary-of-the-veera-magai-velu-nachiyar-cm-and-leaders-pay-tributes"
-    }
-   ]
-  },
-  {
-   "q": "sbi internet banking",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "State Bank of India: SBI customers flag app and digital transaction issues",
-     "url": "https://www.ap7am.com/en/142610/sbi-customers-flag-app-and-digital-transaction-issues"
-    },
-    {
-     "title": "SBI digital services restored after overnight outage; shares slip over 1%",
-     "url": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece"
-    },
-    {
-     "title": "SBI’s Digital Banking Faces Year-End Turbulence, Customers Flag Login Failures & Transaction Glitches",
-     "url": "https://www.freepressjournal.in/business/sbis-digital-banking-faces-year-end-turbulence-customers-flag-login-failures-transaction-glitches"
-    }
-   ]
-  },
-  {
-   "q": "टेलीविजन चैनल",
-   "traffic": "200+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:10:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "सरकार ने बदले टीवी और रेडियो सेक्टर के नियम, अब एक ही फ्रेमवर्क में आएंगी कई ब्रॉडकास्टिंग सेवाएं",
-     "url": "https://www.indiatv.in/tech/tech-news/telecommunication-rules-2026-tv-radio-broadcasting-new-rules-2027-01-01-1262650"
-    },
-    {
-     "title": "ब्रॉडकास्टिंग सेक्टर को केंद्र की बड़ी राहत: आवेदन से मंजूरी तक सब कुछ डिजिटल, कई सेवाओं के लिए अवधि दोगुनी",
-     "url": "https://www.amarujala.com/india-news/govt-notifies-simplified-regulatory-framework-to-enhance-ease-of-doing-business-in-tv-radio-broadcasting-se-2027-01-01"
-    },
-    {
-     "title": "सरकार ने दूरसंचार (टेलीविजन, रेडियो और संबंधित सेवाएं) नियम, 2026 अधिसूचित किए",
-     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358087&reg=48&lang=2"
-    }
-   ]
-  },
-  {
-   "q": "കലണ്ടര്",
-   "traffic": "500+",
-   "geo": "IN",
-   "trending_started_at": "2027-01-02T06:00:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=IN",
-   "news": [
-    {
-     "title": "സംസ്ഥാന സർക്കാർ കലണ്ടറിൽ അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം- Kerala Chief Minister | Ayodhya",
-     "url": "https://www.manoramaonline.com/news/latest-news/2027/01/01/kerala-government-orders-probe-into-ayodhya-consecration-calendar-controversy.html"
-    },
-    {
-     "title": "‘ഇഎംഎസിന്റെ ജന്മദിനം കലണ്ടറിലില്ലേ? ഹിന്ദുക്കളുടെ വിശേഷദിനം ഉൾപ്പെടുത്തുന്നതിൽ CPM ഭ്രാന്തുപിടിക്കുന്നതെന്തിന്?’ | സർക്കാർ കലണ്ടറിൽ അയോധ്യ പ്രതിഷ്ഠാദിനം: നിലപാട് വ്യക്തമാക്കി ബിജ",
-     "url": "https://www.mathrubhumi.com/news/kerala/bjp-defends-ayodhya-pran-pratishtha-government-calendar-yewp7735"
-    },
-    {
-     "title": "നിലവിലെ സർക്കാർ കലണ്ടർ അച്ചടി നിർത്തും, പുതിയ കലണ്ടർ അച്ചടിക്കും, വിവാദതീയതി ബോധപൂർവം ചേർത്തതെന്ന് സംശയം, 3 ഉദ്യോ​ഗസ്ഥർക്കെതിരെ നടപടി വന്നേക്കും",
-     "url": "https://www.asianetnews.com/news/the-current-government-calendar-will-be-withdrawn-and-a-new-one-printed-articleshow-i4akhru"
-    }
-   ]
-  },
-  {
-   "q": "itv news",
-   "traffic": "2000+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T06:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Two arrested after man dies in Slough triple stabbing",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"
-    },
-    {
-     "title": "Murder investigation launched after Slough triple stabbing",
-     "url": "https://news.sky.com/video/murder-investigation-launched-after-slough-triple-stabbing-13629056"
-    },
-    {
-     "title": "Man killed in triple stabbing",
-     "url": "https://www.telegraph.co.uk/news/2027/01/01/man-killed-triple-stabbing/"
-    }
-   ]
-  },
-  {
-   "q": "singapore airlines",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T05:50:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Here's How Much A First Class Ticket On Singapore Airlines' Airbus A380 Actually Costs",
-     "url": "https://simpleflying.com/how-much-first-class-ticket-singapore-airlines-airbus-a380-costs-2026/"
-    },
-    {
-     "title": "Munich (MUC) to Singapore (SIN) January 2028 Flight Schedule",
-     "url": "https://flyteam.jp/en/airline_route/muc_sin/flight_schedule/2028/01"
-    }
-   ]
-  },
-  {
-   "q": "park bo young",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T05:40:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Park Bo Young Pens Heartfelt Letter To Fans After Confirming Relationship With Gong Myoung",
-     "url": "https://www.soompi.com/article/1902268wpp/park-bo-young-pens-heartfelt-letter-to-fans-after-confirming-relationship-with-gong-myoung"
-    },
-    {
-     "title": "Actors Park Bo-young and Gong Myung confirmed to be dating",
-     "url": "https://www.koreajoongangdaily.com/entertainment/actors-park-boyoung-and-gong-myung-confirmed-to-be-dating/13050887"
-    },
-    {
-     "title": "Gong Myoung and Park Boyoung are reportedly dating as his gift from Doyoung draws attention",
-     "url": "https://biz.chosun.com/en/en-entertainment/2027/01/02/II7B2JQEGVFC7E6ARWJUTLFBPM/"
-    }
-   ]
-  },
-  {
-   "q": "turkish airlines",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T05:30:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Turkish Airlines switches batch of A350s to -1000 variant and expands A350F order",
-     "url": "https://www.flightglobal.com/fleets/2026/12/turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order/"
-    },
-    {
-     "title": "Turkish Airlines triples A350F order and increases A350-1000 commitment to 40 jets",
-     "url": "https://www.airdatanews.com/turkish-airlines-triples-a350-f-order-and-increases-a350-1000-commitment-to-40-jets/"
-    },
-    {
-     "title": "Turk Hava Yollari AO Announces Changes to 25 Airbus Orders and Purchase Rights",
-     "url": "https://www.tipranks.com/news/company-announcements/turk-hava-yollari-ao-announces-changes-to-25-airbus-orders-and-purchase-rights"
-    }
-   ]
-  },
-  {
-   "q": "etihad airways",
-   "traffic": "200+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T05:20:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Abu Dhabi’s Etihad Airways fleet hits record 150 aircraft with latest Airbus A350 delivery",
-     "url": "https://gulfnews.com/business/aviation/abu-dhabis-etihad-airways-fleet-hits-record-150-aircraft-with-latest-airbus-a350-delivery-1.500801772"
-    },
-    {
-     "title": "Airbus A350-1000 Helps Break A Record",
-     "url": "https://djsaviation.net/airbus-a350-1000-helps-break-a-record/"
-    },
-    {
-     "title": "Etihad Airways welcomes A350-1000 marking record fleet expansion in 2026",
-     "url": "https://aircargoweek.com/etihad-airways-a350-1000-record-fleet-2026/"
-    }
-   ]
-  },
-  {
-   "q": "fentanyl",
-   "traffic": "100+",
-   "geo": "GB",
-   "trending_started_at": "2027-01-02T04:50:00Z",
-   "observed_at": "2027-01-02T07:05:34.225784Z",
-   "feed_url": "https://trends.google.com/trending/rss?geo=GB",
-   "news": [
-    {
-     "title": "Trump Declassifies Sensitive Intelligence on Iran",
-     "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html"
-    },
-    {
-     "title": "IRGC assassination plots have accelerated, WH press secretary warns",
-     "url": "https://www.foxnews.com/video/6410396158112"
-    },
-    {
-     "title": "What Is Aerosolized Fentanyl?",
-     "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/what-is-aerosolized-fentanyl--qpGk2vn81VcCvphiDuOs"
     }
    ]
   }
