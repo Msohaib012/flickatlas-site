@@ -473,6 +473,64 @@
           }
         },
         "india": false
+      },
+      "8": {
+        "date": "2027-01-01",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 20.9
+            },
+            "value": 20.9
+          },
+          "overseas": {
+            "crore": 8.0,
+            "currency": "USD",
+            "date": "2027-01-01",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 8.0
+            },
+            "value": 845219
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 11384
+            },
+            "value": 11384
+          }
+        },
+        "india": false
+      },
+      "9": {
+        "date": "2027-01-01",
+        "extras": {
+          "occupancy": {
+            "sources": {
+              "overseas-backfill": 34.0
+            },
+            "value": 34.0
+          },
+          "overseas": {
+            "crore": 12.0,
+            "currency": "USD",
+            "date": "2027-01-01",
+            "date_disagreed": false,
+            "scope": "overseas_gross",
+            "sources": {
+              "overseas-backfill": 12.0
+            },
+            "value": 1267829
+          },
+          "shows": {
+            "sources": {
+              "overseas-backfill": 9544
+            },
+            "value": 9544
+          }
+        },
+        "india": false
       }
     },
     "1153576": {

@@ -6874,12 +6874,18 @@ window.FA_DAYWISE = {
     {
       "date": "2027-01-01",
       "day": "Day 8",
-      "collection": 1056524
+      "collection": 1056524,
+      "overseas": 845219,
+      "shows": 11384,
+      "occupancy": 20.9
     },
     {
       "date": "2027-01-01",
       "day": "Day 9",
-      "collection": 1169572
+      "collection": 1169572,
+      "overseas": 1267829,
+      "shows": 9544,
+      "occupancy": 34.0
     }
   ],
   "1494621": [
