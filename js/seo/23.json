@@ -1,6 +1,6 @@
 {
  "bucket": "23",
- "count": 110,
+ "count": 111,
  "titles": {
   "movie:1023": {
    "d": "Adam's Apples (2005): Drama/Comedy film. Story: A neo-nazi sentenced to community service at a church… See cast, budget $3.7M, and TMDB rating 7.5/10.",
@@ -1493,6 +1493,63 @@
    "ssr": "<article class=\"ssr-facts\">\n<h1>Vanishing Tracks (2026)</h1>\n<p class=\"ssr-lead\">In Iran’s remote nomadic landscape, a family navigates their traditional existence in a modern world. When their sheep vanish overnight, tensions rise between the three sons and their parents.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 27 April 2026</li><li>Runtime: 93 minutes</li><li>Director: Hamed Zolfaghari</li><li>Genres: Documentary</li><li>Original language: FA</li><li>Spoken languages: AZ, FA</li><li>Production countries: IR, France, NO, South Korea, QA</li></ul>\n</article>",
    "t": "Vanishing Tracks (2026) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
    "year": "2026"
+  },
+  "movie:1663823": {
+   "d": "Two Christmases, One Lesya (2027): Comedy/Drama film. Story: As Christmas approaches, Lesya, a conveniance store… See cast and release date 1 January 2027.",
+   "img": "https://image.tmdb.org/t/p/w780/3LxsCzHLwoIW7JZOMUSckdML5tV.jpg",
+   "industry": "world",
+   "k": "Two Christmases, One Lesya, Two Christmases, One Lesya movie, Two Christmases, One Lesya cast, Two Christmases, One Lesya story, Two Christmases, One Lesya box office collection, Two Christmases, One Lesya budget, Two Christmases, One Lesya review, Two Christmases, One Lesya rating, Two Christmases, One Lesya release date, Two Christmases, One Lesya Comedy, Two Christmases, One Lesya Drama, international movies, FlickAtlas",
+   "ld": {
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "actor": [
+     {
+      "@type": "Person",
+      "name": "Lesia Nikitiuk"
+     },
+     {
+      "@type": "Person",
+      "name": "Volodymyr Kravchuk"
+     },
+     {
+      "@type": "Person",
+      "name": "Yevhenii Lisnychyi"
+     },
+     {
+      "@type": "Person",
+      "name": "Irma Vitovska"
+     },
+     {
+      "@type": "Person",
+      "name": "Yakiv Kucherevskyi"
+     }
+    ],
+    "description": "Two Christmases, One Lesya (2027): Comedy/Drama film. Story: As Christmas approaches, Lesya, a conveniance store… See cast and release date 1 January 2027.",
+    "director": [
+     {
+      "@type": "Person",
+      "name": "Yurii Mykulenko"
+     }
+    ],
+    "duration": "PT95M",
+    "genre": [
+     "Comedy",
+     "Drama"
+    ],
+    "image": "https://image.tmdb.org/t/p/w780/3LxsCzHLwoIW7JZOMUSckdML5tV.jpg",
+    "mainEntityOfPage": "https://flickatlas.co.uk/movie?id=1663823",
+    "name": "Two Christmases, One Lesya",
+    "releasedEvent": {
+     "@type": "PublicationEvent",
+     "startDate": "2027-01-01"
+    },
+    "url": "https://flickatlas.co.uk/movie?id=1663823"
+   },
+   "modified": "",
+   "published": "2027-01-02",
+   "ssr": "<article class=\"ssr-facts\">\n<h1>Two Christmases, One Lesya (2027)</h1>\n<p class=\"ssr-lead\">As Christmas approaches, Lesya, a conveniance store clerk from Bila Cerkva, grows more and more frustrated as debts begin to swamp her and her parents once again start with a daily dosage of bickering. However, as the holiday season approaches, she gains the abbility to travel between parallel worlds in her sleep. Whilst in our reality she might be a nobody, on the other side she&#x27;s a glamorous and wealthy TV star. Clock is ticking and Lesya must decide wheater she&#x27;s going to stay in our world or leave it for the glamour of the other side.</p>\n<h2>Key facts</h2>\n<ul><li>Release date: 1 January 2027</li><li>Runtime: 95 minutes</li><li>Director: Yurii Mykulenko</li><li>Genres: Comedy, Drama, Fantasy</li><li>Certification: 12A</li><li>Original language: UK</li><li>Spoken languages: UK</li><li>Production countries: UA</li></ul>\n<h2>Top cast</h2>\n<ul><li>Lesia Nikitiuk as Lesya</li><li>Volodymyr Kravchuk</li><li>Yevhenii Lisnychyi</li><li>Irma Vitovska</li><li>Yakiv Kucherevskyi</li><li>Yevheniia Miakenka</li><li>Vitalii Salii</li><li>Oleksandr Yarema</li><li>Oleksandr Sokolov</li></ul>\n</article>",
+   "t": "Two Christmases, One Lesya (2027) — Cast, Box Office Collection, Budget, Story, Review & Rating | FlickAtlas",
+   "year": "2027"
   },
   "movie:16723": {
    "d": "Sugar & Spice (2001): Crime/Comedy film. Story: When Jack and Diane find themselves in an unexpected… See cast, budget $11M, and TMDB rating 6.5/10.",

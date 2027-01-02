@@ -4,45 +4,6 @@
    {
     "step": "fetch",
     "category": "Trending News",
-    "run_at": "2027-01-01T06:51:51Z",
-    "run_id": "53102999659",
-    "status": "success",
-    "checked": {
-     "candidates": 254,
-     "detail": "RSS/Atom items across 136 sources; 7 source(s) errored"
-    },
-    "changed": {
-     "added": [
-      "Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film; project to go on floors in July 2027: Report",
-      "Kusha Kapila apologises for “Paani pairon pe” remark at Women in Comedy Roundtable: “It was a bad joke; it was in terrible taste, and I am really sorry”",
-      "Dada OTT Release Date Update: When And Where To Watch Nandamuri Balakrishna's Action Drama Film Online",
-      "Qazi Touqeer New Year Concert | Qazi Hugs An Emotional Fan As She Breaks Down On Stage: Because Of You People.",
-      "Irandu Vaanam Box Office Collection Day 7: Vishnu Vishal And Mamitha Baiju's Film Nears ₹92 Crore Worldwide",
-      "ENT Live Updates Today (Jan 1,2027): King Crosses 430Cr Worldwide; Prabhas-Triptii's Spirit Pre-Teaser Out",
-      "Avengers: Doomsday North America Box Office: Joins Spider-Man: Brand New Day As Fastest Films To Cross $700M In Just 13 Days!",
-      "Irandu Vaanam Box Office vs Top 10 Kollywood Opening Weeks of 2026: Mamitha Baiju’s Film Misses 5th Spot By 10 Lakhs",
-      "King Box Office Day 9 Advance Booking & Prediction: SRK Begins 2027 With 2.1 Lakh Sold Tickets & 15 Houseful Shows Even Before The 1st Show!",
-      "Spirit Pre Teaser: Prabhas and Triptii Dimri share an intense emotional reunion in upcoming action drama film",
-      "Vishnu Vishal and Mamitha Baiju's Irandu Vaanam Tops 100 Crore Worldwide Gross Amid Sensational Box Office Trend; Eyes Bigger Milestones",
-      "Upcoming Indian Movies in 2027: Complete Release Calendar From Golmaal 5 to Varanasi and Spirit",
-      "Irandu Vaanam Beats Jailer 2 in BMS Sales Again, Enters Kollywood's 2026 Week 1 Top 5",
-      "Prabhas' 'Spirit' Pre-Teaser Out, Film Set For October 29, 2027 Diwali Release",
-      "Irandu Vaanam Week 1 Box Office Crosses Rs 90 Crore Worldwide, Ranks Sixth Among 2026 Tamil Films in India",
-      "Rajinikanth welcomes 2027 by greeting fans outside Chennai home",
-      "Ram Gopal Varma praises Sandeep Reddy Vanga's 'Spirit' pre-teaser",
-      "Veteran star Meenakshi Seshadri confirms second innings in 2027",
-      "CBFC deems 'Werwulf' 'unsuitable' for viewing in India",
-      "'Mattancherry Mafia' and 'Odiyan' first looks out; netizens REACT"
-     ],
-     "updated": [],
-     "count": 245,
-     "detail": "247 stories, 0 duplicates removed, 7 dropped"
-    },
-    "reason": null
-   },
-   {
-    "step": "fetch",
-    "category": "Trending News",
     "run_at": "2027-01-01T07:52:07Z",
     "run_id": "53109230537",
     "status": "success",
@@ -936,32 +897,48 @@
      "detail": "206 stories, 0 duplicates removed, 0 dropped"
     },
     "reason": null
-   }
-  ],
-  "apply_auto": [
+   },
    {
-    "step": "apply_auto",
+    "step": "fetch",
     "category": "Trending News",
-    "run_at": "2027-01-01T06:53:29Z",
-    "run_id": "53102999659",
+    "run_at": "2027-01-02T06:51:48Z",
+    "run_id": "53262467489",
     "status": "success",
     "checked": {
-     "candidates": 15,
-     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+     "candidates": 223,
+     "detail": "RSS/Atom items across 136 sources; 9 source(s) errored"
     },
     "changed": {
      "added": [
-      "Irandu Vaanam Crosses Rs 100 Crore Worldwide on Day Eight",
-      "Prabhas And Director Sandeep Reddy Vanga Unveil Spirit Pre-Teaser For Diwali 2027",
-      "All Seventeen Episodes Of Winning Time: The Rise of the Lakers Dynasty Now Available On Prime Video",
-      "Hasan Minhaj Breaks Ronny Chieng's Arm With Wooden Stool During Netflix Special"
+      "Khosla Ka Ghosla 2 to arrive sooner in cinemas on February 12, 2027",
+      "The Grim Lover Episode 6 Release Date, Platform: NO New Ep Today & Why? Here's When  Ep 6 Will Be Dropped",
+      "Avengers: Doomsday Worldwide Box Office: Beats Inside Out 2’s Global Haul as the 12th Highest-Grossing Film Ever!",
+      "Irandu Vaanam Beats Jailer 2 and Leo to Register the Biggest Second Friday Collection in Tamil Cinema",
+      "Irandu Vaanam Stuns With Rs 40+ Crore Second Friday Worldwide, Nears 150 Crore Mark",
+      "Are Salman Khan and Iulia Vantur getting married?",
+      "'Kumbalangi Nights' director returns with 'Dapram Brocode'",
+      "Park Bo Young and Gong Myoung confirm relationship",
+      "Akshay Kumar to play a terrified tiger hunter",
+      "Kartik's return delayed as Naagzilla gets postponed",
+      "'Mayan' OTT review: Netizens laud Jayasurya's climax act",
+      "Justin Bieber clashes with paparazzi post New Year's bash - WATCH",
+      "'Friends' casting twist: Why Manju Warrier exited the film",
+      "Government Doctor: First look and title of Suriya's next after a stellar 2026 released, actor hopes for a wonderful 2027 too",
+      "Prakash Belawadi calls Ranveer Singh 'not such a good actor' in Dhurandhar 2 bathroom scene with Gaurav Gera, says he fails to evoke grief and sadness",
+      "Nani's wife Anjana hilariously reveals how a game of Pictionary almost derailed their wedding",
+      "Farah Khan recalls 13 FIRs on her, reveals her and Bharti Singh's effigies were burnt in Punjab over a YouTube joke",
+      "SRK's New Year post with Suhana amid King row draws cheers from Anthony Hopkins",
+      "HBO Max's Near-Perfect 91-Minute Western Noir Thriller Is a Streaming Must-Watch",
+      "John Wick Meets James Bond in Netflix’s 115-Minute Action Masterpiece"
      ],
      "updated": [],
-     "count": 8,
-     "detail": "+4 articles, +0 box-office rows, 4 rows updated"
+     "count": 184,
+     "detail": "191 stories, 0 duplicates removed, 32 dropped"
     },
     "reason": null
-   },
+   }
+  ],
+  "apply_auto": [
    {
     "step": "apply_auto",
     "category": "Trending News",
@@ -1490,27 +1467,32 @@
      "detail": "+4 articles, +1 box-office rows, 3 rows updated"
     },
     "reason": null
+   },
+   {
+    "step": "apply_auto",
+    "category": "Trending News",
+    "run_at": "2027-01-02T06:53:41Z",
+    "run_id": "53262467489",
+    "status": "success",
+    "checked": {
+     "candidates": 14,
+     "detail": "draft articles + box-office rows from out/gemini-batch.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Sci-Fi Epic 3 Body Problem Returns For Season 2",
+      "Suriya And TJ Gnanavel Reunite For New Film Government Doctor",
+      "PlayStation Plus Subscribers Urged to Claim Final December Titles Before Deadline",
+      "Khosla Ka Ghosla 2 Confirms New Release Date for February 2027"
+     ],
+     "updated": [],
+     "count": 7,
+     "detail": "+4 articles, +0 box-office rows, 3 rows updated"
+    },
+    "reason": null
    }
   ],
   "ott": [
-   {
-    "step": "ott",
-    "category": "OTT",
-    "run_at": "2027-01-01T09:52:15Z",
-    "run_id": "53121692311",
-    "status": "success",
-    "checked": {
-     "candidates": 907,
-     "detail": "OTT now/coming titles from the published catalogue"
-    },
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 0,
-     "detail": "now 905, coming 2"
-    },
-    "reason": "no-new-data"
-   },
    {
     "step": "ott",
     "category": "OTT",
@@ -1924,34 +1906,27 @@
      "detail": "now 908, coming 2"
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "ott",
+    "category": "OTT",
+    "run_at": "2027-01-02T06:53:41Z",
+    "run_id": "53262467489",
+    "status": "success",
+    "checked": {
+     "candidates": 910,
+     "detail": "OTT now/coming titles from the published catalogue"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 0,
+     "detail": "now 908, coming 2"
+    },
+    "reason": null
    }
   ],
   "trending_weekly": [
-   {
-    "step": "trending_weekly",
-    "category": "Trending Topics",
-    "run_at": "2027-01-01T07:21:55Z",
-    "run_id": "53102999659",
-    "status": "success",
-    "checked": {
-     "candidates": 100,
-     "detail": "cached Google RSS trend/article intersection"
-    },
-    "changed": {
-     "added": [
-      "1f25q9o",
-      "a0s355",
-      "hum0va",
-      "1iu3lfg",
-      "1xk79v4",
-      "7bk58d",
-      "130ysi3"
-     ],
-     "updated": [],
-     "count": 7
-    },
-    "reason": null
-   },
    {
     "step": "trending_weekly",
     "category": "Trending Topics",
@@ -2455,19 +2430,30 @@
      "count": 0
     },
     "reason": "no-new-data"
+   },
+   {
+    "step": "trending_weekly",
+    "category": "Trending Topics",
+    "run_at": "2027-01-02T07:05:36Z",
+    "run_id": "53262467489",
+    "status": "success",
+    "checked": {
+     "candidates": 100,
+     "detail": "cached Google RSS trend/article intersection"
+    },
+    "changed": {
+     "added": [
+      "11mh98q",
+      "9stowa",
+      "1o42rak"
+     ],
+     "updated": [],
+     "count": 3
+    },
+    "reason": null
    }
   ],
   "multisource_boxoffice": [
-   {
-    "step": "multisource_boxoffice",
-    "category": "Box Office",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "multisource_boxoffice",
     "category": "Box Office",
@@ -2881,19 +2867,27 @@
      "detail": "+0 new rows, 12 updated rows, 871 unchanged"
     },
     "reason": null
+   },
+   {
+    "step": "multisource_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-02T07:05:08Z",
+    "run_id": "53262467489",
+    "status": "success",
+    "checked": {
+     "candidates": 941,
+     "detail": "733 collected staging rows from readers; 283 averaged across 2+ sources"
+    },
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 12,
+     "detail": "+0 new rows, 12 updated rows, 871 unchanged"
+    },
+    "reason": null
    }
   ],
   "gemini_reviews": [
-   {
-    "step": "gemini_reviews",
-    "category": "Reviews",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "gemini_reviews",
     "category": "Reviews",
@@ -3130,32 +3124,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "gemini_reviews",
+    "category": "Reviews",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "convert_news": [
-   {
-    "step": "convert_news",
-    "category": "Trending News",
-    "run_at": "2027-01-01T07:21:54Z",
-    "run_id": "53102999659",
-    "status": "success",
-    "checked": {
-     "candidates": 600,
-     "detail": "feed entries from out/queue.json"
-    },
-    "changed": {
-     "added": [
-      "Irandu Vaanam Crosses Rs 100 Crore Worldwide on Day Eight",
-      "Prabhas And Director Sandeep Reddy Vanga Unveil Spirit Pre-Teaser For Diwali 2027",
-      "All Seventeen Episodes Of Winning Time: The Rise of the Lakers Dynasty Now Available On Prime Video",
-      "Hasan Minhaj Breaks Ronny Chieng's Arm With Wooden Stool During Netflix Special"
-     ],
-     "updated": [],
-     "count": 4,
-     "detail": "api-news.json 600 items, api-trends.json 12 items"
-    },
-    "reason": null
-   },
    {
     "step": "convert_news",
     "category": "Trending News",
@@ -3690,19 +3671,32 @@
      "detail": "api-news.json 600 items, api-trends.json 12 items"
     },
     "reason": null
+   },
+   {
+    "step": "convert_news",
+    "category": "Trending News",
+    "run_at": "2027-01-02T07:05:34Z",
+    "run_id": "53262467489",
+    "status": "success",
+    "checked": {
+     "candidates": 600,
+     "detail": "feed entries from out/queue.json"
+    },
+    "changed": {
+     "added": [
+      "Netflix Sci-Fi Epic 3 Body Problem Returns For Season 2",
+      "Suriya And TJ Gnanavel Reunite For New Film Government Doctor",
+      "PlayStation Plus Subscribers Urged to Claim Final December Titles Before Deadline",
+      "Khosla Ka Ghosla 2 Confirms New Release Date for February 2027"
+     ],
+     "updated": [],
+     "count": 4,
+     "detail": "api-news.json 600 items, api-trends.json 12 items"
+    },
+    "reason": null
    }
   ],
   "episode_guides": [
-   {
-    "step": "episode_guides",
-    "category": "Drama Episodes",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "episode_guides",
     "category": "Drama Episodes",
@@ -3970,65 +3964,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "episode_guides",
+    "category": "Drama Episodes",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "title_seed": [
-   {
-    "step": "title_seed",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T06:52:19Z",
-    "run_id": "53102999659",
-    "status": "success",
-    "checked": {
-     "candidates": 510,
-     "sources": {
-      "trending": 20,
-      "trending_tv": 20,
-      "now_playing": 40,
-      "upcoming": 37,
-      "bollywood": 40,
-      "hindi_recent_movies": 100,
-      "india_window": 40,
-      "world_window": 40,
-      "world_recent": 60,
-      "pk_dramas": 20,
-      "new_tv": 40,
-      "hindi_recent_tv": 36,
-      "pk_movies": 17
-     },
-     "picked": 20,
-     "skipped": 0,
-     "cap": 20,
-     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
-    },
-    "changed": {
-     "added": [
-      "NO MERCY (1837082)",
-      "Cafe Firaaq (346563)",
-      "The Day (339650)",
-      "The Fledgling Demon Lord's Starter Shop (337733)",
-      "Baawri (1888603)",
-      "Beyond the Wind (1893255)",
-      "Rewind: Encore (1829321)",
-      "We Live in Nanjing (290897)",
-      "One Last Shot (1607127)",
-      "Alesky (1893054)",
-      "Rocky Wake (1505506)",
-      "Hun Ane Anand (1887429)",
-      "天使的守望 (1891874)",
-      "Hasan vs Ronny (1893765)",
-      "诛恶 (1891870)",
-      "3xHelô (1443069)",
-      "COAL (1891179)",
-      "Sigo Aquí (1470906)",
-      "Kamen Rider Gavv -Stomach Sweet Home- (1889723)",
-      "イルカがせめてきたぞっ (1887140)"
-     ],
-     "updated": [],
-     "count": 20
-    },
-    "reason": null
-   },
    {
     "step": "title_seed",
     "category": "Spotlight / Coming Soon / Most Awaited",
@@ -4303,31 +4251,65 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "gemini_batch": [
+   },
    {
-    "step": "gemini_batch",
-    "category": "Trending News",
-    "run_at": "2027-01-01T06:53:28Z",
-    "run_id": "53102999659",
+    "step": "title_seed",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T06:52:30Z",
+    "run_id": "53262467489",
     "status": "success",
     "checked": {
-     "candidates": 5,
-     "detail": "news queue items drafted this run; 245 still unprocessed; today by category: movies 3/6, tv_dramas 3/4, episodes 0/2, box_office 4/6, celebrities_events 4/5, upcoming_releases 3/4, ott_streaming 3/4, trailers 1/3, awards 1/2, music_ost 1/2, viral 1/2"
+     "candidates": 510,
+     "sources": {
+      "trending": 20,
+      "trending_tv": 20,
+      "now_playing": 40,
+      "upcoming": 37,
+      "bollywood": 40,
+      "hindi_recent_movies": 100,
+      "india_window": 40,
+      "world_window": 40,
+      "world_recent": 60,
+      "pk_dramas": 20,
+      "new_tv": 40,
+      "hindi_recent_tv": 36,
+      "pk_movies": 17
+     },
+     "picked": 20,
+     "skipped": 0,
+     "cap": 20,
+     "detail": "Hindi recent movies/TV date-ranked p1-5 + existing regional/trending sources retained"
     },
     "changed": {
      "added": [
-      "Irandu Vaanam Crosses Rs 100 Crore Worldwide on Day Eight",
-      "Prabhas And Director Sandeep Reddy Vanga Unveil Spirit Pre-Teaser For Diwali 2027",
-      "All Seventeen Episodes Of Winning Time: The Rise of the Lakers Dynasty Now Available On Prime Video",
-      "Hasan Minhaj Breaks Ronny Chieng's Arm With Wooden Stool During Netflix Special"
+      "The Twin (249037)",
+      "The Lightest Boat in the World (1699385)",
+      "Anew (1894182)",
+      "Two Christmases, One Lesya (1663823)",
+      "Making Maya (125351)",
+      "A Maldição da Dentadura (1890072)",
+      "Pororo: Sky City Adventure (1803870)",
+      "Parallax (1889479)",
+      "The Planets: Death of a Suburban Family (1678548)",
+      "Genoa (1888013)",
+      "Cerrahpaşalılar (1680366)",
+      "こんな映画は作らずに済むのにな (1887141)",
+      "Al Pasha (1884456)",
+      "Missing Mikelle (1884413)",
+      "Roots (1687358)",
+      "EVE x Marvelous (1863177)",
+      "唐人街狂花 (1893506)",
+      "Dream Chasers (1859879)",
+      "Remembering Clint Eastwood: An Entertainment Tonight Special (1889414)",
+      "Royal Wave (1859278)"
      ],
      "updated": [],
-     "count": 4
+     "count": 20
     },
     "reason": null
-   },
+   }
+  ],
+  "gemini_batch": [
    {
     "step": "gemini_batch",
     "category": "Trending News",
@@ -4833,34 +4815,31 @@
      "count": 4
     },
     "reason": null
-   }
-  ],
-  "overseas_ai": [
+   },
    {
-    "step": "overseas_ai",
-    "category": "Box Office",
-    "run_at": "2027-01-01T06:55:59Z",
-    "run_id": "53102999659",
+    "step": "gemini_batch",
+    "category": "Trending News",
+    "run_at": "2027-01-02T06:53:40Z",
+    "run_id": "53262467489",
     "status": "success",
     "checked": {
-     "candidates": 89,
-     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+     "candidates": 5,
+     "detail": "news queue items drafted this run; 184 still unprocessed; today by category: movies 3/6, tv_dramas 5/4, episodes 0/2, box_office 2/6, celebrities_events 5/5, upcoming_releases 4/4, ott_streaming 7/4, trailers 1/3, awards 0/2, music_ost 0/2, viral 1/2"
     },
     "changed": {
      "added": [
-      "Ramayana: Rise of a Legend (656908)",
-      "Pehla Pyaar Doosri Baar (1772549)",
-      "Tu Hai Meri Kiran (1785611)",
-      "Udta Teer (1375156)",
-      "Vrushakarma (1395627)",
-      "Maatrubhumi:  May War Rest in Peace (1475768)",
-      "Scene (1402181)"
+      "Netflix Sci-Fi Epic 3 Body Problem Returns For Season 2",
+      "Suriya And TJ Gnanavel Reunite For New Film Government Doctor",
+      "PlayStation Plus Subscribers Urged to Claim Final December Titles Before Deadline",
+      "Khosla Ka Ghosla 2 Confirms New Release Date for February 2027"
      ],
      "updated": [],
-     "count": 7
+     "count": 4
     },
     "reason": null
-   },
+   }
+  ],
+  "overseas_ai": [
    {
     "step": "overseas_ai",
     "category": "Box Office",
@@ -5182,24 +5161,26 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "publish": [
+   },
    {
-    "step": "publish",
-    "category": "Trending News",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
+    "step": "overseas_ai",
+    "category": "Box Office",
+    "run_at": "2027-01-02T06:55:35Z",
+    "run_id": "53262467489",
     "status": "success",
-    "checked": null,
+    "checked": {
+     "candidates": 90,
+     "detail": "published movies with missing overseas day figures; Tavily searches: 48"
+    },
     "changed": {
      "added": [],
      "updated": [],
-     "count": 4,
-     "detail": "lines changed in owned files; no per-item summary from script"
+     "count": 0
     },
-    "reason": null
-   },
+    "reason": "no-new-data"
+   }
+  ],
+  "publish": [
    {
     "step": "publish",
     "category": "Trending News",
@@ -5544,24 +5525,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_traffic": [
+   },
    {
-    "step": "stats_traffic",
-    "category": "Stats / Health",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
+    "step": "publish",
+    "category": "Trending News",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 39,
+     "count": 3,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_traffic": [
    {
     "step": "stats_traffic",
     "category": "Stats / Health",
@@ -5896,24 +5877,24 @@
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   }
-  ],
-  "stats_pipeline": [
+   },
    {
-    "step": "stats_pipeline",
+    "step": "stats_traffic",
     "category": "Stats / Health",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 70,
+     "count": 38,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_pipeline": [
    {
     "step": "stats_pipeline",
     "category": "Stats / Health",
@@ -6158,24 +6139,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "stats_health": [
+   },
    {
-    "step": "stats_health",
+    "step": "stats_pipeline",
     "category": "Stats / Health",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 2,
+     "count": 74,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "stats_health": [
    {
     "step": "stats_health",
     "category": "Stats / Health",
@@ -6405,14 +6386,259 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "stats_health",
+    "category": "Stats / Health",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
+    "status": "success",
+    "checked": null,
+    "changed": {
+     "added": [],
+     "updated": [],
+     "count": 2,
+     "detail": "lines changed in owned files; no per-item summary from script"
+    },
+    "reason": null
    }
   ],
   "metadata_refresh": [
    {
     "step": "metadata_refresh",
     "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T06:52:57Z",
-    "run_id": "53102999659",
+    "run_at": "2027-01-01T07:52:35Z",
+    "run_id": "53109230537",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T09:05:57Z",
+    "run_id": "53115440101",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T09:58:39Z",
+    "run_id": "53121692311",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T11:04:23Z",
+    "run_id": "53127990216",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T11:48:22Z",
+    "run_id": "53133510829",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T13:09:40Z",
+    "run_id": "53140910315",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T13:57:51Z",
+    "run_id": "53147558283",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T15:02:55Z",
+    "run_id": "53154392726",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T15:52:55Z",
+    "run_id": "53161435165",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T17:03:15Z",
+    "run_id": "53168680673",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T18:03:10Z",
+    "run_id": "53176000826",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T19:07:30Z",
+    "run_id": "53183343568",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T19:52:40Z",
+    "run_id": "53190573544",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T20:33:47Z",
+    "run_id": "53193911251",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T22:03:05Z",
+    "run_id": "53204949156",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-01T22:52:40Z",
+    "run_id": "53211991673",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T00:00:27Z",
+    "run_id": "53218817008",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T01:00:23Z",
+    "run_id": "53225448290",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T01:47:27Z",
+    "run_id": "53229576991",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T03:16:52Z",
+    "run_id": "53238174771",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T03:57:32Z",
+    "run_id": "53244390536",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T05:12:18Z",
+    "run_id": "53250440114",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T05:52:20Z",
+    "run_id": "53256406642",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
+   },
+   {
+    "step": "metadata_refresh",
+    "category": "Spotlight / Coming Soon / Most Awaited",
+    "run_at": "2027-01-02T06:53:06Z",
+    "run_id": "53262467489",
     "status": "success",
     "checked": {
      "candidates": 50,
@@ -6423,9 +6649,20 @@
     "changed": {
      "added": [],
      "updated": [
+      "ERROR 404 (1870326)",
+      "Hommage à Belmondo, 5 ans déjà (1890365)",
+      "女たちのミュニシパリズム (1887137)",
+      "The Shipwreck and the Ancient Computer (1882740)",
+      "AEW Collision: New Year's Smash 2026 (1879467)",
+      "Robbe' (1869792)",
+      "PWJ New Year New Enemies (1866743)",
+      "Venice Kiss (1856989)",
+      "Cut to Red (1856046)",
+      "Phantasm (1815909)",
+      "Recomece pelo Rosto (1793130)",
+      "LAURA - Die Welt der Laura Dahlmeier (1891927)",
       "Mysaa (1504630)",
       "Lex Julia (1450457)",
-      "The Angry Birds Movie 3 (1300926)",
       "Asareeri (1544033)",
       "Navoria (1827631)",
       "Manikanda (1771335)",
@@ -6435,18 +6672,14 @@
       "UK Holiday (1424261)",
       "Premaku Namaskaram (1873541)",
       "Vidiyum Kaathiru (1767020)",
-      "Life of Nitin (1887213)",
       "Dear Astronaut (1887457)",
-      "Jhimma 3 (1888647)",
       "Via Dolorosa (1889065)",
       "和爷的麻将 (1888987)",
       "Döngü (1888697)",
       "Pasó Por Aquí (1887260)",
       "Disturber (1887221)",
-      "映画 ノーマン・ザ・スノーマン ～こどもたちのひとつ星～ (1887136)",
+      "Norman the Snowman: The Children's Star (1887136)",
       "あぶない刑事ドキュメンタリー 共犯 (1887135)",
-      "Jag är Ulla Winblad (1886182)",
-      "Christelle Chollet - Reconditionnée (1890048)",
       "Una bufetada a temps (1890017)",
       "Miljoenenjacht nieuwjaarsspecial 2027 (1886097)",
       "Sunglasses at Night (1885954)",
@@ -6457,269 +6690,19 @@
       "WE BELONG (1873295)",
       "Rites Today for R. Harlan (1872816)",
       "The Blue Zones Evolution (1870786)",
-      "The Rick Pack (1866378)",
       "My Oranges have gone Bad (1861823)",
       "Human Hand Says Hi (1861086)",
       "Passed Life (1860884)",
       "TAPE END (1859795)",
       "Serpent's Den (1858721)",
-      "If I May (1889922)",
-      "Marriage Story (1692461)",
-      "The Old Dominion Anatomy (1889795)",
-      "Wally Meeds Dick Tracy (1890962)",
-      "Madanika (1890787)",
-      "Srotas (1891884)",
-      "Eastkids (1892071)",
-      "I Got The Power (1892707)",
-      "The Salem's Night 2027 (1892692)",
-      "RCB – Route Clear Bro (949057)"
+      "If I May (1889922)"
      ],
-     "count": 50
+     "count": 47
     },
     "reason": null
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T07:52:35Z",
-    "run_id": "53109230537",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T09:05:57Z",
-    "run_id": "53115440101",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T09:58:39Z",
-    "run_id": "53121692311",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T11:04:23Z",
-    "run_id": "53127990216",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T11:48:22Z",
-    "run_id": "53133510829",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T13:09:40Z",
-    "run_id": "53140910315",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T13:57:51Z",
-    "run_id": "53147558283",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T15:02:55Z",
-    "run_id": "53154392726",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T15:52:55Z",
-    "run_id": "53161435165",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T17:03:15Z",
-    "run_id": "53168680673",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T18:03:10Z",
-    "run_id": "53176000826",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T19:07:30Z",
-    "run_id": "53183343568",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T19:52:40Z",
-    "run_id": "53190573544",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T20:33:47Z",
-    "run_id": "53193911251",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T22:03:05Z",
-    "run_id": "53204949156",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-01T22:52:40Z",
-    "run_id": "53211991673",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-02T00:00:27Z",
-    "run_id": "53218817008",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-02T01:00:23Z",
-    "run_id": "53225448290",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-02T01:47:27Z",
-    "run_id": "53229576991",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-02T03:16:52Z",
-    "run_id": "53238174771",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-02T03:57:32Z",
-    "run_id": "53244390536",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-02T05:12:18Z",
-    "run_id": "53250440114",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
-   {
-    "step": "metadata_refresh",
-    "category": "Spotlight / Coming Soon / Most Awaited",
-    "run_at": "2027-01-02T05:52:20Z",
-    "run_id": "53256406642",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
    }
   ],
   "providers_backfill": [
-   {
-    "step": "providers_backfill",
-    "category": "OTT",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "providers_backfill",
     "category": "OTT",
@@ -6960,19 +6943,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "providers_backfill",
+    "category": "OTT",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "tavily_boxoffice": [
-   {
-    "step": "tavily_boxoffice",
-    "category": "Box Office",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
-    "status": "failed",
-    "checked": null,
-    "changed": null,
-    "reason": "error"
-   },
    {
     "step": "tavily_boxoffice",
     "category": "Box Office",
@@ -7202,19 +7185,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "tavily_boxoffice",
+    "category": "Box Office",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
+    "status": "success",
+    "checked": null,
+    "changed": null,
+    "reason": "no-new-data"
    }
   ],
   "keywords_refresh": [
-   {
-    "step": "keywords_refresh",
-    "category": "Trending News",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
-    "status": "skipped",
-    "checked": null,
-    "changed": null,
-    "reason": "gate"
-   },
    {
     "step": "keywords_refresh",
     "category": "Trending News",
@@ -7467,31 +7450,19 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "keywords_refresh",
+    "category": "Trending News",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
+    "status": "skipped",
+    "checked": null,
+    "changed": null,
+    "reason": "gate"
    }
   ],
   "overseas_sweep": [
-   {
-    "step": "overseas_sweep",
-    "category": "Box Office",
-    "run_at": "2026-12-31T05:52:38Z",
-    "run_id": "52911371788",
-    "status": "success",
-    "checked": {
-     "candidates": 732,
-     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 19; attempt cooldown deferred: 713"
-    },
-    "changed": {
-     "added": [
-      "Jailer 2 (1234139)",
-      "Ranabaali (1389379)",
-      "418 (1606527)",
-      "Nayyi Navelli (1654581)"
-     ],
-     "updated": [],
-     "count": 14
-    },
-    "reason": null
-   },
    {
     "step": "overseas_sweep",
     "category": "Box Office",
@@ -7998,24 +7969,31 @@
      "count": 14
     },
     "reason": null
+   },
+   {
+    "step": "overseas_sweep",
+    "category": "Box Office",
+    "run_at": "2027-01-02T06:54:36Z",
+    "run_id": "53262467489",
+    "status": "success",
+    "checked": {
+     "candidates": 718,
+     "detail": "completed day-wise rows missing overseas; quicknews pages fetched: 48; attempt cooldown deferred: 670"
+    },
+    "changed": {
+     "added": [
+      "Jailer 2 (1234139)",
+      "Ranabaali (1389379)",
+      "418 (1606527)",
+      "Nayyi Navelli (1654581)"
+     ],
+     "updated": [],
+     "count": 14
+    },
+    "reason": null
    }
   ],
   "advance_booking": [
-   {
-    "step": "advance_booking",
-    "category": "Box Office",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
-    "status": "success",
-    "checked": null,
-    "changed": {
-     "added": [],
-     "updated": [],
-     "count": 244,
-     "detail": "lines changed in owned files; no per-item summary from script"
-    },
-    "reason": null
-   },
    {
     "step": "advance_booking",
     "category": "Box Office",
@@ -8250,24 +8228,24 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
-   }
-  ],
-  "home_boxoffice_worldwide": [
+   },
    {
-    "step": "home_boxoffice_worldwide",
+    "step": "advance_booking",
     "category": "Box Office",
-    "run_at": "2027-01-01T07:22:19Z",
-    "run_id": "53102999659",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
     "status": "success",
     "checked": null,
     "changed": {
      "added": [],
      "updated": [],
-     "count": 7797,
+     "count": 231,
      "detail": "lines changed in owned files; no per-item summary from script"
     },
     "reason": null
-   },
+   }
+  ],
+  "home_boxoffice_worldwide": [
    {
     "step": "home_boxoffice_worldwide",
     "category": "Box Office",
@@ -8507,8 +8485,18 @@
     "checked": null,
     "changed": null,
     "reason": "gate"
+   },
+   {
+    "step": "home_boxoffice_worldwide",
+    "category": "Box Office",
+    "run_at": "2027-01-02T07:05:47Z",
+    "run_id": "53262467489",
+    "status": "failed",
+    "checked": null,
+    "changed": null,
+    "reason": "error"
    }
   ]
  },
- "updated_at": "2027-01-02T05:52:20Z"
+ "updated_at": "2027-01-02T07:05:47Z"
 }

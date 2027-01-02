@@ -1,27 +1,33 @@
 {
   "connected": true,
-  "generated": "2027-01-02T05:52:19Z",
+  "generated": "2027-01-02T07:05:43Z",
   "realtime": {
-    "active_users": 11
+    "active_users": 4
   },
   "today": {
-    "users": 16,
-    "pageviews": 15,
-    "sessions": 16,
-    "avg_session_seconds": 3.4
+    "users": 33,
+    "pageviews": 41,
+    "sessions": 34,
+    "avg_session_seconds": 10.5
   },
   "last7": {
-    "users": 259,
-    "pageviews": 436,
-    "sessions": 276,
-    "avg_session_seconds": 30.1
+    "users": 275,
+    "pageviews": 462,
+    "sessions": 294,
+    "avg_session_seconds": 29.3
   },
   "top_pages": [
     {
       "path": "/",
       "title": "Bollywood, World Cinema & Box Office | FlickAtlas",
-      "views": 27,
-      "avg_time_seconds": 155.9
+      "views": 28,
+      "avg_time_seconds": 146.7
+    },
+    {
+      "path": "/person",
+      "title": "Actor & Filmmaker Profiles | FlickAtlas",
+      "views": 21,
+      "avg_time_seconds": 4.3
     },
     {
       "path": "/news/",
@@ -30,10 +36,10 @@
       "avg_time_seconds": 29.7
     },
     {
-      "path": "/person",
-      "title": "Actor & Filmmaker Profiles | FlickAtlas",
-      "views": 14,
-      "avg_time_seconds": 4.2
+      "path": "/most-awaited",
+      "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
+      "views": 13,
+      "avg_time_seconds": 20.5
     },
     {
       "path": "/box-office/",
@@ -42,28 +48,22 @@
       "avg_time_seconds": 33.3
     },
     {
-      "path": "/most-awaited",
-      "title": "Upcoming Movies: Coming Soon Releases | FlickAtlas",
-      "views": 12,
-      "avg_time_seconds": 21.8
-    },
-    {
       "path": "/episode-guides",
       "title": "Pakistani Drama Episode Guides | FlickAtlas",
-      "views": 9,
-      "avg_time_seconds": 24.5
+      "views": 10,
+      "avg_time_seconds": 22.5
+    },
+    {
+      "path": "/news-item",
+      "title": "Dar-E-Nijaat Episode 41 — Watch Online on ARY Digital",
+      "views": 10,
+      "avg_time_seconds": 37.9
     },
     {
       "path": "/movies/",
       "title": "Bollywood, World & Pakistani Movies | FlickAtlas",
       "views": 9,
       "avg_time_seconds": 13.3
-    },
-    {
-      "path": "/news-item",
-      "title": "Dar-E-Nijaat Episode 41 — Watch Online on ARY Digital",
-      "views": 9,
-      "avg_time_seconds": 44.1
     },
     {
       "path": "/ott/",
@@ -82,8 +82,8 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 254,
-      "users": 237
+      "sessions": 272,
+      "users": 253
     },
     {
       "source": "(not set)",
@@ -119,15 +119,15 @@
   "countries": [
     {
       "country": "United States",
-      "users": 95
+      "users": 101
     },
     {
       "country": "China",
-      "users": 39
+      "users": 44
     },
     {
       "country": "Brazil",
-      "users": 24
+      "users": 27
     },
     {
       "country": "Pakistan",
@@ -135,7 +135,7 @@
     },
     {
       "country": "United Kingdom",
-      "users": 16
+      "users": 18
     },
     {
       "country": "Indonesia",
@@ -143,7 +143,7 @@
     },
     {
       "country": "Colombia",
-      "users": 8
+      "users": 9
     },
     {
       "country": "Argentina",
@@ -161,7 +161,7 @@
   "devices": [
     {
       "device": "desktop",
-      "users": 215
+      "users": 231
     },
     {
       "device": "mobile",

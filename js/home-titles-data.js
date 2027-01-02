@@ -34849,7 +34849,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 3.6209
+    "popularity": 6.9339
   },
   "1831364": {
     "id": 1831364,
@@ -54452,7 +54452,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.859
+    "popularity": 1.5811
   },
   "1413403": {
     "id": 1413403,
@@ -66000,7 +66000,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 3.2695
+    "popularity": 3.1529
   },
   "1827631": {
     "id": 1827631,
@@ -66027,7 +66027,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 2.3781
+    "popularity": 2.5248
   },
   "1886737": {
     "id": 1886737,
@@ -66610,7 +66610,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.6094
+    "popularity": 2.1706
   },
   "1607621": {
     "id": 1607621,
@@ -66637,7 +66637,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 2.5931
+    "popularity": 3.8541
   },
   "1079927": {
     "id": 1079927,
@@ -66665,7 +66665,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.2843
+    "popularity": 1.6204
   },
   "981361": {
     "id": 981361,
@@ -67089,7 +67089,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.7233
+    "popularity": 2.8597
   },
   "1424261": {
     "id": 1424261,
@@ -67112,7 +67112,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.533
+    "popularity": 0.7148
   },
   "1873541": {
     "id": 1873541,
@@ -67139,7 +67139,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.2551
+    "popularity": 1.4591
   },
   "1887418": {
     "id": 1887418,
@@ -67360,7 +67360,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.793
+    "popularity": 0.944
   },
   "1887213": {
     "id": 1887213,
@@ -68824,7 +68824,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 2.7903
+    "popularity": 3.7369
   },
   "1888647": {
     "id": 1888647,
@@ -70154,7 +70154,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 2.6941
+    "popularity": 3.5291
   },
   "1657317": {
     "id": 1657317,
@@ -70206,7 +70206,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.8677
+    "popularity": 0.8457
   },
   "1579433": {
     "id": 1579433,
@@ -70265,7 +70265,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1382
+    "popularity": 0.2522
   },
   "1621673": {
     "id": 1621673,
@@ -70315,7 +70315,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.316
+    "popularity": 0.5689
   },
   "1664241": {
     "id": 1664241,
@@ -70367,7 +70367,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.2404
+    "popularity": 0.3828
   },
   "1724161": {
     "id": 1724161,
@@ -70419,7 +70419,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.4302
+    "popularity": 1.6614
   },
   "1698043": {
     "id": 1698043,
@@ -70451,12 +70451,12 @@ window.FA_PUBLISHED = {
   "1887135": {
     "id": 1887135,
     "type": "movie",
-    "title": "あぶない刑事ドキュメンタリー 共犯",
+    "title": "Dangerous Detectives Documentary: Accomplices",
     "poster_path": "/9V8s4TNNAE4azUOlbgHu2BAxjNq.jpg",
     "backdrop_path": null,
     "vote_average": 0.0,
     "vote_count": 0,
-    "overview": "",
+    "overview": "Celebrating the 40th anniversary of Abunai Deka, this documentary explores the making of Japan’s beloved detective franchise. From its 1986 television debut to its 2024 theatrical return, over 20 members of the production team share stories of the unconventional creativity behind the series. Featuring rare archival footage, scenes from the original productions, and special comments from stars Hiroshi Tachi and Kyohei Shibata, the film reveals how a rule-breaking police drama became a lasting cultural phenomenon.",
     "industry": "world",
     "original_language": "ja",
     "origin_country": [
@@ -70469,7 +70469,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.9595
+    "popularity": 2.4991
   },
   "1888422": {
     "id": 1888422,
@@ -70627,7 +70627,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.6538
+    "popularity": 0.9775
   },
   "1886097": {
     "id": 1886097,
@@ -70650,7 +70650,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.4323
+    "popularity": 0.5548
   },
   "1885954": {
     "id": 1885954,
@@ -70675,7 +70675,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.1317
+    "popularity": 1.186
   },
   "1885855": {
     "id": 1885855,
@@ -70702,7 +70702,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1423
+    "popularity": 0.2429
   },
   "1881416": {
     "id": 1881416,
@@ -70727,7 +70727,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.613
+    "popularity": 0.7909
   },
   "1881050": {
     "id": 1881050,
@@ -70750,7 +70750,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.8227
+    "popularity": 1.5858
   },
   "1879458": {
     "id": 1879458,
@@ -70773,7 +70773,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.2839
+    "popularity": 0.4305
   },
   "1873295": {
     "id": 1873295,
@@ -70801,7 +70801,7 @@ window.FA_PUBLISHED = {
     "status": "Post Production",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 2.4043
+    "popularity": 2.1357
   },
   "1872816": {
     "id": 1872816,
@@ -70826,7 +70826,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.2672
+    "popularity": 0.3152
   },
   "1870786": {
     "id": 1870786,
@@ -70851,7 +70851,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.5536
+    "popularity": 1.091
   },
   "1870326": {
     "id": 1870326,
@@ -70875,10 +70875,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-25",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.533
+    "popularity": 0.3784
   },
   "1866378": {
     "id": 1866378,
@@ -70926,7 +70926,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 1.4597
+    "popularity": 1.7905
   },
   "1861086": {
     "id": 1861086,
@@ -70949,7 +70949,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.1477
+    "popularity": 0.2395
   },
   "1860884": {
     "id": 1860884,
@@ -70972,7 +70972,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.3247
+    "popularity": 0.3689
   },
   "1859795": {
     "id": 1859795,
@@ -70999,7 +70999,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.5383
+    "popularity": 0.8172
   },
   "1858721": {
     "id": 1858721,
@@ -71024,7 +71024,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.8092
+    "popularity": 0.9427
   },
   "1890365": {
     "id": 1890365,
@@ -71048,10 +71048,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.0582
+    "popularity": 1.2469
   },
   "1824966": {
     "id": 1824966,
@@ -71131,10 +71131,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.234
+    "popularity": 0.5027
   },
   "1842047": {
     "id": 1842047,
@@ -71166,7 +71166,7 @@ window.FA_PUBLISHED = {
     "type": "movie",
     "title": "The Shipwreck and the Ancient Computer",
     "poster_path": "/kCszT8efoSuiJTUlffNbILsxADF.jpg",
-    "backdrop_path": "/nb5OQXUVAEYsuwXVHwtOtk7EglT.jpg",
+    "backdrop_path": "/ebfMrLYhvwMkRIVF0nHeNMyLRFF.jpg",
     "vote_average": 0.0,
     "vote_count": 0,
     "overview": "",
@@ -71186,10 +71186,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.1139
+    "popularity": 0.8451
   },
   "1493004": {
     "id": 1493004,
@@ -71236,10 +71236,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.1118
+    "popularity": 0.6602
   },
   "1795645": {
     "id": 1795645,
@@ -71284,10 +71284,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 1.9367
+    "popularity": 0.7843
   },
   "1216052": {
     "id": 1216052,
@@ -71334,10 +71334,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.0934
+    "popularity": 0.225
   },
   "1857226": {
     "id": 1857226,
@@ -71390,10 +71390,10 @@ window.FA_PUBLISHED = {
     ],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "Post Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.884
+    "popularity": 2.9332
   },
   "1865846": {
     "id": 1865846,
@@ -71445,7 +71445,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.9718
+    "popularity": 1.3544
   },
   "1885953": {
     "id": 1885953,
@@ -71492,10 +71492,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-26",
     "date_kind": "release",
-    "status": "In Production",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.4939
+    "popularity": 1.5513
   },
   "1793130": {
     "id": 1793130,
@@ -71515,10 +71515,10 @@ window.FA_PUBLISHED = {
     "spoken_languages": [],
     "published_at": "2026-12-26",
     "date_kind": "festival",
-    "status": "Planned",
+    "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0.1867
+    "popularity": 0.259
   },
   "1889922": {
     "id": 1889922,
@@ -71541,7 +71541,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-01",
-    "popularity": 0.4691
+    "popularity": 0.5495
   },
   "1692461": {
     "id": 1692461,
@@ -72798,7 +72798,7 @@ window.FA_PUBLISHED = {
     "status": "Released",
     "providers": [],
     "release_date": "2027-01-02",
-    "popularity": 0
+    "popularity": 0.4835
   },
   "1795344": {
     "id": 1795344,
@@ -76625,5 +76625,516 @@ window.FA_PUBLISHED = {
     "providers": [],
     "release_date": "2027-01-08",
     "popularity": 0.5083
+  },
+  "249037": {
+    "id": 249037,
+    "type": "tv",
+    "title": "The Twin",
+    "poster_path": "/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+    "backdrop_path": "/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
+    "vote_average": 7.462,
+    "vote_count": 13,
+    "overview": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "DK",
+      "GB",
+      "US"
+    ],
+    "production_countries": [
+      "GB",
+      "US",
+      "DK"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-02",
+    "status": "Ended",
+    "providers": [],
+    "first_air_date": "2027-01-01",
+    "popularity": 60.927
+  },
+  "1699385": {
+    "id": 1699385,
+    "type": "movie",
+    "title": "The Lightest Boat in the World",
+    "poster_path": "/wEhn4y5JCdsf85aAPBAnuu3QV52.jpg",
+    "backdrop_path": "/89JXrbvQDO1I6ft5ejhef0zeEC6.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A feature film based on the novella by Yuri Koval, recounting a whimsical and humorous journey aboard a homemade boat through the Vologda region. The picture consists of two parallel storylines. The first follows the adventures of the novella’s protagonist, whose absurd escapade unexpectedly transforms into a mystical experience amidst the rivers, marshes, and villages of the countryside. The second centers on a theatrical production based on Koval’s book — staged by a group of students — which reveals the backstory: how the book’s hero came to yearn to break free from Moscow and retreat far away from everyone — including his friends — deep into the heart of nature.",
+    "industry": "world",
+    "original_language": "ru",
+    "origin_country": [
+      "RU"
+    ],
+    "production_countries": [
+      "RU"
+    ],
+    "spoken_languages": [
+      "ru"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "festival",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-08-08",
+    "popularity": 1.3424
+  },
+  "1894182": {
+    "id": 1894182,
+    "type": "movie",
+    "title": "Anew",
+    "poster_path": "/uEqrdP6BADsjDTDBZvWlIcNPCKW.jpg",
+    "backdrop_path": "/b9o1TrevTRD6hX7T6NGc51FXJvB.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "In ‘Anew’ the artist performs a reimagined version of Wassi, a ceremonial Surinamese washing ritual aimed at renewal and protection, as a statement on male vulnerability, on desire, catharsis and transformation. It speaks to the enduring power of the Surinamese ritual traditions that have protected and sustained my people for centuries. Seated at his metre-wide Surinamese Kadhai, the artist bathes himself before you, activating its metallic echoes and bell-like chimes. They reverberate towards the future, grounding the present moment as embodied water slowly seeps into the lapis lazuli-enriched soil beneath me, honouring the past and those who are no longer with him; a dance eternal.",
+    "industry": "world",
+    "original_language": "nl",
+    "origin_country": [
+      "NL"
+    ],
+    "production_countries": [
+      "NL"
+    ],
+    "spoken_languages": [
+      "xx"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 0.505
+  },
+  "1663823": {
+    "id": 1663823,
+    "type": "movie",
+    "title": "Two Christmases, One Lesya",
+    "poster_path": "/biYlrMyE7AzzTW8Q5fjhiyfZ7sy.jpg",
+    "backdrop_path": "/3LxsCzHLwoIW7JZOMUSckdML5tV.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "As Christmas approaches, Lesya, a conveniance store clerk from Bila Cerkva, grows more and more frustrated as debts begin to swamp her and her parents once again start with a daily dosage of bickering. However, as the holiday season approaches, she gains the abbility to travel between parallel worlds in her sleep. Whilst in our reality she might be a nobody, on the other side she's a glamorous and wealthy TV star. Clock is ticking and Lesya must decide wheater she's going to stay in our world or leave it for the glamour of the other side.",
+    "industry": "world",
+    "original_language": "uk",
+    "origin_country": [
+      "UA"
+    ],
+    "production_countries": [
+      "UA"
+    ],
+    "spoken_languages": [
+      "uk"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 2.6226
+  },
+  "125351": {
+    "id": 125351,
+    "type": "movie",
+    "title": "Making Maya",
+    "poster_path": "/hyCvPF8rqXm1nYm0cqf0oiTQs2z.jpg",
+    "backdrop_path": null,
+    "vote_average": 3.8,
+    "vote_count": 8,
+    "overview": "Basketball is the backdrop against which this coming of age lesbian Indie flick is set. A touching story of young ladies irresistibly  drawn together against their will.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2008-09-01",
+    "popularity": 1.2532
+  },
+  "1890072": {
+    "id": 1890072,
+    "type": "movie",
+    "title": "A Maldição da Dentadura",
+    "poster_path": "/p5tprpqFVVG5pFkcaZtpCrB0rUY.jpg",
+    "backdrop_path": "/bV3tOB5yZjS6ST0II6PmPszPcTk.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "pt",
+    "origin_country": [
+      "BR"
+    ],
+    "production_countries": [
+      "BR"
+    ],
+    "spoken_languages": [
+      "pt"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 0.3364
+  },
+  "1803870": {
+    "id": 1803870,
+    "type": "movie",
+    "title": "Pororo: Sky City Adventure",
+    "poster_path": "/qoUCQHTo1QRU5JfKs2T9EdLQpJz.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ko",
+    "origin_country": [
+      "KR"
+    ],
+    "production_countries": [
+      "KR"
+    ],
+    "spoken_languages": [
+      "ko"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 2.5467
+  },
+  "1889479": {
+    "id": 1889479,
+    "type": "movie",
+    "title": "Parallax",
+    "poster_path": "/5IAWdt8CWzutKSufFeOjIEfyCpl.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A mind-bending journey through the architecture of memory loss. As a young woman's mind unravels in a surreal shadow realm where memories go to die, reality fractures—leaving those around her to question her safety while an experimental treatment attempts to pull her back.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "GB"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 0.2704
+  },
+  "1678548": {
+    "id": 1678548,
+    "type": "movie",
+    "title": "The Planets: Death of a Suburban Family",
+    "poster_path": "/cNSKxM9kzYuHkx8UDTtagpupsqZ.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "A young girl tells the story of her neighbors, a family with a father who believed the planets were disappearing. His fear grew worse, their house got stranger, and in the end, they all died.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 2.2534
+  },
+  "1888013": {
+    "id": 1888013,
+    "type": "movie",
+    "title": "Genoa",
+    "poster_path": "/so1g57BeBwBHYx0KJFyVmgGgudG.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "As geopolitical tensions rise in the United States, Alphonso kidnaps his daughter Pepper from his estranged wife Francine and flees to Genoa, Italy where he soon finds himself in a nightmarish fairy tale and must learn how to be a father and partner in the face of world collapse.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "festival",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 0.5784
+  },
+  "1680366": {
+    "id": 1680366,
+    "type": "movie",
+    "title": "Cerrahpaşalılar",
+    "poster_path": "/qe7mu8XzctDvOLtYjkcg5MyCtu5.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "tr",
+    "origin_country": [
+      "TR"
+    ],
+    "production_countries": [
+      "TR"
+    ],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2027-01-01",
+    "popularity": 2.1544
+  },
+  "1887141": {
+    "id": 1887141,
+    "type": "movie",
+    "title": "こんな映画は作らずに済むのにな",
+    "poster_path": "/wmaGbtoKjwNaoFMk6yyCcNw8tkU.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "ja",
+    "origin_country": [
+      "JP"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 0.4717
+  },
+  "1884456": {
+    "id": 1884456,
+    "type": "movie",
+    "title": "Al Pasha",
+    "poster_path": "/5l3NhvKVXu20NQFOqvPfpCAWwV4.jpg",
+    "backdrop_path": "/swYnUE5nd67UzxQdwu2eHZHAOUm.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "The events revolve around Abu Al Maati Al Pasha and his simple family, who live together in a modest room on the roof of an old building, and their lives are transformed when they move to the villa of the wealthy Laila Al Sayyad, thus facing a series of sarcastic social situations.",
+    "industry": "world",
+    "original_language": "ar",
+    "origin_country": [
+      "EG"
+    ],
+    "production_countries": [
+      "EG",
+      "SA"
+    ],
+    "spoken_languages": [
+      "ar"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 3.1081
+  },
+  "1884413": {
+    "id": 1884413,
+    "type": "movie",
+    "title": "Missing Mikelle",
+    "poster_path": "/wAXU1TbqCALe5sRVb5ffYv6zPvA.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "On January 2, 1999, eleven-year-old Mikelle Biggs vanished from a street near her Mesa, Arizona home while waiting for the ice cream truck. She left only her bike behind. Twenty-seven years later, the case is still open, and Missing Mikelle follows the family and investigators who refuse to let it go cold.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 1.8278
+  },
+  "1687358": {
+    "id": 1687358,
+    "type": "movie",
+    "title": "Roots",
+    "poster_path": "/hbr63aciMhOMSTNAcvROLjaDsbh.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "When an ancestry test leaves Andre, a Black teenager adopted into a white family, questioning his place among those he loves most, he turns to his older brother for help. Together, they devise an unlikely plan to convince their parents that he is their biological son.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "AU"
+    ],
+    "production_countries": [
+      "AU"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-31",
+    "popularity": 1.7679
+  },
+  "1863177": {
+    "id": 1863177,
+    "type": "movie",
+    "title": "EVE x Marvelous",
+    "poster_path": "/oJamTNMBd2sPCOoC8kctxHOjEUT.jpg",
+    "backdrop_path": "/viP5VIIj5JS4PaRGP8QDqXBLqsC.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Online stream of the EVE x Marvelous event.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 0.1116
+  },
+  "1893506": {
+    "id": 1893506,
+    "type": "movie",
+    "title": "唐人街狂花",
+    "poster_path": "/ewdcJM1ACAOjoiQ74DU3aVyGq45.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "CN"
+    ],
+    "production_countries": [],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-30",
+    "popularity": 1.7824
+  },
+  "1859879": {
+    "id": 1859879,
+    "type": "movie",
+    "title": "Dream Chasers",
+    "poster_path": "/kuMuXkRZPf6k8R0atxMgjU04APl.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "",
+    "industry": "world",
+    "original_language": "zh",
+    "origin_country": [
+      "HK"
+    ],
+    "production_countries": [
+      "HK",
+      "CN"
+    ],
+    "spoken_languages": [
+      "cn"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Post Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 0.9457
+  },
+  "1889414": {
+    "id": 1889414,
+    "type": "movie",
+    "title": "Remembering Clint Eastwood: An Entertainment Tonight Special",
+    "poster_path": "/9xb87nY79Y6ZMCqsWzVVgzETy9q.jpg",
+    "backdrop_path": null,
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Entertainment Tonight looks back on the life and legacy of Clint Eastwood, featuring archival footage from the ET Vault and behind-the-scenes insights into his many films. Co-stars and friends, including Tom Hanks, Kevin Bacon, and Hilary Swank, share their memories and reflections on the legendary actor and filmmaker.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "US"
+    ],
+    "spoken_languages": [
+      "en"
+    ],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "Released",
+    "providers": [],
+    "release_date": "2026-12-28",
+    "popularity": 2.3135
+  },
+  "1859278": {
+    "id": 1859278,
+    "type": "movie",
+    "title": "Royal Wave",
+    "poster_path": "/xJXbYQXRLnDKpUl0p7cXJ9oRbRE.jpg",
+    "backdrop_path": "/3vDvXa57qaypYAV3oxP0bImcdu4.jpg",
+    "vote_average": 0.0,
+    "vote_count": 0,
+    "overview": "Hoping to rediscover joy and inspiration in her life, Princess Royal Adora visits a quiet island for a quick escape. She soon finds healing, community, and romance with a surfer named Bodhi.",
+    "industry": "world",
+    "original_language": "en",
+    "origin_country": [
+      "US"
+    ],
+    "production_countries": [
+      "CA"
+    ],
+    "spoken_languages": [],
+    "published_at": "2027-01-02",
+    "date_kind": "release",
+    "status": "In Production",
+    "providers": [],
+    "release_date": "2027-01-09",
+    "popularity": 0.8822
   }
 };
